@@ -1,0 +1,240 @@
+audio 816.20s, 238 sentences, pause threshold -26 dB
+  0     0.00 -    2.21  ( 2.21s)  Stell dir vor, du stehst in Dubai.
+  1     2.71 -    6.45  ( 3.74s)  Riesige Wolkenkratzer, Springbrunnen, grüne Golfplätze.
+  2     7.09 -    9.35  ( 2.26s)  Sogar eine Skihalle mitten in der Wüste.
+  3     9.91 -   11.89  ( 1.98s)  Alles glänzt, alles ist nass, alles ist grün.
+  4    12.21 -   15.21  ( 3.00s)  Aber jetzt kommt der Haken.
+  5    15.85 -   18.03  ( 2.18s)  Dieses Land hat eigentlich gar kein Wasser.
+  6    18.50 -   21.24  ( 2.74s)  Keinen einzigen Fluss, der das ganze Jahr fließt.
+  7    21.65 -   23.56  ( 1.91s)  Keinen einzigen natürlichen See.
+  8    24.16 -   24.74  ( 0.58s)  Und Regen?
+  9    25.25 -   26.10  ( 0.85s)  Den gibt's ja kaum.
+ 10    26.81 -   27.64  ( 0.83s)  Wie kann das sein?
+ 11    28.15 -   31.18  ( 3.03s)  Woher kommt dann das ganze Wasser?
+ 12    31.18 -   34.63  ( 3.45s)  Und warum ist es hier überhaupt so trocken?
+ 13    35.15 -   36.81  ( 1.66s)  Genau das schauen wir uns heute an.
+ 14    36.81 -   40.80  ( 3.99s)  Und dafür reisen wir erst mal ein ordentliches Stück zurück.
+ 15    41.78 -   43.52  ( 1.74s)  Ungefähr 9.000 Jahre.
+ 16    43.52 -   48.50  ( 4.98s)  Vor rund 9.000 Jahren sah die Arabische Halbinsel komplett anders aus.
+ 17    48.50 -   58.11  ( 9.61s)  Da, wo heute die Rub al-Chali liegt, das leere Viertel, eine der größten Sandwüsten der We
+ 18    58.78 -   62.54  ( 3.76s)  Forscher haben dort sogar die Spuren von einem riesigen See gefunden.
+ 19    62.98 -   67.69  ( 4.71s)  Über 1.000 Quadratkilometer groß und bis zu 42 Meter tief.
+ 20    68.24 -   71.11  ( 2.87s)  Mitten in einem Gebiet, wo heute nur noch Dünen stehen.
+ 21    71.74 -   75.36  ( 3.62s)  Und manche von diesen Dünen sind höher als 200 Meter.
+ 22    76.13 -   79.52  ( 3.39s)  Die Wissenschaftler nennen diese Zeit das Grüne Arabien.
+ 23    80.05 -   84.61  ( 4.56s)  Sie ging ungefähr von vor 11.000 bis vor 5.500 Jahren.
+ 24    85.28 -   86.12  ( 0.84s)  Der Grund dafür?
+ 25    86.64 -   89.00  ( 2.36s)  Die Erde hat ihre Bahn um die Sonne ganz leicht verändert.
+ 26    89.00 -   93.55  ( 4.55s)  Dadurch sind die Monsunregen weiter nach Norden gewandert, bis nach Arabien.
+ 27    93.96 -   97.13  ( 3.17s)  Aber das hat nicht gehalten.
+ 28    97.61 -  100.91  ( 3.30s)  Vor etwa 6.000 Jahren hat der Regen stark nachgelassen.
+ 29   101.44 -  106.87  ( 5.43s)  Die Seen sind ausgetrocknet, die Tiere sind verschwunden und die Menschen mussten weiterzi
+ 30   107.60 -  109.38  ( 1.78s)  Übrig geblieben ist Sand.
+ 31   109.84 -  111.64  ( 1.80s)  Ganz, ganz viel Sand.
+ 32   112.38 -  114.95  ( 2.57s)  Und was ist mit dem ganzen Wasser von damals passiert?
+ 33   115.55 -  117.80  ( 2.25s)  Ein Teil davon ist im Boden versickert.
+ 34   118.24 -  122.55  ( 4.31s)  Und da liegt es bis heute, als Grundwasser, tief unter der Wüste.
+ 35   123.21 -  123.86  ( 0.65s)  Merkt euch das!
+ 36   124.19 -  127.49  ( 3.30s)  Das wird später nämlich noch richtig wichtig.
+ 37   127.92 -  130.33  ( 2.41s)  Okay, aber warum regnet es heute so wenig?
+ 38   130.95 -  132.55  ( 1.60s)  Das hat mit der Lage zu tun.
+ 39   133.11 -  137.28  ( 4.17s)  Die Emirate liegen in einem Gürtel, der sich einmal um die ganze Erde zieht.
+ 40   137.83 -  140.99  ( 3.16s)  In diesem Gürtel sinkt die Luft von oben nach unten.
+ 41   141.54 -  143.33  ( 1.79s)  Und sinkende Luft wird warm und trocken.
+ 42   143.53 -  145.83  ( 2.30s)  Da bilden sich kaum Wolken.
+ 43   146.43 -  151.34  ( 4.91s)  Genau in diesem Gürtel liegen auch die Sahara und viele andere große Wüsten der Welt.
+ 44   151.83 -  153.18  ( 1.35s)  Das ist also kein Zufall.
+ 45   153.85 -  154.64  ( 0.79s)  Das Ergebnis?
+ 46   155.06 -  159.46  ( 4.40s)  Im Schnitt fallen in den Emiraten nur ungefähr 100 mm Regen im Jahr.
+ 47   159.93 -  162.22  ( 2.29s)  Also 100 Liter pro Quadratmeter.
+ 48   162.80 -  163.53  ( 0.73s)  Zum Vergleich?
+ 49   163.88 -  166.26  ( 2.38s)  In Deutschland sind es ungefähr 800.
+ 50   166.77 -  170.98  ( 4.21s)  Und in der Liwa-Wüste ganz im Süden sind es oft nicht mal 40.
+ 51   171.27 -  174.73  ( 3.46s)  Und dieses bisschen Regen kommt dann auch noch fast nur im Winter.
+ 52   175.20 -  176.94  ( 1.74s)  Ein paar Schauer und das war's.
+ 53   177.57 -  178.82  ( 1.25s)  Dazu kommt die Hitze.
+ 54   179.37 -  182.14  ( 2.77s)  Im Sommer sind über 40 Grad ganz normal.
+ 55   182.44 -  184.61  ( 2.17s)  Manchmal werden es sogar über 50.
+ 56   185.31 -  188.07  ( 2.76s)  Bei der Hitze verdunstet Wasser wahnsinnig schnell.
+ 57   188.54 -  189.70  ( 1.16s)  Fachleute rechnen so.
+ 58   190.25 -  193.90  ( 3.65s)  Hier könnten pro Jahr 2 bis 3 m Wasser verdunsten.
+ 59   194.39 -  198.27  ( 3.88s)  Das ist 20 bis 30 Mal mehr als überhaupt vom Himmel fällt.
+ 60   199.02 -  201.67  ( 2.65s)  Klar, im Osten gibt es das Hadschar-Gebirge.
+ 61   202.10 -  203.62  ( 1.52s)  Da regnet es ein bisschen mehr.
+ 62   204.22 -  208.67  ( 4.45s)  Und wenn es da mal richtig schüttet, dann rauschen plötzlich Sturzbäche durch die Täler.
+ 63   209.19 -  210.69  ( 1.50s)  Die heißen hier Wadis.
+ 64   211.27 -  214.51  ( 3.24s)  Aber ein paar Stunden oder Tage später?
+ 65   214.98 -  215.74  ( 0.76s)  Wieder trocken.
+ 66   215.74 -  219.04  ( 3.30s)  Ein echter Fluss entsteht so nie.
+ 67   219.44 -  224.02  ( 4.58s)  Jetzt fragst du dich bestimmt, wie haben die Menschen hier früher überhaupt gelebt?
+ 68   224.77 -  226.64  ( 1.87s)  Ganz ohne moderne Technik?
+ 69   227.09 -  228.85  ( 1.76s)  Die Antwort heißt Falaj.
+ 70   229.43 -  230.64  ( 1.21s)  In der Mehrzahl, Aflaj.
+ 71   230.94 -  233.90  ( 2.96s)  Das sind Wasserkanäle, oft unter der Erde.
+ 72   233.90 -  237.28  ( 3.38s)  Die Menschen haben sie am Fuß der Berge gegraben.
+ 73   237.77 -  240.00  ( 2.23s)  Genau da, wo das Grundwasser sitzt.
+ 74   240.31 -  243.85  ( 3.54s)  Und dann lief das Wasser ganz langsam, nur mit der Schwerkraft, kilometerweit bis in die O
+ 75   244.46 -  248.28  ( 3.82s)  Unter der Erde verdunstet nämlich kaum was.
+ 76   248.94 -  249.97  ( 1.03s)  Ziemlich schlau, oder?
+ 77   250.30 -  254.60  ( 4.30s)  Und das Krasse ist, diese Technik ist uralt.
+ 78   254.86 -  260.29  ( 5.43s)  In Hili, bei der Stadt Al Ain, haben Archäologen einen Falaj gefunden, der wohl um 1200 vo
+ 79   260.71 -  262.81  ( 2.10s)  Also vor über 3.000 Jahren.
+ 80   263.35 -  267.77  ( 4.42s)  Damit gehört er zu den ältesten bekannten Anlagen dieser Art auf der ganzen Welt.
+ 81   268.31 -  271.22  ( 2.91s)  Die Gegend um Al Ain ist heute UNESCO-Welterbe.
+ 82   271.74 -  275.84  ( 4.10s)  Und manche Aflaj bewässern bis heute die Palmingärten in den Oasen.
+ 83   276.68 -  278.48  ( 1.80s)  An der Küste war es noch härter.
+ 84   278.98 -  280.40  ( 1.42s)  Nehmen wir mal Abu Dhabi.
+ 85   281.03 -  282.90  ( 1.87s)  Der Legende nach ist im 18.
+ 86   282.90 -  285.77  ( 2.87s)  Jahrhundert eine Gruppe Jäger einer Gazelle gefolgt.
+ 87   286.16 -  288.60  ( 2.44s)  Und dabei haben sie auf der Insel Wasser gefunden.
+ 88   289.12 -  292.37  ( 3.25s)  Daher kommt auch der Name.
+ 89   292.62 -  293.77  ( 1.15s)  Abu Dhabi heißt so viel wie Vater der Gazelle.
+ 90   294.48 -  299.80  ( 5.32s)  Aber das Wasser dort war meistens brackig, also leicht salzig und hat nicht gut geschmeckt
+ 91   300.35 -  304.89  ( 4.54s)  Noch in den 1950er-Jahren haben die Leute einfach Löcher in den Sand gegraben.
+ 92   305.39 -  311.21  ( 5.82s)  Das Wasser, das sich darin gesammelt hat, konnte man ein, zwei Tage trinken.
+ 93   311.67 -  313.20  ( 1.53s)  Danach war es zu salzig.
+ 94   313.40 -  316.92  ( 3.52s)  Dann ging es nur noch zum Waschen oder für die Tiere.
+ 95   317.16 -  322.23  ( 5.07s)  Die Menschen haben vom Fischen gelebt, von Dattelpalmen und vor allem vom Perlentauchen.
+ 96   322.62 -  324.82  ( 2.20s)  Viele Menschen waren es nicht.
+ 97   325.43 -  328.19  ( 2.76s)  Mehr hätte das Land auch gar nicht versorgen können.
+ 98   328.40 -  329.22  ( 0.82s)  Und dann kam das Öl.
+ 99   329.83 -  332.05  ( 2.22s)  Und mit dem Öl kam das Geld.
+100   332.05 -  335.28  ( 3.23s)  Der Herrscher von Abu Dhabi war damals Scheich Schachbut.
+101   335.28 -  338.64  ( 3.36s)  Er hat von 1928 bis 1966 regiert.
+102   338.84 -  342.99  ( 4.15s)  Und für ihn war die Suche nach sauberem Wasser genauso wichtig wie die Suche nach Öl.
+103   343.63 -  349.48  ( 5.85s)  1961 bestellte er in England eine Maschine, die aus Meerwasser Trinkwasser macht.
+104   349.99 -  351.60  ( 1.61s)  Eine Entsalzungsanlage.
+105   352.23 -  356.85  ( 4.62s)  Sie wird direkt am Strand aufgebaut, da wo heute die berühmte Corniche ist.
+106   357.43 -  360.56  ( 3.13s)  Am Anfang macht die Hitze der Maschine ordentlich Probleme.
+107   361.02 -  363.72  ( 2.70s)  Aber 1962 läuft sie.
+108   364.28 -  367.39  ( 3.11s)  Rund 50.000 Liter frisches Wasser am Tag.
+109   368.04 -  369.77  ( 1.73s)  Und wie kommt das Wasser zu den Leuten?
+110   370.32 -  371.15  ( 0.83s)  Mit Eseln.
+111   371.69 -  373.50  ( 1.81s)  Die schleppen die Kanister durch die Stadt.
+112   373.74 -  376.70  ( 2.96s)  Vorbei am alten Palast, dem Qasr al-Hosn.
+113   377.39 -  379.37  ( 1.98s)  50.000 Liter am Tag.
+114   379.84 -  382.71  ( 2.87s)  Das klingt erstmal nach viel, aber merkt ihr die Zahl.
+115   383.11 -  384.75  ( 1.64s)  Gleich kommt nämlich der Vergleich.
+116   385.44 -  387.39  ( 1.95s)  Später wird noch eine Leitung gebaut.
+117   387.71 -  390.81  ( 3.10s)  Sie bringt Brunnenwasser aus Al Ain nach Abu Dhabi.
+118   391.31 -  393.96  ( 2.65s)  Über 130 Kilometer durch die Wüste.
+119   394.68 -  398.86  ( 4.18s)  1971 schließen sich die Emirate zu einem Staat zusammen.
+120   399.40 -  402.58  ( 3.18s)  Erst sind es sechs, ein paar Monate später sieben.
+121   403.26 -  406.83  ( 3.57s)  Ab 1973 schießen die Ölpreise in die Höhe.
+122   407.25 -  409.23  ( 1.98s)  Und jetzt wird richtig gebaut.
+123   409.78 -  414.75  ( 4.97s)  Anfang der 1980er Jahre gehen die ersten großen Entsalzungswerke ans Netz.
+124   415.15 -  416.91  ( 1.76s)  In Abu Dhabi, in Dubai, in Sharjah.
+125   417.19 -  417.87  ( 0.68s)  Die Städte wachsen und wachsen.
+126   418.46 -  423.35  ( 4.89s)  Aus kleinen Fischerdörfern werden Metropolen.
+127   423.86 -  426.71  ( 2.85s)  Aus ein paar 10.000 Menschen werden Millionen.
+128   427.24 -  429.48  ( 2.24s)  Und all diese Menschen brauchen Wasser.
+129   429.97 -  430.81  ( 0.84s)  Jeden Tag.
+130   431.54 -  439.15  ( 7.61s)  Heute steht in Taweelah, etwa 45 Kilometer nördlich von Abu Dhabi, die größte Umkehrosmose
+131   439.68 -  438.99  (-0.69s)  Was heißt das?
+132   438.99 -  440.33  ( 1.34s)  Ganz einfach.
+133   440.79 -  445.98  ( 5.19s)  Das Meerwasser wird mit hohem Druck durch hauchdünne Membranen gepresst.
+134   446.46 -  447.59  ( 1.13s)  Das Salz bleibt hängen.
+135   447.90 -  449.33  ( 1.43s)  Das Süßwasser kommt durch.
+136   449.78 -  451.39  ( 1.61s)  Wie ein superfeines Sieb.
+137   452.02 -  453.91  ( 1.89s)  Und jetzt der versprochene Vergleich.
+138   454.51 -  458.94  ( 4.43s)  Diese eine Anlage schafft über 900 Millionen Liter am Tag.
+139   459.39 -  462.75  ( 3.36s)  Genug für mehr als 350.000 Haushalte.
+140   463.35 -  466.22  ( 2.87s)  Die erste Anlage von 1962 hat 50.000 Liter geschafft.
+141   466.52 -  471.09  ( 4.57s)  Taweelah macht also ungefähr 18.000 Mal so viel.
+142   471.09 -  475.86  ( 4.77s)  Insgesamt sieht die Wasserversorgung der Emirate heute ungefähr so aus.
+143   475.86 -  479.44  ( 3.58s)  Knapp die Hälfte kommt immer noch aus dem Grundwasser.
+144   479.44 -  483.73  ( 4.29s)  Aber das geht fast komplett in die Landwirtschaft.
+145   483.97 -  484.94  ( 0.97s)  Also auf die Felder und Plantagen.
+146   484.94 -  489.17  ( 4.23s)  Gut 4 von 10 Litern kommen aus dem Meer, also aus der Entsalzung.
+147   489.49 -  491.96  ( 2.47s)  Und der Rest ist aufbereitetes Abwasser.
+148   492.16 -  497.39  ( 5.23s)  Damit werden zum Beispiel Parks und Grünstreifen gegossen.
+149   497.68 -  503.63  ( 5.95s)  Und das Wasser, das in Dubai aus dem Wasserhahn kommt, das ist fast komplett entsalztes Me
+150   504.47 -  506.32  ( 1.85s)  Jetzt kommt das eigentlich Verrückte.
+151   506.91 -  513.30  ( 6.39s)  Obwohl das Land fast kein eigenes Wasser hat, gehören die Menschen hier zu den größten Was
+152   513.82 -  515.08  ( 1.26s)  Oft wird die Zahl genannt.
+153   515.35 -  517.48  ( 2.13s)  Rund 550 Liter pro Kopf und Tag.
+154   517.48 -  520.56  ( 3.08s)  In Deutschland sind es ungefähr 125.
+155   520.56 -  522.05  ( 1.49s)  Also mehr als viermal so viel.
+156   522.46 -  524.22  ( 1.76s)  Mitten in der Wüste.
+157   524.74 -  527.84  ( 3.10s)  Klingt erstmal nach der perfekten Lösung, oder?
+158   527.84 -  528.85  ( 1.01s)  Meer gibt's ja genug.
+159   529.36 -  532.85  ( 3.49s)  Aber ganz so einfach ist es nicht.
+160   533.18 -  534.55  ( 1.37s)  Da gibt es ein paar Probleme.
+161   535.25 -  535.84  ( 0.59s)  Erstens.
+162   536.18 -  538.60  ( 2.42s)  Entsalzung frisst Unmengen an Energie.
+163   539.10 -  541.33  ( 2.23s)  Und die kamen lange vor allem aus Gas.
+164   541.78 -  545.01  ( 3.23s)  Die Emirate haben irgendwann sogar mehr Gas importiert als exportiert.
+165   545.01 -  547.96  ( 2.95s)  Und ein wichtiger Grund dafür war genau das.
+166   547.96 -  550.76  ( 2.80s)  Strom und Wasser für die wachsenden Städte.
+167   550.76 -  551.83  ( 1.07s)  Zweitens.
+168   552.50 -  553.18  ( 0.68s)  Das Salz.
+169   553.50 -  554.14  ( 0.64s)  Das muss ja irgendwo hin.
+170   554.64 -  559.17  ( 4.53s)  Übrig bleibt eine superkonzentrierte Salzbrühe.
+171   559.53 -  560.08  ( 0.55s)  Die Sole.
+172   560.56 -  562.52  ( 1.96s)  Und die wird zurück ins Meer gepumpt.
+173   563.11 -  566.05  ( 2.94s)  Der persische Golf ist aber fast ein geschlossenes Meer.
+174   566.55 -  569.91  ( 3.36s)  Das Wasser tauscht sich nur ganz langsam mit dem Ozean aus.
+175   570.40 -  572.61  ( 2.21s)  Der Golf ist sowieso schon sehr salzig.
+176   572.87 -  574.39  ( 1.52s)  Und jetzt kommt noch mehr dazu.
+177   574.95 -  578.05  ( 3.10s)  Für Fische und Korallen ist das alles andere als gut.
+178   578.79 -  579.33  ( 0.54s)  Drittens.
+179   579.62 -  581.69  ( 2.07s)  Das Grundwasser.
+180   582.01 -  582.77  ( 0.76s)  Du erinnerst dich?
+181   582.77 -  584.31  ( 1.54s)  Das alte Wasser aus dem grünen Arabien.
+182   584.87 -  588.03  ( 3.16s)  Das wird viel schneller abgepumpt als neues nachkommt.
+183   588.47 -  590.03  ( 1.56s)  Der Grundwasserspiegel sinkt.
+184   590.25 -  593.79  ( 3.54s)  Und das Wasser wird immer salziger.
+185   593.79 -  599.89  ( 6.10s)  Manche Forscher haben schon gewarnt, dass es in ein paar Jahrzehnten weitgehend aufgebrauc
+186   600.14 -  604.06  ( 3.92s)  Und was einmal weg ist, das kommt so schnell nicht wieder.
+187   604.86 -  607.38  ( 2.52s)  Dafür regnet es einfach viel zu wenig.
+188   607.38 -  608.31  ( 0.93s)  Und viertens.
+189   608.31 -  614.73  ( 6.42s)  Wenn fast das ganze Trinkwasser aus ein paar großen Anlagen an der Küste kommt, dann ist d
+190   614.99 -  621.23  ( 6.24s)  Eine Ölpest, eine Algenblüte oder ein Konflikt in der Region und plötzlich wird es richtig
+191   621.23 -  626.69  ( 5.46s)  Deswegen hat Abu Dhabi entsalztes Wasser in die Wüste gepumpt und dort unter der Erde gesp
+192   627.02 -  631.79  ( 4.77s)  Als Notreserve, falls es mal hart auf hart kommt.
+193   632.29 -  634.60  ( 2.31s)  Also, was machen die Emirate noch?
+194   634.98 -  636.28  ( 1.30s)  Sie versuchen den Himmel anzuzapfen.
+195   636.80 -  638.23  ( 1.43s)  Und zwar wortwörtlich.
+196   638.23 -  645.13  ( 6.90s)  Seit den 1990er Jahren fliegen hier kleine Flugzeuge direkt in die Wolken und schießen Sal
+197   645.56 -  651.00  ( 5.44s)  Die Idee dahinter, an den winzigen Salzkörnchen sammeln sich Wassertröpfchen.
+198   651.29 -  656.19  ( 4.90s)  Die werden größer und schwerer und fallen dann hoffentlich als Regen runter.
+199   656.83 -  658.20  ( 1.37s)  Das nennt man Wolkenimpfen.
+200   658.20 -  661.57  ( 3.37s)  Das nationale Zentrum für Meteorologie hat dafür extra umgebaute Flugzeuge.
+201   661.91 -  665.42  ( 3.51s)  Jedes Jahr sind sie mehr als 900 Stunden in der Luft.
+202   665.91 -  669.86  ( 3.95s)  Und eine einzige Flugstunde kostet ungefähr 8.000 Dollar.
+203   670.40 -  672.63  ( 2.23s)  Und dann kommt der 16.
+204   672.63 -  673.81  ( 1.18s)  April 2024.
+205   674.43 -  678.69  ( 4.26s)  An diesem Tag passiert etwas, womit hier eigentlich keiner rechnet.
+206   679.26 -  686.81  ( 7.55s)  In Chatm asch-Schakla bei Al Ain fallen in weniger als 24 Stunden über 250 Millimeter Rege
+207   687.35 -  687.90  ( 0.55s)  Mehr als sonst in zwei ganzen Jahren.
+208   687.90 -  692.61  ( 4.71s)  Es ist der stärkste Regen seit Beginn der Messungen im Jahr 1949.
+209   692.61 -  694.16  ( 1.55s)  Dubai steht unter Wasser.
+210   694.16 -  699.61  ( 5.45s)  Autos schwimmen auf den Straßen, am Flughafen geht nichts mehr.
+211   699.92 -  701.48  ( 1.56s)  Und es gibt sogar Tote.
+212   701.95 -  705.70  ( 3.75s)  Im Internet heißt es sofort, das war das Wolkenimpfen.
+213   706.11 -  713.38  ( 7.27s)  Viele Fachleute sagen aber, so ein riesiges Unwetter über der ganzen Golfregion kann man m
+214   713.67 -  716.53  ( 2.86s)  Dahinter steckte ein großes Wettersystem.
+215   717.10 -  719.65  ( 2.55s)  Und wahrscheinlich auch der Klimawandel.
+216   720.27 -  722.28  ( 2.01s)  Denn wärmere Luft kann mehr Wasser speichern.
+217   722.77 -  725.16  ( 2.39s)  Und das kommt dann auf einen Schlag runter.
+218   725.68 -  727.96  ( 2.28s)  Und jetzt die bittere Pointe.
+219   728.57 -  732.41  ( 3.84s)  Selbst so ein Rekordregen löst das Wasserproblem nicht.
+220   732.41 -  737.93  ( 5.52s)  Das meiste Wasser fließt einfach ab, landet im Meer oder verdunstet in der Sonne.
+221   738.21 -  741.30  ( 3.09s)  Ins Grundwasser kommt davon nur ein kleiner Teil.
+222   741.30 -  744.05  ( 2.75s)  Also, warum haben die Emirate kein Wasser?
+223   744.50 -  748.53  ( 4.03s)  Weil sie in einem der trockensten Gürtel der Erde liegen.
+224   748.53 -  749.99  ( 1.46s)  Weil es kaum regnet.
+225   750.56 -  753.38  ( 2.82s)  Und das bisschen Regen sofort wieder verdunstet.
+226   753.38 -  760.41  ( 7.03s)  Und weil das alte Wasser aus der grünen Zeit, das vor Tausenden von Jahren im Boden geland
+227   760.74 -  768.08  ( 7.34s)  Dass hier heute trotzdem Millionen Menschen leben, mit Springbrunnen, Pools und grünen Par
+228   768.46 -  770.35  ( 1.89s)  Möglich gemacht durch Öl, Geld und Technik.
+229   770.87 -  775.58  ( 4.71s)  Man kann fast sagen, dieses Land trinkt das Meer.
+230   776.01 -  780.28  ( 4.27s)  Die Regierung weiß aber auch, dass es so nicht ewig weitergehen kann.
+231   780.28 -  789.13  ( 8.85s)  Mit ihrer Wasserstrategie bis 2036 will sie den Verbrauch senken, mehr Wasser wiederverwen
+232   789.49 -  791.88  ( 2.39s)  Ob das klappt?
+233   792.52 -  793.27  ( 0.75s)  Das wird sich zeigen.
+234   793.82 -  797.54  ( 3.72s)  Aber eins ist klar, in der Wüste ist Wasser wertvoller als Öl.
+235   797.79 -  804.52  ( 6.73s)  Das wussten schon die Menschen, die vor über 3000 Jahren ihre Kanäle in den Boden gegraben
+236   804.52 -  814.60  (10.08s)  Wenn dir das Video gefallen hat, dann lass gerne ein Abo da und schreib mir in die Komment
+237   815.16 -  816.00  ( 0.84s)  Bis zum nächsten Mal.
+written align.json

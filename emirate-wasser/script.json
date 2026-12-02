@@ -1,0 +1,10574 @@
+{
+ "title": "Warum haben die Emirate kein Wasser?",
+ "audio": "voice.mp3",
+ "format": "landscape",
+ "fps": 30,
+ "duck": 0.62,
+ "sfxLevel": 0,
+ "musicLevel": 0,
+ "music": [
+  {
+   "from": 0,
+   "to": 15.62,
+   "mood": "oriental",
+   "gain": -38
+  },
+  {
+   "from": 34.88,
+   "to": 42.28,
+   "mood": "mystery",
+   "gain": -38
+  },
+  {
+   "from": 394.76,
+   "to": 403.04,
+   "mood": "triumph",
+   "gain": -38
+  },
+  {
+   "from": 670.14,
+   "to": 704.14,
+   "mood": "tension",
+   "gain": -38
+  },
+  {
+   "from": 762.28,
+   "to": 777.74,
+   "mood": "triumph",
+   "gain": -40
+  },
+  {
+   "from": 795.26,
+   "to": 817.08,
+   "mood": "oriental",
+   "gain": -40
+  }
+ ],
+ "sfx": [],
+ "beds": [
+  {
+   "from": 0,
+   "to": 15.42,
+   "name": "city",
+   "gain": -35
+  },
+  {
+   "from": 2.5,
+   "to": 15.32,
+   "name": "sea",
+   "gain": -41
+  },
+  {
+   "from": 24.08,
+   "to": 32.86,
+   "name": "wind",
+   "gain": -37
+  },
+  {
+   "from": 35.18,
+   "to": 41.68,
+   "name": "wind",
+   "gain": -38
+  },
+  {
+   "from": 56.26,
+   "to": 58.72,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 68.18,
+   "to": 76.04,
+   "name": "wind",
+   "gain": -34
+  },
+  {
+   "from": 107.52,
+   "to": 112.66,
+   "name": "wind",
+   "gain": -32
+  },
+  {
+   "from": 112.16,
+   "to": 127.08,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 177.56,
+   "to": 188.48,
+   "name": "wind",
+   "gain": -38
+  },
+  {
+   "from": 211.18,
+   "to": 217.64,
+   "name": "wind",
+   "gain": -38
+  },
+  {
+   "from": 254.86,
+   "to": 263.3,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 271.66,
+   "to": 276.62,
+   "name": "wind",
+   "gain": -42
+  },
+  {
+   "from": 280.94,
+   "to": 294.44,
+   "name": "sea",
+   "gain": -38
+  },
+  {
+   "from": 300.28,
+   "to": 315.02,
+   "name": "sea",
+   "gain": -40
+  },
+  {
+   "from": 318.95,
+   "to": 325.3,
+   "name": "sea",
+   "gain": -34
+  },
+  {
+   "from": 325.3,
+   "to": 329.78,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 352.2,
+   "to": 367.96,
+   "name": "sea",
+   "gain": -40
+  },
+  {
+   "from": 418.4,
+   "to": 427.18,
+   "name": "city",
+   "gain": -38
+  },
+  {
+   "from": 451.98,
+   "to": 473.22,
+   "name": "sea",
+   "gain": -40
+  },
+  {
+   "from": 525.86,
+   "to": 530.78,
+   "name": "sea",
+   "gain": -38
+  },
+  {
+   "from": 549.56,
+   "to": 552.44,
+   "name": "city",
+   "gain": -40
+  },
+  {
+   "from": 556.22,
+   "to": 578.72,
+   "name": "sea",
+   "gain": -40
+  },
+  {
+   "from": 584.78,
+   "to": 604.68,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 619.36,
+   "to": 629.62,
+   "name": "wind",
+   "gain": -42
+  },
+  {
+   "from": 734.84,
+   "to": 743.64,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 762.48,
+   "to": 777.74,
+   "name": "city",
+   "gain": -36
+  }
+ ],
+ "cast": {
+  "emirati": {
+   "skin": "tan",
+   "hairColor": "black",
+   "beard": "short",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#fbfbf8"
+   },
+   "garment": "robe",
+   "color": "#f7f6f1",
+   "collar": "#e9e6dc",
+   "shoes": "#8a5a32"
+  },
+  "emirati_glass": {
+   "skin": "tan",
+   "hairColor": "black",
+   "beard": "short",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#fbfbf8"
+   },
+   "garment": "robe",
+   "color": "#f7f6f1",
+   "collar": "#e9e6dc",
+   "shoes": "#8a5a32",
+   "backItem": {
+    "type": "svg",
+    "svg": "<g transform=\"translate(4,-24)\"><path d=\"M-15,-28H15L11,22H-11Z\" fill=\"#e6f6ff\" fill-opacity=\".55\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M-10,-22L-7,14\" stroke=\"#fff\" stroke-width=\"3\" opacity=\".8\" stroke-linecap=\"round\"/></g>"
+   }
+  },
+  "hunter": {
+   "skin": "brown",
+   "hair": "long",
+   "hairColor": "black",
+   "beard": "short",
+   "garment": "tunic",
+   "color": "#a87a4a",
+   "hem": "#7a5232",
+   "belt": "#6b4a2a",
+   "trousers": "#a8714a",
+   "shoes": "#7a5232",
+   "weapon": {
+    "type": "spear"
+   }
+  },
+  "hunter2": {
+   "skin": "brown",
+   "hair": "curly",
+   "hairColor": "black",
+   "beard": "none",
+   "garment": "tunic",
+   "color": "#9a6a3e",
+   "hem": "#7a5232",
+   "belt": "#6b4a2a",
+   "trousers": "#a8714a",
+   "shoes": "#7a5232",
+   "weapon": {
+    "type": "spear"
+   }
+  },
+  "oldman": {
+   "skin": "tan",
+   "beard": "long",
+   "beardColor": "grey",
+   "mustache": "thick",
+   "hairColor": "grey",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#f3efe6"
+   },
+   "garment": "robe",
+   "color": "#e9dfc9",
+   "shoes": "#8a5a32"
+  },
+  "worker": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "black",
+   "beard": "short",
+   "garment": "tunic",
+   "color": "#e8dcc0",
+   "belt": "#8a5a32",
+   "shoes": "#8a5a32",
+   "weapon": {
+    "type": "svg",
+    "hold": "pick"
+   }
+  },
+  "worker2": {
+   "skin": "olive",
+   "hair": "curly",
+   "hairColor": "black",
+   "beard": "none",
+   "garment": "tunic",
+   "color": "#ded0b0",
+   "belt": "#6b4a2a",
+   "shoes": "#8a5a32",
+   "weapon": {
+    "type": "svg",
+    "hold": "basket"
+   }
+  },
+  "beniyas": {
+   "skin": "tan",
+   "beard": "full",
+   "hairColor": "black",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#f3efe6"
+   },
+   "garment": "robe",
+   "color": "#efe6d2",
+   "belt": "#8a5a32",
+   "shoes": "#8a5a32",
+   "extra": "<path d=\"M8,-192C2,-170 8,-150 24,-140C18,-158 20,-174 18,-192Z\" fill=\"#c9a24a\" stroke=\"#3a2a20\" stroke-width=\"2.4\"/>",
+   "weapon": {
+    "type": "staff"
+   }
+  },
+  "man1950": {
+   "skin": "tan",
+   "beard": "short",
+   "hairColor": "black",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#f3efe6"
+   },
+   "garment": "robe",
+   "color": "#e6dcc4",
+   "shoes": "#8a5a32",
+   "weapon": {
+    "type": "svg",
+    "hold": "spade"
+   }
+  },
+  "fisher": {
+   "skin": "brown",
+   "beard": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "turban",
+    "color": "#efe6d2"
+   },
+   "garment": "tunic",
+   "color": "#e9dfc9",
+   "trousers": "#e9dfc9",
+   "weapon": {
+    "type": "svg",
+    "hold": "fish"
+   }
+  },
+  "diver": {
+   "skin": "brown",
+   "hair": "short",
+   "hairColor": "black",
+   "garment": "shirt",
+   "color": "#a8714a",
+   "sleeve": "#a8714a",
+   "trousers": "#a8714a",
+   "shoes": "#a8714a",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M3,-317H13L11,-305H5Z\" fill=\"#2b2b2b\" stroke=\"#3a2a20\" stroke-width=\"1.5\"/>"
+   },
+   "extra": "<path d=\"M-37,-178H37L40,-130C20,-122 -20,-122 -40,-130Z\" fill=\"#f4efe4\" stroke=\"#3a2a20\" stroke-width=\"3\"/>",
+   "weapon": {
+    "type": "svg",
+    "hold": "rope"
+   }
+  },
+  "shakhbut": {
+   "skin": "tan",
+   "beard": "full",
+   "beardColor": "black",
+   "mustache": "thick",
+   "hairColor": "black",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#fbfbf8"
+   },
+   "garment": "robe",
+   "color": "#fbfbf8",
+   "cape": "#7a4b2a",
+   "extra": "<path d=\"M-40,-262C-62,-200 -68,-80 -60,-16L-36,-16C-40,-110 -30,-200 -22,-262Z\" fill=\"#7a4b2a\" stroke=\"#3a2a20\" stroke-width=\"2.6\"/><path d=\"M40,-262C62,-200 68,-80 60,-16L36,-16C40,-110 30,-200 22,-262Z\" fill=\"#7a4b2a\" stroke=\"#3a2a20\" stroke-width=\"2.6\"/><path d=\"M-22,-262C-30,-200 -40,-110 -36,-16M22,-262C30,-200 40,-110 36,-16\" stroke=\"#d4a72c\" stroke-width=\"4\" fill=\"none\"/>",
+   "shoes": "#8a5a32"
+  },
+  "engineer": {
+   "skin": "fair",
+   "hair": "short",
+   "hairColor": "brown",
+   "mustache": "thin",
+   "garment": "shirt",
+   "color": "#c8b07a",
+   "sleeve": "#c8b07a",
+   "trousers": "#c8b07a",
+   "puttees": "#f2c9a0",
+   "shoes": "#5d4a3a",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-46,-338C-44,-380 44,-380 46,-338Z\" fill=\"#e8dcb8\" stroke=\"#3a2a20\" stroke-width=\"3\"/><path d=\"M-60,-336H60C56,-326 -56,-326 -60,-336Z\" fill=\"#e8dcb8\" stroke=\"#3a2a20\" stroke-width=\"3\"/>"
+   }
+  },
+  "engineer2": {
+   "skin": "fair",
+   "hair": "short",
+   "hairColor": "blonde",
+   "garment": "shirt",
+   "color": "#bfa66e",
+   "sleeve": "#bfa66e",
+   "trousers": "#bfa66e",
+   "puttees": "#f2c9a0",
+   "shoes": "#5d4a3a",
+   "weapon": {
+    "type": "svg",
+    "hold": "spade"
+   }
+  },
+  "driver": {
+   "skin": "brown",
+   "beard": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#f3efe6"
+   },
+   "garment": "robe",
+   "color": "#e6dcc4",
+   "shoes": "#8a5a32",
+   "weapon": {
+    "type": "staff"
+   }
+  },
+  "pilot": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "black",
+   "mustache": "thick",
+   "beard": "stubble",
+   "garment": "shirt",
+   "color": "#6b7d4a",
+   "sleeve": "#6b7d4a",
+   "trousers": "#6b7d4a",
+   "shoes": "#2b2b2b",
+   "headwear": {
+    "type": "cap",
+    "color": "#3d4a2c"
+   },
+   "extra": "<rect x=\"10\" y=\"-236\" width=\"20\" height=\"12\" fill=\"#ce1126\" stroke=\"#3a2a20\" stroke-width=\"1.5\"/>"
+  },
+  "scientist": {
+   "skin": "fair",
+   "hair": "short",
+   "hairColor": "grey",
+   "mustache": "thin",
+   "garment": "coat",
+   "color": "#ffffff",
+   "trousers": "#4a5a6a",
+   "shoes": "#3a2a20"
+  },
+  "phoneguy": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "black",
+   "beard": "short",
+   "garment": "shirt",
+   "color": "#3f6fb5",
+   "sleeve": "#3f6fb5",
+   "trousers": "#2b3a4a",
+   "shoes": "#2b2b2b",
+   "weapon": {
+    "type": "svg",
+    "hold": "phone"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "stage",
+   "start": 0,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.64,
+      "seed": 11
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "fountains",
+     "p": {
+      "hz": 0.64,
+      "burstAt": 4.38,
+      "stopAt": 15.27
+     },
+     "fadeIn": 0
+    },
+    {
+     "draw": "sparkles",
+     "at": 9.86,
+     "until": 14.82,
+     "p": {
+      "n": 26,
+      "seed": 4
+     },
+     "fadeIn": 0.2
+    },
+    {
+     "draw": "sparkles",
+     "at": 11.42,
+     "until": 14.82,
+     "p": {
+      "n": 14,
+      "seed": 9,
+      "y0": 0.66,
+      "y1": 0.75,
+      "color": "#bfeaff"
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "at": 2.87,
+      "zoom": 1.32,
+      "focus": [
+       0.5,
+       0.36
+      ],
+      "dur": 1.2
+     },
+     {
+      "at": 4.03,
+      "zoom": 1.5,
+      "focus": [
+       0.52,
+       0.7
+      ],
+      "dur": 0.8
+     },
+     {
+      "at": 5.010000000000001,
+      "zoom": 1.7,
+      "focus": [
+       0.14,
+       0.86
+      ],
+      "dur": 0.9
+     },
+     {
+      "at": 7.25,
+      "zoom": 1.55,
+      "focus": [
+       0.86,
+       0.8
+      ],
+      "dur": 0.9
+     },
+     {
+      "at": 9.51,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 1
+     },
+     {
+      "at": 14.82,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 0.35
+     }
+    ]
+   },
+   "grade": [
+    {
+     "at": 15.22,
+     "sat": 0.18,
+     "bright": 0.72,
+     "dur": 1.4
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "at": 1.5999999999999999,
+     "until": 3.02,
+     "title": "Dubai",
+     "sub": "Vereinigte Arabische Emirate",
+     "pos": [
+      0.47,
+      0.875
+     ],
+     "size": 46
+    },
+    {
+     "type": "keyword",
+     "at": 3.4200000000000004,
+     "until": 4.28,
+     "text": "Wolkenkratzer",
+     "pos": [
+      0.24,
+      0.2
+     ],
+     "size": 44
+    },
+    {
+     "type": "keyword",
+     "at": 4.4799999999999995,
+     "until": 5.260000000000001,
+     "text": "Springbrunnen",
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 44,
+     "color": "#8fd6ff"
+    },
+    {
+     "type": "keyword",
+     "at": 5.46,
+     "until": 7.5,
+     "text": "grüne Golfplätze",
+     "pos": [
+      0.62,
+      0.3
+     ],
+     "size": 44,
+     "color": "#9be07a"
+    },
+    {
+     "type": "keyword",
+     "at": 7.699999999999999,
+     "until": 9.76,
+     "text": "Skihalle – mitten in der Wüste!",
+     "pos": [
+      0.4,
+      0.2
+     ],
+     "size": 42
+    },
+    {
+     "type": "keyword",
+     "at": 9.959999999999999,
+     "until": 14.620000000000001,
+     "text": "glänzt · nass · grün",
+     "pos": [
+      0.5,
+      0.13
+     ],
+     "size": 42
+    },
+    {
+     "type": "emphasis",
+     "at": 17.39,
+     "text": "KEIN WASSER?",
+     "pos": [
+      0.5,
+      0.42
+     ],
+     "size": 44,
+     "color": "#c0392b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 14.77,
+     "name": "whoosh",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 18.46,
+   "camera": {
+    "center": [
+     54.6,
+     24.3
+    ],
+    "span": 7.2
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "at": 0.1,
+     "label": "VAE",
+     "labelAt": [
+      54.1,
+      23.6
+     ],
+     "size": 30,
+     "opacity": 0.62
+    }
+   ],
+   "labels": [
+    {
+     "text": "Persischer Golf",
+     "pos": [
+      52.4,
+      24.95
+     ],
+     "at": 0.3,
+     "size": 20
+    },
+    {
+     "text": "Oman",
+     "pos": [
+      56.9,
+      23.3
+     ],
+     "at": 0.3,
+     "size": 20
+    },
+    {
+     "text": "Saudi-Arabien",
+     "pos": [
+      51.6,
+      22.9
+     ],
+     "at": 0.3,
+     "size": 20
+    }
+   ],
+   "anims": [
+    {
+     "draw": "flag",
+     "at": 0.2,
+     "p": {
+      "kind": "uae",
+      "pos": [
+       55.2,
+       23.35
+      ],
+      "w": 70
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "counter",
+     "at": 0.9,
+     "from": 0,
+     "to": 0,
+     "dur": 0.5,
+     "suffix": " Flüsse",
+     "icon": "none",
+     "pos": [
+      0.3,
+      0.15
+     ],
+     "size": 64,
+     "color": "#ff8a80"
+    },
+    {
+     "type": "counter",
+     "at": 4.08,
+     "from": 0,
+     "to": 0,
+     "dur": 0.5,
+     "suffix": " Seen",
+     "icon": "none",
+     "pos": [
+      0.62,
+      0.15
+     ],
+     "size": 64,
+     "color": "#ff8a80"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 24.08,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.7,
+    "seed": 3
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "oneDrop",
+     "fadeIn": 0,
+     "p": {
+      "cx": 0.5,
+      "cy": 0.24,
+      "dropAt": 0.96,
+      "groundY": 0.82,
+      "s": 1.5
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.15,
+     "text": "Und Regen?",
+     "pos": [
+      0.22,
+      0.17
+     ],
+     "size": 50,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 1.66,
+     "text": "kaum.",
+     "pos": [
+      0.78,
+      0.17
+     ],
+     "size": 50,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 26.72,
+   "bg": {
+    "sky": "desert",
+    "ground": "sand",
+    "backdrop": "city-modern",
+    "horizon": 0.66,
+    "seed": 5
+   },
+   "ambience": "none",
+   "camera": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "actors": [
+    {
+     "id": "emirati_glass",
+     "x": 0.5,
+     "y": 0.92,
+     "scale": 1.12,
+     "pose": "present",
+     "expr": "surprised",
+     "mouth": "o",
+     "look": 0,
+     "poses": [
+      {
+       "at": 0.72,
+       "pose": "worry",
+       "expr": "worried",
+       "mouth": "frown"
+      },
+      {
+       "at": 3.42,
+       "pose": "shrug",
+       "expr": "worried",
+       "mouth": "o"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "bubble",
+     "at": 0.1,
+     "until": 0.6699999999999999,
+     "text": "Wie kann das sein?",
+     "pos": [
+      0.72,
+      0.3
+     ]
+    },
+    {
+     "type": "keyword",
+     "at": 0.82,
+     "until": 3.42,
+     "text": "Woher kommt das Wasser?",
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 3.52,
+     "text": "Warum so trocken?",
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 50,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "start": 32.86,
+   "color": "#13284a",
+   "layers": [
+    {
+     "draw": "titleDrop",
+     "fadeIn": 0
+    }
+   ],
+   "overlays": [
+    {
+     "type": "title",
+     "at": 0.15,
+     "text": "Warum haben die Emirate kein Wasser?",
+     "size": 52,
+     "pos": [
+      0.5,
+      0.66
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 35.18,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "transition": "flash",
+   "layers": [
+    {
+     "draw": "dubai",
+     "fadeIn": 0,
+     "p": {
+      "hz": 0.64,
+      "seed": 11,
+      "sinkAt": 2.14,
+      "sinkDur": 2.8,
+      "dryAt": 2.74
+     }
+    }
+   ],
+   "grade": [
+    {
+     "at": 0.3,
+     "sepia": 0.85,
+     "sat": 0.7,
+     "bright": 1.02,
+     "dur": 2.4
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.06,
+     1
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   "overlays": [
+    {
+     "type": "anim",
+     "draw": "rewind",
+     "at": 0.25,
+     "fadeIn": 0,
+     "p": {
+      "dur": 4.96
+     }
+    },
+    {
+     "type": "anim",
+     "draw": "bigDate",
+     "at": 4.0600000000000005,
+     "fadeIn": 0,
+     "p": {
+      "text": "vor 9.000 Jahren",
+      "y": 0.48,
+      "size": 66
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -26
+    },
+    {
+     "at": 4.0600000000000005,
+     "name": "impact",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 41.68,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      49.5,
+      23
+     ],
+     "span": 34
+    },
+    {
+     "at": 7.2,
+     "center": [
+      50,
+      21.5
+     ],
+     "span": 24,
+     "dur": 1.8
+    }
+   ],
+   "regions": [
+    {
+     "polygon": [
+      [
+       45,
+       20.2
+      ],
+      [
+       46.5,
+       22
+      ],
+      [
+       48.5,
+       23.3
+      ],
+      [
+       51,
+       23.6
+      ],
+      [
+       53.5,
+       23
+      ],
+      [
+       55.2,
+       22.6
+      ],
+      [
+       56,
+       21.5
+      ],
+      [
+       55.6,
+       20
+      ],
+      [
+       53.5,
+       18.8
+      ],
+      [
+       51.5,
+       18.3
+      ],
+      [
+       49,
+       18
+      ],
+      [
+       47,
+       17.8
+      ],
+      [
+       45.5,
+       18.5
+      ]
+     ],
+     "color": "gold",
+     "at": 6,
+     "until": 11.719999999999999,
+     "label": "Rub al-Chali – das Leere Viertel",
+     "labelAt": [
+      50.5,
+      20.4
+     ],
+     "size": 34
+    },
+    {
+     "polygon": [
+      [
+       38.5,
+       28
+      ],
+      [
+       44,
+       30
+      ],
+      [
+       48,
+       29.5
+      ],
+      [
+       51,
+       26.5
+      ],
+      [
+       56.5,
+       25.5
+      ],
+      [
+       59.5,
+       22.5
+      ],
+      [
+       55,
+       16.5
+      ],
+      [
+       49,
+       14
+      ],
+      [
+       43,
+       12.6
+      ],
+      [
+       41.5,
+       17
+      ],
+      [
+       38.5,
+       22
+      ]
+     ],
+     "color": "#5fb55a",
+     "at": 11.52,
+     "opacity": 0.5
+    },
+    {
+     "polygon": [
+      [
+       45,
+       20.2
+      ],
+      [
+       46.5,
+       22
+      ],
+      [
+       48.5,
+       23.3
+      ],
+      [
+       51,
+       23.6
+      ],
+      [
+       53.5,
+       23
+      ],
+      [
+       55.2,
+       22.6
+      ],
+      [
+       56,
+       21.5
+      ],
+      [
+       55.6,
+       20
+      ],
+      [
+       53.5,
+       18.8
+      ],
+      [
+       51.5,
+       18.3
+      ],
+      [
+       49,
+       18
+      ],
+      [
+       47,
+       17.8
+      ],
+      [
+       45.5,
+       18.5
+      ]
+     ],
+     "color": "#3f9a4a",
+     "at": 11.52,
+     "opacity": 0.6,
+     "label": "Rub al-Chali",
+     "labelAt": [
+      50.5,
+      20.4
+     ],
+     "size": 24
+    }
+   ],
+   "labels": [
+    {
+     "text": "Arabische Halbinsel",
+     "pos": [
+      44.5,
+      26.5
+     ],
+     "at": 2.46,
+     "until": 6,
+     "size": 30
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "at": 11.62,
+     "p": {
+      "lines": [
+       [
+        [
+         42.6,
+         21.2
+        ],
+        [
+         44.5,
+         21.4
+        ],
+        [
+         46.3,
+         21.6
+        ],
+        [
+         47.2,
+         20.9
+        ]
+       ],
+       [
+        [
+         43.6,
+         18.6
+        ],
+        [
+         45.6,
+         19.4
+        ],
+        [
+         47.4,
+         20.4
+        ]
+       ],
+       [
+        [
+         56.6,
+         23
+        ],
+        [
+         55.4,
+         22.3
+        ],
+        [
+         54.1,
+         21.5
+        ],
+        [
+         53.6,
+         21.2
+        ]
+       ],
+       [
+        [
+         41.8,
+         25.4
+        ],
+        [
+         44.2,
+         26.6
+        ],
+        [
+         46.6,
+         28.3
+        ],
+        [
+         47.8,
+         29.4
+        ]
+       ],
+       [
+        [
+         41.4,
+         24.2
+        ],
+        [
+         43.6,
+         25.4
+        ],
+        [
+         45.6,
+         25.9
+        ]
+       ],
+       [
+        [
+         52.5,
+         17.6
+        ],
+        [
+         51.6,
+         18.8
+        ],
+        [
+         50.6,
+         19.7
+        ]
+       ]
+      ],
+      "dur": 1.3,
+      "stagger": 0.12,
+      "width": 4.5,
+      "flow": true
+     }
+    },
+    {
+     "draw": "mapBlobs",
+     "at": 13.32,
+     "p": {
+      "blobs": [
+       {
+        "c": [
+         47.3,
+         20.6
+        ],
+        "rx": 0.55,
+        "ry": 0.32,
+        "seed": 3
+       },
+       {
+        "c": [
+         50.5,
+         19.8
+        ],
+        "rx": 0.4,
+        "ry": 0.24,
+        "seed": 7
+       },
+       {
+        "c": [
+         53.6,
+         21.2
+        ],
+        "rx": 0.32,
+        "ry": 0.2,
+        "seed": 9
+       },
+       {
+        "c": [
+         45.7,
+         25.9
+        ],
+        "rx": 0.3,
+        "ry": 0.2,
+        "seed": 5
+       },
+       {
+        "c": [
+         48.9,
+         21.8
+        ],
+        "rx": 0.28,
+        "ry": 0.18,
+        "seed": 11
+       }
+      ]
+     }
+    },
+    {
+     "draw": "mapIcons",
+     "at": 13.98,
+     "p": {
+      "items": [
+       {
+        "pos": [
+         46.2,
+         22.6
+        ],
+        "icon": "gazelle"
+       },
+       {
+        "pos": [
+         49.6,
+         20.6
+        ],
+        "icon": "tree"
+       },
+       {
+        "pos": [
+         52.2,
+         21.8
+        ],
+        "icon": "gazelle"
+       },
+       {
+        "pos": [
+         44.8,
+         19.6
+        ],
+        "icon": "tree"
+       },
+       {
+        "pos": [
+         50.8,
+         22.6
+        ],
+        "icon": "ostrich"
+       },
+       {
+        "pos": [
+         47.9,
+         19.1
+        ],
+        "icon": "tree"
+       }
+      ],
+      "stagger": 0.1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "vor 9.000 Jahren",
+     "size": 26
+    },
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 1 · Grünes Arabien",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 9.12,
+     "until": 11.42,
+     "text": "eine der größten Sandwüsten der Welt",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "at": 11.62,
+     "text": "Flüsse · Seen · Gras · Tiere",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 44,
+     "color": "#b9f6a8"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 56.26,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "backdrop": "hills",
+    "horizon": 0.62,
+    "seed": 8
+   },
+   "ambience": "none",
+   "camera": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.7
+    ]
+   },
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "acacia",
+     "x": 0.14,
+     "y": 0.66,
+     "scale": 0.8
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "acacia",
+     "x": 0.86,
+     "y": 0.64,
+     "scale": 0.65
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "gazelle",
+     "run": true,
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.55,
+     "moveX": 0.09,
+     "at": 0
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "gazelle",
+     "run": true,
+     "x": 0.62,
+     "y": 0.72,
+     "scale": 0.5,
+     "moveX": 0.1,
+     "at": 0
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "ostrich",
+     "run": true,
+     "x": 0.36,
+     "y": 0.68,
+     "scale": 0.6,
+     "moveX": 0.07,
+     "at": 0.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "hunter",
+     "x": 0.16,
+     "y": 0.93,
+     "pose": "point",
+     "expr": "happy",
+     "look": 6
+    },
+    {
+     "id": "hunter2",
+     "x": 0.3,
+     "y": 0.95,
+     "scale": 0.95,
+     "pose": "hold",
+     "look": 6,
+     "enter": {
+      "from": "left",
+      "at": 0,
+      "dur": 1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "Gras, Bäume, Tiere",
+     "pos": [
+      0.62,
+      0.15
+     ],
+     "size": 44,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 58.72,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      50,
+      21.5
+     ],
+     "span": 24
+    },
+    {
+     "at": 2.88,
+     "center": [
+      47.3,
+      20.6
+     ],
+     "span": 3.6,
+     "dur": 2.4
+    }
+   ],
+   "regions": [
+    {
+     "polygon": [
+      [
+       38.5,
+       28
+      ],
+      [
+       44,
+       30
+      ],
+      [
+       48,
+       29.5
+      ],
+      [
+       51,
+       26.5
+      ],
+      [
+       56.5,
+       25.5
+      ],
+      [
+       59.5,
+       22.5
+      ],
+      [
+       55,
+       16.5
+      ],
+      [
+       49,
+       14
+      ],
+      [
+       43,
+       12.6
+      ],
+      [
+       41.5,
+       17
+      ],
+      [
+       38.5,
+       22
+      ]
+     ],
+     "color": "#5fb55a",
+     "opacity": 0.5
+    },
+    {
+     "polygon": [
+      [
+       45,
+       20.2
+      ],
+      [
+       46.5,
+       22
+      ],
+      [
+       48.5,
+       23.3
+      ],
+      [
+       51,
+       23.6
+      ],
+      [
+       53.5,
+       23
+      ],
+      [
+       55.2,
+       22.6
+      ],
+      [
+       56,
+       21.5
+      ],
+      [
+       55.6,
+       20
+      ],
+      [
+       53.5,
+       18.8
+      ],
+      [
+       51.5,
+       18.3
+      ],
+      [
+       49,
+       18
+      ],
+      [
+       47,
+       17.8
+      ],
+      [
+       45.5,
+       18.5
+      ]
+     ],
+     "color": "#3f9a4a",
+     "opacity": 0.55
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "p": {
+      "lines": [
+       [
+        [
+         42.6,
+         21.2
+        ],
+        [
+         44.5,
+         21.4
+        ],
+        [
+         46.3,
+         21.6
+        ],
+        [
+         47.2,
+         20.9
+        ]
+       ],
+       [
+        [
+         43.6,
+         18.6
+        ],
+        [
+         45.6,
+         19.4
+        ],
+        [
+         47.4,
+         20.4
+        ]
+       ],
+       [
+        [
+         56.6,
+         23
+        ],
+        [
+         55.4,
+         22.3
+        ],
+        [
+         54.1,
+         21.5
+        ],
+        [
+         53.6,
+         21.2
+        ]
+       ],
+       [
+        [
+         41.8,
+         25.4
+        ],
+        [
+         44.2,
+         26.6
+        ],
+        [
+         46.6,
+         28.3
+        ],
+        [
+         47.8,
+         29.4
+        ]
+       ],
+       [
+        [
+         41.4,
+         24.2
+        ],
+        [
+         43.6,
+         25.4
+        ],
+        [
+         45.6,
+         25.9
+        ]
+       ],
+       [
+        [
+         52.5,
+         17.6
+        ],
+        [
+         51.6,
+         18.8
+        ],
+        [
+         50.6,
+         19.7
+        ]
+       ]
+      ],
+      "dur": 0.01,
+      "width": 4.5,
+      "flow": true
+     },
+     "fadeIn": 0
+    },
+    {
+     "draw": "mapBlobs",
+     "fadeIn": 0,
+     "p": {
+      "blobs": [
+       {
+        "c": [
+         47.3,
+         20.6
+        ],
+        "rx": 0.55,
+        "ry": 0.32,
+        "seed": 3
+       },
+       {
+        "c": [
+         50.5,
+         19.8
+        ],
+        "rx": 0.4,
+        "ry": 0.24,
+        "seed": 7
+       },
+       {
+        "c": [
+         53.6,
+         21.2
+        ],
+        "rx": 0.32,
+        "ry": 0.2,
+        "seed": 9
+       },
+       {
+        "c": [
+         45.7,
+         25.9
+        ],
+        "rx": 0.3,
+        "ry": 0.2,
+        "seed": 5
+       },
+       {
+        "c": [
+         48.9,
+         21.8
+        ],
+        "rx": 0.28,
+        "ry": 0.18,
+        "seed": 11
+       }
+      ],
+      "grow": false,
+      "glow": true
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 2.1799999999999997,
+     "until": 3.9799999999999995,
+     "text": "ein riesiger See",
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 46,
+     "color": "#8fd6ff"
+    },
+    {
+     "type": "counter",
+     "at": 4.18,
+     "from": 0,
+     "to": 1100,
+     "dur": 1.6,
+     "suffix": " km²",
+     "icon": "drop",
+     "pos": [
+      0.3,
+      0.2
+     ],
+     "size": 64,
+     "color": "#d4f0ff"
+    },
+    {
+     "type": "counter",
+     "at": 7.18,
+     "from": 0,
+     "to": 42,
+     "dur": 1.2,
+     "suffix": " m tief",
+     "icon": "none",
+     "pos": [
+      0.72,
+      0.2
+     ],
+     "size": 64,
+     "color": "#d4f0ff"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 68.18,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.9,
+    "seed": 2
+   },
+   "ambience": "none",
+   "transition": "fade",
+   "camera": {
+    "zoom": [
+     1.06,
+     1
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   "layers": [
+    {
+     "draw": "bigDunes",
+     "fadeIn": 0,
+     "p": {
+      "barAt": 5.260000000000001
+     }
+    },
+    {
+     "draw": "sandBlow",
+     "fadeIn": 0
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "heute",
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 5.0600000000000005,
+     "text": "heute: nur noch Dünen",
+     "pos": [
+      0.72,
+      0.16
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "counter",
+     "at": 5.5600000000000005,
+     "from": 0,
+     "to": 200,
+     "dur": 1.4,
+     "prefix": "über ",
+     "suffix": " m",
+     "icon": "none",
+     "pos": [
+      0.2,
+      0.2
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 76.04,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "sky": "day",
+      "ground": "grass",
+      "backdrop": "hills",
+      "horizon": 0.6
+     },
+     "props": [
+      {
+       "type": "anim",
+       "draw": "beast",
+       "kind": "acacia",
+       "x": 0.3,
+       "y": 0.62,
+       "scale": 0.9
+      },
+      {
+       "type": "anim",
+       "draw": "beast",
+       "kind": "gazelle",
+       "x": 0.66,
+       "y": 0.86,
+       "scale": 0.9
+      }
+     ],
+     "caption": "Grünes Arabien",
+     "captionColor": "#2e7d32",
+     "captionSize": 30
+    },
+    {
+     "at": 5.16,
+     "bg": {
+      "flat": "#f7f0df"
+     },
+     "draw": "timelineCard",
+     "p": {
+      "at": 0.3
+     },
+     "caption": "vor 11.000 – 5.500 Jahren",
+     "captionSize": 28
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 85.02,
+   "bg": {
+    "flat": "#0e1a33"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "orbit",
+     "fadeIn": 0,
+     "p": {
+      "shiftAt": 2.56
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "until": 2.2600000000000002,
+     "text": "Der Grund dafür?",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48
+    },
+    {
+     "type": "keyword",
+     "at": 2.56,
+     "text": "Die Erdbahn verändert sich leicht",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "color": "#ffd54f"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 90.4,
+   "camera": {
+    "center": [
+     52,
+     16
+    ],
+    "span": 40
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       42,
+       10
+      ],
+      [
+       52,
+       11
+      ],
+      [
+       60,
+       14
+      ],
+      [
+       60,
+       17
+      ],
+      [
+       52,
+       15
+      ],
+      [
+       43,
+       14
+      ]
+     ],
+     "color": "#5fb55a",
+     "opacity": 0.45,
+     "at": 0.5,
+     "until": 5.819999999999999
+    },
+    {
+     "polygon": [
+      [
+       42,
+       14
+      ],
+      [
+       52,
+       15
+      ],
+      [
+       60,
+       17
+      ],
+      [
+       59,
+       21
+      ],
+      [
+       52,
+       19
+      ],
+      [
+       42,
+       18.5
+      ]
+     ],
+     "color": "#5fb55a",
+     "opacity": 0.45,
+     "at": 1.3,
+     "until": 6.12
+    },
+    {
+     "polygon": [
+      [
+       40,
+       18.5
+      ],
+      [
+       52,
+       19
+      ],
+      [
+       59,
+       21
+      ],
+      [
+       57,
+       24.5
+      ],
+      [
+       50,
+       24
+      ],
+      [
+       40,
+       23
+      ]
+     ],
+     "color": "#5fb55a",
+     "opacity": 0.45,
+     "at": 2.16,
+     "until": 6.42
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       60,
+       2
+      ],
+      [
+       57,
+       9
+      ],
+      [
+       53,
+       15
+      ],
+      [
+       50,
+       20
+      ]
+     ],
+     "color": "blue",
+     "at": 0.3,
+     "dur": 2.4,
+     "width": 13,
+     "until": 5.42
+    },
+    {
+     "path": [
+      [
+       50,
+       -1
+      ],
+      [
+       47,
+       7
+      ],
+      [
+       45,
+       13
+      ],
+      [
+       44.5,
+       18.5
+      ]
+     ],
+     "color": "blue",
+     "at": 0.6,
+     "dur": 2.4,
+     "width": 11,
+     "until": 5.42
+    },
+    {
+     "path": [
+      [
+       68,
+       6
+      ],
+      [
+       63,
+       12
+      ],
+      [
+       58.5,
+       17
+      ],
+      [
+       55.5,
+       21
+      ]
+     ],
+     "color": "blue",
+     "at": 0.9,
+     "dur": 2.4,
+     "width": 11,
+     "until": 5.42
+    }
+   ],
+   "labels": [
+    {
+     "text": "Indischer Ozean",
+     "pos": [
+      62,
+      8
+     ],
+     "at": 0.2,
+     "size": 24
+    },
+    {
+     "text": "Arabien",
+     "pos": [
+      46.5,
+      20.5
+     ],
+     "at": 0.2,
+     "size": 26
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 1.86,
+     "text": "Monsun wandert nach Norden",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "color": "#8fd6ff"
+    },
+    {
+     "type": "keyword",
+     "at": 5.319999999999999,
+     "text": "… aber nicht für immer",
+     "pos": [
+      0.5,
+      0.88
+     ],
+     "size": 40,
+     "color": "#ffb3a8"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 97.62,
+   "camera": {
+    "center": [
+     49.5,
+     22.5
+    ],
+    "span": 30
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       38.5,
+       28
+      ],
+      [
+       44,
+       30
+      ],
+      [
+       48,
+       29.5
+      ],
+      [
+       51,
+       26.5
+      ],
+      [
+       56.5,
+       25.5
+      ],
+      [
+       59.5,
+       22.5
+      ],
+      [
+       55,
+       16.5
+      ],
+      [
+       49,
+       14
+      ],
+      [
+       43,
+       12.6
+      ],
+      [
+       41.5,
+       17
+      ],
+      [
+       38.5,
+       22
+      ]
+     ],
+     "color": "#5fb55a",
+     "opacity": 0.5,
+     "until": 3.6400000000000006
+    },
+    {
+     "polygon": [
+      [
+       45,
+       20.2
+      ],
+      [
+       46.5,
+       22
+      ],
+      [
+       48.5,
+       23.3
+      ],
+      [
+       51,
+       23.6
+      ],
+      [
+       53.5,
+       23
+      ],
+      [
+       55.2,
+       22.6
+      ],
+      [
+       56,
+       21.5
+      ],
+      [
+       55.6,
+       20
+      ],
+      [
+       53.5,
+       18.8
+      ],
+      [
+       51.5,
+       18.3
+      ],
+      [
+       49,
+       18
+      ],
+      [
+       47,
+       17.8
+      ],
+      [
+       45.5,
+       18.5
+      ]
+     ],
+     "color": "#3f9a4a",
+     "opacity": 0.55,
+     "until": 3.6400000000000006
+    },
+    {
+     "polygon": [
+      [
+       45,
+       20.2
+      ],
+      [
+       46.5,
+       22
+      ],
+      [
+       48.5,
+       23.3
+      ],
+      [
+       51,
+       23.6
+      ],
+      [
+       53.5,
+       23
+      ],
+      [
+       55.2,
+       22.6
+      ],
+      [
+       56,
+       21.5
+      ],
+      [
+       55.6,
+       20
+      ],
+      [
+       53.5,
+       18.8
+      ],
+      [
+       51.5,
+       18.3
+      ],
+      [
+       49,
+       18
+      ],
+      [
+       47,
+       17.8
+      ],
+      [
+       45.5,
+       18.5
+      ]
+     ],
+     "color": "gold",
+     "at": 3.8400000000000003,
+     "opacity": 0.7,
+     "dur": 1.2
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "fadeIn": 0,
+     "p": {
+      "lines": [
+       [
+        [
+         42.6,
+         21.2
+        ],
+        [
+         44.5,
+         21.4
+        ],
+        [
+         46.3,
+         21.6
+        ],
+        [
+         47.2,
+         20.9
+        ]
+       ],
+       [
+        [
+         43.6,
+         18.6
+        ],
+        [
+         45.6,
+         19.4
+        ],
+        [
+         47.4,
+         20.4
+        ]
+       ],
+       [
+        [
+         56.6,
+         23
+        ],
+        [
+         55.4,
+         22.3
+        ],
+        [
+         54.1,
+         21.5
+        ],
+        [
+         53.6,
+         21.2
+        ]
+       ],
+       [
+        [
+         41.8,
+         25.4
+        ],
+        [
+         44.2,
+         26.6
+        ],
+        [
+         46.6,
+         28.3
+        ],
+        [
+         47.8,
+         29.4
+        ]
+       ],
+       [
+        [
+         41.4,
+         24.2
+        ],
+        [
+         43.6,
+         25.4
+        ],
+        [
+         45.6,
+         25.9
+        ]
+       ],
+       [
+        [
+         52.5,
+         17.6
+        ],
+        [
+         51.6,
+         18.8
+        ],
+        [
+         50.6,
+         19.7
+        ]
+       ]
+      ],
+      "dur": 0.01,
+      "width": 4.5,
+      "flow": true,
+      "fadeAt": 3.6400000000000006
+     }
+    },
+    {
+     "draw": "mapBlobs",
+     "fadeIn": 0,
+     "p": {
+      "blobs": [
+       {
+        "c": [
+         47.3,
+         20.6
+        ],
+        "rx": 0.55,
+        "ry": 0.32,
+        "seed": 3
+       },
+       {
+        "c": [
+         50.5,
+         19.8
+        ],
+        "rx": 0.4,
+        "ry": 0.24,
+        "seed": 7
+       },
+       {
+        "c": [
+         53.6,
+         21.2
+        ],
+        "rx": 0.32,
+        "ry": 0.2,
+        "seed": 9
+       },
+       {
+        "c": [
+         45.7,
+         25.9
+        ],
+        "rx": 0.3,
+        "ry": 0.2,
+        "seed": 5
+       },
+       {
+        "c": [
+         48.9,
+         21.8
+        ],
+        "rx": 0.28,
+        "ry": 0.18,
+        "seed": 11
+       }
+      ],
+      "grow": false,
+      "dryAt": 4.140000000000001,
+      "dryDur": 1.6
+     }
+    },
+    {
+     "draw": "mapIcons",
+     "fadeIn": 0,
+     "p": {
+      "items": [
+       {
+        "pos": [
+         46.2,
+         22.6
+        ],
+        "icon": "gazelle"
+       },
+       {
+        "pos": [
+         49.6,
+         20.6
+        ],
+        "icon": "tree"
+       },
+       {
+        "pos": [
+         52.2,
+         21.8
+        ],
+        "icon": "gazelle"
+       },
+       {
+        "pos": [
+         44.8,
+         19.6
+        ],
+        "icon": "tree"
+       },
+       {
+        "pos": [
+         50.8,
+         22.6
+        ],
+        "icon": "ostrich"
+       },
+       {
+        "pos": [
+         47.9,
+         19.1
+        ],
+        "icon": "tree"
+       }
+      ],
+      "stagger": 0,
+      "fadeAt": 6.08
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       49,
+       21
+      ],
+      [
+       53,
+       22.5
+      ],
+      [
+       56.2,
+       23.6
+      ]
+     ],
+     "color": "orange",
+     "at": 7.5,
+     "dur": 1,
+     "width": 10
+    },
+    {
+     "path": [
+      [
+       48,
+       20
+      ],
+      [
+       46,
+       17.5
+      ],
+      [
+       44.5,
+       15.2
+      ]
+     ],
+     "color": "orange",
+     "at": 7.75,
+     "dur": 1,
+     "width": 10
+    },
+    {
+     "path": [
+      [
+       48.5,
+       22.5
+      ],
+      [
+       48.2,
+       26
+      ],
+      [
+       47.5,
+       29
+      ]
+     ],
+     "color": "orange",
+     "at": 8,
+     "dur": 1,
+     "width": 10
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "vor 6.000 Jahren",
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.4,
+     "until": 4.24,
+     "text": "Der Regen lässt nach",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "color": "#ffb3a8"
+    },
+    {
+     "type": "keyword",
+     "at": 4.44,
+     "text": "Seen trocknen aus",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "color": "#ffb3a8"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 107.52,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.58,
+    "seed": 12
+   },
+   "ambience": "none",
+   "camera": {
+    "zoom": [
+     1.12,
+     1
+    ],
+    "focus": [
+     0.5,
+     0.7
+    ]
+   },
+   "layers": [
+    {
+     "draw": "sandBlow",
+     "fadeIn": 0
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "text": "Sand.",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 70,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 2.34,
+     "text": "Ganz, ganz viel Sand.",
+     "pos": [
+      0.5,
+      0.45
+     ],
+     "size": 52,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 112.16,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.66,
+      "aqBot": 0.86,
+      "seep": {
+       "at": 3.4000000000000004,
+       "dur": 2.5,
+       "n": 16
+      },
+      "fillAt": 4.7,
+      "glow": {
+       "at": 7.94,
+       "until": 10.440000000000001
+      },
+      "depthAt": 9.04,
+      "depthX": 0.88
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "until": 3.3000000000000003,
+     "text": "Und das Wasser von damals?",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 3.4000000000000004,
+     "until": 7.840000000000001,
+     "text": "versickert im Boden",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 7.94,
+     "text": "Grundwasser",
+     "pos": [
+      0.4,
+      0.78
+     ],
+     "size": 56,
+     "color": "#ffffff"
+    },
+    {
+     "type": "keyword",
+     "at": 9.34,
+     "text": "tief unter der Wüste",
+     "pos": [
+      0.72,
+      0.56
+     ],
+     "size": 34
+    },
+    {
+     "type": "emphasis",
+     "at": 11.02,
+     "text": "Merk dir das!",
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 127.08,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      54,
+      24
+     ],
+     "span": 18
+    },
+    {
+     "at": 7.5600000000000005,
+     "center": [
+      40,
+      20
+     ],
+     "span": 150,
+     "dur": 2
+    }
+   ],
+   "pins": [
+    {
+     "label": "VAE",
+     "pos": [
+      54.3,
+      24
+     ],
+     "at": 4.08,
+     "color": "#00843d"
+    }
+   ],
+   "regions": [
+    {
+     "polygon": [
+      [
+       -25,
+       15
+      ],
+      [
+       100,
+       15
+      ],
+      [
+       100,
+       33
+      ],
+      [
+       -25,
+       33
+      ]
+     ],
+     "color": "red",
+     "opacity": 0.38,
+     "overSea": true,
+     "at": 8.56,
+     "label": "Wüstengürtel",
+     "labelAt": [
+      -5,
+      30
+     ],
+     "size": 30
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 2 · Warum so trocken?",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 7.260000000000001,
+     "text": "Warum regnet es so wenig?",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46
+    },
+    {
+     "type": "keyword",
+     "at": 8.76,
+     "text": "ein Gürtel um die ganze Erde",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 137.24,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.95,
+    "ground": "desert"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "airSink",
+     "fadeIn": 0,
+     "p": {
+      "cloudsGoneAt": 7.2,
+      "hotAt": 4.2
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 4.1000000000000005,
+     "text": "Die Luft sinkt nach unten",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 4.2,
+     "text": "Sinkende Luft = trocken",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 52,
+     "color": "#e0483e"
+    },
+    {
+     "type": "keyword",
+     "at": 7.4,
+     "text": "kaum Wolken",
+     "pos": [
+      0.5,
+      0.56
+     ],
+     "size": 44,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 146.38,
+   "camera": {
+    "center": [
+     40,
+     20
+    ],
+    "span": 150
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       -25,
+       15
+      ],
+      [
+       100,
+       15
+      ],
+      [
+       100,
+       33
+      ],
+      [
+       -25,
+       33
+      ]
+     ],
+     "color": "red",
+     "opacity": 0.38,
+     "overSea": true
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapDown",
+     "at": 0.2,
+     "p": {
+      "lons": [
+       -10,
+       10,
+       30,
+       50,
+       70,
+       90
+      ],
+      "lat": 20,
+      "len": 22
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sahara",
+     "pos": [
+      8,
+      24
+     ],
+     "at": 1.98,
+     "size": 30,
+     "color": "#fff"
+    },
+    {
+     "text": "Arabien",
+     "pos": [
+      47,
+      22
+     ],
+     "at": 2.7800000000000002,
+     "size": 30,
+     "color": "#fff"
+    },
+    {
+     "text": "Thar",
+     "pos": [
+      71,
+      27
+     ],
+     "at": 3.58,
+     "size": 30,
+     "color": "#fff"
+    }
+   ],
+   "pins": [
+    {
+     "pos": [
+      54.3,
+      24
+     ],
+     "at": 0,
+     "color": "#00843d"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 5.86,
+     "text": "Sinkende Luft = trocken",
+     "pos": [
+      0.5,
+      0.88
+     ],
+     "size": 42
+    },
+    {
+     "type": "emphasis",
+     "at": 5.96,
+     "text": "kein Zufall",
+     "pos": [
+      0.5,
+      0.88
+     ],
+     "size": 34,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 153.82,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 3.2600000000000002,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "gaugeCard",
+     "p": {
+      "mm": 100,
+      "max": 800,
+      "at": 0.2
+     },
+     "caption": "VAE: ~100 mm",
+     "captionSize": 32,
+     "captionColor": "#8a4b00"
+    },
+    {
+     "at": 9.98,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "gaugeCard",
+     "p": {
+      "mm": 800,
+      "max": 800,
+      "at": 0.2
+     },
+     "caption": "Deutschland: ~800 mm",
+     "captionSize": 32
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "until": 3.16,
+     "text": "Das Ergebnis?",
+     "pos": [
+      0.5,
+      0.45
+     ],
+     "size": 54,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 6.04,
+     "until": 9.88,
+     "text": "= 100 Liter pro m² im Jahr",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 40,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 9.98,
+     "text": "Regen pro Jahr",
+     "pos": [
+      0.5,
+      0.05
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 166.5,
+   "camera": {
+    "center": [
+     54.2,
+     23.7
+    ],
+    "span": 6.5
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.35
+    },
+    {
+     "polygon": [
+      [
+       52.9,
+       23.3
+      ],
+      [
+       53.6,
+       23.35
+      ],
+      [
+       54.4,
+       23.3
+      ],
+      [
+       54.6,
+       23
+      ],
+      [
+       54,
+       22.85
+      ],
+      [
+       53.2,
+       22.9
+      ]
+     ],
+     "color": "gold",
+     "at": 0.4,
+     "opacity": 0.8,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "label": "Liwa",
+     "pos": [
+      53.75,
+      23.12
+     ],
+     "at": 0.3,
+     "color": "gold",
+     "labelSize": 40
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 3.74,
+     "text": "Liwa: < 40 mm",
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 171.24,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "calendar",
+     "fadeIn": 0.2,
+     "p": {
+      "rainAt": 2.74,
+      "months": [
+       11,
+       0,
+       1,
+       2
+      ]
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 3.04,
+     "text": "fast nur im Winter",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 44,
+     "color": "#1565c0"
+    },
+    {
+     "type": "keyword",
+     "at": 4.14,
+     "text": "ein paar Schauer – das war’s",
+     "pos": [
+      0.5,
+      0.94
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 177.56,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.74,
+    "seed": 6
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "thermo",
+     "fadeIn": 0,
+     "p": {
+      "stops": [
+       [
+        2.56,
+        40
+       ],
+       [
+        5.94,
+        51
+       ]
+      ],
+      "evapAt": 7.58
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "until": 2.6599999999999997,
+     "text": "Dazu: Hitze!",
+     "pos": [
+      0.68,
+      0.18
+     ],
+     "size": 50,
+     "color": "#e0483e"
+    },
+    {
+     "type": "keyword",
+     "at": 2.86,
+     "until": 7.48,
+     "text": "im Sommer über 40 °C",
+     "pos": [
+      0.68,
+      0.18
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 7.58,
+     "text": "verdunstet sofort",
+     "pos": [
+      0.68,
+      0.18
+     ],
+     "size": 46,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 188.48,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "columnCard",
+     "p": {
+      "kind": "rain"
+     },
+     "caption": "Regen",
+     "captionSize": 30,
+     "captionColor": "#1565c0"
+    },
+    {
+     "at": 2.7399999999999998,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "columnCard",
+     "p": {
+      "kind": "evap",
+      "at": 0.2
+     },
+     "caption": "mögliche Verdunstung",
+     "captionSize": 30,
+     "captionColor": "#c0392b"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 5.32,
+     "text": "20–30× mehr Verdunstung als Regen",
+     "pos": [
+      0.5,
+      0.92
+     ],
+     "size": 34,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 198.94,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      55,
+      24.4
+     ],
+     "span": 7
+    },
+    {
+     "at": 5.2,
+     "center": [
+      56,
+      24.9
+     ],
+     "span": 3.6,
+     "dur": 1.6
+    }
+   ],
+   "regions": [
+    {
+     "polygon": [
+      [
+       55.85,
+       26.1
+      ],
+      [
+       56.3,
+       26.35
+      ],
+      [
+       56.45,
+       25.6
+      ],
+      [
+       56.35,
+       24.9
+      ],
+      [
+       56.6,
+       24.3
+      ],
+      [
+       57.4,
+       23.7
+      ],
+      [
+       58.5,
+       23.3
+      ],
+      [
+       58.3,
+       22.8
+      ],
+      [
+       57.2,
+       23.1
+      ],
+      [
+       56.2,
+       23.7
+      ],
+      [
+       55.95,
+       24.3
+      ],
+      [
+       56.05,
+       25
+      ],
+      [
+       55.95,
+       25.6
+      ]
+     ],
+     "color": "#8d6e63",
+     "opacity": 0.75,
+     "at": 0.4,
+     "label": "Hadschar-Gebirge",
+     "labelAt": [
+      56.9,
+      23.5
+     ],
+     "size": 28
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapIcons",
+     "at": 3.06,
+     "until": 11.18,
+     "p": {
+      "items": [
+       {
+        "pos": [
+         56.15,
+         25.4
+        ],
+        "icon": "raincloud",
+        "s": 0.55
+       },
+       {
+        "pos": [
+         56.3,
+         24.7
+        ],
+        "icon": "raincloud",
+        "s": 0.55
+       },
+       {
+        "pos": [
+         56,
+         24.2
+        ],
+        "icon": "raincloud",
+        "s": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "draw": "mapLines",
+     "at": 6,
+     "p": {
+      "lines": [
+       [
+        [
+         56.15,
+         25.3
+        ],
+        [
+         55.85,
+         25.15
+        ],
+        [
+         55.55,
+         25
+        ]
+       ],
+       [
+        [
+         56.05,
+         24.7
+        ],
+        [
+         55.75,
+         24.6
+        ],
+        [
+         55.45,
+         24.5
+        ]
+       ],
+       [
+        [
+         56.25,
+         25.75
+        ],
+        [
+         55.95,
+         25.65
+        ],
+        [
+         55.75,
+         25.55
+        ]
+       ],
+       [
+        [
+         56.35,
+         25.1
+        ],
+        [
+         56.55,
+         25.15
+        ]
+       ],
+       [
+        [
+         56.2,
+         24.35
+        ],
+        [
+         55.9,
+         24.15
+        ],
+        [
+         55.6,
+         24.05
+        ]
+       ]
+      ],
+      "dur": 1.2,
+      "stagger": 0.2,
+      "width": 6,
+      "flow": true,
+      "color": "#7fb8e6"
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "Wadis",
+     "pos": [
+      55.6,
+      24.75
+     ],
+     "at": 10.18,
+     "size": 34,
+     "color": "#d4f0ff"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 7,
+     "text": "Sturzbäche!",
+     "pos": [
+      0.3,
+      0.14
+     ],
+     "size": 48,
+     "color": "#8fd6ff"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 211.18,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.5,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "wadi",
+     "fadeIn": 0,
+     "p": {
+      "floodAt": -0.5,
+      "dryAt": 2.14
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.54,
+     "text": "ein paar Stunden später …",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 2.74,
+     "text": "wieder trocken",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 50,
+     "color": "#e0483e"
+    },
+    {
+     "type": "emphasis",
+     "at": 3.96,
+     "text": "kein echter Fluss",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 36,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 217.64,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "sky": "desert",
+      "ground": "sand",
+      "backdrop": "dunes",
+      "horizon": 0.62
+     },
+     "actor": {
+      "id": "oldman",
+      "pose": "think",
+      "expr": "neutral"
+     },
+     "props": [
+      {
+       "type": "anim",
+       "draw": "beast",
+       "kind": "palm",
+       "x": 0.18,
+       "y": 0.66,
+       "scale": 0.9
+      }
+     ],
+     "caption": "früher",
+     "captionSize": 30
+    },
+    {
+     "at": 4.3,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,170) scale(1.6)\">'+X.ICON.faucet()+'</g><g transform=\"translate(150,170) scale(1.5)\">'+X.ICON.x()+'</g>'}",
+     "caption": "ohne moderne Technik",
+     "captionSize": 28
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 3 · Aflaj & das alte Leben",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "Wie lebten die Menschen hier früher?",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 42,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 224.72,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.5,
+    "ground": "desert"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "falaj",
+     "fadeIn": 0,
+     "p": {
+      "tunnelAt": 4.5,
+      "gwAt": 11.3,
+      "flowAt": 13.04
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "Falaj",
+     "pos": [
+      0.62,
+      0.16
+     ],
+     "size": 72,
+     "color": "#1565c0"
+    },
+    {
+     "type": "keyword",
+     "at": 2.38,
+     "until": 6.2,
+     "text": "Mehrzahl: Aflaj",
+     "pos": [
+      0.62,
+      0.3
+     ],
+     "size": 40,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 6.300000000000001,
+     "until": 8.66,
+     "text": "Kanäle unter der Erde",
+     "pos": [
+      0.62,
+      0.3
+     ],
+     "size": 40,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 8.66,
+     "text": "Berge",
+     "pos": [
+      0.14,
+      0.14
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "at": 11.3,
+     "text": "Grundwasser",
+     "pos": [
+      0.16,
+      0.8
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "at": 16.08,
+     "text": "nur mit Schwerkraft →",
+     "pos": [
+      0.58,
+      0.9
+     ],
+     "size": 38
+    },
+    {
+     "type": "keyword",
+     "at": 18.6,
+     "text": "Oase",
+     "pos": [
+      0.9,
+      0.4
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 244.4,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "sky": "day",
+      "horizon": 0.56
+     },
+     "draw": "channelCard",
+     "p": {
+      "kind": "open"
+     },
+     "caption": "offen: verdunstet",
+     "captionSize": 28,
+     "captionColor": "#c0392b"
+    },
+    {
+     "at": 1.2,
+     "bg": {
+      "sky": "day",
+      "horizon": 0.56
+     },
+     "draw": "channelCard",
+     "p": {
+      "kind": "tunnel"
+     },
+     "caption": "unter der Erde: bleibt",
+     "captionSize": 28,
+     "captionColor": "#1565c0"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 2.78,
+     "text": "Ziemlich schlau!",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 48,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 248.88,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      54.6,
+      24.3
+     ],
+     "span": 7
+    },
+    {
+     "at": 3.8400000000000003,
+     "center": [
+      55.77,
+      24.24
+     ],
+     "span": 3.2,
+     "dur": 1.8
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#efe6d2",
+     "opacity": 0.35
+    }
+   ],
+   "pins": [
+    {
+     "label": "Hili",
+     "pos": [
+      55.79,
+      24.29
+     ],
+     "at": 5.04,
+     "color": "gold",
+     "labelSize": 44
+    },
+    {
+     "label": "Al Ain",
+     "pos": [
+      55.74,
+      24.2
+     ],
+     "at": 5.380000000000001,
+     "side": "left",
+     "color": "yellow",
+     "labelSize": 40
+    }
+   ],
+   "anims": [
+    {
+     "draw": "flag",
+     "at": 0.2,
+     "until": 4.140000000000001,
+     "p": {
+      "kind": "trucial",
+      "pos": [
+       55.3,
+       23.6
+      ],
+      "w": 60
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.54,
+     "text": "Diese Technik ist uralt",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 254.86,
+   "bg": {
+    "sky": "desert",
+    "ground": "dirt",
+    "backdrop": "mountains",
+    "horizon": 0.6,
+    "seed": 4
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "trench",
+     "fadeIn": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "worker",
+     "x": 0.3,
+     "y": 0.86,
+     "pose": "raise",
+     "look": 6,
+     "poses": [
+      {
+       "at": 0.6,
+       "pose": "charge"
+      },
+      {
+       "at": 1.2,
+       "pose": "raise"
+      },
+      {
+       "at": 1.8,
+       "pose": "charge"
+      },
+      {
+       "at": 2.4,
+       "pose": "raise"
+      },
+      {
+       "at": 3,
+       "pose": "charge"
+      },
+      {
+       "at": 3.6,
+       "pose": "raise"
+      },
+      {
+       "at": 4.2,
+       "pose": "charge"
+      },
+      {
+       "at": 4.8,
+       "pose": "raise"
+      },
+      {
+       "at": 5.4,
+       "pose": "charge"
+      },
+      {
+       "at": 6,
+       "pose": "raise"
+      },
+      {
+       "at": 6.6,
+       "pose": "charge"
+      },
+      {
+       "at": 7.2,
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "worker2",
+     "x": 0.62,
+     "y": 0.88,
+     "facing": "left",
+     "pose": "hold",
+     "enter": {
+      "from": "right",
+      "at": 0.2,
+      "dur": 1.4
+     }
+    },
+    {
+     "spec": {
+      "skin": "brown",
+      "hair": "short",
+      "hairColor": "black",
+      "beard": "full",
+      "garment": "tunic",
+      "color": "#e8dcc0",
+      "belt": "#8a5a32",
+      "shoes": "#8a5a32",
+      "weapon": {
+       "type": "svg",
+       "hold": "pick"
+      }
+     },
+     "x": 0.82,
+     "y": 0.9,
+     "scale": 0.92,
+     "facing": "left",
+     "pose": "point",
+     "look": 0
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 2.8,
+     "text": "um 1200 v. Chr.",
+     "size": 30
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 2.7,
+     "text": "Archäologen finden einen Falaj",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 42,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 5.8,
+     "text": "vor über 3.000 Jahren!",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "dark": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 1.8,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 3,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 4.2,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 5.4,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 6.6,
+     "name": "thunk",
+     "gain": -34
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 263.3,
+   "camera": {
+    "center": [
+     55.77,
+     24.24
+    ],
+    "span": 3.2
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       55.6,
+       24.35
+      ],
+      [
+       55.95,
+       24.38
+      ],
+      [
+       55.98,
+       24.12
+      ],
+      [
+       55.62,
+       24.08
+      ]
+     ],
+     "color": "gold",
+     "opacity": 0.45,
+     "at": 6.58,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "label": "Hili",
+     "pos": [
+      55.79,
+      24.29
+     ],
+     "at": 0,
+     "color": "gold",
+     "labelSize": 44
+    },
+    {
+     "label": "Al Ain",
+     "pos": [
+      55.74,
+      24.2
+     ],
+     "at": 0,
+     "side": "left",
+     "color": "yellow",
+     "labelSize": 40
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 6.58,
+     "p": {
+      "icon": "unesco",
+      "x": 0.78,
+      "y": 0.3,
+      "s": 1.3
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 6.48,
+     "text": "eine der ältesten der Welt",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 6.88,
+     "text": "UNESCO-Welterbe",
+     "pos": [
+      0.78,
+      0.5
+     ],
+     "size": 34,
+     "color": "#1f5fa8"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 271.66,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "backdrop": "none",
+    "horizon": 0.62,
+    "seed": 3
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.06,
+     "y": 0.66,
+     "scale": 0.9
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.2,
+     "y": 0.7100000000000001,
+     "scale": 1.02
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.34,
+     "y": 0.66,
+     "scale": 1.1400000000000001
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.48,
+     "y": 0.7100000000000001,
+     "scale": 0.9
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.62,
+     "y": 0.66,
+     "scale": 1.02
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.76,
+     "y": 0.7100000000000001,
+     "scale": 1.1400000000000001
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.9,
+     "y": 0.66,
+     "scale": 0.9
+    }
+   ],
+   "layers": [
+    {
+     "draw": "channel",
+     "fadeIn": 0,
+     "front": true,
+     "p": {
+      "y": 0.88
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "bis heute in Betrieb",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 276.62,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      55,
+      24.4
+     ],
+     "span": 5
+    },
+    {
+     "at": 1.96,
+     "center": [
+      54.45,
+      24.4
+     ],
+     "span": 2.8,
+     "dur": 1.4
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#efe6d2",
+     "opacity": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 1.96,
+     "color": "yellow",
+     "labelSize": 44
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "An der Küste: noch härter",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 280.94,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.58,
+    "seed": 9
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "gazelle",
+     "run": true,
+     "x": -0.1,
+     "y": 0.8,
+     "scale": 0.7,
+     "moveX": 0.16,
+     "at": 1.7799999999999998,
+     "until": 6.4
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.9,
+     "y": 0.66,
+     "scale": 0.9
+    }
+   ],
+   "layers": [
+    {
+     "draw": "spring",
+     "at": 5.2,
+     "p": {
+      "x": 0.62,
+      "y": 0.86,
+      "r": 110
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "beniyas",
+     "x": 0.24,
+     "y": 0.92,
+     "pose": "point",
+     "look": 6,
+     "enter": {
+      "from": "left",
+      "at": 2.38,
+      "dur": 2.2
+     },
+     "poses": [
+      {
+       "at": 5.5,
+       "pose": "cheer",
+       "expr": "happy"
+      }
+     ]
+    },
+    {
+     "spec": {
+      "skin": "tan",
+      "beard": "short",
+      "hairColor": "black",
+      "mustache": "thick",
+      "headwear": {
+       "type": "keffiyeh",
+       "color": "#f3efe6"
+      },
+      "garment": "robe",
+      "color": "#e9dfc9",
+      "belt": "#8a5a32",
+      "shoes": "#8a5a32",
+      "extra": "<path d=\"M8,-192C2,-170 8,-150 24,-140C18,-158 20,-174 18,-192Z\" fill=\"#c9a24a\" stroke=\"#3a2a20\" stroke-width=\"2.4\"/>",
+      "weapon": null
+     },
+     "x": 0.4,
+     "y": 0.95,
+     "scale": 0.96,
+     "pose": "hold",
+     "look": 6,
+     "enter": {
+      "from": "left",
+      "at": 2.78,
+      "dur": 2.4
+     },
+     "poses": [
+      {
+       "at": 5.7,
+       "pose": "raise",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "18. Jahrhundert",
+     "size": 28
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 5,
+     "text": "Die Legende",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 5.4,
+     "until": 8.06,
+     "text": "Wasser auf der Insel!",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "name",
+     "at": 9.700000000000001,
+     "title": "Abu Dhabi = Vater der Gazelle",
+     "sub": "Name nach der Legende",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 294.44,
+   "color": "#efe5d0",
+   "cardH": 0.55,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "draw": "brackCard",
+     "caption": "brackig = leicht salzig",
+     "captionSize": 32
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 3.1,
+     "text": "schmeckt nicht gut",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 44,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 300.28,
+   "bg": {
+    "sky": "desert",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 5
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "hole",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.6,
+      "y": 0.86,
+      "fillAt": 4.64
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "goat",
+     "x": 0.86,
+     "y": 0.86,
+     "scale": 0.8,
+     "at": 11.620000000000001
+    }
+   ],
+   "actors": [
+    {
+     "id": "man1950",
+     "x": 0.38,
+     "y": 0.9,
+     "pose": "charge",
+     "look": 6,
+     "poses": [
+      {
+       "at": 0.7,
+       "pose": "hold"
+      },
+      {
+       "at": 1.4,
+       "pose": "charge"
+      },
+      {
+       "at": 2.1,
+       "pose": "hold"
+      },
+      {
+       "at": 2.8,
+       "pose": "charge"
+      },
+      {
+       "at": 3.5,
+       "pose": "hold"
+      },
+      {
+       "at": 4.2,
+       "pose": "charge"
+      },
+      {
+       "at": 6.86,
+       "pose": "present",
+       "weapon": {
+        "type": "cup",
+        "color": "#c9a24a"
+       },
+       "expr": "happy"
+      },
+      {
+       "at": 9.16,
+       "pose": "worry",
+       "expr": "angry",
+       "mouth": "frown",
+       "weapon": null
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "1950er-Jahre",
+     "size": 28
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 7.26,
+     "text": "Löcher in den Sand",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 7.46,
+     "until": 9.26,
+     "text": "1–2 Tage trinkbar",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "color": "#1565c0"
+    },
+    {
+     "type": "emphasis",
+     "at": 9.36,
+     "until": 11.22,
+     "text": "brackig",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    },
+    {
+     "type": "keyword",
+     "at": 11.32,
+     "text": "nur noch zum Waschen & für Tiere",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "thunk",
+     "gain": -36
+    },
+    {
+     "at": 2.1,
+     "name": "thunk",
+     "gain": -36
+    },
+    {
+     "at": 3.5,
+     "name": "thunk",
+     "gain": -36
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 315.02,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "sky": "day",
+      "ground": "sand",
+      "backdrop": "sea",
+      "horizon": 0.58
+     },
+     "actor": {
+      "id": "fisher",
+      "pose": "present",
+      "expr": "happy"
+     },
+     "caption": "Fischen",
+     "captionSize": 30
+    },
+    {
+     "at": 2.16,
+     "bg": {
+      "sky": "day",
+      "ground": "grass",
+      "horizon": 0.66
+     },
+     "props": [
+      {
+       "type": "anim",
+       "draw": "datePalm",
+       "x": 0.5,
+       "y": 0.95,
+       "scale": 1.4
+      }
+     ],
+     "caption": "Dattelpalmen",
+     "captionSize": 30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 318.95,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.55,
+    "seed": 2
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "boat",
+     "x": 0.66,
+     "y": 0.53,
+     "scale": 0.42,
+     "ph": 0
+    },
+    {
+     "type": "anim",
+     "draw": "boat",
+     "x": 0.86,
+     "y": 0.52,
+     "scale": 0.32,
+     "ph": 1.3
+    },
+    {
+     "type": "anim",
+     "draw": "boat",
+     "x": 0.12,
+     "y": 0.52,
+     "scale": 0.28,
+     "ph": 2.1
+    }
+   ],
+   "actors": [
+    {
+     "id": "diver",
+     "x": 0.42,
+     "y": 0.92,
+     "pose": "hold",
+     "look": 4,
+     "expr": "neutral",
+     "enter": {
+      "from": "pop",
+      "at": 0.1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "at": 0.4,
+     "title": "Perlentaucher",
+     "sub": "Nasenklammer, Seil und Steingewicht",
+     "pos": [
+      0.7,
+      0.75
+     ],
+     "size": 34
+    },
+    {
+     "type": "keyword",
+     "at": 1.67,
+     "text": "nur wenige Menschen",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 325.3,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.72,
+    "seed": 8
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "gusher",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.5,
+      "y": 0.84,
+      "s": 1.05,
+      "gushAt": 0.5
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 4 · Öl & das erste Wasser aus dem Meer",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.6,
+     "text": "ÖL!",
+     "pos": [
+      0.78,
+      0.2
+     ],
+     "size": 90,
+     "color": "#2b2b2b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "rumble",
+     "gain": -28
+    },
+    {
+     "at": 0.7,
+     "name": "whoosh",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 327.18,
+   "color": "#efe5d0",
+   "cardH": 0.46,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>'<g transform=\"translate(150,200)\"><rect x=\"-50\" y=\"-70\" width=\"100\" height=\"140\" rx=\"12\" fill=\"#2b2b2b\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path d=\"M-50,-24H50M-50,24H50\" stroke=\"#555\" stroke-width=\"7\"/></g>'",
+     "caption": "Öl",
+     "captionSize": 36
+    },
+    {
+     "at": 0.8,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;let s='';for(let i=0;i<5;i++)s+='<g transform=\"translate(150,'+(260-i*40)+') scale(1.6)\">'+X.ICON.money()+'</g>';return s}",
+     "caption": "Geld",
+     "captionSize": 36,
+     "captionColor": "#2e7d32"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "Öl = Geld",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 60,
+     "color": "#b8860b"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "coins",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 329.78,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "none",
+    "horizon": 0.66,
+    "seed": 12
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "fort",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.74,
+      "y": 0.68,
+      "s": 0.9
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "shakhbut",
+     "x": 0.33,
+     "y": 0.93,
+     "scale": 1.12,
+     "pose": "idle",
+     "look": 4,
+     "enter": {
+      "from": "pop",
+      "at": 0.1
+     },
+     "poses": [
+      {
+       "at": 3.8,
+       "pose": "present"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "at": 2.34,
+     "title": "Scheich Schachbut",
+     "sub": "Herrscher von Abu Dhabi",
+     "pos": [
+      0.33,
+      0.12
+     ],
+     "size": 44
+    },
+    {
+     "type": "date",
+     "at": 3.5999999999999996,
+     "text": "1928–1966",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 337.94,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "balance",
+     "at": 0.1,
+     "p": {
+      "x": 0.6,
+      "y": 0.9,
+      "s": 1.25,
+      "tilt": 14
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "shakhbut",
+     "x": 0.18,
+     "y": 0.95,
+     "pose": "think",
+     "look": 6,
+     "expr": "neutral",
+     "poses": [
+      {
+       "at": 2.5,
+       "pose": "point",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 2.4,
+     "text": "sauberes Wasser …",
+     "pos": [
+      0.6,
+      0.1
+     ],
+     "size": 50,
+     "color": "#1565c0"
+    },
+    {
+     "type": "keyword",
+     "at": 2.5,
+     "text": "Wasser = so wichtig wie Öl",
+     "pos": [
+      0.6,
+      0.1
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 344.24,
+   "camera": {
+    "center": [
+     27,
+     31
+    ],
+    "span": 84
+   },
+   "pins": [
+    {
+     "label": "England",
+     "pos": [
+      -1.5,
+      51.8
+     ],
+     "at": 0.1,
+     "color": "red",
+     "labelSize": 60
+    },
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 0.3,
+     "color": "yellow",
+     "labelSize": 60,
+     "side": "left"
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapShip",
+     "at": 0.4,
+     "p": {
+      "path": [
+       [
+        -1.5,
+        51
+       ],
+       [
+        -6,
+        48.5
+       ],
+       [
+        -10,
+        43
+       ],
+       [
+        -9.8,
+        37
+       ],
+       [
+        -5.6,
+        36
+       ],
+       [
+        3,
+        37.6
+       ],
+       [
+        12,
+        37.2
+       ],
+       [
+        20,
+        34.5
+       ],
+       [
+        30,
+        32.3
+       ],
+       [
+        32.4,
+        30.5
+       ],
+       [
+        33.6,
+        27.5
+       ],
+       [
+        37.5,
+        21.5
+       ],
+       [
+        42,
+        14.5
+       ],
+       [
+        43.4,
+        12.6
+       ],
+       [
+        47,
+        12.6
+       ],
+       [
+        52,
+        14.5
+       ],
+       [
+        57,
+        19
+       ],
+       [
+        59.6,
+        22.6
+       ],
+       [
+        57.5,
+        25.5
+       ],
+       [
+        56.4,
+        26.5
+       ],
+       [
+        54.37,
+        24.47
+       ]
+      ],
+      "dur": 5.140000000000001,
+      "s": 0.7
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "1961",
+     "size": 34
+    },
+    {
+     "type": "keyword",
+     "at": 3,
+     "text": "Meerwasser → Trinkwasser",
+     "pos": [
+      0.5,
+      0.88
+     ],
+     "size": 48
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 349.98,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "fn": "(t,A)=>{const X=window.X,k=Math.min(1,t/1.2);return '<rect x=\"0\" y=\"230\" width=\"300\" height=\"170\" fill=\"#1f6fb2\"/><g transform=\"translate(70,150) scale(.9)\">'+X.ICON.salt()+'</g><path d=\"M130,150H180\" stroke=\"#3a2a20\" stroke-width=\"8\"/><path d=\"M170,135L190,150L170,165\" stroke=\"#3a2a20\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(235,150) scale('+(0.4+0.6*k)+')\">'+X.ICON.drop()+'</g>'}",
+     "caption": "Entsalzungsanlage",
+     "captionSize": 36
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 352.2,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.58,
+    "seed": 14
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "plant62",
+     "fadeIn": 0.2,
+     "p": {
+      "x": 0.66,
+      "y": 0.86,
+      "s": 0.85
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "engineer",
+     "x": 0.24,
+     "y": 0.92,
+     "pose": "point",
+     "look": 6,
+     "enter": {
+      "from": "left",
+      "at": 0.1,
+      "dur": 1.2
+     }
+    },
+    {
+     "id": "engineer2",
+     "x": 0.38,
+     "y": 0.95,
+     "scale": 0.95,
+     "pose": "hold",
+     "look": 6,
+     "enter": {
+      "from": "left",
+      "at": 0.3,
+      "dur": 1.3
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "direkt am Strand",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 48,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 354.38,
+   "camera": {
+    "center": [
+     54.5,
+     24.35
+    ],
+    "span": 2.6
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#efe6d2",
+     "opacity": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "label": "Corniche",
+     "pos": [
+      54.35,
+      24.48
+     ],
+     "at": 0.3,
+     "color": "yellow",
+     "labelSize": 44
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 0.5,
+     "p": {
+      "icon": "flagpin",
+      "pos": [
+       54.35,
+       24.49
+      ],
+      "s": 0.6
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "heute: die berühmte Corniche",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 357.36,
+   "bg": {
+    "sky": "desert",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.58,
+    "seed": 14
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "plant62",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.62,
+      "y": 0.86,
+      "s": 0.85,
+      "heatAt": 0.8200000000000001,
+      "runAt": 3.66
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "engineer",
+     "x": 0.2,
+     "y": 0.92,
+     "pose": "worry",
+     "expr": "angry",
+     "mouth": "frown",
+     "look": 6,
+     "sweat": true,
+     "poses": [
+      {
+       "at": 3.66,
+       "pose": "cheer",
+       "expr": "happy",
+       "mouth": "smile"
+      }
+     ]
+    },
+    {
+     "id": "engineer2",
+     "x": 0.33,
+     "y": 0.95,
+     "scale": 0.95,
+     "pose": "think",
+     "expr": "neutral",
+     "look": 6,
+     "poses": [
+      {
+       "at": 3.8600000000000003,
+       "pose": "raise",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 1.12,
+     "until": 2.96,
+     "text": "die Hitze macht Probleme",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 46,
+     "color": "#e0483e"
+    },
+    {
+     "type": "date",
+     "at": 2.86,
+     "text": "1962",
+     "size": 34
+    },
+    {
+     "type": "keyword",
+     "at": 3.46,
+     "until": 6.800000000000001,
+     "text": "sie läuft!",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 56,
+     "color": "#2e7d32"
+    },
+    {
+     "type": "counter",
+     "at": 6.9,
+     "from": 0,
+     "to": 50000,
+     "dur": 1.8,
+     "suffix": " Liter am Tag",
+     "icon": "drop",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 58,
+     "color": "#1565c0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.12,
+     "name": "alarm",
+     "gain": -34
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 367.96,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "none",
+    "horizon": 0.66,
+    "seed": 21
+   },
+   "ambience": "none",
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "at": 5.430000000000001,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 0.1
+     }
+    ]
+   },
+   "layers": [
+    {
+     "draw": "fort",
+     "fadeIn": 0,
+     "at": 5.28,
+     "p": {
+      "x": 0.72,
+      "y": 0.67,
+      "s": 0.85
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "donkey",
+     "cans": true,
+     "x": 0.12,
+     "y": 0.86,
+     "scale": 0.75,
+     "moveX": 0.08,
+     "at": 0
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "donkey",
+     "cans": true,
+     "x": -0.08,
+     "y": 0.9,
+     "scale": 0.8,
+     "moveX": 0.08,
+     "at": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "driver",
+     "x": 0.08,
+     "y": 0.95,
+     "pose": "hold",
+     "look": 6,
+     "march": 0.05,
+     "enter": {
+      "from": "left",
+      "at": 2.32,
+      "dur": 1.4
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.2199999999999998,
+     "text": "Wie kommt das Wasser zu den Leuten?",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 2.32,
+     "until": 5.58,
+     "text": "mit Eseln & Kanistern",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "name",
+     "at": 7.58,
+     "title": "Qasr al-Hosn",
+     "sub": "der alte Palast",
+     "pos": [
+      0.72,
+      0.12
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 377.7,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "fn": "(t,A)=>{const X=window.X;let s='';for(let i=0;i<12;i++){const x=40+(i%4)*72,y=120+Math.floor(i/4)*90,k=Math.min(1,Math.max(0,(t-i*0.08)/0.3));s+='<g transform=\"translate('+x+','+y+') scale('+(0.55*k)+')\">'+X.ICON.drop()+'</g>'}return s}",
+     "caption": "50.000 Liter am Tag",
+     "captionSize": 40,
+     "captionColor": "#1565c0"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 2.06,
+     "until": 3.6999999999999997,
+     "text": "klingt nach viel …",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 3.8,
+     "text": "Merk dir die Zahl!",
+     "pos": [
+      0.5,
+      0.09
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 385.3,
+   "camera": {
+    "center": [
+     55,
+     24.3
+    ],
+    "span": 3.2
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#efe6d2",
+     "opacity": 0.25
+    }
+   ],
+   "pins": [
+    {
+     "label": "Al Ain",
+     "pos": [
+      55.74,
+      24.2
+     ],
+     "at": 0.2,
+     "color": "yellow",
+     "labelSize": 40
+    },
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 0.4,
+     "side": "left",
+     "color": "yellow",
+     "labelSize": 40
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "at": 1.88,
+     "p": {
+      "lines": [
+       [
+        [
+         55.74,
+         24.2
+        ],
+        [
+         55.4,
+         24.25
+        ],
+        [
+         55,
+         24.3
+        ],
+        [
+         54.7,
+         24.38
+        ],
+        [
+         54.37,
+         24.47
+        ]
+       ]
+      ],
+      "dur": 2.4,
+      "width": 9,
+      "flow": true,
+      "color": "#2e9bf0"
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 5.82,
+     "text": "eine Wasserleitung",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "counter",
+     "at": 5.92,
+     "from": 0,
+     "to": 130,
+     "dur": 1.4,
+     "prefix": "über ",
+     "suffix": " km",
+     "icon": "none",
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 62,
+     "color": "#1565c0"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 395.06,
+   "camera": {
+    "center": [
+     55.2,
+     24.95
+    ],
+    "span": 4
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       51.5,
+       24.25
+      ],
+      [
+       52.6,
+       24.2
+      ],
+      [
+       54,
+       24.1
+      ],
+      [
+       54.6,
+       24.55
+      ],
+      [
+       55.05,
+       24.85
+      ],
+      [
+       55.25,
+       24.62
+      ],
+      [
+       55.5,
+       24.25
+      ],
+      [
+       55.75,
+       24.25
+      ],
+      [
+       55.95,
+       24
+      ],
+      [
+       55.5,
+       23
+      ],
+      [
+       55.2,
+       22.7
+      ],
+      [
+       52.6,
+       22.6
+      ],
+      [
+       51.6,
+       24
+      ]
+     ],
+     "color": "#00843d",
+     "opacity": 0.6,
+     "at": 0.4,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       55,
+       24.88
+      ],
+      [
+       55.25,
+       25.28
+      ],
+      [
+       55.42,
+       25.3
+      ],
+      [
+       55.55,
+       25.05
+      ],
+      [
+       55.52,
+       24.75
+      ],
+      [
+       55.3,
+       24.65
+      ]
+     ],
+     "color": "#2e7d32",
+     "opacity": 0.6,
+     "at": 0.8500000000000001,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       55.42,
+       25.3
+      ],
+      [
+       55.5,
+       25.36
+      ],
+      [
+       55.62,
+       25.33
+      ],
+      [
+       55.8,
+       25.15
+      ],
+      [
+       56,
+       24.95
+      ],
+      [
+       55.8,
+       24.75
+      ],
+      [
+       55.55,
+       24.78
+      ],
+      [
+       55.57,
+       25.05
+      ]
+     ],
+     "color": "#43a047",
+     "opacity": 0.6,
+     "at": 1.3,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       55.47,
+       25.37
+      ],
+      [
+       55.53,
+       25.45
+      ],
+      [
+       55.6,
+       25.42
+      ],
+      [
+       55.58,
+       25.36
+      ]
+     ],
+     "color": "#1b5e20",
+     "opacity": 0.6,
+     "at": 1.75,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       55.56,
+       25.47
+      ],
+      [
+       55.66,
+       25.6
+      ],
+      [
+       55.86,
+       25.53
+      ],
+      [
+       55.82,
+       25.38
+      ],
+      [
+       55.63,
+       25.42
+      ]
+     ],
+     "color": "#388e3c",
+     "opacity": 0.6,
+     "at": 2.2,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       56.05,
+       25.62
+      ],
+      [
+       56.38,
+       25.62
+      ],
+      [
+       56.37,
+       25
+      ],
+      [
+       56.3,
+       24.95
+      ],
+      [
+       56.08,
+       25.08
+      ],
+      [
+       56.14,
+       25.4
+      ]
+     ],
+     "color": "#2e7d32",
+     "opacity": 0.6,
+     "at": 2.65,
+     "pulse": false
+    },
+    {
+     "polygon": [
+      [
+       55.72,
+       25.6
+      ],
+      [
+       56.05,
+       26.08
+      ],
+      [
+       56.15,
+       25.97
+      ],
+      [
+       56.06,
+       25.62
+      ],
+      [
+       56,
+       25.4
+      ],
+      [
+       55.86,
+       25.48
+      ]
+     ],
+     "color": "#ce1126",
+     "opacity": 0.6,
+     "at": 6.4799999999999995,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "text": "Abu Dhabi",
+     "pos": [
+      53.6,
+      23.4
+     ],
+     "at": 0.6,
+     "size": 48,
+     "color": "#fff"
+    },
+    {
+     "text": "Dubai",
+     "pos": [
+      55.25,
+      24.95
+     ],
+     "at": 1.05,
+     "size": 38,
+     "color": "#fff"
+    },
+    {
+     "text": "Sharjah",
+     "pos": [
+      55.72,
+      25.02
+     ],
+     "at": 1.5,
+     "size": 34,
+     "color": "#fff"
+    },
+    {
+     "text": "Ajman",
+     "pos": [
+      55.5,
+      25.42
+     ],
+     "at": 1.9500000000000002,
+     "size": 26,
+     "color": "#fff"
+    },
+    {
+     "text": "Umm al-Qaiwain",
+     "pos": [
+      55.75,
+      25.5
+     ],
+     "at": 2.4,
+     "size": 26,
+     "color": "#fff"
+    },
+    {
+     "text": "Fudschaira",
+     "pos": [
+      56.25,
+      25.3
+     ],
+     "at": 2.85,
+     "size": 34,
+     "color": "#fff"
+    },
+    {
+     "text": "Ras al-Chaima",
+     "pos": [
+      55.98,
+      25.78
+     ],
+     "at": 6.68,
+     "size": 34,
+     "color": "#fff"
+    }
+   ],
+   "anims": [
+    {
+     "draw": "flag",
+     "at": 0.2,
+     "p": {
+      "kind": "trucial",
+      "x": 0.1,
+      "y": 0.62,
+      "w": 190,
+      "pole": true,
+      "morphTo": "uae",
+      "morphAt": 1.6
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "2. Dezember 1971",
+     "size": 34
+    },
+    {
+     "type": "counter",
+     "at": 4.1,
+     "from": 0,
+     "to": 6,
+     "dur": 0.8,
+     "suffix": " Emirate",
+     "icon": "none",
+     "pos": [
+      0.24,
+      0.8
+     ],
+     "size": 60
+    },
+    {
+     "type": "keyword",
+     "at": 6.68,
+     "text": "1972: + Ras al-Chaima = 7",
+     "pos": [
+      0.3,
+      0.92
+     ],
+     "size": 44,
+     "color": "#ffd1d1"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 403.24,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "priceChart",
+     "fadeIn": 0,
+     "p": {
+      "dur": 3.6
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 1.2,
+     "text": "Ölpreis schießt in die Höhe",
+     "pos": [
+      0.36,
+      0.3
+     ],
+     "size": 46,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 407.28,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.72,
+    "seed": 3
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "growCity",
+     "fadeIn": 0,
+     "p": {
+      "hz": 0.72,
+      "growAt": 0.1,
+      "dur": 2.2,
+      "from": 0.05
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "jetzt wird gebaut!",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 56,
+     "dark": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 0.9,
+     "name": "thunk",
+     "gain": -34
+    },
+    {
+     "at": 1.5,
+     "name": "thunk",
+     "gain": -34
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 409.7,
+   "camera": {
+    "center": [
+     54.9,
+     24.95
+    ],
+    "span": 2.8
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.25
+    }
+   ],
+   "pins": [
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 4.88,
+     "color": "yellow",
+     "labelSize": 46
+    },
+    {
+     "label": "Dubai",
+     "pos": [
+      55.27,
+      25.2
+     ],
+     "at": 6.56,
+     "color": "yellow",
+     "labelSize": 46,
+     "side": "left"
+    },
+    {
+     "label": "Sharjah",
+     "pos": [
+      55.4,
+      25.35
+     ],
+     "at": 7.52,
+     "color": "yellow",
+     "labelSize": 46,
+     "side": "left"
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 5.03,
+     "p": {
+      "icon": "faucet",
+      "pos": [
+       54.419999999999995,
+       24.27
+      ],
+      "s": 0.9
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 6.71,
+     "p": {
+      "icon": "faucet",
+      "pos": [
+       55.49,
+       25.16
+      ],
+      "s": 0.9
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 7.67,
+     "p": {
+      "icon": "faucet",
+      "pos": [
+       55.62,
+       25.310000000000002
+      ],
+      "s": 0.9
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "Anfang der 1980er",
+     "size": 32
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "große Entsalzungswerke gehen ans Netz",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 418.4,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.72,
+    "seed": 3
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "boat",
+     "x": 0.1,
+     "y": 0.7,
+     "scale": 0.25,
+     "until": 3.94
+    }
+   ],
+   "layers": [
+    {
+     "draw": "growCity",
+     "fadeIn": 0,
+     "p": {
+      "hz": 0.72,
+      "growAt": 2.2399999999999998,
+      "dur": 4.5,
+      "from": 0.02,
+      "seed": 9
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 2.34,
+     "text": "Die Städte wachsen …",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 2.44,
+     "until": 5.32,
+     "text": "vom Fischerdorf zur Metropole",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "counter",
+     "at": 5.42,
+     "from": 40000,
+     "to": 9000000,
+     "dur": 2.6,
+     "suffix": " Menschen",
+     "icon": "person",
+     "pos": [
+      0.5,
+      0.13
+     ],
+     "size": 58
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2.44,
+     "name": "rumble",
+     "gain": -36
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 427.18,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "fn": "(t,A)=>{const X=window.X,C=window.Char;let s='';for(let i=0;i<9;i++){const x=50+(i%3)*100,y=150+Math.floor(i/3)*110;s+='<g transform=\"translate('+x+','+(y+30)+') scale(.55)\">'+X.SMALL.person()+'</g><g transform=\"translate('+(x+26)+','+(y-20)+') scale('+(0.22*Math.min(1,Math.max(0,(t-0.2-i*0.1)/0.3)))+')\">'+X.ICON.drop()+'</g>'}return s}",
+     "caption": "alle brauchen Wasser",
+     "captionSize": 34,
+     "captionColor": "#1565c0"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 2.76,
+     "text": "jeden Tag!",
+     "pos": [
+      0.5,
+      0.09
+     ],
+     "size": 52,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 431.48,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      54.6,
+      24.5
+     ],
+     "span": 2.6
+    },
+    {
+     "at": 4.66,
+     "center": [
+      54.7,
+      24.72
+     ],
+     "span": 1.4,
+     "dur": 1.4
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.22
+    }
+   ],
+   "pins": [
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 0.2,
+     "color": "yellow",
+     "labelSize": 44
+    },
+    {
+     "label": "Taweelah",
+     "pos": [
+      54.7,
+      24.78
+     ],
+     "at": 0.5,
+     "color": "red",
+     "labelSize": 50
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "at": 1.78,
+     "until": 4.76,
+     "p": {
+      "lines": [
+       [
+        [
+         54.37,
+         24.47
+        ],
+        [
+         54.52,
+         24.62
+        ],
+        [
+         54.7,
+         24.78
+        ]
+       ]
+      ],
+      "dur": 1.2,
+      "width": 5,
+      "color": "#ffffff"
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 5 · Heute",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "heute",
+     "size": 30
+    },
+    {
+     "type": "keyword",
+     "at": 1.78,
+     "until": 4.76,
+     "text": "~45 km nördlich",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46
+    },
+    {
+     "type": "emphasis",
+     "at": 4.96,
+     "text": "größte Umkehrosmose-Anlage der Welt",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 38,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 439.58,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "membrane",
+     "fadeIn": 0.2,
+     "p": {
+      "pushAt": 2.32
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 1.6199999999999999,
+     "text": "Was heißt das?",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 50,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 1.72,
+     "until": 6.760000000000001,
+     "text": "hoher Druck → hauchdünne Membran",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 6.86,
+     "until": 8.24,
+     "text": "Salz bleibt hängen",
+     "pos": [
+      0.32,
+      0.1
+     ],
+     "size": 46,
+     "color": "#6b7680"
+    },
+    {
+     "type": "keyword",
+     "at": 8.34,
+     "until": 10.040000000000001,
+     "text": "Süßwasser kommt durch",
+     "pos": [
+      0.72,
+      0.1
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "emphasis",
+     "at": 10.14,
+     "text": "wie ein Sieb",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 40,
+     "color": "#1565c0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2.32,
+     "name": "whoosh",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 451.98,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 6
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "taweelah",
+     "fadeIn": 0.2,
+     "p": {
+      "x": 0.56,
+      "y": 0.86,
+      "s": 0.82
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.4,
+     "text": "der versprochene Vergleich",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "counter",
+     "at": 2.8,
+     "from": 0,
+     "to": 909,
+     "dur": 2.2,
+     "suffix": " Mio. Liter/Tag",
+     "icon": "drop",
+     "pos": [
+      0.5,
+      0.13
+     ],
+     "size": 62,
+     "color": "#1565c0"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 459.3,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;let s='';for(let i=0;i<12;i++){const k=Math.min(1,Math.max(0,(t-i*0.07)/0.25));s+='<g transform=\"translate('+(50+(i%4)*68)+','+(110+Math.floor(i/4)*100)+') scale('+(0.7*k)+')\">'+X.ICON.house()+'</g>'}return s}",
+     "caption": "über 350.000 Haushalte",
+     "captionSize": 36
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 463.24,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 6
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "plant62",
+     "fadeIn": 0.1,
+     "p": {
+      "x": 0.2,
+      "y": 0.82,
+      "s": 0.36,
+      "runAt": -2
+     }
+    },
+    {
+     "draw": "taweelah",
+     "fadeIn": 0.1,
+     "p": {
+      "x": 0.68,
+      "y": 0.86,
+      "s": 0.68
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "1962: 50.000 Liter",
+     "pos": [
+      0.18,
+      0.3
+     ],
+     "size": 40,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 0.8,
+     "text": "heute: 909 Mio. Liter",
+     "pos": [
+      0.66,
+      0.24
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "emphasis",
+     "at": 5.52,
+     "text": "18.000× mehr!",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 52,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 473.22,
+   "color": "#efe5d0",
+   "cardH": 0.66,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "shareCard",
+     "p": {
+      "at": [
+       0.6,
+       10000,
+       10000
+      ]
+     },
+     "caption": "Wasser in den VAE",
+     "captionSize": 34
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 4.82,
+     "text": "knapp die Hälfte: Grundwasser",
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 42,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 481.1,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "backdrop": "none",
+    "horizon": 0.6,
+    "seed": 4
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.1,
+     "y": 0.62,
+     "scale": 0.75
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.3,
+     "y": 0.65,
+     "scale": 0.75
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.75
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.7,
+     "y": 0.65,
+     "scale": 0.75
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.9,
+     "y": 0.62,
+     "scale": 0.75
+    },
+    {
+     "type": "svg",
+     "x": 0.2,
+     "y": 0.9,
+     "scale": 1.8,
+     "svg": ""
+    }
+   ],
+   "layers": [
+    {
+     "draw": "sprinklers",
+     "fadeIn": 0,
+     "p": {
+      "n": 5,
+      "y": 0.86
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 0.3,
+     "p": {
+      "icon": "tractor",
+      "x": 0.84,
+      "y": 0.82,
+      "s": 1.8
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "fast alles für die Landwirtschaft",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 486.52,
+   "color": "#efe5d0",
+   "cardH": 0.66,
+   "cards": [
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "shareCard",
+     "p": {
+      "at": [
+       -5,
+       0.3,
+       4.74
+      ]
+     },
+     "caption": "Wasser in den VAE",
+     "captionSize": 34
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 4.640000000000001,
+     "text": "gut 4 von 10 Litern: aus dem Meer",
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 42,
+     "color": "#1565c0"
+    },
+    {
+     "type": "keyword",
+     "at": 4.74,
+     "text": "Rest: aufbereitetes Abwasser",
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 42,
+     "color": "#2e7d32"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 494.16,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "backdrop": "city",
+    "horizon": 0.62,
+    "seed": 7
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "acacia",
+     "x": 0.12,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.88,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "layers": [
+    {
+     "draw": "sprinklers",
+     "fadeIn": 0,
+     "p": {
+      "n": 3,
+      "y": 0.88
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "Parks & Grünstreifen",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "color": "#2e7d32"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 497.3,
+   "bg": {
+    "flat": "#f3ead8"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "sink",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.62,
+      "y": 0.72,
+      "s": 1.2,
+      "fillAt": 0.6
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "emirati",
+     "x": 0.3,
+     "y": 0.96,
+     "scale": 1.1,
+     "pose": "point",
+     "look": 6,
+     "expr": "neutral",
+     "poses": [
+      {
+       "at": 3.64,
+       "pose": "present",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "at": 0.3,
+     "title": "Dubai",
+     "sub": "Wasser aus dem Hahn",
+     "pos": [
+      0.62,
+      0.12
+     ],
+     "size": 40
+    },
+    {
+     "type": "emphasis",
+     "at": 3.64,
+     "text": "entsalztes Meerwasser",
+     "pos": [
+      0.62,
+      0.3
+     ],
+     "size": 40,
+     "color": "#1565c0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "splash",
+     "gain": -32
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 504.44,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      54,
+      24
+     ],
+     "span": 20
+    },
+    {
+     "at": 5.26,
+     "center": [
+      40,
+      25
+     ],
+     "span": 120,
+     "dur": 1.6
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.6,
+     "pulse": true
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 6.66,
+     "p": {
+      "icon": "faucet",
+      "pos": [
+       54.5,
+       30
+      ],
+      "s": 1.6
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.36,
+     "text": "Jetzt wird’s verrückt …",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 48
+    },
+    {
+     "type": "keyword",
+     "at": 2.46,
+     "until": 5.36,
+     "text": "fast kein eigenes Wasser",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46,
+     "color": "#ffb3ab"
+    },
+    {
+     "type": "emphasis",
+     "at": 5.76,
+     "text": "unter den größten Wasserverbrauchern der Welt",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 36,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 513.76,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 1.44,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "draw": "litreCard",
+     "p": {
+      "l": 550,
+      "per": 25,
+      "at": 0.2
+     },
+     "caption": "VAE: ~550 Liter",
+     "captionSize": 34,
+     "captionColor": "#c0392b"
+    },
+    {
+     "at": 5.52,
+     "bg": {
+      "flat": "#eef6fb"
+     },
+     "draw": "litreCard",
+     "p": {
+      "l": 125,
+      "per": 25,
+      "at": 0.2
+     },
+     "caption": "Deutschland: ~125 Liter",
+     "captionSize": 34
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "until": 8.44,
+     "text": "pro Kopf und Tag",
+     "pos": [
+      0.5,
+      0.06
+     ],
+     "size": 44,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 8.54,
+     "text": "4× mehr – mitten in der Wüste",
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 525.86,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 13
+   },
+   "ambience": "none",
+   "actors": [
+    {
+     "id": "emirati",
+     "x": 0.4,
+     "y": 0.94,
+     "scale": 1.05,
+     "pose": "cheer",
+     "expr": "happy",
+     "look": 6,
+     "poses": [
+      {
+       "at": 3.44,
+       "pose": "point",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.34,
+     "text": "die perfekte Lösung?",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 50,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 3.44,
+     "text": "Meer gibt’s ja genug!",
+     "pos": [
+      0.7,
+      0.3
+     ],
+     "size": 48,
+     "color": "#1565c0"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 530.78,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 4.42,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(105,190) scale(1.2)\">'+X.ICON.flame()+'</g><g transform=\"translate(205,200) scale(1.1)\">'+X.ICON.pylon()+'</g>'}",
+     "caption": "Energie",
+     "captionSize": 32,
+     "captionColor": "#c0392b",
+     "number": 1
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 2
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 3
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 4
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 6 · Der Haken",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 4.32,
+     "text": "Aber ganz so einfach ist es nicht …",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 44,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 536.18,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 6
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "taweelah",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.42,
+      "y": 0.86,
+      "s": 0.72,
+      "flame": 2.92,
+      "pylons": 0.4
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "frisst Unmengen Energie",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 50,
+     "color": "#e0483e"
+    },
+    {
+     "type": "keyword",
+     "at": 3.12,
+     "text": "Energie aus Gas",
+     "pos": [
+      0.24,
+      0.24
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2.92,
+     "name": "fire",
+     "gain": -34
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 541.72,
+   "camera": {
+    "center": [
+     53.5,
+     25.5
+    ],
+    "span": 12
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.45
+    },
+    {
+     "countries": [
+      "Qatar"
+     ],
+     "color": "#8d1b3d",
+     "opacity": 0.35,
+     "at": 1.6,
+     "label": "Katar",
+     "labelAt": [
+      51.2,
+      25.4
+     ],
+     "size": 30
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       54.5,
+       24.6
+      ],
+      [
+       57.5,
+       25.6
+      ],
+      [
+       60.5,
+       25
+      ]
+     ],
+     "color": "red",
+     "at": 0.2,
+     "until": 1.6,
+     "width": 14
+    },
+    {
+     "path": [
+      [
+       51.6,
+       25.6
+      ],
+      [
+       53,
+       25
+      ],
+      [
+       54.3,
+       24.5
+      ]
+     ],
+     "color": "blue",
+     "at": 1.8,
+     "width": 16
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 0.2,
+     "until": 1.6,
+     "p": {
+      "icon": "gas",
+      "pos": [
+       59,
+       24.4
+      ],
+      "s": 1.1
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 1.8,
+     "p": {
+      "icon": "gas",
+      "pos": [
+       52.4,
+       24.4
+      ],
+      "s": 1.1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 1.6,
+     "text": "Gas-Export →",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50
+    },
+    {
+     "type": "emphasis",
+     "at": 1.8,
+     "text": "mehr Gas importiert als exportiert",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 38,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 549.56,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.64,
+      "seed": 11
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "Strom & Wasser für die Städte",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 48
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 552.44,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(105,190) scale(1.2)\">'+X.ICON.flame()+'</g><g transform=\"translate(205,200) scale(1.1)\">'+X.ICON.pylon()+'</g>'}",
+     "caption": "Energie",
+     "captionSize": 30,
+     "number": 1,
+     "dim": 0
+    },
+    {
+     "at": 0.3,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.9)\">'+X.ICON.salt()+'</g>'}",
+     "caption": "Salz",
+     "captionSize": 32,
+     "captionColor": "#c0392b",
+     "number": 2
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 3
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 4
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 556.22,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "backdrop": "sea",
+    "horizon": 0.56,
+    "seed": 6
+   },
+   "ambience": "none",
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "at": 3.9099999999999997,
+      "zoom": 1.35,
+      "focus": [
+       0.7,
+       0.78
+      ],
+      "dur": 1.2
+     }
+    ]
+   },
+   "layers": [
+    {
+     "draw": "taweelah",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.36,
+      "y": 0.8,
+      "s": 0.62,
+      "outfall": {
+       "at": 4.26
+      }
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.2399999999999998,
+     "text": "superkonzentrierte Salzbrühe",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "name",
+     "at": 3.34,
+     "title": "Sole",
+     "sub": "sehr salziges Restwasser",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 563.08,
+   "camera": {
+    "center": [
+     53.5,
+     26.5
+    ],
+    "span": 16
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       55.8,
+       26.9
+      ],
+      [
+       56.6,
+       27
+      ],
+      [
+       57,
+       26
+      ],
+      [
+       56.3,
+       25.6
+      ],
+      [
+       55.9,
+       26.2
+      ]
+     ],
+     "color": "red",
+     "opacity": 0.5,
+     "overSea": true,
+     "at": 3.44,
+     "pulse": true,
+     "label": "Straße von Hormus",
+     "labelAt": [
+      58.6,
+      26.9
+     ],
+     "size": 28
+    }
+   ],
+   "labels": [
+    {
+     "text": "Persischer Golf",
+     "pos": [
+      51,
+      27.6
+     ],
+     "at": 0.3,
+     "size": 40,
+     "color": "#d4f0ff"
+    },
+    {
+     "text": "Ozean",
+     "pos": [
+      61,
+      23.5
+     ],
+     "at": 3.44,
+     "size": 34,
+     "color": "#d4f0ff"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       58.5,
+       24.8
+      ],
+      [
+       57.4,
+       25.7
+      ],
+      [
+       56.5,
+       26.4
+      ]
+     ],
+     "color": "blue",
+     "at": 3.84,
+     "width": 8
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapBlobs",
+     "at": 9.8,
+     "p": {
+      "blobs": [
+       {
+        "c": [
+         54.6,
+         24.9
+        ],
+        "rx": 0.45,
+        "ry": 0.32,
+        "color": "#f2f4f6"
+       },
+       {
+        "c": [
+         55.3,
+         25.45
+        ],
+        "rx": 0.4,
+        "ry": 0.28,
+        "color": "#f2f4f6"
+       },
+       {
+        "c": [
+         52.6,
+         24.6
+        ],
+        "rx": 0.4,
+        "ry": 0.28,
+        "color": "#f2f4f6"
+       },
+       {
+        "c": [
+         50.3,
+         26.5
+        ],
+        "rx": 0.45,
+        "ry": 0.32,
+        "color": "#f2f4f6"
+       },
+       {
+        "c": [
+         49.9,
+         27.2
+        ],
+        "rx": 0.35,
+        "ry": 0.24,
+        "color": "#f2f4f6"
+       },
+       {
+        "c": [
+         51.6,
+         25.6
+        ],
+        "rx": 0.35,
+        "ry": 0.24,
+        "color": "#f2f4f6"
+       }
+      ]
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.34,
+     "text": "fast ein geschlossenes Meer",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46
+    },
+    {
+     "type": "keyword",
+     "at": 3.44,
+     "until": 7.16,
+     "text": "Austausch nur ganz langsam",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46
+    },
+    {
+     "type": "keyword",
+     "at": 7.26,
+     "until": 9.700000000000001,
+     "text": "schon sehr salzig",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "color": "#f2f4f6"
+    },
+    {
+     "type": "emphasis",
+     "at": 10,
+     "text": "+ noch mehr Sole",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 574.92,
+   "bg": {
+    "flat": "#2a78b8"
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "coral",
+     "bleach": true,
+     "x": 0.3,
+     "y": 0.95,
+     "scale": 1.4
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "coral",
+     "bleach": true,
+     "x": 0.8,
+     "y": 0.97,
+     "scale": 1.1
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "fish",
+     "sad": true,
+     "x": 0.55,
+     "y": 0.45,
+     "scale": 1.4,
+     "moveX": -0.02
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "schlecht für Fische & Korallen",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "color": "#ffb3ab"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 578.72,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(105,190) scale(1.2)\">'+X.ICON.flame()+'</g><g transform=\"translate(205,200) scale(1.1)\">'+X.ICON.pylon()+'</g>'}",
+     "caption": "Energie",
+     "captionSize": 30,
+     "number": 1,
+     "dim": 0
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.9)\">'+X.ICON.salt()+'</g>'}",
+     "caption": "Salz",
+     "captionSize": 30,
+     "number": 2,
+     "dim": 0
+    },
+    {
+     "at": 0.3,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const k=Math.min(1,t/2);return '<rect x=\"20\" y=\"110\" width=\"260\" height=\"210\" fill=\"#b8875a\" stroke=\"#3a2a20\" stroke-width=\"3\"/><rect x=\"20\" y=\"'+(210+50*k)+'\" width=\"260\" height=\"'+(80-50*k)+'\" fill=\"#2e9bf0\"/><path d=\"M150,130V'+(190+50*k)+'\" stroke=\"#e0483e\" stroke-width=\"12\"/><path d=\"M128,'+(176+50*k)+'L150,'+(204+50*k)+'L172,'+(176+50*k)+'\" stroke=\"#e0483e\" stroke-width=\"12\" fill=\"none\"/>'}",
+     "caption": "Grundwasser",
+     "captionSize": 32,
+     "captionColor": "#c0392b",
+     "number": 3
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#e6dcc8"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.3)\">'+X.ICON.question()+'</g>'}",
+     "caption": "?",
+     "captionSize": 30,
+     "number": 4
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 580.38,
+   "camera": {
+    "center": [
+     48,
+     22
+    ],
+    "span": 30
+   },
+   "regions": [
+    {
+     "polygon": [
+      [
+       38.5,
+       28
+      ],
+      [
+       44,
+       30
+      ],
+      [
+       48,
+       29.5
+      ],
+      [
+       51,
+       26.5
+      ],
+      [
+       56.5,
+       25.5
+      ],
+      [
+       59.5,
+       22.5
+      ],
+      [
+       55,
+       16.5
+      ],
+      [
+       49,
+       14
+      ],
+      [
+       43,
+       12.6
+      ],
+      [
+       41.5,
+       17
+      ],
+      [
+       38.5,
+       22
+      ]
+     ],
+     "color": "green",
+     "opacity": 0.55
+    }
+   ],
+   "grade": [
+    {
+     "at": 0,
+     "sepia": 0.45,
+     "dur": 0.1
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "vor 9.000 Jahren",
+     "size": 28
+    },
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "das alte Wasser aus dem grünen Arabien",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 584.78,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.62,
+      "aqBot": 0.88,
+      "thin": {
+       "at": 0.6,
+       "dur": 6.96,
+       "to": 0.3
+      },
+      "salty": {
+       "at": 5.48,
+       "dur": 1.6
+      },
+      "pumps": [
+       {
+        "x": 0.25,
+        "at": 0.1
+       },
+       {
+        "x": 0.5,
+        "at": 0.3
+       },
+       {
+        "x": 0.75,
+        "at": 0.5
+       }
+      ]
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.54,
+     "text": "schneller abgepumpt als neues nachkommt",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 42,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 3.64,
+     "until": 5.380000000000001,
+     "text": "Grundwasserspiegel sinkt ↓",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 40,
+     "color": "#c0392b"
+    },
+    {
+     "type": "keyword",
+     "at": 5.48,
+     "text": "immer salziger",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 48,
+     "color": "#eef1f4"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "rumble",
+     "gain": -38
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 592.74,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "actor": {
+      "spec": {
+       "skin": "fair",
+       "hair": "balding",
+       "hairColor": "grey",
+       "mustache": "thin",
+       "garment": "coat",
+       "color": "#ffffff",
+       "trousers": "#4a5a6a",
+       "shoes": "#3a2a20"
+      },
+      "pose": "point",
+      "expr": "worried"
+     },
+     "caption": "Forscher warnen",
+     "captionSize": 32,
+     "captionColor": "#c0392b"
+    },
+    {
+     "at": 1.88,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,180) scale(1.6)\">'+X.ICON.clock()+'</g>'}",
+     "caption": "in ein paar Jahrzehnten aufgebraucht?",
+     "captionSize": 26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 598.52,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.84,
+      "aqBot": 0.88,
+      "salty": {
+       "at": -5,
+       "dur": 0.1
+      }
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 3.48,
+     "p": {
+      "icon": "raincloud",
+      "x": 0.5,
+      "y": 0.2,
+      "s": 1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.38,
+     "text": "was weg ist, kommt nicht so schnell wieder",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 42,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 3.48,
+     "text": "viel zu wenig Regen",
+     "pos": [
+      0.5,
+      0.34
+     ],
+     "size": 44,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 604.68,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(105,190) scale(1.2)\">'+X.ICON.flame()+'</g><g transform=\"translate(205,200) scale(1.1)\">'+X.ICON.pylon()+'</g>'}",
+     "caption": "Energie",
+     "captionSize": 30,
+     "number": 1,
+     "dim": 0
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.9)\">'+X.ICON.salt()+'</g>'}",
+     "caption": "Salz",
+     "captionSize": 30,
+     "number": 2,
+     "dim": 0
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const k=Math.min(1,t/2);return '<rect x=\"20\" y=\"110\" width=\"260\" height=\"210\" fill=\"#b8875a\" stroke=\"#3a2a20\" stroke-width=\"3\"/><rect x=\"20\" y=\"'+(210+50*k)+'\" width=\"260\" height=\"'+(80-50*k)+'\" fill=\"#2e9bf0\"/><path d=\"M150,130V'+(190+50*k)+'\" stroke=\"#e0483e\" stroke-width=\"12\"/><path d=\"M128,'+(176+50*k)+'L150,'+(204+50*k)+'L172,'+(176+50*k)+'\" stroke=\"#e0483e\" stroke-width=\"12\" fill=\"none\"/>'}",
+     "caption": "Grundwasser",
+     "captionSize": 30,
+     "number": 3,
+     "dim": 0
+    },
+    {
+     "at": 0.3,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.9)\">'+X.ICON.warning()+'</g>'}",
+     "caption": "Verwundbar",
+     "captionSize": 32,
+     "captionColor": "#c0392b",
+     "number": 4
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 608.66,
+   "camera": {
+    "center": [
+     55,
+     25
+    ],
+    "span": 4.2
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 0.1,
+     "color": "yellow"
+    },
+    {
+     "pos": [
+      54.7,
+      24.78
+     ],
+     "at": 0.22,
+     "color": "yellow"
+    },
+    {
+     "pos": [
+      55.27,
+      25.2
+     ],
+     "at": 0.33999999999999997,
+     "color": "yellow"
+    },
+    {
+     "pos": [
+      55.4,
+      25.35
+     ],
+     "at": 0.45999999999999996,
+     "color": "yellow"
+    },
+    {
+     "pos": [
+      56.33,
+      25.12
+     ],
+     "at": 0.58,
+     "color": "yellow"
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 3.9,
+     "p": {
+      "icon": "oilslick",
+      "pos": [
+       54.4,
+       25.15
+      ],
+      "s": 1.8
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 5.06,
+     "p": {
+      "icon": "algae",
+      "pos": [
+       55.2,
+       25.75
+      ],
+      "s": 1.5
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 6,
+     "p": {
+      "icon": "warning",
+      "pos": [
+       56.4,
+       26.2
+      ],
+      "s": 1.4,
+      "pulse": true
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.8,
+     "text": "Trinkwasser aus wenigen Anlagen an der Küste",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "at": 3.9,
+     "until": 5.01,
+     "text": "Ölpest",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50
+    },
+    {
+     "type": "keyword",
+     "at": 5.06,
+     "until": 5.95,
+     "text": "Algenblüte",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50,
+     "color": "#ffb3ab"
+    },
+    {
+     "type": "keyword",
+     "at": 6,
+     "text": "Konflikt",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50,
+     "color": "#ffd166"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 616.44,
+   "bg": {
+    "flat": "#f3ead8"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "sink",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.62,
+      "y": 0.72,
+      "s": 1.2,
+      "fillAt": 99
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "emirati",
+     "x": 0.3,
+     "y": 0.96,
+     "scale": 1.1,
+     "pose": "worry",
+     "look": 6,
+     "expr": "worried",
+     "mouth": "frown"
+    }
+   ],
+   "grade": [
+    {
+     "at": 0.2,
+     "sat": 0.5,
+     "bright": 0.85,
+     "dur": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.3,
+     "text": "plötzlich wird es eng",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 44,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 619.36,
+   "camera": {
+    "center": [
+     54.2,
+     23.7
+    ],
+    "span": 4
+   },
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.2
+    },
+    {
+     "polygon": [
+      [
+       53.3,
+       23.25
+      ],
+      [
+       54,
+       23.3
+      ],
+      [
+       54.1,
+       22.95
+      ],
+      [
+       53.4,
+       22.9
+      ]
+     ],
+     "color": "blue",
+     "opacity": 0.55,
+     "at": 1.4,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "label": "Abu Dhabi",
+     "pos": [
+      54.37,
+      24.47
+     ],
+     "at": 0.1,
+     "color": "yellow",
+     "labelSize": 40
+    },
+    {
+     "label": "Liwa",
+     "pos": [
+      53.75,
+      23.12
+     ],
+     "at": 0.4,
+     "color": "gold",
+     "labelSize": 40
+    }
+   ],
+   "anims": [
+    {
+     "draw": "mapLines",
+     "at": 0.3,
+     "p": {
+      "lines": [
+       [
+        [
+         54.37,
+         24.47
+        ],
+        [
+         54.1,
+         24
+        ],
+        [
+         53.9,
+         23.5
+        ],
+        [
+         53.75,
+         23.15
+        ]
+       ]
+      ],
+      "dur": 1.4,
+      "width": 9,
+      "flow": true,
+      "color": "#2e9bf0"
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "entsalztes Wasser → Wüste",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 623.14,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.62,
+      "aqBot": 0.86,
+      "fillAt": 0.6,
+      "inject": {
+       "at": 0.2,
+       "x": [
+        0.3,
+        0.5,
+        0.7
+       ]
+      },
+      "glow": {
+       "at": 2.52,
+       "until": 99
+      }
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.42,
+     "text": "unter der Erde gespeichert",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "name",
+     "at": 2.52,
+     "title": "Notreserve",
+     "sub": "falls es hart auf hart kommt",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 50
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 629.62,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,190) scale(1.6)\">'+X.ICON.question()+'</g>'}",
+     "caption": "Was noch?",
+     "captionSize": 34
+    },
+    {
+     "at": 2.68,
+     "bg": {
+      "sky": "day",
+      "horizon": 0.95
+     },
+     "fn": "(t,A)=>{const X=window.X;return X.cloudSvg(150,170,0.55)+'<path d=\"M150,300V230\" stroke=\"#3a2a20\" stroke-width=\"10\"/><path d=\"M130,250L150,226L170,250\" stroke=\"#3a2a20\" stroke-width=\"10\" fill=\"none\"/>'}",
+     "caption": "den Himmel anzapfen",
+     "captionSize": 32,
+     "captionColor": "#1565c0"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Kapitel 7 · Regen auf Bestellung",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 5.34,
+     "text": "wortwörtlich!",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 636.22,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.98
+   },
+   "ambience": "plane",
+   "layers": [
+    {
+     "draw": "clouds",
+     "fadeIn": 0,
+     "p": {
+      "list": [
+       [
+        0.15,
+        0.3,
+        1.2
+       ],
+       [
+        0.55,
+        0.22,
+        1.8
+       ],
+       [
+        0.9,
+        0.36,
+        1.4
+       ],
+       [
+        0.35,
+        0.78,
+        1.5
+       ],
+       [
+        0.8,
+        0.82,
+        1.3
+       ]
+      ]
+     }
+    },
+    {
+     "draw": "seedPlane",
+     "fadeIn": 0,
+     "p": {
+      "x0": -0.25,
+      "x1": 1.2,
+      "y": 0.52,
+      "dur": 8.440000000000001,
+      "flareAt": 5.9799999999999995,
+      "s": 0.9
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.1,
+     "text": "seit den 1990ern",
+     "size": 30
+    },
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 6.08,
+     "text": "kleine Flugzeuge in die Wolken",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 6.18,
+     "text": "Salzfackeln",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 54,
+     "color": "#e67e22"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 6.18,
+     "name": "whoosh",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 644.16,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.98
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "seedDrop",
+     "fadeIn": 0,
+     "p": {
+      "growAt": 1.4,
+      "fallAt": 7.24
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 5.02,
+     "until": 6.74,
+     "text": "größer & schwerer",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 6.84,
+     "until": 10.08,
+     "text": "… und fällt als Regen",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "name",
+     "at": 10.18,
+     "title": "Wolkenimpfen",
+     "sub": "englisch: cloud seeding",
+     "pos": [
+      0.5,
+      0.82
+     ],
+     "size": 52
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 656.82,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "sky": "day",
+      "ground": "stone",
+      "horizon": 0.7
+     },
+     "actor": {
+      "id": "pilot",
+      "pose": "present",
+      "expr": "happy"
+     },
+     "caption": "Pilot",
+     "captionSize": 32
+    },
+    {
+     "at": 1,
+     "bg": {
+      "sky": "day",
+      "horizon": 0.98
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,210) scale(.5)\">'+X.kingAir(t)+'</g>'}",
+     "caption": "umgebautes Flugzeug",
+     "captionSize": 30
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "Nationales Zentrum für Meteorologie",
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 40,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 661.88,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.98
+   },
+   "ambience": "plane",
+   "layers": [
+    {
+     "draw": "clouds",
+     "fadeIn": 0,
+     "p": {
+      "list": [
+       [
+        0.2,
+        0.7,
+        1.4
+       ],
+       [
+        0.7,
+        0.8,
+        1.7
+       ],
+       [
+        1,
+        0.62,
+        1.2
+       ]
+      ]
+     }
+    },
+    {
+     "draw": "seedPlane",
+     "fadeIn": 0,
+     "p": {
+      "x0": 0.6,
+      "x1": 0.62,
+      "y": 0.4,
+      "dur": 99,
+      "s": 1.1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "counter",
+     "at": 0.2,
+     "from": 0,
+     "to": 900,
+     "dur": 1.6,
+     "prefix": "",
+     "suffix": "+ Flugstunden/Jahr",
+     "icon": "none",
+     "pos": [
+      0.26,
+      0.12
+     ],
+     "size": 56
+    },
+    {
+     "type": "counter",
+     "at": 3.4,
+     "from": 0,
+     "to": 8000,
+     "dur": 1.6,
+     "prefix": "~",
+     "suffix": " $ pro Stunde",
+     "icon": "none",
+     "pos": [
+      0.26,
+      0.24
+     ],
+     "size": 56,
+     "color": "#2e7d32"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 670.34,
+   "bg": {
+    "sky": "dusk",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.76,
+    "seed": 3
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "clouds",
+     "fadeIn": 0.4,
+     "p": {
+      "dark": true,
+      "list": [
+       [
+        0.1,
+        0.18,
+        1.6
+       ],
+       [
+        0.45,
+        0.12,
+        2.2
+       ],
+       [
+        0.85,
+        0.2,
+        1.8
+       ],
+       [
+        0.3,
+        0.36,
+        1.4
+       ],
+       [
+        0.7,
+        0.38,
+        1.6
+       ]
+      ]
+     }
+    }
+   ],
+   "grade": [
+    {
+     "at": 0,
+     "sat": 0.55,
+     "bright": 0.75,
+     "dur": 1.2
+    }
+   ],
+   "overlays": [
+    {
+     "type": "anim",
+     "draw": "bigDate",
+     "at": 0.1,
+     "until": 3.9199999999999995,
+     "fadeIn": 0,
+     "p": {
+      "text": "16. April 2024",
+      "y": 0.5,
+      "size": 90
+     }
+    },
+    {
+     "type": "date",
+     "at": 4.02,
+     "text": "16. April 2024",
+     "size": 34
+    },
+    {
+     "type": "keyword",
+     "at": 4.02,
+     "text": "womit keiner rechnet …",
+     "pos": [
+      0.5,
+      0.6
+     ],
+     "size": 50
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "thunder",
+     "gain": -26
+    },
+    {
+     "at": 5.22,
+     "name": "thunder",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 679.22,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      55.2,
+      24.6
+     ],
+     "span": 4
+    },
+    {
+     "at": 0.8,
+     "center": [
+      55.6,
+      24.4
+     ],
+     "span": 2.4,
+     "dur": 1.4
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#efe6d2",
+     "opacity": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "label": "Chatm asch-Schakla",
+     "pos": [
+      55.9,
+      24.3
+     ],
+     "at": 0.3,
+     "color": "red",
+     "labelSize": 44
+    },
+    {
+     "label": "Al Ain",
+     "pos": [
+      55.74,
+      24.2
+     ],
+     "at": 0.5,
+     "side": "left",
+     "color": "yellow",
+     "labelSize": 36
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 0.6,
+     "p": {
+      "icon": "raincloud",
+      "pos": [
+       55.9,
+       24.62
+      ],
+      "s": 2.2,
+      "pulse": true
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.4,
+     "until": 4.62,
+     "text": "weniger als 24 Stunden",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46
+    },
+    {
+     "type": "counter",
+     "at": 4.72,
+     "from": 0,
+     "to": 254.8,
+     "decimals": 1,
+     "dur": 1.4,
+     "suffix": " mm",
+     "icon": "drop",
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 70,
+     "color": "#8fd6ff"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "rain",
+     "gain": -32
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 687.28,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "gaugeCard",
+     "p": {
+      "mm": 200,
+      "max": 255,
+      "at": 0.2
+     },
+     "caption": "sonst: 2 ganze Jahre",
+     "captionSize": 30
+    },
+    {
+     "at": 0.6,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "draw": "gaugeCard",
+     "p": {
+      "mm": 255,
+      "max": 255,
+      "at": 0.2
+     },
+     "caption": "an 1 Tag: 254,8 mm",
+     "captionSize": 30,
+     "captionColor": "#c0392b"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 3.34,
+     "text": "Rekord seit 1949",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 44,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 695.3,
+   "bg": {
+    "sky": "dusk",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "rain",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.64,
+      "seed": 11,
+      "day": true
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "clouds",
+     "fadeIn": 0,
+     "p": {
+      "dark": true,
+      "list": [
+       [
+        0.15,
+        0.1,
+        1.5
+       ],
+       [
+        0.6,
+        0.06,
+        2
+       ],
+       [
+        0.95,
+        0.12,
+        1.5
+       ]
+      ]
+     }
+    },
+    {
+     "draw": "flood",
+     "fadeIn": 0,
+     "p": {
+      "riseAt": 0.2
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 4.5,
+     "p": {
+      "icon": "plane",
+      "x": 0.8,
+      "y": 0.34,
+      "s": 1.8
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 4.8999999999999995,
+     "p": {
+      "icon": "x",
+      "x": 0.8,
+      "y": 0.34,
+      "s": 1.5
+     }
+    }
+   ],
+   "grade": [
+    {
+     "at": 0,
+     "sat": 0.7,
+     "bright": 0.85,
+     "dur": 0.1
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "until": 2.42,
+     "text": "Dubai unter Wasser",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 52
+    },
+    {
+     "type": "keyword",
+     "at": 2.52,
+     "until": 6.44,
+     "text": "Autos schwimmen",
+     "pos": [
+      0.32,
+      0.12
+     ],
+     "size": 48
+    },
+    {
+     "type": "keyword",
+     "at": 6.54,
+     "text": "sogar Todesopfer",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 48,
+     "color": "#ffb3ab"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 704.14,
+   "color": "#efe5d0",
+   "cardH": 0.56,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#e3eef8"
+     },
+     "actor": {
+      "id": "phoneguy",
+      "pose": "point",
+      "expr": "angry",
+      "mouth": "shout"
+     },
+     "caption": "im Internet",
+     "captionSize": 30
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.5,
+     "text": "Wolkenimpfen?!",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 50,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 708.18,
+   "bg": {
+    "flat": "#e9eef3"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "storm",
+     "at": 0.3,
+     "p": {
+      "x": 0.64,
+      "y": 0.42,
+      "s": 1.1
+     }
+    },
+    {
+     "draw": "seedPlane",
+     "at": 5.12,
+     "p": {
+      "x0": 0.5,
+      "x1": 0.52,
+      "y": 0.7,
+      "dur": 99,
+      "s": 0.22
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.2,
+     "y": 0.95,
+     "scale": 1.05,
+     "pose": "point",
+     "look": 6,
+     "expr": "neutral"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 5.0200000000000005,
+     "text": "riesiges Unwetter",
+     "pos": [
+      0.6,
+      0.1
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 5.12,
+     "text": "mit ein paar kleinen Flugzeugen? Nein.",
+     "pos": [
+      0.6,
+      0.1
+     ],
+     "size": 42,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 717,
+   "camera": {
+    "center": [
+     52,
+     26
+    ],
+    "span": 22
+   },
+   "anims": [
+    {
+     "draw": "storm",
+     "at": 0.1,
+     "p": {
+      "x": 0.5,
+      "y": 0.45,
+      "s": 1.6
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "großes Wettersystem",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 50
+    },
+    {
+     "type": "keyword",
+     "at": 3.18,
+     "text": "+ Klimawandel",
+     "pos": [
+      0.5,
+      0.86
+     ],
+     "size": 50,
+     "color": "#ffb3ab"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 722.2,
+   "bg": {
+    "sky": "day",
+    "ground": "stone",
+    "horizon": 0.82
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "clouds",
+     "fadeIn": 0,
+     "p": {
+      "dark": true,
+      "list": [
+       [
+        0.5,
+        0.25,
+        2.4
+       ]
+      ]
+     }
+    },
+    {
+     "draw": "icon",
+     "at": 0.2,
+     "p": {
+      "icon": "sun",
+      "x": 0.14,
+      "y": 0.2,
+      "s": 1.4
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "scientist",
+     "x": 0.14,
+     "y": 0.98,
+     "scale": 0.9,
+     "pose": "present",
+     "look": 6
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "wärmere Luft = mehr Wasser",
+     "pos": [
+      0.5,
+      0.58
+     ],
+     "size": 48,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 3.32,
+     "text": "auf einen Schlag!",
+     "pos": [
+      0.5,
+      0.7
+     ],
+     "size": 44,
+     "color": "#1565c0"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 3.32,
+     "name": "rain",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 728.56,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 0.2,
+     "bg": {
+      "sky": "day",
+      "horizon": 0.95
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,190) scale(1.6)\">'+X.ICON.raincloud()+'</g><g transform=\"translate(150,200) scale(1.6)\">'+(t>1.6?X.ICON.x():'')+'</g>'}",
+     "caption": "Rekordregen ≠ Lösung",
+     "captionSize": 32,
+     "captionColor": "#c0392b"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "die bittere Pointe",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 48,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 734.84,
+   "bg": {
+    "sky": "day",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.7,
+      "aqBot": 0.86,
+      "sea": {
+       "x0": 0.78
+      },
+      "rain": {
+       "at": 0,
+       "until": 2.5
+      },
+      "runoff": {
+       "at": 0.4
+      },
+      "evap": {
+       "at": 3.12
+      },
+      "seep": {
+       "at": 5.44,
+       "dur": 1.5,
+       "n": 3
+      }
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.2199999999999998,
+     "text": "fließt einfach ab",
+     "pos": [
+      0.4,
+      0.1
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 2.32,
+     "until": 5.340000000000001,
+     "text": "ins Meer · verdunstet",
+     "pos": [
+      0.4,
+      0.1
+     ],
+     "size": 46,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 5.44,
+     "text": "kaum Grundwasser",
+     "pos": [
+      0.4,
+      0.1
+     ],
+     "size": 42,
+     "color": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 743.64,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 3.24,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,130) scale(1.2)\">'+X.ICON.sun()+'</g>'+[90,150,210].map(x=>'<path d=\"M'+x+',210V290\" stroke=\"#e0483e\" stroke-width=\"10\"/><path d=\"M'+(x-14)+',276L'+x+',296L'+(x+14)+',276\" stroke=\"#e0483e\" stroke-width=\"10\" fill=\"none\"/>').join('')}",
+     "caption": "trockener Gürtel",
+     "captionSize": 30,
+     "number": 1
+    },
+    {
+     "at": 6.28,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,170) scale(1.5)\">'+X.ICON.raincloud()+'</g><g transform=\"translate(150,170) scale(1.2)\">'+X.ICON.x()+'</g>'}",
+     "caption": "kaum Regen",
+     "captionSize": 30,
+     "number": 2
+    }
+   ],
+   "overlays": [
+    {
+     "type": "caption",
+     "at": 0.15,
+     "until": 3.2,
+     "text": "Finale",
+     "pos": [
+      0.5,
+      0.9
+     ],
+     "size": 26
+    },
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 3.14,
+     "text": "Warum haben die Emirate kein Wasser?",
+     "pos": [
+      0.5,
+      0.45
+     ],
+     "size": 64,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 8.1,
+     "text": "… und verdunstet sofort",
+     "pos": [
+      0.5,
+      0.94
+     ],
+     "size": 40,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 754.9,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "horizon": 0.42
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "section",
+     "fadeIn": 0,
+     "p": {
+      "surf": 0.42,
+      "aqTop": 0.62,
+      "aqBot": 0.88,
+      "thin": {
+       "at": 0.4,
+       "dur": 4,
+       "to": 0.15
+      },
+      "glow": {
+       "at": 0,
+       "until": 2
+      }
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 5.74,
+     "text": "das alte Wasser aus der grünen Zeit",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 44,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 760.74,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,130) scale(1.2)\">'+X.ICON.sun()+'</g>'+[90,150,210].map(x=>'<path d=\"M'+x+',210V290\" stroke=\"#e0483e\" stroke-width=\"10\"/><path d=\"M'+(x-14)+',276L'+x+',296L'+(x+14)+',276\" stroke=\"#e0483e\" stroke-width=\"10\" fill=\"none\"/>').join('')}",
+     "caption": "trockener Gürtel",
+     "captionSize": 28,
+     "number": 1
+    },
+    {
+     "at": 0,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,170) scale(1.5)\">'+X.ICON.raincloud()+'</g><g transform=\"translate(150,170) scale(1.2)\">'+X.ICON.x()+'</g>'}",
+     "caption": "kaum Regen",
+     "captionSize": 28,
+     "number": 2
+    },
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const k=Math.min(1,t/2);return '<rect x=\"20\" y=\"110\" width=\"260\" height=\"210\" fill=\"#b8875a\" stroke=\"#3a2a20\" stroke-width=\"3\"/><rect x=\"20\" y=\"'+(210+80*k)+'\" width=\"260\" height=\"'+(110-80*k)+'\" fill=\"#2e9bf0\"/>'}",
+     "caption": "altes Wasser geht zur Neige",
+     "captionSize": 28,
+     "number": 3,
+     "captionColor": "#c0392b"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 762.48,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.64,
+      "seed": 11
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "fountains",
+     "p": {
+      "hz": 0.64,
+      "burstAt": 2.86,
+      "stopAt": 999
+     },
+     "fadeIn": 0
+    },
+    {
+     "draw": "sparkles",
+     "at": 6,
+     "p": {
+      "n": 22,
+      "seed": 5
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "at": 2.71,
+      "zoom": 1.35,
+      "focus": [
+       0.52,
+       0.7
+      ],
+      "dur": 1
+     },
+     {
+      "at": 5.65,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "until": 2.96,
+     "text": "trotzdem: Millionen Menschen",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46
+    },
+    {
+     "type": "keyword",
+     "at": 3.06,
+     "until": 5.9,
+     "text": "Springbrunnen · Pools · Parks",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 46,
+     "color": "#8fd6ff"
+    },
+    {
+     "type": "keyword",
+     "at": 6,
+     "text": "ein Kunststück",
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 54,
+     "color": "#ffd166"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 770.78,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 0.1,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>'<g transform=\"translate(150,200)\"><rect x=\"-50\" y=\"-70\" width=\"100\" height=\"140\" rx=\"12\" fill=\"#2b2b2b\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path d=\"M-50,-24H50M-50,24H50\" stroke=\"#555\" stroke-width=\"7\"/></g>'",
+     "caption": "Öl",
+     "captionSize": 34
+    },
+    {
+     "at": 0.7,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.8)\">'+X.ICON.money()+'</g>'}",
+     "caption": "Geld",
+     "captionSize": 34
+    },
+    {
+     "at": 1.3,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.8)\">'+X.ICON.faucet()+'</g>'}",
+     "caption": "Technik",
+     "captionSize": 34
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 774.5,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.64,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.64,
+      "seed": 11
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "fountains",
+     "p": {
+      "hz": 0.64,
+      "burstAt": -1,
+      "stopAt": 999
+     },
+     "fadeIn": 0
+    },
+    {
+     "draw": "seaPipe",
+     "fadeIn": 0,
+     "p": {
+      "flowAt": 0.1
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.8,
+     "text": "Dieses Land trinkt das Meer.",
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 56,
+     "color": "#1565c0"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 777.74,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "actors": [
+    {
+     "id": "emirati",
+     "x": 0.32,
+     "y": 0.95,
+     "scale": 1.1,
+     "pose": "think",
+     "look": 6,
+     "expr": "worried"
+    }
+   ],
+   "layers": [
+    {
+     "draw": "icon",
+     "at": 0.3,
+     "p": {
+      "icon": "clock",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 2.4
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.3,
+     "text": "so nicht ewig",
+     "pos": [
+      0.68,
+      0.2
+     ],
+     "size": 52,
+     "color": "#e0483e"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 782.6,
+   "color": "#efe5d0",
+   "cardH": 0.5,
+   "cards": [
+    {
+     "at": 2.78,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,190) scale(1.5)\">'+X.ICON.drop()+'</g><path d=\"M230,130V250\" stroke=\"#e0483e\" stroke-width=\"12\"/><path d=\"M210,230L230,256L250,230\" stroke=\"#e0483e\" stroke-width=\"12\" fill=\"none\"/>'}",
+     "caption": "Verbrauch senken",
+     "captionSize": 30,
+     "number": 1
+    },
+    {
+     "at": 5.18,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.8) rotate('+(t*40)+')\">'+X.ICON.recycle()+'</g>'}",
+     "caption": "wiederverwenden",
+     "captionSize": 30,
+     "number": 2
+    },
+    {
+     "at": 6.4,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,200) scale(1.8)\">'+X.ICON.shield()+'</g>'}",
+     "caption": "Grundwasser = Notreserve",
+     "captionSize": 28,
+     "number": 3
+    }
+   ],
+   "overlays": [
+    {
+     "type": "anim",
+     "draw": "icon",
+     "at": 0.1,
+     "until": 2.6799999999999997,
+     "p": {
+      "icon": "target",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 2.6
+     }
+    },
+    {
+     "type": "keyword",
+     "at": 0.2,
+     "text": "Wasserstrategie 2036",
+     "pos": [
+      0.5,
+      0.08
+     ],
+     "size": 52,
+     "color": "#00843d"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "start": 792.48,
+   "color": "#efe5d0",
+   "cardH": 0.52,
+   "cards": [
+    {
+     "at": 0.05,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "actor": {
+      "id": "emirati",
+      "pose": "think",
+      "expr": "neutral"
+     },
+     "caption": "Ob das klappt?",
+     "captionSize": 34
+    },
+    {
+     "at": 0.5,
+     "bg": {
+      "flat": "#fbf6ea"
+     },
+     "fn": "(t,A)=>{const X=window.X;return '<g transform=\"translate(150,190) scale(1.8)\">'+X.ICON.question()+'</g>'}",
+     "caption": "das wird sich zeigen",
+     "captionSize": 30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 795.26,
+   "bg": {
+    "sky": "desert",
+    "ground": "grass",
+    "backdrop": "dunes",
+    "horizon": 0.62,
+    "seed": 5
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.05,
+     "y": 0.66,
+     "scale": 0.85
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.16,
+     "y": 0.7000000000000001,
+     "scale": 1
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.27,
+     "y": 0.66,
+     "scale": 0.85
+    },
+    {
+     "type": "anim",
+     "draw": "beast",
+     "kind": "palm",
+     "x": 0.38,
+     "y": 0.7000000000000001,
+     "scale": 1
+    }
+   ],
+   "layers": [
+    {
+     "draw": "taweelah",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.78,
+      "y": 0.64,
+      "s": 0.38
+     }
+    },
+    {
+     "draw": "channel",
+     "fadeIn": 0,
+     "front": true,
+     "p": {
+      "y": 0.88
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "oldman",
+     "x": 0.48,
+     "y": 0.97,
+     "pose": "present",
+     "look": 6,
+     "expr": "happy",
+     "scale": 0.95
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.4,
+       0.6
+      ]
+     },
+     {
+      "at": 1,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 1.52,
+     "until": 5.34,
+     "text": "In der Wüste ist Wasser wertvoller als Öl.",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "keyword",
+     "at": 6.54,
+     "text": "Falaj: über 3.000 Jahre alt",
+     "pos": [
+      0.3,
+      0.3
+     ],
+     "size": 42,
+     "dark": true
+    },
+    {
+     "type": "keyword",
+     "at": 7.14,
+     "text": "Taweelah: heute",
+     "pos": [
+      0.78,
+      0.3
+     ],
+     "size": 42,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 806.86,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "subscribe",
+     "fadeIn": 0,
+     "p": {
+      "clickAt": 2.64,
+      "commentAt": 3.32
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 5.6,
+     "text": "Welches Land als Nächstes?",
+     "pos": [
+      0.5,
+      0.78
+     ],
+     "size": 50,
+     "dark": true
+    }
+   ],
+   "grade": [
+    {
+     "at": 8.82,
+     "bright": 0,
+     "dur": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2.64,
+     "name": "pop",
+     "gain": -26
+    },
+    {
+     "at": 3.32,
+     "name": "pop",
+     "gain": -30
+    }
+   ]
+  }
+ ],
+ "_introEnd": 41.68,
+ "_ch1End": 127.08,
+ "_ch3End": 325.3,
+ "_ch4End": 431.48,
+ "_ch5End": 530.78,
+ "_ch6End": 629.62,
+ "_ch7End": 743.64
+}
