@@ -4,3 +4,4 @@ out/
 *.wav
 stills*/
 __pycache__/
+thumb_src.json
