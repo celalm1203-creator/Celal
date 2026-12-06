@@ -298,10 +298,12 @@
     let s = `<g transform="translate(${x},${y}) scale(${s0}) rotate(-2)">`;
     s += R(-300, -170, 600, 340, '#000', 0, 'opacity=".25" transform="translate(12,14)"') + R(-300, -170, 600, 340, '#fbf6ea', 3, 'rx="10"');
     s += R(-300, -170, 600, 62, '#2c4f8f', 3, 'rx="10"') + R(-300, -130, 600, 22, '#2c4f8f', 0) + txt(0, -126, p.head || 'Wörterbuch', 36, '#fff');
-    const w1 = p.word || 'Köpenickiade', n = Math.floor(cl((t - 0.3) / 0.7) * w1.length);
+    const ta = p.typeAt != null ? p.typeAt : 0.3, w1 = p.word || 'Köpenickiade', n = Math.floor(cl((t - ta) / 0.6) * w1.length);
+    if (t < ta) s += `<path d="M-270,-50H120" stroke="#c9bfa8" stroke-width="4" stroke-dasharray="14 10"/>` + txt(140, -40, '?', 60, '#c9bfa8', 'start');
     s += txt(-270, -30, w1.slice(0, n), 78, K.red, 'start');
-    s += `<g opacity="${cl((t - 1.0) / 0.3)}">${txt(-270, 20, p.syl || 'Kö|pe|ni|cki|a|de, die', 32, '#555', 'start')}</g>`;
-    (p.def || ['frecher Streich, bei dem jemand', 'mit falscher Uniform oder falschem', 'Amt die Leute täuscht']).forEach((ln, k) => { s += `<g opacity="${cl((t - 1.2 - k * 0.15) / 0.3)}">${txt(-270, 72 + k * 34, ln, 30, K.ink, 'start')}</g>`; });
+    s += `<g opacity="${cl((t - ta - 0.5) / 0.3)}">${txt(-270, 20, p.syl || 'Kö|pe|ni|cki|a|de, die', 32, '#555', 'start')}</g>`;
+    const d0 = p.defAt != null ? p.defAt : ta + 0.7;
+    (p.def || ['frecher Streich, bei dem jemand', 'mit falscher Uniform oder falschem', 'Amt die Leute täuscht']).forEach((ln, k) => { s += `<g opacity="${cl((t - d0 - k * 0.15) / 0.3)}">${txt(-270, 72 + k * 34, ln, 30, K.ink, 'start')}</g>`; });
     s += `</g>`;
     return s;
   };

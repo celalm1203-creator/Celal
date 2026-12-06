@@ -2,31 +2,32 @@
  "title": "Der Hauptmann von Köpenick (Shorts)",
  "format": "short",
  "fps": 30,
+ "tail": 0.3,
  "duck": 0.55,
  "sfxLevel": 0,
  "musicLevel": 0,
  "music": [
   {
    "from": 0,
-   "to": 23.21,
+   "to": 20.9,
    "mood": "military",
    "gain": -35
   },
   {
-   "from": 23.21,
-   "to": 34.31,
+   "from": 20.9,
+   "to": 30.42,
    "mood": "tension",
    "gain": -36
   },
   {
-   "from": 34.31,
-   "to": 37.18,
+   "from": 30.42,
+   "to": 32.94,
    "mood": "mystery",
    "gain": -36
   },
   {
-   "from": 37.18,
-   "to": 47.04,
+   "from": 32.94,
+   "to": 40.4,
    "mood": "triumph",
    "gain": -33
   }
@@ -310,7 +311,7 @@
        0.5,
        0.6
       ],
-      "dur": 2.4099999999999997
+      "dur": 2.6799999999999997
      }
     ]
    },
@@ -323,18 +324,20 @@
       0.5,
       0.09
      ],
-     "size": 60
+     "size": 60,
+     "cps": 0.026
     },
     {
      "type": "keyword",
-     "at": 1.09,
+     "at": 0.96,
      "text": "eine ganze Stadt?",
      "pos": [
       0.5,
       0.155
      ],
      "size": 66,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
@@ -344,7 +347,7 @@
      "gain": -24
     },
     {
-     "at": 1.09,
+     "at": 0.96,
      "name": "impact",
      "gain": -28
     }
@@ -352,7 +355,7 @@
   },
   {
    "type": "stage",
-   "start": 2.51,
+   "start": 2.78,
    "bg": {
     "flat": "#1b2133"
    },
@@ -395,23 +398,25 @@
       0.5,
       0.11
      ],
-     "size": 58
+     "size": 58,
+     "cps": 0.026
     },
     {
      "type": "keyword",
-     "at": 1.3099999999999998,
+     "at": 1.0699999999999998,
      "text": "UNIFORM.",
      "pos": [
       0.5,
       0.185
      ],
      "size": 84,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 1.41,
+     "at": 1.17,
      "name": "pop",
      "gain": -24
     }
@@ -419,7 +424,7 @@
   },
   {
    "type": "map",
-   "start": 4.99,
+   "start": 4.75,
    "camera": [
     {
      "at": 0,
@@ -430,13 +435,13 @@
      "span": 13
     },
     {
-     "at": 1.38,
+     "at": 1.37,
      "center": [
       13.2,
       52.3
      ],
      "span": 6.5,
-     "dur": 1.28
+     "dur": 1.27
     }
    ],
    "regions": [
@@ -637,7 +642,7 @@
     {
      "type": "anim",
      "draw": "bigDate",
-     "at": 0.63,
+     "at": 0.62,
      "fadeIn": 0,
      "p": {
       "text": "1906",
@@ -648,7 +653,7 @@
    ],
    "sfx": [
     {
-     "at": 0.68,
+     "at": 0.67,
      "name": "impact",
      "gain": -30
     }
@@ -656,7 +661,7 @@
   },
   {
    "type": "cards",
-   "start": 7.38,
+   "start": 7.49,
    "color": "#efe5d0",
    "cardW": 0.44,
    "cardY": 0.5,
@@ -678,7 +683,7 @@
      "captionSize": 40
     },
     {
-     "at": 1.0999999999999999,
+     "at": 0.8899999999999999,
      "bg": {
       "flat": "#8a6a46"
      },
@@ -709,7 +714,7 @@
   },
   {
    "type": "stage",
-   "start": 9.83,
+   "start": 9.5,
    "bg": {
     "flat": "#7a5a3c"
    },
@@ -748,7 +753,7 @@
      "look": 6,
      "poses": [
       {
-       "at": 1.68,
+       "at": 1.34,
        "pose": "point",
        "expr": "happy",
        "mouth": "smile"
@@ -767,7 +772,7 @@
       ]
      },
      {
-      "at": 1.68,
+      "at": 1.34,
       "zoom": 1.12,
       "focus": [
        0.6,
@@ -781,29 +786,31 @@
     {
      "type": "keyword",
      "at": 0.1,
-     "until": 1.63,
+     "until": 1.29,
      "text": "beim Trödler",
      "pos": [
       0.5,
       0.1
      ],
-     "size": 60
+     "size": 60,
+     "cps": 0.026
     },
     {
      "type": "keyword",
-     "at": 1.7799999999999998,
+     "at": 1.44,
      "text": "Hauptmannsuniform!",
      "pos": [
       0.5,
       0.1
      ],
      "size": 58,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 1.88,
+     "at": 1.54,
      "name": "pop",
      "gain": -26
     }
@@ -811,7 +818,7 @@
   },
   {
    "type": "stage",
-   "start": 13.38,
+   "start": 12.92,
    "bg": {
     "sky": "day",
     "ground": "stone",
@@ -860,7 +867,7 @@
      "pose": "hold",
      "enter": {
       "from": "right",
-      "at": 1.27,
+      "at": 0.7300000000000001,
       "dur": 1
      }
     },
@@ -873,7 +880,7 @@
      "pose": "hold",
      "enter": {
       "from": "right",
-      "at": 1.4200000000000002,
+      "at": 0.8800000000000001,
       "dur": 1
      }
     },
@@ -886,7 +893,7 @@
      "pose": "hold",
      "enter": {
       "from": "right",
-      "at": 1.57,
+      "at": 1.03,
       "dur": 1
      }
     }
@@ -894,19 +901,20 @@
    "overlays": [
     {
      "type": "keyword",
-     "at": 1.77,
+     "at": 1.23,
      "text": "ein Trupp Soldaten",
      "pos": [
       0.5,
       0.1
      ],
-     "size": 58
+     "size": 58,
+     "cps": 0.026
     }
    ],
    "beds": [
     {
-     "from": 1.27,
-     "to": 2.77,
+     "from": 0.7300000000000001,
+     "to": 2.1,
      "name": "march",
      "gain": -30
     }
@@ -914,7 +922,7 @@
   },
   {
    "type": "stage",
-   "start": 16.15,
+   "start": 15.02,
    "bg": {
     "flat": "#c62828"
    },
@@ -971,7 +979,7 @@
       ]
      },
      {
-      "at": 1.53,
+      "at": 1.26,
       "zoom": 1.12,
       "focus": [
        0.5,
@@ -990,28 +998,30 @@
       0.5,
       0.1
      ],
-     "size": 54
+     "size": 54,
+     "cps": 0.026
     },
     {
      "type": "keyword",
-     "at": 1.48,
+     "at": 1.21,
      "text": "das KOMMANDO!",
      "pos": [
       0.5,
       0.18
      ],
      "size": 80,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 1.58,
+     "at": 1.31,
      "name": "impact",
      "gain": -24
     },
     {
-     "at": 1.6300000000000001,
+     "at": 1.36,
      "name": "horn",
      "gain": -32
     }
@@ -1019,7 +1029,7 @@
   },
   {
    "type": "stage",
-   "start": 18.82,
+   "start": 17.21,
    "bg": {
     "sky": "day",
     "ground": "stone",
@@ -1049,7 +1059,7 @@
      "look": 0,
      "poses": [
       {
-       "at": 1.04,
+       "at": 0.6,
        "pose": "salute",
        "weapon": null,
        "expr": "neutral"
@@ -1066,7 +1076,7 @@
      "look": 0,
      "poses": [
       {
-       "at": 1.04,
+       "at": 0.6,
        "pose": "salute",
        "weapon": null,
        "expr": "neutral"
@@ -1083,7 +1093,7 @@
      "look": 0,
      "poses": [
       {
-       "at": 1.04,
+       "at": 0.6,
        "pose": "salute",
        "weapon": null,
        "expr": "neutral"
@@ -1102,7 +1112,7 @@
       ]
      },
      {
-      "at": 1.04,
+      "at": 0.6,
       "zoom": 1,
       "focus": [
        0.5,
@@ -1115,23 +1125,24 @@
    "overlays": [
     {
      "type": "keyword",
-     "at": 1.0899999999999999,
+     "at": 0.65,
      "text": "Sie gehorchen.",
      "pos": [
       0.5,
       0.12
      ],
-     "size": 66
+     "size": 66,
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 1.0899999999999999,
+     "at": 0.65,
      "name": "thunk",
      "gain": -22
     },
     {
-     "at": 1.21,
+     "at": 0.77,
      "name": "thunk",
      "gain": -24
     }
@@ -1139,7 +1150,7 @@
   },
   {
    "type": "stage",
-   "start": 21,
+   "start": 18.92,
    "bg": {
     "flat": "#e9dfc9"
    },
@@ -1171,14 +1182,14 @@
       "x": 0.74,
       "y": 0.32,
       "s": 1,
-      "crossAt": 1.2
+      "crossAt": 1.05
      }
     }
    ],
    "overlays": [
     {
      "type": "emphasis",
-     "at": 1.2,
+     "at": 1.05,
      "text": "Ohne eine einzige Frage!",
      "pos": [
       0.5,
@@ -1190,7 +1201,7 @@
   },
   {
    "type": "map",
-   "start": 23.21,
+   "start": 20.9,
    "camera": [
     {
      "at": 0,
@@ -1201,13 +1212,13 @@
      "span": 0.5
     },
     {
-     "at": 2.03,
+     "at": 1.64,
      "center": [
       13.53,
       52.465
      ],
      "span": 0.32,
-     "dur": 1.8299999999999998
+     "dur": 1.44
     }
    ],
    "regions": [
@@ -1351,7 +1362,7 @@
       ]
      ],
      "color": "yellow",
-     "at": 1.0399999999999998,
+     "at": 0.73,
      "opacity": 0.8,
      "size": 42,
      "pulse": true,
@@ -1528,7 +1539,7 @@
       ]
      ],
      "at": 0.15,
-     "dur": 1.8299999999999998,
+     "dur": 1.44,
      "color": "yellow",
      "sound": "march",
      "size": 10
@@ -1541,7 +1552,7 @@
       13.5747,
       52.4456
      ],
-     "at": 1.44,
+     "at": 1.13,
      "side": "left",
      "color": "red",
      "size": 1.6,
@@ -1557,20 +1568,21 @@
     },
     {
      "type": "keyword",
-     "at": 1.0399999999999998,
+     "at": 0.73,
      "text": "nach Köpenick",
      "pos": [
       0.5,
       0.14
      ],
      "size": 66,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ]
   },
   {
    "type": "stage",
-   "start": 25.34,
+   "start": 22.64,
    "bg": {
     "sky": "day",
     "ground": "stone",
@@ -1635,7 +1647,8 @@
       0.06
      ],
      "size": 62,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
@@ -1648,7 +1661,7 @@
   },
   {
    "type": "stage",
-   "start": 26.67,
+   "start": 24.06,
    "bg": {
     "interior": "office",
     "color": "#d8cbb0"
@@ -1683,7 +1696,7 @@
      "mouth": "o",
      "poses": [
       {
-       "at": 1.24,
+       "at": 0.9600000000000001,
        "pose": "surrender",
        "expr": "worried",
        "mouth": "o"
@@ -1705,7 +1718,7 @@
     },
     {
      "type": "emphasis",
-     "at": 1.3399999999999999,
+     "at": 1.06,
      "text": "verhaftet!",
      "pos": [
       0.5,
@@ -1717,7 +1730,7 @@
   },
   {
    "type": "stage",
-   "start": 28.63,
+   "start": 25.88,
    "bg": {
     "flat": "#1f3a2c"
    },
@@ -1741,7 +1754,7 @@
       "x": 0.5,
       "y": 0.6,
       "s": 1.15,
-      "openAt": 1.22
+      "openAt": 0.96
      }
     },
     {
@@ -1760,17 +1773,18 @@
       0.13
      ],
      "size": 70,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 1.22,
+     "at": 0.96,
      "name": "coins",
      "gain": -22
     },
     {
-     "at": 1.52,
+     "at": 1.26,
      "name": "coins",
      "gain": -28
     }
@@ -1778,7 +1792,7 @@
   },
   {
    "type": "stage",
-   "start": 31.28,
+   "start": 28.16,
    "bg": {
     "flat": "#2a3550"
    },
@@ -1792,7 +1806,7 @@
       "x": 0.5,
       "y": 0.58,
       "s": 1,
-      "signAt": 1.5799999999999998,
+      "signAt": 0.98,
       "date": "Köpenick, 16.10.1906"
      }
     },
@@ -1805,14 +1819,15 @@
    "overlays": [
     {
      "type": "keyword",
-     "at": 1.73,
+     "at": 1.1300000000000001,
      "text": "Sogar mit Quittung!",
      "pos": [
       0.5,
       0.1
      ],
      "size": 64,
-     "color": "#e3b23c"
+     "color": "#e3b23c",
+     "cps": 0.026
     }
    ],
    "sfx": [
@@ -1822,7 +1837,7 @@
      "gain": -24
     },
     {
-     "at": 1.5799999999999998,
+     "at": 0.98,
      "name": "paper",
      "gain": -30
     }
@@ -1830,7 +1845,7 @@
   },
   {
    "type": "stage",
-   "start": 34.31,
+   "start": 30.42,
    "bg": {
     "sky": "night",
     "ground": "stone",
@@ -1875,7 +1890,7 @@
      "expr": "worried",
      "poses": [
       {
-       "at": 1.68,
+       "at": 1.22,
        "pose": "surrender",
        "expr": "surprised",
        "mouth": "o"
@@ -1901,7 +1916,7 @@
     {
      "draw": "bars",
      "front": true,
-     "at": 1.63,
+     "at": 1.17,
      "fadeIn": 0
     }
    ],
@@ -1918,7 +1933,7 @@
     },
     {
      "type": "emphasis",
-     "at": 1.8299999999999998,
+     "at": 1.3699999999999999,
      "text": "geschnappt!",
      "pos": [
       0.5,
@@ -1929,7 +1944,7 @@
    ],
    "sfx": [
     {
-     "at": 1.8299999999999998,
+     "at": 1.3699999999999999,
      "name": "thunk",
      "gain": -18
     },
@@ -1942,7 +1957,7 @@
   },
   {
    "type": "stage",
-   "start": 37.18,
+   "start": 32.94,
    "bg": {
     "flat": "#f2c94c"
    },
@@ -1971,7 +1986,7 @@
     {
      "draw": "haha",
      "front": true,
-     "at": 1.31,
+     "at": 0.78,
      "p": {
       "y0": 0.6,
       "n": 8
@@ -2031,14 +2046,15 @@
    "overlays": [
     {
      "type": "keyword",
-     "at": 1.26,
+     "at": 0.15,
      "text": "Ganz Deutschland lacht!",
      "pos": [
       0.5,
       0.06
      ],
      "size": 58,
-     "dark": true
+     "dark": true,
+     "cps": 0.026
     }
    ],
    "sfx": [
@@ -2055,8 +2071,8 @@
    ],
    "beds": [
     {
-     "from": 1.21,
-     "to": 2.45,
+     "from": 0.6799999999999999,
+     "to": 1.76,
      "name": "crowd",
      "gain": -30
     }
@@ -2064,7 +2080,7 @@
   },
   {
    "type": "stage",
-   "start": 39.43,
+   "start": 34.5,
    "bg": {
     "interior": "palace",
     "color": "#ecdcb8",
@@ -2092,7 +2108,7 @@
       "x": 0.68,
       "y": 0.55,
       "s": 0.62,
-      "stampAt": 1.06
+      "stampAt": 0.78
      }
     }
    ],
@@ -2111,12 +2127,12 @@
    ],
    "sfx": [
     {
-     "at": 1.21,
+     "at": 0.93,
      "name": "thunk",
      "gain": -18
     },
     {
-     "at": 1.26,
+     "at": 0.98,
      "name": "fanfare",
      "gain": -30
     }
@@ -2124,7 +2140,7 @@
   },
   {
    "type": "stage",
-   "start": 41.91,
+   "start": 36.31,
    "bg": {
     "flat": "#1b2133"
    },
@@ -2143,11 +2159,13 @@
     },
     {
      "draw": "dictCard",
-     "at": 3.08,
+     "at": 0.78,
      "p": {
       "x": 0.5,
-      "y": 0.34,
-      "s": 1
+      "y": 0.36,
+      "s": 1,
+      "defAt": 0.3,
+      "typeAt": 1.6900000000000004
      }
     }
    ],
@@ -2164,7 +2182,7 @@
      "look": 0,
      "poses": [
       {
-       "at": 3.43,
+       "at": 2.47,
        "pose": "salute",
        "weapon": null,
        "expr": "happy",
@@ -2177,23 +2195,23 @@
     {
      "type": "keyword",
      "at": 0.05,
-     "until": 3.0300000000000002,
-     "text": "Bis heute sagt man dazu:",
+     "text": "Bis heute nennt man das:",
      "pos": [
       0.5,
-      0.2
+      0.09
      ],
-     "size": 52
+     "size": 52,
+     "cps": 0.026
     }
    ],
    "sfx": [
     {
-     "at": 3.43,
+     "at": 2.47,
      "name": "pop",
      "gain": -24
     }
    ]
   }
  ],
- "duration": 47.04
+ "audio": "voice.mp3"
 }

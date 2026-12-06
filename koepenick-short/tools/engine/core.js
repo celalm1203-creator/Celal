@@ -211,7 +211,7 @@
     switch (o.type) {
       case 'keyword': {
         const size = (o.size || 46) * u, [x, y] = posXY(o.pos, 0.5, 0.16);
-        const n = Math.max(1, Math.ceil(clamp((lt - at) / Math.max(0.25, String(o.text).length * 0.045)) * String(o.text).length));
+        const n = Math.max(1, Math.ceil(clamp((lt - at) / Math.max(0.25, String(o.text).length * (o.cps || 0.045))) * String(o.text).length));
         const dark = o.dark;
         return `<g opacity="${out}">${txt(x, y, String(o.text).slice(0, n), size, o.color ? colr(o.color) : dark ? '#3a2a20' : '#ffffff', 'middle', dark ? 'rgba(255,255,255,.6)' : 'rgba(40,28,18,.8)', dark ? 3 : 6 * u)}</g>`;
       }

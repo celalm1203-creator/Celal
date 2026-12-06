@@ -43,7 +43,7 @@ let CUR = 0;
 const W = (phrase) => { const r = find(phrase, CUR); CUR = r.s; return r.s; };
 const END = SENTS[SENTS.length - 1].end;
 
-const S = { title: 'Der Hauptmann von Köpenick (Shorts)', format: 'short', fps: 30, duck: 0.55, sfxLevel: 0, musicLevel: 0, music: [], sfx: [], beds: [], cast: {}, scenes: [] };
+const S = { title: 'Der Hauptmann von Köpenick (Shorts)', format: 'short', fps: 30, tail: 0.3, duck: 0.55, sfxLevel: 0, musicLevel: 0, music: [], sfx: [], beds: [], cast: {}, scenes: [] };
 if (HAVE_VOICE) S.audio = 'voice.mp3'; else S.duration = +(END + 0.6).toFixed(2);
 function sc(type, t0, f) { const r = (x) => +(x - t0).toFixed(2); const o = f(r); S.scenes.push(Object.assign({ type, start: +t0.toFixed(2) }, o)); return o; }
 const music = (from, to, mood, gain = -34) => S.music.push({ from: +from.toFixed(2), to: +to.toFixed(2), mood, gain });
@@ -265,7 +265,7 @@ sc('stage', tAber, (r) => ({
     { id: 'citizen2', x: 0.5, y: 1.08, scale: 0.95, facing: 'right', pose: 'cheer', expr: 'happy', mouth: 'open', talk: [[0.2, 2]] },
     { id: 'citizen3', x: 0.84, y: 1.06, scale: 0.95, facing: 'left', pose: 'cheer', expr: 'happy', mouth: 'open', talk: [[0.2, 2]] },
   ],
-  overlays: [{ type: 'keyword', at: r(tLacht) - 0.25, text: 'Ganz Deutschland lacht!', pos: [0.5, 0.06], size: 58, dark: true }],
+  overlays: [{ type: 'keyword', at: 0.15, text: 'Ganz Deutschland lacht!', pos: [0.5, 0.06], size: 58, dark: true }],
   sfx: [{ at: 0.05, name: 'whoosh', gain: -24 }, { at: 0.75, name: 'paper', gain: -26 }],
   beds: [{ from: r(tLacht) - 0.3, to: r(tKaiser) + 0.2, name: 'crowd', gain: -30 }],
 }));
@@ -282,15 +282,16 @@ sc('stage', tKaiser, (r) => ({
 // 18 — Köpenickiade
 sc('stage', tBis, (r) => ({
   bg: { flat: '#1b2133' }, ambience: 'none', transition: 'fade',
-  layers: [{ draw: 'burst', fadeIn: 0, p: { c1: '#1b2133', c2: '#232b42', cy: 0.36, spin: 0.15 } }, { draw: 'dictCard', at: Math.max(0.2, r(tKoep) - 0.35), p: { x: 0.5, y: 0.34, s: 1.0 } }],
+  layers: [{ draw: 'burst', fadeIn: 0, p: { c1: '#1b2133', c2: '#232b42', cy: 0.36, spin: 0.15 } }, { draw: 'dictCard', at: r(tStreich) - 0.1, p: { x: 0.5, y: 0.36, s: 1.0, defAt: 0.3, typeAt: r(tKoep) - r(tStreich) + 0.1 } }],
   actors: [{ id: 'voigt', x: 0.5, y: 1.08, scale: 1.4, facing: 'right', pose: 'idle', expr: 'happy', mouth: 'smile', look: 0, poses: [{ at: Math.max(0.3, r(tKoep)), pose: 'salute', weapon: null, expr: 'happy', mouth: 'smile' }] }],
-  overlays: [{ type: 'keyword', at: 0.05, until: Math.max(0.2, r(tKoep) - 0.4), text: 'Bis heute sagt man dazu:', pos: [0.5, 0.2], size: 52 }],
+  overlays: [{ type: 'keyword', at: 0.05, text: 'Bis heute nennt man das:', pos: [0.5, 0.09], size: 52 }],
   sfx: [{ at: Math.max(0.3, r(tKoep)), name: 'pop', gain: -24 }],
 }));
 music(tZieht, tTage, 'tension', -36);
 music(tTage, tAber, 'mystery', -36);
 music(tAber, END + 0.6, 'triumph', -33);
 
+S.scenes.forEach((x) => (x.overlays || []).forEach((o) => { if (o.type === 'keyword' && !o.cps) o.cps = 0.026; })); // fast typing for Shorts
 fs.writeFileSync(path.join(DIR, 'script.json'), JSON.stringify(S, null, 1));
 console.log((HAVE_VOICE ? 'voice timing' : 'PLACEHOLDER timing (no voice yet)') + `, ${S.scenes.length} scenes, ends ${END.toFixed(2)} s`);
 SENTS.forEach((s) => console.log(`${s.start.toFixed(2).padStart(6)} ${s.end.toFixed(2).padStart(6)}  ${s.text}`));

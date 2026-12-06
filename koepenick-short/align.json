@@ -1,0 +1,120 @@
+{
+ "duration": 40.02,
+ "note": "checked by hand against silencedetect pauses; comma pauses split into chunks",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 1.98,
+   "text": "Wie erobert man eine ganze Stadt?"
+  },
+  {
+   "i": 1,
+   "start": 2.78,
+   "end": 4.38,
+   "text": "Man braucht nur eine Uniform."
+  },
+  {
+   "i": 2,
+   "start": 4.75,
+   "end": 5.2,
+   "text": "Berlin,"
+  },
+  {
+   "i": 3,
+   "start": 5.42,
+   "end": 6.83,
+   "text": "neunzehnhundertsechs."
+  },
+  {
+   "i": 4,
+   "start": 7.49,
+   "end": 11.95,
+   "text": "Ein vorbestrafter Schuster kauft sich beim Trödler eine gebrauchte Hauptmannsuniform."
+  },
+  {
+   "i": 5,
+   "start": 12.92,
+   "end": 14.89,
+   "text": "Dann stellt er sich vor einen Trupp Soldaten"
+  },
+  {
+   "i": 6,
+   "start": 15.02,
+   "end": 16.78,
+   "text": "und übernimmt einfach das Kommando."
+  },
+  {
+   "i": 7,
+   "start": 17.21,
+   "end": 18.39,
+   "text": "Und die Soldaten gehorchen."
+  },
+  {
+   "i": 8,
+   "start": 18.92,
+   "end": 20.39,
+   "text": "Ohne eine einzige Frage."
+  },
+  {
+   "i": 9,
+   "start": 20.9,
+   "end": 22.45,
+   "text": "Er zieht mit ihnen nach Köpenick,"
+  },
+  {
+   "i": 10,
+   "start": 22.64,
+   "end": 23.79,
+   "text": "besetzt das Rathaus,"
+  },
+  {
+   "i": 11,
+   "start": 24.06,
+   "end": 25.62,
+   "text": "lässt den Bürgermeister verhaften"
+  },
+  {
+   "i": 12,
+   "start": 25.88,
+   "end": 27.6,
+   "text": "und sich die Stadtkasse aushändigen."
+  },
+  {
+   "i": 13,
+   "start": 28.16,
+   "end": 29.84,
+   "text": "Er unterschreibt sogar eine Quittung."
+  },
+  {
+   "i": 14,
+   "start": 30.42,
+   "end": 32.35,
+   "text": "Ein paar Tage später wird er geschnappt."
+  },
+  {
+   "i": 15,
+   "start": 32.94,
+   "end": 34.19,
+   "text": "Aber ganz Deutschland lacht."
+  },
+  {
+   "i": 16,
+   "start": 34.5,
+   "end": 35.9,
+   "text": "Und der Kaiser begnadigt ihn."
+  },
+  {
+   "i": 17,
+   "start": 36.31,
+   "end": 38.6,
+   "text": "Bis heute nennt man so einen Streich im Deutschen:"
+  },
+  {
+   "i": 18,
+   "start": 38.78,
+   "end": 39.8,
+   "text": "Köpenickiade."
+  }
+ ]
+}
