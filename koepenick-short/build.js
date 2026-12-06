@@ -5,6 +5,7 @@
    is estimated from the text so the video can be previewed silently.
    node build.js            -> script.json (+ prints the sentence table)  */
 const fs = require('fs'), path = require('path');
+const cp = require('child_process');
 const DIR = __dirname;
 const TEXT = fs.readFileSync(path.join(DIR, 'text.txt'), 'utf8');
 const norm = (x) => x.toLowerCase().replace(/[^a-z0-9äöüß]/g, '');
@@ -43,7 +44,7 @@ let CUR = 0;
 const W = (phrase) => { const r = find(phrase, CUR); CUR = r.s; return r.s; };
 const END = SENTS[SENTS.length - 1].end;
 
-const S = { title: 'Der Hauptmann von Köpenick (Shorts)', format: 'short', fps: 30, tail: 0.3, duck: 0.55, sfxLevel: 0, musicLevel: 0, music: [], sfx: [], beds: [], cast: {}, scenes: [] };
+const S = { title: 'Der Hauptmann von Köpenick (Shorts)', format: 'short', fps: 30, tail: 0.3, duck: 0.45, sfxLevel: 0, musicLevel: 0, music: [], sfx: [], beds: [], cast: {}, scenes: [] };
 if (HAVE_VOICE) S.audio = 'voice.mp3'; else S.duration = +(END + 0.6).toFixed(2);
 function sc(type, t0, f) { const r = (x) => +(x - t0).toFixed(2); const o = f(r); S.scenes.push(Object.assign({ type, start: +t0.toFixed(2) }, o)); return o; }
 const music = (from, to, mood, gain = -34) => S.music.push({ from: +from.toFixed(2), to: +to.toFixed(2), mood, gain });
@@ -100,9 +101,8 @@ sc('stage', 0, (r) => ({
     { type: 'keyword', at: 0.0, text: 'Wie erobert man', pos: [0.5, 0.09], size: 60 },
     { type: 'keyword', at: r(tGanze), text: 'eine ganze Stadt?', pos: [0.5, 0.155], size: 66, color: C.gold },
   ],
-  sfx: [{ at: 0.02, name: 'drum', gain: -24 }, { at: r(tGanze), name: 'impact', gain: -28 }],
+  sfx: [{ at: r(tGanze), name: 'impact', gain: -30 }],
 }));
-music(0, tZieht, 'military', -35);
 
 // 2 — "nur eine Uniform"
 sc('stage', tMan, (r) => ({
@@ -164,7 +164,7 @@ sc('stage', tUeber, (r) => ({
   actors: [{ id: 'voigt', x: 0.5, y: 1.22, scale: 2.4, facing: 'right', pose: 'point', expr: 'angry', mouth: 'shout', look: 6, weapon: null, talk: [[0, 1.6]] }],
   camera: { keys: [{ at: 0, zoom: 1.0, focus: [0.5, 0.55] }, { at: r(tKommando) - 0.05, zoom: 1.12, focus: [0.5, 0.55], dur: 0.25 }] },
   overlays: [{ type: 'keyword', at: 0.1, text: 'übernimmt einfach', pos: [0.5, 0.1], size: 54 }, { type: 'keyword', at: r(tKommando) - 0.1, text: 'das KOMMANDO!', pos: [0.5, 0.18], size: 80, color: C.gold }],
-  sfx: [{ at: r(tKommando), name: 'impact', gain: -24 }, { at: r(tKommando) + 0.05, name: 'horn', gain: -32 }],
+  sfx: [{ at: r(tKommando), name: 'impact', gain: -26 }],
 }));
 
 // 8 — the soldiers obey
@@ -276,7 +276,7 @@ sc('stage', tKaiser, (r) => ({
   actors: [{ id: 'kaiser', x: 0.24, y: 0.97, scale: 1.2, facing: 'right', pose: 'explain', expr: 'happy', mouth: 'smile', look: 6 }],
   layers: [{ draw: 'stampDoc', at: 0.05, p: { x: 0.68, y: 0.55, s: 0.62, stampAt: Math.max(0.5, r(tBegn) + 0.05) } }],
   overlays: [{ type: 'name', at: 0.1, title: 'Kaiser Wilhelm II.', sub: 'Deutscher Kaiser', pos: [0.5, 0.1], size: 38 }],
-  sfx: [{ at: Math.max(0.5, r(tBegn) + 0.05) + 0.15, name: 'thunk', gain: -18 }, { at: Math.max(0.5, r(tBegn) + 0.05) + 0.2, name: 'fanfare', gain: -30 }],
+  sfx: [{ at: Math.max(0.5, r(tBegn) + 0.05) + 0.15, name: 'thunk', gain: -18 }],
 }));
 
 // 18 — Köpenickiade
@@ -287,11 +287,11 @@ sc('stage', tBis, (r) => ({
   overlays: [{ type: 'keyword', at: 0.05, text: 'Bis heute nennt man das:', pos: [0.5, 0.09], size: 52 }],
   sfx: [{ at: Math.max(0.3, r(tKoep)), name: 'pop', gain: -24 }],
 }));
-music(tZieht, tTage, 'tension', -36);
-music(tTage, tAber, 'mystery', -36);
-music(tAber, END + 0.6, 'triumph', -33);
+// background score: original march composed for this video (tools/score.py -> music.wav)
+S.music = [{ from: 0, to: +(END + 0.6).toFixed(2), file: 'music.wav', gain: -15 }];
 
 S.scenes.forEach((x) => (x.overlays || []).forEach((o) => { if (o.type === 'keyword' && !o.cps) o.cps = 0.026; })); // fast typing for Shorts
 fs.writeFileSync(path.join(DIR, 'script.json'), JSON.stringify(S, null, 1));
+if (HAVE_VOICE) { cp.execFileSync('python3', [path.join(DIR, 'tools', 'score.py'), path.join(DIR, 'music.wav'), '--dur', String(+(END + 0.6).toFixed(2))], { stdio: 'inherit' }); }
 console.log((HAVE_VOICE ? 'voice timing' : 'PLACEHOLDER timing (no voice yet)') + `, ${S.scenes.length} scenes, ends ${END.toFixed(2)} s`);
 SENTS.forEach((s) => console.log(`${s.start.toFixed(2).padStart(6)} ${s.end.toFixed(2).padStart(6)}  ${s.text}`));

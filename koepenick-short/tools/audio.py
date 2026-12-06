@@ -627,7 +627,11 @@ def mix(plan_path, voice_path, out_path):
     for i, m in enumerate(plan.get("music", [])):
         d = m["to"] - m["from"]
         if d <= 1: continue
-        x = cached(f"m|{m['mood']}|{round(d,1)}|{m.get('seed', i)}", lambda: norm_rms(music(m["mood"], round(d, 1), m.get("seed", i)), 0.25))
+        if m.get("file"):
+            x = decode(m["file"])[: int(d * SR)].copy()
+            x = norm_rms(x, 0.25); fade(x, 0.02, 0.15)
+        else:
+            x = cached(f"m|{m['mood']}|{round(d,1)}|{m.get('seed', i)}", lambda: norm_rms(music(m["mood"], round(d, 1), m.get("seed", i)), 0.25))
         place(mus, x * db(m.get("gain", -36) + ml), m["from"])
     full = v + (sfx + mus) * duck
     full = np.tanh(full * 1.2) / 1.2  # soft safety limiter

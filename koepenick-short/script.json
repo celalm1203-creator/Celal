@@ -3,33 +3,15 @@
  "format": "short",
  "fps": 30,
  "tail": 0.3,
- "duck": 0.55,
+ "duck": 0.45,
  "sfxLevel": 0,
  "musicLevel": 0,
  "music": [
   {
    "from": 0,
-   "to": 20.9,
-   "mood": "military",
-   "gain": -35
-  },
-  {
-   "from": 20.9,
-   "to": 30.42,
-   "mood": "tension",
-   "gain": -36
-  },
-  {
-   "from": 30.42,
-   "to": 32.94,
-   "mood": "mystery",
-   "gain": -36
-  },
-  {
-   "from": 32.94,
    "to": 40.4,
-   "mood": "triumph",
-   "gain": -33
+   "file": "music.wav",
+   "gain": -15
   }
  ],
  "sfx": [],
@@ -342,14 +324,9 @@
    ],
    "sfx": [
     {
-     "at": 0.02,
-     "name": "drum",
-     "gain": -24
-    },
-    {
      "at": 0.96,
      "name": "impact",
-     "gain": -28
+     "gain": -30
     }
    ]
   },
@@ -1018,12 +995,7 @@
     {
      "at": 1.31,
      "name": "impact",
-     "gain": -24
-    },
-    {
-     "at": 1.36,
-     "name": "horn",
-     "gain": -32
+     "gain": -26
     }
    ]
   },
@@ -2130,11 +2102,6 @@
      "at": 0.93,
      "name": "thunk",
      "gain": -18
-    },
-    {
-     "at": 0.98,
-     "name": "fanfare",
-     "gain": -30
     }
    ]
   },

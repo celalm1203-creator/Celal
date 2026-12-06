@@ -79,6 +79,7 @@ async function main() {
   const vdur = voice ? ffprobeDur(voice) : 0;
   S.duration = Math.max(S.duration || 0, vdur + (S.tail != null ? S.tail : 0.6));
   (S.scenes || []).forEach((sc) => { if (sc.src) sc.src = path.resolve(base, sc.src); });
+  (S.music || []).forEach((m) => { if (m.file) { m.file = path.resolve(base, m.file); if (!fs.existsSync(m.file)) throw new Error('music file not found: ' + m.file); } });
   const errs = validate(S);
   if (errs.length) { console.error('Script problems:\n - ' + errs.join('\n - ')); process.exit(2); }
 
