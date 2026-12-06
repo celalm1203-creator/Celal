@@ -124,6 +124,7 @@ async function main() {
   }
 
   const out = path.resolve(o.out || scriptPath.replace(/\.json$/, '.mp4'));
+  fs.mkdirSync(path.dirname(out), { recursive: true });
   const from = +(o.from || 0), to = Math.min(+(o.to || S.duration), S.duration);
 
   // ---- sound design plan

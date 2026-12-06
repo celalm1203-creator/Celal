@@ -281,7 +281,7 @@ sc('stage', tKaiser, (r) => ({
 
 // 18 — Köpenickiade
 sc('stage', tBis, (r) => ({
-  bg: { flat: '#1b2133' }, ambience: 'none', transition: 'fade',
+  bg: { flat: '#1b2133' }, ambience: 'none', transition: 'flash',
   layers: [{ draw: 'burst', fadeIn: 0, p: { c1: '#1b2133', c2: '#232b42', cy: 0.36, spin: 0.15 } }, { draw: 'dictCard', at: r(tStreich) - 0.1, p: { x: 0.5, y: 0.36, s: 1.0, defAt: 0.3, typeAt: r(tKoep) - r(tStreich) + 0.1 } }],
   actors: [{ id: 'voigt', x: 0.5, y: 1.08, scale: 1.4, facing: 'right', pose: 'idle', expr: 'happy', mouth: 'smile', look: 0, poses: [{ at: Math.max(0.3, r(tKoep)), pose: 'salute', weapon: null, expr: 'happy', mouth: 'smile' }] }],
   overlays: [{ type: 'keyword', at: 0.05, text: 'Bis heute nennt man das:', pos: [0.5, 0.09], size: 52 }],

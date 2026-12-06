@@ -2145,7 +2145,7 @@
     "flat": "#1b2133"
    },
    "ambience": "none",
-   "transition": "fade",
+   "transition": "flash",
    "layers": [
     {
      "draw": "burst",
