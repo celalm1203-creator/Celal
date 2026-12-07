@@ -8,106 +8,106 @@
  "music": [
   {
    "from": 0,
-   "to": 17.9,
+   "to": 14.74,
    "mood": "asian",
    "gain": -40
   },
   {
-   "from": 18.34,
-   "to": 23.25,
+   "from": 14.71,
+   "to": 18.21,
    "mood": "tension",
    "gain": -40
   },
   {
-   "from": 27.75,
-   "to": 33.85,
+   "from": 21.65,
+   "to": 27.6,
    "mood": "sad",
    "gain": -38
   },
   {
-   "from": 45.67,
-   "to": 52.01,
+   "from": 37.26,
+   "to": 43.14,
    "mood": "sad",
    "gain": -38
   },
   {
-   "from": 51.63,
-   "to": 58.69,
+   "from": 42.8,
+   "to": 48.12,
    "mood": "asian",
-   "gain": -40
+   "gain": -36
   }
  ],
  "sfx": [],
  "beds": [
   {
-   "from": 4.1,
-   "to": 7.84,
+   "from": 3.47,
+   "to": 6.15,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 20.6,
-   "to": 22.85,
+   "from": 16.32,
+   "to": 17.81,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 22.85,
-   "to": 26.08,
+   "from": 17.81,
+   "to": 20.63,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 26.08,
-   "to": 27.95,
+   "from": 20.63,
+   "to": 21.85,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 27.95,
-   "to": 30.85,
+   "from": 21.85,
+   "to": 24.6,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 30.85,
-   "to": 32.33,
+   "from": 24.6,
+   "to": 25.76,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 32.33,
-   "to": 37.1,
+   "from": 25.76,
+   "to": 29.8,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 37.1,
-   "to": 42.06,
+   "from": 29.8,
+   "to": 34.04,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 44.23,
-   "to": 45.87,
+   "from": 35.8,
+   "to": 37.46,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 45.87,
-   "to": 48.44,
+   "from": 37.46,
+   "to": 39.92,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 48.44,
-   "to": 51.73,
+   "from": 39.92,
+   "to": 42.9,
    "name": "jungle",
    "gain": -37
   },
   {
-   "from": 53.73,
-   "to": 58.69,
+   "from": 44.52,
+   "to": 48.12,
    "name": "jungle",
    "gain": -37
   }
@@ -288,13 +288,13 @@
      "span": 62
     },
     {
-     "at": 4.1,
+     "at": 3.47,
      "center": [
       134,
       30
      ],
      "span": 40,
-     "dur": 4.1
+     "dur": 3.47
     }
    ],
    "regions": [
@@ -343,7 +343,7 @@
     {
      "type": "emphasis",
      "text": "ENDE: 1945",
-     "at": 1.88,
+     "at": 1.45,
      "pos": [
       0.5,
       0.27
@@ -354,7 +354,7 @@
   },
   {
    "type": "stage",
-   "start": 4.1,
+   "start": 3.47,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -430,7 +430,7 @@
      "from": 0,
      "to": 29,
      "dur": 0.9,
-     "at": 1.64,
+     "at": 1.18,
      "suffix": " Jahre",
      "icon": "none",
      "pos": [
@@ -443,7 +443,7 @@
     {
      "type": "keyword",
      "text": "…kämpfte weiter!",
-     "at": 2.9,
+     "at": 2.11,
      "pos": [
       0.5,
       0.37
@@ -461,7 +461,7 @@
   },
   {
    "type": "map",
-   "start": 7.84,
+   "start": 6.15,
    "camera": {
     "center": [
      131,
@@ -506,7 +506,7 @@
   },
   {
    "type": "stage",
-   "start": 10.29,
+   "start": 8.09,
    "bg": {
     "flat": "#efe5d0"
    },
@@ -538,7 +538,7 @@
      },
      "poses": [
       {
-       "at": 1.51,
+       "at": 1.23,
        "pose": "salute"
       }
      ]
@@ -549,7 +549,7 @@
      "type": "name",
      "title": "Hiroo Onoda",
      "sub": "Leutnant · Japanische Armee",
-     "at": 1.3099999999999998,
+     "at": 1.0299999999999998,
      "pos": [
       0.5,
       0.16
@@ -560,7 +560,7 @@
   },
   {
    "type": "map",
-   "start": 12.39,
+   "start": 9.78,
    "camera": [
     {
      "at": 0,
@@ -571,13 +571,13 @@
      "span": 38
     },
     {
-     "at": 2.09,
+     "at": 1.6900000000000002,
      "center": [
       120.45,
       14.05
      ],
      "span": 2.4,
-     "dur": 1.3900000000000001
+     "dur": 1
     }
    ],
    "regions": [
@@ -628,7 +628,7 @@
      "at": 0.1,
      "dur": 0.9,
      "width": 12,
-     "until": 1.49
+     "until": 1.09
     }
    ],
    "pins": [
@@ -638,7 +638,7 @@
       120.12,
       13.82
      ],
-     "at": 1.99,
+     "at": 1.59,
      "side": "left",
      "color": "yellow"
     },
@@ -648,7 +648,7 @@
       120.98,
       14.6
      ],
-     "at": 2.29,
+     "at": 1.8900000000000001,
      "side": "right",
      "color": "white"
     }
@@ -661,7 +661,7 @@
     {
      "type": "keyword",
      "text": "Insel Lubang",
-     "at": 1.99,
+     "at": 1.59,
      "pos": [
       0.5,
       0.2
@@ -672,7 +672,7 @@
   },
   {
    "type": "stage",
-   "start": 15.7,
+   "start": 12.54,
    "bg": {
     "interior": "war-room"
    },
@@ -688,7 +688,7 @@
      "talk": [
       [
        0,
-       2.42
+       2.13
       ]
      ]
     },
@@ -727,7 +727,7 @@
     {
      "type": "emphasis",
      "text": "ERGIB DICH NIEMALS!",
-     "at": 1.22,
+     "at": 0.93,
      "pos": [
       0.5,
       0.42
@@ -737,7 +737,7 @@
    ],
    "sfx": [
     {
-     "at": 1.22,
+     "at": 0.93,
      "name": "drum",
      "gain": -26
     }
@@ -745,7 +745,7 @@
   },
   {
    "type": "stage",
-   "start": 18.54,
+   "start": 14.91,
    "bg": {
     "sky": "overcast",
     "ground": "grass",
@@ -785,31 +785,21 @@
      "text": "August 1945"
     },
     {
-     "type": "keyword",
-     "text": "Japan kapituliert",
-     "at": 0.1,
-     "pos": [
-      0.5,
-      0.15
-     ],
-     "size": 50
-    },
-    {
      "type": "emphasis",
      "text": "DER KRIEG IST VORBEI",
-     "at": 0.75,
+     "at": 0.3,
      "pos": [
       0.5,
-      0.27
+      0.22
      ],
-     "size": 40,
+     "size": 44,
      "color": "#2e7d32"
     }
    ]
   },
   {
    "type": "stage",
-   "start": 20.6,
+   "start": 16.32,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -829,23 +819,23 @@
    "props": [
     {
      "type": "plane",
-     "x": -0.35,
+     "x": -0.25,
      "y": 0.2,
      "scale": 0.65,
      "color": "#9aa3ad",
-     "moveX": 0.42
+     "moveX": 0.75
     }
    ],
    "layers": [
     {
      "draw": "leaflets",
-     "at": 0.35,
+     "at": 0.1,
      "fadeIn": 0,
      "p": {
       "n": 18,
       "seed": 5,
-      "fall": 2,
-      "stagger": 0.09,
+      "fall": 1.25,
+      "stagger": 0.045,
       "y1a": 0.74,
       "y1b": 0.97
      }
@@ -900,7 +890,7 @@
   },
   {
    "type": "stage",
-   "start": 22.85,
+   "start": 17.81,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -964,7 +954,7 @@
      },
      "poses": [
       {
-       "at": 1.61,
+       "at": 1.35,
        "pose": "fist",
        "expr": "angry",
        "mouth": "shout",
@@ -975,8 +965,8 @@
      ],
      "talk": [
       [
-       1.6600000000000001,
-       2.46
+       1.4000000000000001,
+       2.2
       ]
      ]
     }
@@ -985,7 +975,7 @@
     {
      "type": "bubble",
      "text": "Ein Trick des Feindes!",
-     "at": 1.7100000000000002,
+     "at": 1.4500000000000002,
      "pos": [
       0.6,
       0.36
@@ -996,7 +986,7 @@
   },
   {
    "type": "stage",
-   "start": 26.08,
+   "start": 20.63,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1061,7 +1051,7 @@
   },
   {
    "type": "stage",
-   "start": 27.95,
+   "start": 21.85,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1087,7 +1077,7 @@
      "pose": "idle",
      "poses": [
       {
-       "at": 0.83,
+       "at": 0.71,
        "pose": "surrender",
        "expr": "worried",
        "weapon": null
@@ -1095,7 +1085,7 @@
      ],
      "exit": {
       "to": "left",
-      "at": 1.28,
+      "at": 1.16,
       "dur": 0.9
      }
     },
@@ -1108,7 +1098,7 @@
      "expr": "neutral",
      "poses": [
       {
-       "at": 2.19,
+       "at": 1.9300000000000002,
        "expr": "sad"
       }
      ]
@@ -1122,7 +1112,7 @@
      "pose": "idle",
      "exit": {
       "to": "fade",
-      "at": 1.94,
+      "at": 1.6800000000000002,
       "dur": 0.5
      }
     },
@@ -1135,7 +1125,7 @@
      "pose": "idle",
      "exit": {
       "to": "fade",
-      "at": 2.34,
+      "at": 2.08,
       "dur": 0.5
      }
     }
@@ -1154,7 +1144,7 @@
     {
      "type": "keyword",
      "text": "1950",
-     "at": 0.88,
+     "at": 0.76,
      "pos": [
       0.2,
       0.42
@@ -1164,7 +1154,7 @@
     {
      "type": "keyword",
      "text": "† 1954",
-     "at": 1.94,
+     "at": 1.6800000000000002,
      "pos": [
       0.62,
       0.36
@@ -1175,7 +1165,7 @@
     {
      "type": "keyword",
      "text": "† 1972",
-     "at": 2.34,
+     "at": 2.08,
      "pos": [
       0.84,
       0.44
@@ -1187,7 +1177,7 @@
   },
   {
    "type": "stage",
-   "start": 30.85,
+   "start": 24.6,
    "bg": {
     "sky": "night",
     "ground": "grass",
@@ -1259,7 +1249,7 @@
   },
   {
    "type": "stage",
-   "start": 32.33,
+   "start": 25.76,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1304,7 +1294,7 @@
      "mouth": "o",
      "enter": {
       "from": "left",
-      "at": 1.6300000000000001,
+      "at": 1.21,
       "dur": 0.9
      }
     },
@@ -1318,7 +1308,7 @@
      "expr": "surprised",
      "enter": {
       "from": "right",
-      "at": 1.83,
+      "at": 1.41,
       "dur": 0.9
      }
     }
@@ -1332,7 +1322,7 @@
      "type": "counter",
      "from": 1945,
      "to": 1974,
-     "dur": 1.73,
+     "dur": 1.3099999999999998,
      "at": 0,
      "locale": "es-ES",
      "icon": "none",
@@ -1347,7 +1337,7 @@
      "type": "name",
      "title": "Norio Suzuki",
      "sub": "Abenteurer aus Japan, 24",
-     "at": 3.17,
+     "at": 2.44,
      "pos": [
       0.5,
       0.34
@@ -1365,7 +1355,7 @@
   },
   {
    "type": "stage",
-   "start": 37.1,
+   "start": 29.8,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1413,13 +1403,13 @@
      "expr": "angry",
      "talk": [
       [
-       1.3699999999999999,
-       4.64
+       1.3,
+       3.67
       ]
      ],
      "poses": [
       {
-       "at": 1.42,
+       "at": 1.35,
        "pose": "talk"
       }
      ]
@@ -1438,7 +1428,7 @@
     {
      "type": "bubble",
      "text": "Ohne Befehl? NIEMALS!",
-     "at": 1.3699999999999999,
+     "at": 1.3,
      "pos": [
       0.54,
       0.4
@@ -1448,7 +1438,7 @@
     {
      "type": "caption",
      "text": "„…meines Kommandanten“",
-     "at": 2.55,
+     "at": 2.17,
      "pos": [
       0.5,
       0.15
@@ -1459,7 +1449,7 @@
   },
   {
    "type": "map",
-   "start": 42.06,
+   "start": 34.04,
    "camera": {
     "center": [
      130,
@@ -1549,7 +1539,7 @@
   },
   {
    "type": "stage",
-   "start": 44.23,
+   "start": 35.8,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1577,7 +1567,7 @@
      "talk": [
       [
        0.1,
-       1.5299999999999998
+       1.5599999999999998
       ]
      ]
     },
@@ -1614,7 +1604,7 @@
   },
   {
    "type": "stage",
-   "start": 45.87,
+   "start": 37.46,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1659,7 +1649,7 @@
      "x": 0.6,
      "y": 0.965,
      "scale": 1.25,
-     "at": 1.64
+     "at": 1.45
     }
    ],
    "actors": [
@@ -1685,7 +1675,7 @@
      },
      "poses": [
       {
-       "at": 1.59,
+       "at": 1.4000000000000001,
        "pose": "sad",
        "weapon": null
       }
@@ -1696,7 +1686,7 @@
     {
      "type": "keyword",
      "text": "Er legt die Waffe nieder",
-     "at": 1.39,
+     "at": 1.2,
      "pos": [
       0.5,
       0.18
@@ -1706,7 +1696,7 @@
    ],
    "sfx": [
     {
-     "at": 1.64,
+     "at": 1.45,
      "name": "thunk",
      "gain": -24
     }
@@ -1714,7 +1704,7 @@
   },
   {
    "type": "stage",
-   "start": 48.44,
+   "start": 39.92,
    "bg": {
     "sky": "sunset",
     "ground": "grass",
@@ -1790,7 +1780,7 @@
     {
      "type": "caption",
      "text": "noch immer in Uniform",
-     "at": 1.64,
+     "at": 1.44,
      "pos": [
       0.5,
       0.3
@@ -1801,7 +1791,7 @@
   },
   {
    "type": "stage",
-   "start": 51.73,
+   "start": 42.9,
    "bg": {
     "flat": "#2b2420"
    },
@@ -1847,7 +1837,7 @@
   },
   {
    "type": "stage",
-   "start": 53.73,
+   "start": 44.52,
    "bg": {
     "sky": "day",
     "ground": "grass",
@@ -1895,8 +1885,8 @@
      "front": true,
      "p": {
       "y": 0.3,
-      "clickAt": 2.13,
-      "likeAt": 3.77
+      "clickAt": 1.1,
+      "likeAt": 2
      }
     }
    ],
@@ -1910,21 +1900,33 @@
       0.12
      ],
      "size": 44
+    },
+    {
+     "type": "keyword",
+     "text": "Abonnieren & Like!",
+     "at": 2.25,
+     "pos": [
+      0.5,
+      0.55
+     ],
+     "size": 50,
+     "color": "#ffd54a"
     }
    ],
    "sfx": [
     {
-     "at": 2.13,
+     "at": 1.1,
      "name": "pop",
      "gain": -24
     },
     {
-     "at": 3.77,
+     "at": 2,
      "name": "pop",
      "gain": -24
     }
    ]
   }
  ],
- "duration": 58.69
+ "audio": "voice.mp3",
+ "tail": 3.82
 }

@@ -53,7 +53,10 @@ const W = (phrase, from) => { const r = find(phrase, from != null ? from : CUR);
 const WE = (phrase, from) => find(phrase, from != null ? from : CUR).e;
 
 const S = { title: 'Hiroo Onoda – 29 Jahre im Dschungel', format: 'short', fps: 30, duck: 0.62, sfxLevel: 0, musicLevel: 0, music: [], sfx: [], beds: [], cast: {}, scenes: [] };
-if (has('voice.mp3')) S.audio = 'voice.mp3'; else S.duration = +(DUR + 0.6).toFixed(2);
+const HAS_CTA = SENT.some((s) => /abonniere/i.test(s.text));
+const CTA_TAIL = 3.6; // seconds of visual-only call to action when the recording has none
+const END = HAS_CTA ? DUR + 0.6 : SENT[SENT.length - 1].e + 0.5 + CTA_TAIL;
+if (has('voice.mp3')) { S.audio = 'voice.mp3'; S.tail = +(END - DUR).toFixed(2); } else S.duration = +END.toFixed(2);
 function sc(type, t0, f) { const r = (x) => +(x - t0).toFixed(2); const o = f(r); S.scenes.push(Object.assign({ type, start: +t0.toFixed(2) }, o)); return o; }
 const bed = (from, to, name, gain = -36) => S.beds.push({ from: +from.toFixed(2), to: +to.toFixed(2), name, gain });
 const music = (from, to, mood, gain = -38) => S.music.push({ from: +from.toFixed(2), to: +to.toFixed(2), mood, gain });
@@ -161,13 +164,12 @@ sc('stage', tKurz, (r) => ({
   armies: [{ unit: 'onoda', rows: 2, cols: 6, x0: 0.06, x1: 0.94, yBack: 0.86, yFront: 0.96, scale: 0.55, facing: 'right', pose: 'idle' }],
   overlays: [
     { type: 'date', text: 'August 1945' },
-    { type: 'keyword', text: 'Japan kapituliert', at: 0.1, pos: [0.5, 0.15], size: 50 },
-    { type: 'emphasis', text: 'DER KRIEG IST VORBEI', at: r(tEndet), pos: [0.5, 0.27], size: 40, color: '#2e7d32' },
+    { type: 'emphasis', text: 'DER KRIEG IST VORBEI', at: Math.min(0.3, r(tEndet)), pos: [0.5, 0.22], size: 44, color: '#2e7d32' },
   ],
 }));
 sc('stage', tFlug, (r) => JUNGLE(6, {
-  props: [{ type: 'plane', x: -0.35, y: 0.2, scale: 0.65, color: '#9aa3ad', moveX: 0.42 }],
-  layers: [{ draw: 'leaflets', at: 0.35, fadeIn: 0, p: { n: 18, seed: 5, fall: 2.0, stagger: 0.09, y1a: 0.74, y1b: 0.97 } }, FRONT()],
+  props: [{ type: 'plane', x: -0.25, y: 0.2, scale: 0.65, color: '#9aa3ad', moveX: 0.75 }],
+  layers: [{ draw: 'leaflets', at: 0.1, fadeIn: 0, p: { n: 18, seed: 5, fall: 1.25, stagger: 0.045, y1a: 0.74, y1b: 0.97 } }, FRONT()],
   actors: [{ id: 'onoda', x: 0.22, y: 0.97, scale: 0.9, pose: 'idle', expr: 'surprised', look: 2 }],
   overlays: [{ type: 'keyword', text: 'Flugblätter', at: 0.1, pos: [0.5, 0.36], size: 56 }, { type: 'caption', text: '„Der Krieg ist vorbei!“', at: 0.8, pos: [0.5, 0.45], size: 30 }],
   beds: [{ from: 0, name: 'plane', gain: -32 }],
@@ -279,7 +281,10 @@ sc('stage', tNach, (r) => ({
 music(tErst - 0.2, WE('Uniform') + 0.6, 'sad', -38);
 
 // ================================================================= 7. question + call to action
-const tWaerst = W('Wärst du'), tWenn = W('Wenn dir das Video'), tAbo = W('abonniere'), tLike = W('Like');
+const tWaerst = W('Wärst du');
+let tWenn, tAbo, tLike;
+if (HAS_CTA) { tWenn = W('Wenn dir das Video'); tAbo = W('abonniere'); tLike = W('Like'); }
+else { tWenn = WE('geblieben') + 0.5; tAbo = tWenn + 0.75; tLike = tWenn + 1.85; }
 sc('stage', tWaerst, (r) => ({
   bg: { flat: '#2b2420' }, ambience: 'none', transition: 'fade',
   actors: [{ id: 'onoda74', x: 0.5, y: 0.95, scale: 1.15, pose: 'idle', expr: 'neutral', look: 0, weapon: { type: 'rifle-upright' } }],
@@ -291,18 +296,18 @@ sc('stage', tWenn, (r) => JUNGLE(23, {
     { id: 'suzuki', x: 0.74, y: 0.97, scale: 0.92, facing: 'left', pose: 'wave', expr: 'happy', mouth: 'smile', weapon: null },
   ],
   layers: [{ draw: 'subscribeV', at: 0.1, fadeIn: 0, front: true, p: { y: 0.3, clickAt: r(tAbo) + 0.35, likeAt: r(tLike) + 0.15 } }],
-  overlays: [{ type: 'keyword', text: 'Hat dir das Video gefallen?', at: 0.05, pos: [0.5, 0.12], size: 44 }],
+  overlays: [{ type: 'keyword', text: 'Hat dir das Video gefallen?', at: 0.05, pos: [0.5, 0.12], size: 44 }].concat(HAS_CTA ? [] : [{ type: 'keyword', text: 'Abonnieren & Like!', at: r(tLike) + 0.4, pos: [0.5, 0.55], size: 50, color: C.gold }]),
   sfx: [{ at: r(tAbo) + 0.35, name: 'pop', gain: -24 }, { at: r(tLike) + 0.15, name: 'pop', gain: -24 }],
 }));
-music(tWaerst - 0.1, DUR + 0.6, 'asian', -40);
+music(tWaerst - 0.1, END, 'asian', HAS_CTA ? -40 : -36);
 
 // jungle ambience under every jungle scene, wind elsewhere is off
-S.scenes.forEach((s, i) => { if (s.bgLayers && s.bgLayers.some((l) => l.draw === 'jungleBack')) { const end = i + 1 < S.scenes.length ? S.scenes[i + 1].start : DUR + 0.6; bed(s.start, end, 'jungle', -37); } });
+S.scenes.forEach((s, i) => { if (s.bgLayers && s.bgLayers.some((l) => l.draw === 'jungleBack')) { const end = i + 1 < S.scenes.length ? S.scenes[i + 1].start : END; bed(s.start, end, 'jungle', -37); } });
 
 // vertical frame: characters bigger than the engine default
 const ACTOR_K = 1.3;
 S.scenes.forEach((s) => (s.actors || []).forEach((a) => { a.scale = +((a.scale || 1) * ACTOR_K).toFixed(3); }));
 
 fs.writeFileSync(path.join(DIR, 'script.json'), JSON.stringify(S, null, 1));
-console.log(`timing: ${SOURCE}; scenes: ${S.scenes.length}; length ${(S.duration || DUR + 0.6).toFixed(1)}s`);
+console.log(`timing: ${SOURCE}; scenes: ${S.scenes.length}; length ${END.toFixed(1)}s; spoken CTA: ${HAS_CTA}`);
 S.scenes.forEach((s, i) => console.log(String(i).padStart(2), s.start.toFixed(2).padStart(6), s.type));
