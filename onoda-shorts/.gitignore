@@ -1,0 +1,7 @@
+out/
+*.mp4
+*.mp3
+*.wav
+stills*/
+__pycache__/
+thumb_src.json

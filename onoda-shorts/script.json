@@ -1,0 +1,1930 @@
+{
+ "title": "Hiroo Onoda – 29 Jahre im Dschungel",
+ "format": "short",
+ "fps": 30,
+ "duck": 0.62,
+ "sfxLevel": 0,
+ "musicLevel": 0,
+ "music": [
+  {
+   "from": 0,
+   "to": 17.9,
+   "mood": "asian",
+   "gain": -40
+  },
+  {
+   "from": 18.34,
+   "to": 23.25,
+   "mood": "tension",
+   "gain": -40
+  },
+  {
+   "from": 27.75,
+   "to": 33.85,
+   "mood": "sad",
+   "gain": -38
+  },
+  {
+   "from": 45.67,
+   "to": 52.01,
+   "mood": "sad",
+   "gain": -38
+  },
+  {
+   "from": 51.63,
+   "to": 58.69,
+   "mood": "asian",
+   "gain": -40
+  }
+ ],
+ "sfx": [],
+ "beds": [
+  {
+   "from": 4.1,
+   "to": 7.84,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 20.6,
+   "to": 22.85,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 22.85,
+   "to": 26.08,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 26.08,
+   "to": 27.95,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 27.95,
+   "to": 30.85,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 30.85,
+   "to": 32.33,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 32.33,
+   "to": 37.1,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 37.1,
+   "to": 42.06,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 44.23,
+   "to": 45.87,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 45.87,
+   "to": 48.44,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 48.44,
+   "to": 51.73,
+   "name": "jungle",
+   "gain": -37
+  },
+  {
+   "from": 53.73,
+   "to": 58.69,
+   "name": "jungle",
+   "gain": -37
+  }
+ ],
+ "cast": {
+  "onoda": {
+   "skin": "#f2c9a0",
+   "hair": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-48,-338C-50,-392 48,-392 48,-338Z\" fill=\"#7d6c40\" stroke=\"#3a2a20\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M-30,-342H58C52,-330 12,-328 -30,-334Z\" fill=\"#5c4f2e\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M4,-375L6.2,-367.1L12.6,-366.8L7.6,-362.8L9.3,-356.7L4,-360.2L-1.3,-356.7L0.4,-362.8L-4.6,-366.8L1.8,-367.1Z\" fill=\"#e3b23c\" stroke=\"#3a2a20\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>"
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#9a8a6a",
+   "trousers": "#8a7a4c",
+   "puttees": "#8a7a4c",
+   "shoes": "#4a3020",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/>",
+   "weapon": {
+    "type": "rifle-upright"
+   }
+  },
+  "onoda74": {
+   "skin": "#f2c9a0",
+   "hair": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-48,-338C-50,-392 48,-392 48,-338Z\" fill=\"#7d6c40\" stroke=\"#3a2a20\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M-30,-342H58C52,-330 12,-328 -30,-334Z\" fill=\"#5c4f2e\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M4,-375L6.2,-367.1L12.6,-366.8L7.6,-362.8L9.3,-356.7L4,-360.2L-1.3,-356.7L0.4,-362.8L-4.6,-366.8L1.8,-367.1Z\" fill=\"#e3b23c\" stroke=\"#3a2a20\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>"
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#9a8a6a",
+   "trousers": "#8a7a4c",
+   "puttees": "#8a7a4c",
+   "shoes": "#4a3020",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"-26\" y=\"-214\" width=\"18\" height=\"15\" fill=\"#a3925f\" stroke=\"#3a2a20\" stroke-width=\"1.8\" transform=\"rotate(-8 -17 -206)\"/><rect x=\"12\" y=\"-190\" width=\"16\" height=\"13\" fill=\"#6f6238\" stroke=\"#3a2a20\" stroke-width=\"1.8\" transform=\"rotate(10 20 -183)\"/>",
+   "weapon": {
+    "type": "rifle-upright"
+   }
+  },
+  "akatsu": {
+   "skin": "#eec39a",
+   "hair": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-48,-338C-50,-392 48,-392 48,-338Z\" fill=\"#7d6c40\" stroke=\"#3a2a20\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M-30,-342H58C52,-330 12,-328 -30,-334Z\" fill=\"#5c4f2e\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M4,-375L6.2,-367.1L12.6,-366.8L7.6,-362.8L9.3,-356.7L4,-360.2L-1.3,-356.7L0.4,-362.8L-4.6,-366.8L1.8,-367.1Z\" fill=\"#e3b23c\" stroke=\"#3a2a20\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>"
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#9a8a6a",
+   "trousers": "#8a7a4c",
+   "puttees": "#8a7a4c",
+   "shoes": "#4a3020",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/>",
+   "weapon": {
+    "type": "rifle-upright"
+   }
+  },
+  "shimada": {
+   "skin": "#e9bd93",
+   "hair": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-48,-338C-50,-392 48,-392 48,-338Z\" fill=\"#7d6c40\" stroke=\"#3a2a20\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M-30,-342H58C52,-330 12,-328 -30,-334Z\" fill=\"#5c4f2e\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M4,-375L6.2,-367.1L12.6,-366.8L7.6,-362.8L9.3,-356.7L4,-360.2L-1.3,-356.7L0.4,-362.8L-4.6,-366.8L1.8,-367.1Z\" fill=\"#e3b23c\" stroke=\"#3a2a20\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>"
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#9a8a6a",
+   "trousers": "#8a7a4c",
+   "puttees": "#8a7a4c",
+   "shoes": "#4a3020",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/>",
+   "weapon": {
+    "type": "rifle-upright"
+   },
+   "mustache": "thin"
+  },
+  "kozuka": {
+   "skin": "#f0c69c",
+   "hair": "short",
+   "hairColor": "black",
+   "headwear": {
+    "type": "svg",
+    "svg": "<path d=\"M-48,-338C-50,-392 48,-392 48,-338Z\" fill=\"#7d6c40\" stroke=\"#3a2a20\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M-30,-342H58C52,-330 12,-328 -30,-334Z\" fill=\"#5c4f2e\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M4,-375L6.2,-367.1L12.6,-366.8L7.6,-362.8L9.3,-356.7L4,-360.2L-1.3,-356.7L0.4,-362.8L-4.6,-366.8L1.8,-367.1Z\" fill=\"#e3b23c\" stroke=\"#3a2a20\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>"
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#9a8a6a",
+   "trousers": "#8a7a4c",
+   "puttees": "#8a7a4c",
+   "shoes": "#4a3020",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/>",
+   "weapon": {
+    "type": "rifle-upright"
+   }
+  },
+  "taniguchi44": {
+   "skin": "#edc298",
+   "hairColor": "black",
+   "mustache": "thin",
+   "headwear": {
+    "type": "peaked-cap",
+    "color": "#7d6c40",
+    "band": "#a8242a",
+    "emblem": {
+     "type": "star",
+     "color": "#e3b23c"
+    }
+   },
+   "garment": "jacket",
+   "color": "#8a7a4c",
+   "pockets": true,
+   "belt": "#5a3a22",
+   "buckle": "#c9a24a",
+   "trousers": "#8a7a4c",
+   "boots": "#4a3020",
+   "bootsHigh": true,
+   "epaulettes": "#c9a24a",
+   "extra": "<rect x=\"-24\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/><rect x=\"11\" y=\"-278\" width=\"13\" height=\"9\" fill=\"#c62828\" stroke=\"#3a2a20\" stroke-width=\"1.6\"/>"
+  },
+  "taniguchi74": {
+   "skin": "#e8bd94",
+   "hair": "balding",
+   "hairColor": "grey",
+   "mustache": "thin",
+   "beardColor": "grey",
+   "glasses": true,
+   "garment": "jacket",
+   "color": "#5a5f6a",
+   "lapels": "#474c57",
+   "tie": "#7a1f1f",
+   "trousers": "#5a5f6a",
+   "shoes": "#222",
+   "weapon": {
+    "type": "scroll"
+   }
+  },
+  "suzuki": {
+   "skin": "#f2c9a0",
+   "hair": "shoulder",
+   "hairColor": "black",
+   "garment": "shirt",
+   "color": "#d9773a",
+   "trousers": "#3d5a80",
+   "shoes": "#5a3a22",
+   "weapon": {
+    "type": "svg",
+    "svg": "<g transform=\"translate(6,-6)\"><rect x=\"-16\" y=\"-21\" width=\"12\" height=\"8\" fill=\"#2b2b2b\" stroke=\"#3a2a20\" stroke-width=\"2\"/><rect x=\"-20\" y=\"-14\" width=\"40\" height=\"26\" rx=\"4\" fill=\"#2b2b2b\" stroke=\"#3a2a20\" stroke-width=\"2.6\"/><circle cx=\"3\" cy=\"-1\" r=\"9\" fill=\"#7d8a96\" stroke=\"#3a2a20\" stroke-width=\"2.4\"/><circle cx=\"3\" cy=\"-1\" r=\"4\" fill=\"#2b2b2b\"/></g>"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "map",
+   "start": 0,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      138,
+      24
+     ],
+     "span": 62
+    },
+    {
+     "at": 4.1,
+     "center": [
+      134,
+      30
+     ],
+     "span": 40,
+     "dur": 4.1
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "Japan"
+     ],
+     "color": "#c62828",
+     "opacity": 0.62,
+     "at": 0.15,
+     "label": "Japan",
+     "labelAt": [
+      141.5,
+      41.5
+     ],
+     "size": 30
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pazifik",
+     "pos": [
+      150,
+      22
+     ],
+     "at": 0.3,
+     "size": 26
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "1945",
+     "at": 0
+    },
+    {
+     "type": "keyword",
+     "text": "Zweiter Weltkrieg",
+     "at": 0.1,
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 52
+    },
+    {
+     "type": "emphasis",
+     "text": "ENDE: 1945",
+     "at": 1.88,
+     "pos": [
+      0.5,
+      0.27
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 4.1,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 4
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 4
+     }
+    }
+   ],
+   "transition": "flash",
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.18,
+      "focus": [
+       0.5,
+       0.7
+      ]
+     },
+     {
+      "at": 0.2,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ],
+      "dur": 2.4
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "y": 0.93,
+     "scale": 1.534,
+     "pose": "aim",
+     "expr": "angry",
+     "weapon": {
+      "type": "rifle"
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "jungleFront",
+     "front": true,
+     "fadeIn": 0,
+     "p": {}
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Doch EIN Soldat…",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.13
+     ],
+     "size": 52
+    },
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 29,
+     "dur": 0.9,
+     "at": 1.64,
+     "suffix": " Jahre",
+     "icon": "none",
+     "pos": [
+      0.5,
+      0.27
+     ],
+     "size": 96,
+     "color": "#ffd54a"
+    },
+    {
+     "type": "keyword",
+     "text": "…kämpfte weiter!",
+     "at": 2.9,
+     "pos": [
+      0.5,
+      0.37
+     ],
+     "size": 50
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "gunshot",
+     "gain": -27
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 7.84,
+   "camera": {
+    "center": [
+     131,
+     26
+    ],
+    "span": 40
+   },
+   "regions": [
+    {
+     "countries": [
+      "Japan"
+     ],
+     "color": "#c62828",
+     "opacity": 0.62,
+     "at": 0
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "1944"
+    },
+    {
+     "type": "anim",
+     "draw": "bigDate",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "text": "1944",
+      "y": 0.22,
+      "size": 96
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 10.29,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "flagpole",
+     "x": 0.76,
+     "y": 0.9,
+     "scale": 1.1,
+     "color": "#ffffff",
+     "emblem": {
+      "type": "rising-sun",
+      "color": "#c62828"
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.42,
+     "y": 0.92,
+     "scale": 1.56,
+     "pose": "idle",
+     "expr": "neutral",
+     "enter": {
+      "from": "pop",
+      "at": 0
+     },
+     "poses": [
+      {
+       "at": 1.51,
+       "pose": "salute"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "title": "Hiroo Onoda",
+     "sub": "Leutnant · Japanische Armee",
+     "at": 1.3099999999999998,
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 12.39,
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      131,
+      25
+     ],
+     "span": 38
+    },
+    {
+     "at": 2.09,
+     "center": [
+      120.45,
+      14.05
+     ],
+     "span": 2.4,
+     "dur": 1.3900000000000001
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "Japan"
+     ],
+     "color": "#c62828",
+     "opacity": 0.62,
+     "at": 0
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "color": "#e3b23c",
+     "opacity": 0.62,
+     "at": 0.25,
+     "label": "Philippinen",
+     "labelAt": [
+      124.5,
+      9.5
+     ],
+     "size": 28
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       139.7,
+       35.7
+      ],
+      [
+       131,
+       27
+      ],
+      [
+       124,
+       19
+      ],
+      [
+       120.4,
+       14.3
+      ]
+     ],
+     "color": "red",
+     "at": 0.1,
+     "dur": 0.9,
+     "width": 12,
+     "until": 1.49
+    }
+   ],
+   "pins": [
+    {
+     "label": "Lubang",
+     "pos": [
+      120.12,
+      13.82
+     ],
+     "at": 1.99,
+     "side": "left",
+     "color": "yellow"
+    },
+    {
+     "label": "Manila",
+     "pos": [
+      120.98,
+      14.6
+     ],
+     "at": 2.29,
+     "side": "right",
+     "color": "white"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "1944"
+    },
+    {
+     "type": "keyword",
+     "text": "Insel Lubang",
+     "at": 1.99,
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 15.7,
+   "bg": {
+    "interior": "war-room"
+   },
+   "ambience": "none",
+   "actors": [
+    {
+     "id": "taniguchi44",
+     "x": 0.27,
+     "y": 0.92,
+     "scale": 1.365,
+     "pose": "point",
+     "expr": "angry",
+     "talk": [
+      [
+       0,
+       2.42
+      ]
+     ]
+    },
+    {
+     "id": "onoda",
+     "x": 0.74,
+     "y": 0.92,
+     "scale": 1.365,
+     "facing": "left",
+     "pose": "salute",
+     "expr": "neutral"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "title": "Major Taniguchi",
+     "sub": "sein Kommandant",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "size": 34
+    },
+    {
+     "type": "keyword",
+     "text": "Sein Befehl:",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.07
+     ],
+     "size": 46
+    },
+    {
+     "type": "emphasis",
+     "text": "ERGIB DICH NIEMALS!",
+     "at": 1.22,
+     "pos": [
+      0.5,
+      0.42
+     ],
+     "size": 46
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.22,
+     "name": "drum",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 18.54,
+   "bg": {
+    "sky": "overcast",
+    "ground": "grass",
+    "horizon": 0.66,
+    "seed": 8,
+    "backdrop": "hills"
+   },
+   "ambience": "none",
+   "props": [
+    {
+     "type": "flagpole",
+     "x": 0.5,
+     "y": 0.8,
+     "scale": 1.25,
+     "color": "#ffffff",
+     "emblem": null,
+     "at": 0.1
+    }
+   ],
+   "armies": [
+    {
+     "unit": "onoda",
+     "rows": 2,
+     "cols": 6,
+     "x0": 0.06,
+     "x1": 0.94,
+     "yBack": 0.86,
+     "yFront": 0.96,
+     "scale": 0.55,
+     "facing": "right",
+     "pose": "idle"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "August 1945"
+    },
+    {
+     "type": "keyword",
+     "text": "Japan kapituliert",
+     "at": 0.1,
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 50
+    },
+    {
+     "type": "emphasis",
+     "text": "DER KRIEG IST VORBEI",
+     "at": 0.75,
+     "pos": [
+      0.5,
+      0.27
+     ],
+     "size": 40,
+     "color": "#2e7d32"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 20.6,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 6
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 6
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "plane",
+     "x": -0.35,
+     "y": 0.2,
+     "scale": 0.65,
+     "color": "#9aa3ad",
+     "moveX": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "draw": "leaflets",
+     "at": 0.35,
+     "fadeIn": 0,
+     "p": {
+      "n": 18,
+      "seed": 5,
+      "fall": 2,
+      "stagger": 0.09,
+      "y1a": 0.74,
+      "y1b": 0.97
+     }
+    },
+    {
+     "draw": "jungleFront",
+     "front": true,
+     "fadeIn": 0,
+     "p": {}
+    }
+   ],
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.22,
+     "y": 0.97,
+     "scale": 1.17,
+     "pose": "idle",
+     "expr": "surprised",
+     "look": 2
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Flugblätter",
+     "at": 0.1,
+     "pos": [
+      0.5,
+      0.36
+     ],
+     "size": 56
+    },
+    {
+     "type": "caption",
+     "text": "„Der Krieg ist vorbei!“",
+     "at": 0.8,
+     "pos": [
+      0.5,
+      0.45
+     ],
+     "size": 30
+    }
+   ],
+   "beds": [
+    {
+     "from": 0,
+     "name": "plane",
+     "gain": -32
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 22.85,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 7
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 7
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ]
+     },
+     {
+      "at": 0.2,
+      "zoom": 1.22,
+      "focus": [
+       0.5,
+       0.66
+      ],
+      "dur": 2
+     }
+    ]
+   },
+   "layers": [
+    {
+     "draw": "leaflets",
+     "fadeIn": 0,
+     "p": {
+      "n": 9,
+      "seed": 11,
+      "still": true,
+      "y1a": 0.86,
+      "y1b": 0.98
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "y": 0.93,
+     "scale": 1.495,
+     "pose": "read",
+     "expr": "neutral",
+     "weapon": {
+      "type": "letter"
+     },
+     "poses": [
+      {
+       "at": 1.61,
+       "pose": "fist",
+       "expr": "angry",
+       "mouth": "shout",
+       "weapon": {
+        "type": "letter"
+       }
+      }
+     ],
+     "talk": [
+      [
+       1.6600000000000001,
+       2.46
+      ]
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "bubble",
+     "text": "Ein Trick des Feindes!",
+     "at": 1.7100000000000002,
+     "pos": [
+      0.6,
+      0.36
+     ],
+     "size": 32
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 26.08,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 9
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 9
+     }
+    }
+   ],
+   "dark": 0.25,
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.38,
+     "y": 0.95,
+     "scale": 1.3,
+     "pose": "idle",
+     "expr": "angry",
+     "moves": [
+      {
+       "at": 0.1,
+       "to": 0.72,
+       "dur": 1.6
+      }
+     ],
+     "exit": {
+      "to": "fade",
+      "at": 1.1,
+      "dur": 0.6
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "jungleFront",
+     "front": true,
+     "fadeIn": 0,
+     "p": {
+      "s": 1.15
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "…und bleibt im Dschungel",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.18
+     ],
+     "size": 48
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 27.95,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 12
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 12
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "akatsu",
+     "x": 0.16,
+     "y": 0.94,
+     "scale": 1.105,
+     "pose": "idle",
+     "poses": [
+      {
+       "at": 0.83,
+       "pose": "surrender",
+       "expr": "worried",
+       "weapon": null
+      }
+     ],
+     "exit": {
+      "to": "left",
+      "at": 1.28,
+      "dur": 0.9
+     }
+    },
+    {
+     "id": "onoda",
+     "x": 0.4,
+     "y": 0.95,
+     "scale": 1.17,
+     "pose": "idle",
+     "expr": "neutral",
+     "poses": [
+      {
+       "at": 2.19,
+       "expr": "sad"
+      }
+     ]
+    },
+    {
+     "id": "shimada",
+     "x": 0.63,
+     "y": 0.94,
+     "scale": 1.105,
+     "facing": "left",
+     "pose": "idle",
+     "exit": {
+      "to": "fade",
+      "at": 1.94,
+      "dur": 0.5
+     }
+    },
+    {
+     "id": "kozuka",
+     "x": 0.85,
+     "y": 0.94,
+     "scale": 1.105,
+     "facing": "left",
+     "pose": "idle",
+     "exit": {
+      "to": "fade",
+      "at": 2.34,
+      "dur": 0.5
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Seine Kameraden",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.14
+     ],
+     "size": 50
+    },
+    {
+     "type": "keyword",
+     "text": "1950",
+     "at": 0.88,
+     "pos": [
+      0.2,
+      0.42
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "text": "† 1954",
+     "at": 1.94,
+     "pos": [
+      0.62,
+      0.36
+     ],
+     "size": 40,
+     "color": "#ff8a80"
+    },
+    {
+     "type": "keyword",
+     "text": "† 1972",
+     "at": 2.34,
+     "pos": [
+      0.84,
+      0.44
+     ],
+     "size": 40,
+     "color": "#ff8a80"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 30.85,
+   "bg": {
+    "sky": "night",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 13
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 13
+     }
+    }
+   ],
+   "dark": 0.18,
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.35,
+      "focus": [
+       0.5,
+       0.72
+      ]
+     },
+     {
+      "at": 0.1,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ],
+      "dur": 2.2
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "onoda",
+     "x": 0.5,
+     "y": 0.94,
+     "scale": 1.235,
+     "pose": "sad",
+     "expr": "sad"
+    }
+   ],
+   "layers": [
+    {
+     "draw": "jungleFront",
+     "front": true,
+     "fadeIn": 0,
+     "p": {}
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "allein.",
+     "at": 0.15,
+     "pos": [
+      0.5,
+      0.32
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 32.33,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 15
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 15
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "tent",
+     "x": 0.14,
+     "y": 0.86,
+     "scale": 0.75,
+     "color": "#3d6fa8",
+     "at": 0
+    },
+    {
+     "type": "campfire",
+     "x": 0.34,
+     "y": 0.92,
+     "scale": 0.8,
+     "at": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "suzuki",
+     "x": 0.3,
+     "y": 0.96,
+     "scale": 1.235,
+     "pose": "present",
+     "expr": "surprised",
+     "mouth": "o",
+     "enter": {
+      "from": "left",
+      "at": 1.6300000000000001,
+      "dur": 0.9
+     }
+    },
+    {
+     "id": "onoda74",
+     "x": 0.74,
+     "y": 0.95,
+     "scale": 1.3,
+     "facing": "left",
+     "pose": "idle",
+     "expr": "surprised",
+     "enter": {
+      "from": "right",
+      "at": 1.83,
+      "dur": 0.9
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "1974"
+    },
+    {
+     "type": "counter",
+     "from": 1945,
+     "to": 1974,
+     "dur": 1.73,
+     "at": 0,
+     "locale": "es-ES",
+     "icon": "none",
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 100,
+     "color": "#ffd54a"
+    },
+    {
+     "type": "name",
+     "title": "Norio Suzuki",
+     "sub": "Abenteurer aus Japan, 24",
+     "at": 3.17,
+     "pos": [
+      0.5,
+      0.34
+     ],
+     "size": 36
+    }
+   ],
+   "beds": [
+    {
+     "from": 0,
+     "name": "fire",
+     "gain": -40
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 37.1,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 16
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 16
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ]
+     },
+     {
+      "at": 0.2,
+      "zoom": 1.12,
+      "focus": [
+       0.42,
+       0.64
+      ],
+      "dur": 2.5
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "onoda74",
+     "x": 0.3,
+     "y": 0.95,
+     "scale": 1.365,
+     "pose": "fold",
+     "expr": "angry",
+     "talk": [
+      [
+       1.3699999999999999,
+       4.64
+      ]
+     ],
+     "poses": [
+      {
+       "at": 1.42,
+       "pose": "talk"
+      }
+     ]
+    },
+    {
+     "id": "suzuki",
+     "x": 0.74,
+     "y": 0.96,
+     "scale": 1.274,
+     "facing": "left",
+     "pose": "idle",
+     "expr": "worried"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "bubble",
+     "text": "Ohne Befehl? NIEMALS!",
+     "at": 1.3699999999999999,
+     "pos": [
+      0.54,
+      0.4
+     ],
+     "size": 34
+    },
+    {
+     "type": "caption",
+     "text": "„…meines Kommandanten“",
+     "at": 2.55,
+     "pos": [
+      0.5,
+      0.15
+     ],
+     "size": 30
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 42.06,
+   "camera": {
+    "center": [
+     130,
+     25
+    ],
+    "span": 36
+   },
+   "regions": [
+    {
+     "countries": [
+      "Japan"
+     ],
+     "color": "#c62828",
+     "opacity": 0.62,
+     "at": 0
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "color": "#e3b23c",
+     "opacity": 0.62,
+     "at": 0
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       139.7,
+       35.7
+      ],
+      [
+       131,
+       27
+      ],
+      [
+       124,
+       19
+      ],
+      [
+       120.4,
+       14.3
+      ]
+     ],
+     "color": "yellow",
+     "at": 0.15,
+     "dur": 1.1,
+     "width": 12
+    }
+   ],
+   "pins": [
+    {
+     "label": "Lubang",
+     "pos": [
+      120.12,
+      13.82
+     ],
+     "at": 0.1,
+     "side": "left",
+     "color": "yellow"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "text": "März 1974"
+    },
+    {
+     "type": "keyword",
+     "text": "sein alter Kommandant",
+     "at": 0.2,
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 46
+    }
+   ],
+   "beds": [
+    {
+     "from": 0,
+     "name": "plane",
+     "gain": -34
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 44.23,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 18
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 18
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "taniguchi74",
+     "x": 0.28,
+     "y": 0.95,
+     "scale": 1.3,
+     "pose": "read",
+     "expr": "neutral",
+     "talk": [
+      [
+       0.1,
+       1.5299999999999998
+      ]
+     ]
+    },
+    {
+     "id": "onoda74",
+     "x": 0.72,
+     "y": 0.95,
+     "scale": 1.326,
+     "facing": "left",
+     "pose": "idle",
+     "expr": "surprised",
+     "poses": [
+      {
+       "at": 0.5,
+       "pose": "salute",
+       "expr": "neutral"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "name",
+     "title": "Yoshimi Taniguchi",
+     "sub": "sein Kommandant von 1944",
+     "at": 0.1,
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 45.87,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 19
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 19
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ]
+     },
+     {
+      "at": 0.2,
+      "zoom": 1.18,
+      "focus": [
+       0.56,
+       0.66
+      ],
+      "dur": 1.8
+     }
+    ]
+   },
+   "props": [
+    {
+     "type": "svg",
+     "svg": "<g transform=\"translate(0,-10)\"><path d=\"M-96,-6H74V2H-72L-84,16H-102L-98,0Z\" fill=\"#7a4b2a\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"-72\" y=\"-10\" width=\"146\" height=\"6\" fill=\"#444\" stroke=\"#3a2a20\" stroke-width=\"2\"/></g>",
+     "x": 0.6,
+     "y": 0.965,
+     "scale": 1.25,
+     "at": 1.64
+    }
+   ],
+   "actors": [
+    {
+     "id": "taniguchi74",
+     "x": 0.2,
+     "y": 0.95,
+     "scale": 1.235,
+     "pose": "idle",
+     "expr": "sad",
+     "weapon": null
+    },
+    {
+     "id": "onoda74",
+     "x": 0.6,
+     "y": 0.95,
+     "scale": 1.404,
+     "facing": "left",
+     "pose": "present",
+     "expr": "sad",
+     "weapon": {
+      "type": "rifle"
+     },
+     "poses": [
+      {
+       "at": 1.59,
+       "pose": "sad",
+       "weapon": null
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Er legt die Waffe nieder",
+     "at": 1.39,
+     "pos": [
+      0.5,
+      0.18
+     ],
+     "size": 46
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.64,
+     "name": "thunk",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 48.44,
+   "bg": {
+    "sky": "sunset",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 21
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 21
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.62
+      ]
+     },
+     {
+      "at": 0.1,
+      "zoom": 1.12,
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "dur": 3
+     }
+    ]
+   },
+   "grade": [
+    {
+     "at": 0.2,
+     "sepia": 0.3,
+     "sat": 0.9,
+     "dur": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "onoda74",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 1.56,
+     "pose": "salute",
+     "expr": "neutral",
+     "weapon": null
+    }
+   ],
+   "overlays": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 29,
+     "dur": 1,
+     "at": 0,
+     "suffix": " Jahre",
+     "icon": "none",
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 100,
+     "color": "#ffd54a"
+    },
+    {
+     "type": "caption",
+     "text": "noch immer in Uniform",
+     "at": 1.64,
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 51.73,
+   "bg": {
+    "flat": "#2b2420"
+   },
+   "ambience": "none",
+   "transition": "fade",
+   "actors": [
+    {
+     "id": "onoda74",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 1.495,
+     "pose": "idle",
+     "expr": "neutral",
+     "look": 0,
+     "weapon": {
+      "type": "rifle-upright"
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Wärst DU",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 74,
+     "color": "#ffd54a"
+    },
+    {
+     "type": "keyword",
+     "text": "so treu geblieben?",
+     "at": 0.35,
+     "pos": [
+      0.5,
+      0.26
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 53.73,
+   "bg": {
+    "sky": "day",
+    "ground": "grass",
+    "horizon": 0.64,
+    "seed": 23
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "jungleBack",
+     "p": {
+      "hz": 0.64,
+      "seed": 23
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "onoda74",
+     "x": 0.28,
+     "y": 0.97,
+     "scale": 1.235,
+     "pose": "wave",
+     "expr": "happy",
+     "mouth": "smile",
+     "weapon": null
+    },
+    {
+     "id": "suzuki",
+     "x": 0.74,
+     "y": 0.97,
+     "scale": 1.196,
+     "facing": "left",
+     "pose": "wave",
+     "expr": "happy",
+     "mouth": "smile",
+     "weapon": null
+    }
+   ],
+   "layers": [
+    {
+     "draw": "subscribeV",
+     "at": 0.1,
+     "fadeIn": 0,
+     "front": true,
+     "p": {
+      "y": 0.3,
+      "clickAt": 2.13,
+      "likeAt": 3.77
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "text": "Hat dir das Video gefallen?",
+     "at": 0.05,
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 44
+    }
+   ],
+   "sfx": [
+    {
+     "at": 2.13,
+     "name": "pop",
+     "gain": -24
+    },
+    {
+     "at": 3.77,
+     "name": "pop",
+     "gain": -24
+    }
+   ]
+  }
+ ],
+ "duration": 58.69
+}
