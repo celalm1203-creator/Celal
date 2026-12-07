@@ -574,6 +574,125 @@ def music(mood, dur, seed=0):
     return fade(out, 1.5, 2.5)
 
 
+
+# ---------------------------------------------------------------- composed score (Onoda short): Japanese "in" scale
+# koto (Karplus-Strong), taiko, shime ticks, shakuhachi-like flute, soft pads. One continuous piece whose sections
+# follow the story: [{"at": s, "style": intro|march|tension|sad|build|climax|still|outro, "hits": [s...]}]
+IN_SCALE, YO_SCALE = [0, 1, 5, 7, 8], [0, 2, 5, 7, 9]
+
+
+def score(sections, dur, seed=0):
+    r = RNG(seed); n = int((dur + 4) * SR); out = np.zeros(n)
+    ROOT = 52  # E3
+    eighth = 0.35; bar = eighth * 8
+
+    def deg(d, scale=IN_SCALE, base=ROOT):
+        return base + 12 * (d // len(scale)) + scale[d % len(scale)]
+
+    def rs():
+        return int(r.integers(1e6))
+
+    def koto(buf, t, m, vel=0.3, ln=1.8):
+        place(buf, tone(mtof(m), ln, "pluck", rs()) * vel, t)
+
+    def taiko(buf, t, vel=0.5, f0=56):
+        place(buf, drum(rs(), f0) * vel, t)
+
+    def shime(buf, t, vel=0.05):
+        m = int(0.07 * SR)
+        place(buf, fft_filter(noise(m, rs()), lo=1800, hi=6500) * np.exp(-np.arange(m) / SR / 0.014) * vel, t)
+
+    def pad(buf, t, ms, ln, vel=0.1):
+        for m in ms:
+            place(buf, tone(mtof(m), ln, "pad", rs()) * vel, t)
+
+    def flute(buf, t, m, ln, vel=0.2):
+        x = tone(mtof(m), ln, "flute", rs())
+        k = np.arange(len(x)) / SR  # breathy swell + slight pitch fall-in is implied by the attack
+        place(buf, x * np.minimum(1, k / 0.25) * vel, t)
+
+    CHORDS = [[40, 47, 52], [45, 48, 52], [41, 45, 48], [40, 47, 52]]
+    OST = [5, 3, 4, 3, 5, 3, 2, 3]  # E4 B3 C4 B3 E4 B3 A3 B3
+
+    bounds = [(sc["at"], sections[i + 1]["at"] if i + 1 < len(sections) else dur, sc) for i, sc in enumerate(sections)]
+    for a, b, sc in bounds:
+        st, L = sc["style"], b - a
+        buf = np.zeros(n)
+        nb = max(1, int(np.ceil(L / bar)))
+        if st == "intro":
+            pad(buf, a, [40, 47, 52], L + 2.0, 0.13)
+            taiko(buf, a, 0.95, 48)
+            for i, d in enumerate([10, 9, 8, 7, 6, 5]):
+                koto(buf, a + 0.35 + i * 0.11, deg(d), 0.22, 2.2)
+            koto(buf, a + 1.6, deg(5), 0.25, 2.5)
+            lvl = 0.9
+        elif st in ("march", "build", "climax"):
+            dens = {"march": 1.0, "build": 0.7, "climax": 1.0}[st]
+            for k in range(nb):
+                t0 = a + k * bar
+                if t0 >= b: break
+                ramp = (k + 1) / nb if st == "build" else 1.0
+                pad(buf, t0, CHORDS[k % 4] + ([59] if st == "climax" else []), bar + 1.2, 0.1 + (0.04 if st == "climax" else 0))
+                taiko(buf, t0, (0.55 if st != "build" else 0.3 + 0.25 * ramp), 54)
+                if st != "build" or k % 2 == 1:
+                    taiko(buf, t0 + 4 * eighth, 0.32 * (ramp if st == "build" else 1), 60)
+                for j in range(8):
+                    tj = t0 + j * eighth
+                    if tj >= b: break
+                    if st != "build" or ramp > 0.45:
+                        koto(buf, tj, deg(OST[j] + (0 if k % 4 < 2 else 0)), (0.17 if j % 4 else 0.22) * dens * (0.6 + 0.4 * ramp), 1.2)
+                    if st != "build":
+                        shime(buf, tj, 0.05 if j % 2 else 0.08)
+                # melody: one or two longer notes per bar on top
+                if st in ("march", "climax"):
+                    d = int(r.choice([7, 8, 9, 10] if st == "climax" else [6, 7, 8]))
+                    koto(buf, t0 + r.choice([0, 2]) * eighth, deg(d), 0.3, 2.4)
+                    if r.random() < 0.7:
+                        koto(buf, t0 + r.choice([5, 6]) * eighth, deg(d + int(r.choice([-1, 1, -2]))), 0.26, 2.0)
+                if st == "climax":
+                    fl = [7, 8, 7, 5][k % 4]
+                    flute(buf, t0 + 0.05, deg(fl, base=64 - 12), bar * 0.9, 0.16)
+            for h in sc.get("hits", []):
+                taiko(buf, h, 0.85, 46)
+            lvl = {"march": 0.95, "build": 0.9, "climax": 0.8}[st]
+        elif st == "tension":
+            pad(buf, a, [40, 41], L + 1.5, 0.11)
+            t = a + 0.2
+            while t < b - 0.2:
+                taiko(buf, t, 0.34, 44); taiko(buf, t + 0.24, 0.24, 44)
+                if r.random() < 0.8:
+                    koto(buf, t + 0.7, deg(int(r.choice([8, 9, 10, 11]))), 0.13, 2.0)
+                t += 1.45
+            lvl = 0.75
+        elif st == "sad":
+            pad(buf, a, [45, 48, 52], L + 2.0, 0.12)
+            koto(buf, a, deg(2), 0.2, 3.0); koto(buf, a + 0.12, deg(4), 0.18, 3.0); koto(buf, a + 0.24, deg(5), 0.18, 3.0)
+            mel = [7, 6, 5, 6, 4, 5]; t = a + 0.3; i = 0
+            while t < b - 0.3:
+                ln = [1.2, 0.8, 1.6, 0.8, 1.2, 2.0][i % 6]
+                flute(buf, t, deg(mel[i % 6], base=64 - 12), ln + 0.3, 0.2)
+                t += ln; i += 1
+            lvl = 0.85
+        elif st == "still":
+            pad(buf, a, [40, 47, 52, 59], L + 2.5, 0.12)
+            koto(buf, a + 0.05, deg(10), 0.2, 3.0)
+            lvl = 0.7
+        elif st == "outro":
+            pad(buf, a, [40, 47, 52, 56], L + 3.0, 0.12)
+            taiko(buf, a, 0.6, 52)
+            for i, d in enumerate([0, 2, 3, 5, 7, 8, 10]):
+                koto(buf, a + 0.1 + i * 0.13, deg(d, YO_SCALE), 0.22, 2.2)
+            mel = [8, 7, 8, 10, 9, 10]; t = a + 1.2; i = 0
+            while t < b - 0.4:
+                koto(buf, t, deg(mel[i % 6], YO_SCALE), 0.28, 2.0); t += 0.35 * (2 if i % 3 == 2 else 1); i += 1
+            koto(buf, max(a, b - 0.4), deg(5, YO_SCALE), 0.3, 3.0)
+            lvl = 0.95
+        else:
+            lvl = 0
+        out += buf * lvl
+    out = reverb(out, 2.4, 0.3, 4000, seed)[: int(dur * SR)]
+    return fade(out, 0.05, 1.6)
+
 # ---------------------------------------------------------------- cache + mix
 CACHE = os.path.expanduser("~/.cache/tarih-videosu/audio")
 
@@ -652,9 +771,13 @@ def mix(plan_path, voice_path, out_path):
     for i, m in enumerate(plan.get("music", [])):
         d = m["to"] - m["from"]
         if d <= 1: continue
-        x = cached(f"m|{m['mood']}|{round(d,1)}|{m.get('seed', i)}", lambda: norm_rms(music(m["mood"], round(d, 1), m.get("seed", i)), 0.25))
+        if m.get("score"):
+            x = cached("s|" + json.dumps(m["score"], sort_keys=True) + f"|{round(d,2)}|{m.get('seed', i)}|v2", lambda: norm_rms(score([dict(c, at=c["at"] - m["from"], hits=[h - m["from"] for h in c.get("hits", [])]) for c in m["score"]], round(d, 2), m.get("seed", i)), 0.25))
+        else:
+            x = cached(f"m|{m['mood']}|{round(d,1)}|{m.get('seed', i)}", lambda: norm_rms(music(m["mood"], round(d, 1), m.get("seed", i)), 0.25))
         place(mus, x * db(m.get("gain", -36) + ml), m["from"])
-    full = v + (sfx + mus) * duck
+    mduck = 1 - plan.get("musicDuck", plan.get("duck", 0.6)) * env
+    full = v + sfx * duck + mus * mduck
     full = np.tanh(full * 1.2) / 1.2  # soft safety limiter
     pcm = (np.clip(full, -1, 1) * 32767).astype(np.int16)
     import wave

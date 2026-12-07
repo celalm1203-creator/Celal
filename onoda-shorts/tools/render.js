@@ -128,7 +128,7 @@ async function main() {
 
   // ---- sound design plan
   const plan = await page.evaluate(() => Engine.sfxPlan());
-  plan.duration = S.duration; plan.sfxLevel = S.sfxLevel || 0; plan.musicLevel = S.musicLevel || 0; plan.duck = S.duck != null ? S.duck : 0.6;
+  plan.duration = S.duration; plan.sfxLevel = S.sfxLevel || 0; plan.musicLevel = S.musicLevel || 0; plan.duck = S.duck != null ? S.duck : 0.6; if (S.musicDuck != null) plan.musicDuck = S.musicDuck;
   if (o['no-sfx']) { plan.events = []; plan.beds = []; plan.music = []; }
   const planFile = path.join(work, 'plan.json'); fs.writeFileSync(planFile, JSON.stringify(plan, null, 1));
   const mixWav = path.join(work, 'mix.wav');

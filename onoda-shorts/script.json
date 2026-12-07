@@ -8,33 +8,56 @@
  "music": [
   {
    "from": 0,
-   "to": 14.74,
-   "mood": "asian",
-   "gain": -40
-  },
-  {
-   "from": 14.71,
-   "to": 18.21,
-   "mood": "tension",
-   "gain": -40
-  },
-  {
-   "from": 21.65,
-   "to": 27.6,
-   "mood": "sad",
-   "gain": -38
-  },
-  {
-   "from": 37.26,
-   "to": 43.14,
-   "mood": "sad",
-   "gain": -38
-  },
-  {
-   "from": 42.8,
    "to": 48.12,
-   "mood": "asian",
-   "gain": -36
+   "gain": -18.5,
+   "seed": 7,
+   "score": [
+    {
+     "at": 0,
+     "style": "intro",
+     "hits": []
+    },
+    {
+     "at": 3.47,
+     "style": "march",
+     "hits": [
+      13.47
+     ]
+    },
+    {
+     "at": 14.91,
+     "style": "tension",
+     "hits": []
+    },
+    {
+     "at": 21.85,
+     "style": "sad",
+     "hits": []
+    },
+    {
+     "at": 25.76,
+     "style": "build",
+     "hits": []
+    },
+    {
+     "at": 34.04,
+     "style": "climax",
+     "hits": [
+      38.86,
+      39.92
+     ]
+    },
+    {
+     "at": 42.9,
+     "style": "still",
+     "hits": []
+    },
+    {
+     "at": 44.52,
+     "style": "outro",
+     "hits": []
+    }
+   ]
   }
  ],
  "sfx": [],
@@ -1928,5 +1951,6 @@
   }
  ],
  "audio": "voice.mp3",
- "tail": 3.82
+ "tail": 3.82,
+ "musicDuck": 0.35
 }

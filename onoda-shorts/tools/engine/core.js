@@ -583,7 +583,7 @@
     });
     (S.sfx || []).forEach((x) => add(x.at, x.name, x.gain != null ? x.gain : -26));
     (S.beds || []).forEach((b) => beds.push({ from: b.from, to: b.to, name: b.name, gain: b.gain != null ? b.gain : -34 }));
-    (S.music || []).forEach((m) => music.push({ from: m.from, to: m.to, mood: m.mood, gain: m.gain != null ? m.gain : -38 }));
+    (S.music || []).forEach((m) => music.push(Object.assign({}, m, { gain: m.gain != null ? m.gain : -38 })));
     // merge overlapping beds of the same name so they don't double up
     beds.sort((a, b) => a.name.localeCompare(b.name) || a.from - b.from);
     const merged = [];

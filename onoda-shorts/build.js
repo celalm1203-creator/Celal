@@ -154,7 +154,6 @@ sc('stage', tBefehl, (r) => ({
   ],
   sfx: [{ at: r(tErgib), name: 'drum', gain: -26 }],
 }));
-music(0, tBefehl + 2.2, 'asian', -40);
 
 // ================================================================= 3. the war ends, leaflets, he stays in the jungle
 const tKurz = W('Kurz darauf'), tEndet = W('endet der Krieg'), tFlug = W('Flugblätter'), tDoch2 = W('Doch Onoda hält'), tTrick = W('Trick'), tUnd = W('und bleibt'), tDsch = W('Dschungel');
@@ -187,7 +186,6 @@ sc('stage', tUnd, (r) => JUNGLE(9, {
   layers: [FRONT({ s: 1.15 })],
   overlays: [{ type: 'keyword', text: '…und bleibt im Dschungel', at: 0.05, pos: [0.5, 0.18], size: 48 }],
 }));
-music(tKurz - 0.2, tDoch2 + 0.4, 'tension', -40);
 
 // ================================================================= 4. comrades gone, alone
 const tKam = W('Seine Kameraden'), tErg = W('ergeben sich'), tSterb = W('sterben'), tAllein = W('Onoda ist allein');
@@ -212,7 +210,6 @@ sc('stage', tAllein, (r) => JUNGLE(13, {
   layers: [FRONT()],
   overlays: [{ type: 'keyword', text: 'allein.', at: 0.15, pos: [0.5, 0.32], size: 70 }],
 }));
-music(tKam - 0.2, tAllein + 3.0, 'sad', -38);
 
 // ================================================================= 5. 1974: Suzuki finds him
 const t1974 = W(['Neunzehnhundertvierundsiebzig', '1974']), tFindet = W('findet ihn'), tAbent = W('Abenteurer');
@@ -278,7 +275,6 @@ sc('stage', tNach, (r) => ({
     { type: 'caption', text: 'noch immer in Uniform', at: r(tUniform), pos: [0.5, 0.3], size: 36 },
   ],
 }));
-music(tErst - 0.2, WE('Uniform') + 0.6, 'sad', -38);
 
 // ================================================================= 7. question + call to action
 const tWaerst = W('Wärst du');
@@ -299,7 +295,19 @@ sc('stage', tWenn, (r) => JUNGLE(23, {
   overlays: [{ type: 'keyword', text: 'Hat dir das Video gefallen?', at: 0.05, pos: [0.5, 0.12], size: 44 }].concat(HAS_CTA ? [] : [{ type: 'keyword', text: 'Abonnieren & Like!', at: r(tLike) + 0.4, pos: [0.5, 0.55], size: 50, color: C.gold }]),
   sfx: [{ at: r(tAbo) + 0.35, name: 'pop', gain: -24 }, { at: r(tLike) + 0.15, name: 'pop', gain: -24 }],
 }));
-music(tWaerst - 0.1, END, 'asian', HAS_CTA ? -40 : -36);
+
+// one composed score for the whole video (tools/audio.py score): sections follow the story
+S.musicDuck = 0.35; // music dips about 4 dB under the voice (effects keep the stronger duck)
+S.music = [{ from: 0, to: +END.toFixed(2), gain: -18.5, seed: 7, score: [
+  { at: 0, style: 'intro' },
+  { at: tDoch, style: 'march', hits: [tErgib] },
+  { at: tKurz, style: 'tension' },
+  { at: tKam, style: 'sad' },
+  { at: t1974, style: 'build' },
+  { at: tAlso, style: 'climax', hits: [tWaffe + 0.1, tNach] },
+  { at: tWaerst, style: 'still' },
+  { at: tWenn, style: 'outro' },
+].map((c) => Object.assign(c, { at: +c.at.toFixed(2), hits: (c.hits || []).map((h) => +h.toFixed(2)) })) }];
 
 // jungle ambience under every jungle scene, wind elsewhere is off
 S.scenes.forEach((s, i) => { if (s.bgLayers && s.bgLayers.some((l) => l.draw === 'jungleBack')) { const end = i + 1 < S.scenes.length ? S.scenes[i + 1].start : END; bed(s.start, end, 'jungle', -37); } });
