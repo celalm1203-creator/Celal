@@ -1,7 +1,7 @@
 {
  "audio": "assets/Teil2.mp3",
  "audio_start": 0,
- "audio_end": 50.5,
+ "audio_end": 99.74,
  "shots": [
   {
    "img": "assets/S3_01.jpg",
@@ -62,6 +62,78 @@
    "start": 44.74,
    "end": 50.5,
    "move": "in:0.6:0.35"
+  },
+  {
+   "img": "assets/S4_01.jpg",
+   "start": 50.5,
+   "end": 53.64,
+   "move": "in:0.45:0.3"
+  },
+  {
+   "img": "assets/S4_02.jpg",
+   "start": 53.64,
+   "end": 56.84,
+   "move": "in:0.6:0.55"
+  },
+  {
+   "img": "assets/S4_03.jpg",
+   "start": 56.84,
+   "end": 64.6,
+   "move": "in:0.65:0.4"
+  },
+  {
+   "img": "assets/S4_04.jpg",
+   "start": 64.6,
+   "end": 69.62,
+   "move": "out"
+  },
+  {
+   "img": "assets/S4_05.jpg",
+   "start": 69.62,
+   "end": 72.84,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S4_06.jpg",
+   "start": 72.84,
+   "end": 74.99,
+   "move": "left"
+  },
+  {
+   "img": "assets/S4_07.jpg",
+   "start": 74.99,
+   "end": 78.82,
+   "move": "in:0.45:0.35"
+  },
+  {
+   "img": "assets/S4_08.jpg",
+   "start": 78.82,
+   "end": 81.26,
+   "move": "in:0.4:0.5"
+  },
+  {
+   "img": "assets/S4_09.jpg",
+   "start": 81.26,
+   "end": 84.6,
+   "move": "in:0.35:0.6"
+  },
+  {
+   "img": "assets/S4_10.jpg",
+   "start": 84.6,
+   "end": 89.08,
+   "move": "in:0.6:0.4"
+  },
+  {
+   "img": "assets/S4_11.jpg",
+   "start": 89.08,
+   "end": 96.02,
+   "move": "in:0.65:0.4"
+  },
+  {
+   "img": "assets/S4_12.jpg",
+   "start": 96.02,
+   "end": 99.74,
+   "move": "in:0.4:0.6"
   }
  ],
  "overlays": [
@@ -92,6 +164,29 @@
    "end": 44.6,
    "title": "ALBRECHT ADAM",
    "sub": "Bayerischer Schlachtenmaler, 1786–1862"
+  },
+  {
+   "type": "chapter",
+   "start": 50.7,
+   "end": 53.6,
+   "top": "KAPITEL II",
+   "title": "DAS LEERE LAND"
+  },
+  {
+   "type": "lower",
+   "start": 57.2,
+   "end": 63.2,
+   "title": "MICHAIL BARCLAY DE TOLLY",
+   "sub": "Russischer Kriegsminister und Oberbefehlshaber"
+  },
+  {
+   "type": "lower",
+   "start": 64.9,
+   "end": 69.4,
+   "title": "VERBRANNTE ERDE",
+   "sub": "Nichts sollte dem Feind in die Hände fallen"
   }
- ]
+ ],
+ "fade_in": 0.5,
+ "fade_out": 0.8
 }
