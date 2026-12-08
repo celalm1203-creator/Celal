@@ -1,0 +1,13 @@
+{"audio": "assets/Teil1.mp3", "audio_start": 0, "audio_end": 54.1,
+ "shots": [
+  {"img": "assets/S1_01.jpg", "start": 0.00,  "end": 7.35,  "move": "in:0.75:0.45"},
+  {"img": "assets/S1_02.jpg", "start": 7.35,  "end": 9.98,  "move": "in"},
+  {"img": "assets/S1_03.jpg", "start": 9.98,  "end": 13.05, "move": "in:0.5:0.4"},
+  {"img": "assets/S1_04.jpg", "start": 13.05, "end": 20.51, "move": "right"},
+  {"img": "assets/S1_05.jpg", "start": 20.51, "end": 26.25, "move": "out"},
+  {"img": "assets/S1_06.jpg", "start": 26.25, "end": 33.30, "move": "left"},
+  {"img": "assets/S1_07.jpg", "start": 33.30, "end": 38.05, "move": "in:0.5:0.3"},
+  {"img": "assets/S1_08.jpg", "start": 38.05, "end": 41.43, "move": "in:0.62:0.3"},
+  {"img": "assets/S1_09.jpg", "start": 41.43, "end": 47.89, "move": "out"},
+  {"img": "assets/S1_10.jpg", "start": 47.89, "end": 54.10, "move": "in:0.45:0.55"}
+ ]}
