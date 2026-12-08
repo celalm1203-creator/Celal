@@ -4,7 +4,7 @@
   {"img": "assets/S1_02.jpg", "start": 7.35,  "end": 9.98,  "move": "in"},
   {"img": "assets/S1_03.jpg", "start": 9.98,  "end": 13.05, "move": "in:0.5:0.4"},
   {"img": "assets/S1_04.jpg", "start": 13.05, "end": 20.51, "move": "right"},
-  {"img": "assets/S1_05.jpg", "start": 20.51, "end": 26.25, "move": "out"},
+  {"img": "assets/S1_05.jpg", "start": 20.51, "end": 26.25, "move": "in:0.3:0.35"},
   {"img": "assets/S1_06.jpg", "start": 26.25, "end": 33.30, "move": "left"},
   {"img": "assets/S1_07.jpg", "start": 33.30, "end": 38.05, "move": "in:0.5:0.3"},
   {"img": "assets/S1_08.jpg", "start": 38.05, "end": 41.43, "move": "in:0.62:0.3"},
