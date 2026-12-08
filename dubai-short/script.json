@@ -1,0 +1,2673 @@
+{
+ "title": "Dubai hat keinen einzigen Fluss",
+ "audio": "voice.mp3",
+ "format": "short",
+ "fps": 30,
+ "tail": 2.6,
+ "engine": [
+  "short.js"
+ ],
+ "duck": 0.45,
+ "sfxLevel": -3,
+ "musicLevel": 0,
+ "music": [
+  {
+   "from": 0,
+   "to": 15.35,
+   "mood": "groove",
+   "gain": -15,
+   "seed": 2
+  },
+  {
+   "from": 15.35,
+   "to": 24.37,
+   "mood": "groove_dark",
+   "gain": -16,
+   "seed": 3
+  },
+  {
+   "from": 24.37,
+   "to": 27.02,
+   "mood": "groove_outro",
+   "gain": -14,
+   "seed": 4
+  }
+ ],
+ "sfx": [],
+ "beds": [
+  {
+   "from": 1.8,
+   "to": 4.23,
+   "name": "city",
+   "gain": -42
+  },
+  {
+   "from": 4.23,
+   "to": 6.61,
+   "name": "wind",
+   "gain": -40
+  },
+  {
+   "from": 6.61,
+   "to": 8.32,
+   "name": "wind",
+   "gain": -42
+  },
+  {
+   "from": 9.77,
+   "to": 12.42,
+   "name": "sea",
+   "gain": -40
+  },
+  {
+   "from": 16.5,
+   "to": 19.26,
+   "name": "sea",
+   "gain": -38
+  },
+  {
+   "from": 19.26,
+   "to": 21.26,
+   "name": "sea",
+   "gain": -38
+  },
+  {
+   "from": 21.26,
+   "to": 24.37,
+   "name": "sea",
+   "gain": -40
+  }
+ ],
+ "cast": {
+  "emirati": {
+   "skin": "tan",
+   "hairColor": "black",
+   "beard": "short",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#fbfbf8"
+   },
+   "garment": "robe",
+   "color": "#f7f6f1",
+   "collar": "#e9e6dc",
+   "shoes": "#8a5a32"
+  },
+  "tourist": {
+   "skin": "fair",
+   "hair": "short",
+   "hairColor": "brown",
+   "garment": "shirt",
+   "color": "#ff8a65",
+   "sleeve": "#ff8a65",
+   "trousers": "#1e88e5",
+   "shoes": "#f5f5f5",
+   "glasses": true,
+   "blush": true
+  },
+  "skier": {
+   "skin": "fair",
+   "hair": "short",
+   "hairColor": "blond",
+   "garment": "jacket",
+   "color": "#e53935",
+   "trousers": "#283593",
+   "shoes": "#37474f",
+   "headwear": {
+    "type": "cap",
+    "color": "#1e88e5"
+   },
+   "glasses": true,
+   "blush": true,
+   "weapon": {
+    "type": "svg",
+    "svg": "<g transform=\"translate(0,-40)\"><rect x=\"-16\" y=\"-190\" width=\"14\" height=\"330\" rx=\"7\" fill=\"#fdd835\" stroke=\"#3a2a20\" stroke-width=\"3\"/><rect x=\"2\" y=\"-196\" width=\"14\" height=\"330\" rx=\"7\" fill=\"#29b6f6\" stroke=\"#3a2a20\" stroke-width=\"3\"/><path d=\"M-16,-150H16\" stroke=\"#3a2a20\" stroke-width=\"3\"/></g>"
+   }
+  },
+  "emirati_glass": {
+   "skin": "tan",
+   "hairColor": "black",
+   "beard": "short",
+   "mustache": "thick",
+   "headwear": {
+    "type": "keffiyeh",
+    "color": "#fbfbf8"
+   },
+   "garment": "robe",
+   "color": "#f7f6f1",
+   "collar": "#e9e6dc",
+   "shoes": "#8a5a32",
+   "backItem": {
+    "type": "svg",
+    "svg": "<g transform=\"translate(4,-24)\"><path d=\"M-15,-28H15L11,22H-11Z\" fill=\"#e6f6ff\" fill-opacity=\".55\" stroke=\"#3a2a20\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M-10,-22L-7,14\" stroke=\"#fff\" stroke-width=\"3\" opacity=\".8\" stroke-linecap=\"round\"/></g>"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "stage",
+   "start": 0,
+   "bg": {
+    "sky": "night",
+    "horizon": 0.6,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.6,
+      "seed": 11
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "sparkles",
+     "at": 0,
+     "p": {
+      "n": 22,
+      "seed": 4,
+      "y1": 0.58
+     },
+     "fadeIn": 0
+    },
+    {
+     "draw": "noRiver",
+     "at": 0.6699999999999999,
+     "fadeIn": 0,
+     "p": {
+      "x": 0.27,
+      "y": 0.27,
+      "s": 0.95
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.12,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "at": 0.05,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dur": 1.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.05,
+     "text": "Dubai",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 84
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 0,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.6699999999999999,
+     "name": "pop",
+     "gain": -24
+    },
+    {
+     "at": 1.02,
+     "name": "thunk",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 1.8,
+   "bg": {
+    "sky": "day",
+    "horizon": 0.6,
+    "ground": "stone"
+   },
+   "ambience": "none",
+   "transition": "flash",
+   "bgLayers": [
+    {
+     "draw": "dubai",
+     "p": {
+      "hz": 0.6,
+      "seed": 11,
+      "day": true
+     }
+    }
+   ],
+   "layers": [
+    {
+     "draw": "fountains",
+     "fadeIn": 0,
+     "p": {
+      "hz": 0.6,
+      "burstAt": 1.48,
+      "stopAt": 99,
+      "x0": 0.18,
+      "x1": 0.82,
+      "n": 9
+     }
+    },
+    {
+     "draw": "pool",
+     "front": true,
+     "fadeIn": 0,
+     "p": {
+      "y": 0.7,
+      "ringX": 0.32,
+      "ringY": 0.715
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "tourist",
+     "x": 0.32,
+     "y": 0.8,
+     "scale": 1,
+     "facing": "right",
+     "pose": "wave",
+     "expr": "happy",
+     "mouth": "smile",
+     "poses": [
+      {
+       "at": 1.48,
+       "pose": "point",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.85,
+     "text": "Pools",
+     "pos": [
+      0.24,
+      0.13
+     ],
+     "size": 40,
+     "color": "#1e88e5"
+    },
+    {
+     "type": "emphasis",
+     "at": 1.48,
+     "text": "Springbrunnen",
+     "pos": [
+      0.62,
+      0.21
+     ],
+     "size": 40,
+     "color": "#1e88e5"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 1.8,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.95,
+     "name": "splash",
+     "gain": -30
+    },
+    {
+     "at": 1.58,
+     "name": "splash",
+     "gain": -27
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 4.23,
+   "bg": {
+    "sky": "desert",
+    "ground": "desert",
+    "backdrop": "dunes",
+    "horizon": 0.6,
+    "seed": 3
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "hotSun",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.82,
+      "y": 0.11,
+      "s": 0.9,
+      "shimmerY": 0.58
+     }
+    },
+    {
+     "draw": "skiHall",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.52,
+      "y": 0.62,
+      "s": 0.98
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "skier",
+     "x": 0.24,
+     "y": 0.9,
+     "scale": 0.95,
+     "facing": "right",
+     "pose": "idle",
+     "expr": "happy",
+     "mouth": "smile",
+     "enter": {
+      "from": "left",
+      "at": 0,
+      "dur": 0.6
+     },
+     "poses": [
+      {
+       "at": 1.8299999999999998,
+       "pose": "worry",
+       "expr": "surprised",
+       "mouth": "o"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "at": 1.73,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dur": 1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.63,
+     "text": "Skihalle",
+     "pos": [
+      0.34,
+      0.12
+     ],
+     "size": 44,
+     "color": "#1e88e5"
+    },
+    {
+     "type": "emphasis",
+     "at": 1.93,
+     "text": "in der Wüste!",
+     "pos": [
+      0.46,
+      0.2
+     ],
+     "size": 40,
+     "color": "#e0483e"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 4.23,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 6.61,
+   "bg": {
+    "sky": "desert",
+    "ground": "sand",
+    "backdrop": "dunes",
+    "horizon": 0.6,
+    "seed": 8
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "bigQ",
+     "at": 0.25,
+     "fadeIn": 0,
+     "p": {
+      "x": 0.7,
+      "y": 0.26,
+      "s": 1.15
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "emirati_glass",
+     "x": 0.38,
+     "y": 0.88,
+     "scale": 1.25,
+     "facing": "right",
+     "pose": "shrug",
+     "expr": "worried",
+     "talk": [
+      [
+       0,
+       1.3
+      ]
+     ],
+     "look": 4
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.07
+    ],
+    "focus": [
+     0.45,
+     0.55
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -26
+    }
+   ],
+   "overlays": [
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 6.61,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "start": 8.32,
+   "transition": "flash",
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      55,
+      25.6
+     ],
+     "span": 5
+    },
+    {
+     "at": 1.45,
+     "center": [
+      55.2,
+      25.35
+     ],
+     "span": 2.6,
+     "dur": 1.3499999999999999
+    }
+   ],
+   "regions": [
+    {
+     "countries": [
+      "United Arab Emirates"
+     ],
+     "color": "#00843d",
+     "opacity": 0.32
+    }
+   ],
+   "pins": [
+    {
+     "label": "Dubai",
+     "pos": [
+      55.27,
+      25.2
+     ],
+     "at": 0.05,
+     "side": "right",
+     "color": "yellow",
+     "size": 1.8,
+     "labelSize": 42
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       54.2,
+       26.4
+      ],
+      [
+       54.75,
+       25.85
+      ],
+      [
+       55.18,
+       25.3
+      ]
+     ],
+     "color": "blue",
+     "at": 0.2,
+     "dur": 0.6,
+     "width": 18
+    }
+   ],
+   "anims": [
+    {
+     "draw": "icon",
+     "at": 0.15,
+     "p": {
+      "icon": "drop",
+      "pos": [
+       54.15,
+       26.55
+      ],
+      "s": 0.9,
+      "pulse": true
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "Persischer Golf",
+     "pos": [
+      54,
+      26.05
+     ],
+     "at": 0,
+     "size": 36,
+     "color": "#d4f0ff"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.3,
+     "text": "Aus dem Meer!",
+     "pos": [
+      0.5,
+      0.13
+     ],
+     "size": 50,
+     "color": "#1565c0"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 8.32,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "splash",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 9.77,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "horizon": 0.44,
+    "seed": 5
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "desalV",
+     "fadeIn": 0,
+     "p": {
+      "saltAt": 1.7999999999999998
+     }
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.1,
+     1.18
+    ],
+    "focus": [
+     0.56,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "name",
+     "at": 0.15,
+     "title": "Entsalzungsanlage",
+     "sub": "macht aus Meerwasser Trinkwasser",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 40
+    },
+    {
+     "type": "keyword",
+     "at": 0.5,
+     "text": "Meerwasser",
+     "pos": [
+      0.2,
+      0.57
+     ],
+     "size": 38
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 9.77,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.9,
+     "name": "tick",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 12.42,
+   "bg": {
+    "flat": "#d9ecf2"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "tiles",
+     "fadeIn": 0,
+     "p": {
+      "y1": 0.6
+     }
+    },
+    {
+     "draw": "sinkSea",
+     "fadeIn": 0,
+     "p": {
+      "x": 0.46,
+      "y": 0.6,
+      "s": 1.25,
+      "fillAt": 0.25,
+      "seaAt": 2.0900000000000003
+     }
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.07
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "name",
+     "at": 0.15,
+     "title": "Leitungswasser",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 42
+    },
+    {
+     "type": "emphasis",
+     "at": 2.14,
+     "text": "= Meerwasser",
+     "pos": [
+      0.5,
+      0.19
+     ],
+     "size": 46,
+     "color": "#1565c0"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 12.42,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "splash",
+     "gain": -32
+    },
+    {
+     "at": 2.14,
+     "name": "pop",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 15.25,
+   "bg": {
+    "flat": "#22303d"
+   },
+   "ambience": "none",
+   "transition": "flash",
+   "layers": [
+    {
+     "draw": "hook",
+     "at": 0.05,
+     "fadeIn": 0,
+     "p": {
+      "x": 0.56
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.1,
+     "text": "ABER…",
+     "pos": [
+      0.5,
+      0.12
+     ],
+     "size": 56,
+     "color": "#e0483e"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 15.25,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -24
+    },
+    {
+     "at": 0.55,
+     "name": "impact",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 16.5,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "horizon": 0.3
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "brineV",
+     "fadeIn": 0,
+     "p": {
+      "flowAt": 0.1,
+      "plumeDur": 2.01
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "at": 1.41,
+      "zoom": 1.12,
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "dur": 1.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "name",
+     "at": 0.15,
+     "title": "Salzbrühe",
+     "sub": "zurück ins Meer",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 44
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 16.5,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "rumble",
+     "gain": -32
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 19.26,
+   "bg": {
+    "flat": "#2a78b8"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "reef",
+     "fadeIn": 0,
+     "p": {
+      "bleachAt": 0.35
+     }
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.06,
+     1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "emphasis",
+     "at": 0.25,
+     "text": "schlecht für Fische",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 40,
+     "color": "#e0483e"
+    },
+    {
+     "type": "emphasis",
+     "at": 1.26,
+     "text": "& Korallen",
+     "pos": [
+      0.5,
+      0.17
+     ],
+     "size": 40,
+     "color": "#e0483e"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 19.26,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 21.26,
+   "bg": {
+    "sky": "day",
+    "ground": "sand",
+    "horizon": 0.5,
+    "seed": 9
+   },
+   "ambience": "none",
+   "transition": "flash",
+   "layers": [
+    {
+     "draw": "drinkSea",
+     "fadeIn": 0,
+     "p": {
+      "hz": 0.5,
+      "mx": 0.257,
+      "my": 0.606,
+      "sx": 0.8,
+      "drainAt": 0.2,
+      "sadAt": 1.52
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "emirati",
+     "x": 0.24,
+     "y": 0.84,
+     "scale": 1.08,
+     "facing": "right",
+     "pose": "hips",
+     "expr": "happy",
+     "mouth": "o"
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.1,
+     "text": "Dubai trinkt das Meer",
+     "pos": [
+      0.5,
+      0.1
+     ],
+     "size": 58,
+     "dark": true
+    },
+    {
+     "type": "emphasis",
+     "at": 1.52,
+     "text": "… und das Meer zahlt den Preis",
+     "pos": [
+      0.5,
+      0.18
+     ],
+     "size": 36,
+     "color": "#e0483e"
+    },
+    {
+     "type": "anim",
+     "draw": "subs",
+     "at": 0,
+     "fadeIn": 0,
+     "p": {
+      "t0": 21.26,
+      "chunks": [
+       {
+        "s": 0.07,
+        "e": 0.51,
+        "text": "Dubai hat"
+       },
+       {
+        "s": 0.51,
+        "e": 1.82,
+        "text": "keinen einzigen *Fluss."
+       },
+       {
+        "s": 1.82,
+        "e": 2.59,
+        "text": "*Trotzdem:"
+       },
+       {
+        "s": 2.59,
+        "e": 3.22,
+        "text": "*Pools,"
+       },
+       {
+        "s": 3.22,
+        "e": 4.29,
+        "text": "*Springbrunnen,"
+       },
+       {
+        "s": 4.29,
+        "e": 5.44,
+        "text": "sogar eine *Skihalle"
+       },
+       {
+        "s": 5.44,
+        "e": 6.67,
+        "text": "mitten in der *Wüste."
+       },
+       {
+        "s": 6.67,
+        "e": 7.17,
+        "text": "Woher kriegen"
+       },
+       {
+        "s": 7.17,
+        "e": 7.64,
+        "text": "die Menschen"
+       },
+       {
+        "s": 7.64,
+        "e": 8.48,
+        "text": "ihr *Wasser?"
+       },
+       {
+        "s": 8.48,
+        "e": 9.81,
+        "text": "Aus dem *Meer!"
+       },
+       {
+        "s": 9.81,
+        "e": 10.53,
+        "text": "Riesige Anlagen"
+       },
+       {
+        "s": 10.53,
+        "e": 11.15,
+        "text": "an der Küste"
+       },
+       {
+        "s": 11.15,
+        "e": 12.46,
+        "text": "holen das *Salz raus."
+       },
+       {
+        "s": 12.46,
+        "e": 13.25,
+        "text": "Fast jeder Tropfen"
+       },
+       {
+        "s": 13.25,
+        "e": 14.04,
+        "text": "aus dem *Wasserhahn"
+       },
+       {
+        "s": 14.04,
+        "e": 15.34,
+        "text": "war vorher *Meerwasser."
+       },
+       {
+        "s": 15.34,
+        "e": 15.86,
+        "text": "Aber das hat"
+       },
+       {
+        "s": 15.86,
+        "e": 16.56,
+        "text": "einen *Haken:"
+       },
+       {
+        "s": 16.56,
+        "e": 17.6,
+        "text": "Die salzige *Restbrühe"
+       },
+       {
+        "s": 17.6,
+        "e": 18.18,
+        "text": "wird zurück"
+       },
+       {
+        "s": 18.18,
+        "e": 19.32,
+        "text": "ins *Meer gepumpt."
+       },
+       {
+        "s": 19.32,
+        "e": 19.89,
+        "text": "Das schadet"
+       },
+       {
+        "s": 19.89,
+        "e": 21.3,
+        "text": "*Fischen und *Korallen."
+       },
+       {
+        "s": 21.3,
+        "e": 22.68,
+        "text": "Dubai *trinkt das *Meer –"
+       },
+       {
+        "s": 22.68,
+        "e": 23.32,
+        "text": "und das Meer"
+       },
+       {
+        "s": 23.32,
+        "e": 24.45,
+        "text": "zahlt den *Preis."
+       }
+      ],
+      "y": 0.745,
+      "size": 58
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "splash",
+     "gain": -30
+    },
+    {
+     "at": 1.52,
+     "name": "impact",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "start": 24.37,
+   "bg": {
+    "flat": "#efe5d0"
+   },
+   "ambience": "none",
+   "layers": [
+    {
+     "draw": "endV",
+     "fadeIn": 0,
+     "p": {
+      "likeAt": 0.75,
+      "subAt": 1.55
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "keyword",
+     "at": 0.05,
+     "text": "Mehr solche Fakten?",
+     "pos": [
+      0.5,
+      0.16
+     ],
+     "size": 60,
+     "dark": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "pop",
+     "gain": -22
+    },
+    {
+     "at": 1.55,
+     "name": "pop",
+     "gain": -22
+    },
+    {
+     "at": 1.6,
+     "name": "bell",
+     "gain": -26
+    }
+   ]
+  }
+ ]
+}

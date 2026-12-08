@@ -90,7 +90,7 @@ async function main() {
 
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'tv-'));
   const world = ensureWorldData();
-  const scripts = [path.join(NM, 'd3', 'dist', 'd3.min.js'), path.join(NM, 'topojson-client', 'dist', 'topojson-client.min.js'), world.WORLD_LAND50, world.WORLD_LAND10, world.WORLD_C50, path.join(ENGINE, 'chars.js'), path.join(ENGINE, 'bg.js'), path.join(ENGINE, 'core.js'), path.join(ENGINE, 'extra.js')];
+  const scripts = [path.join(NM, 'd3', 'dist', 'd3.min.js'), path.join(NM, 'topojson-client', 'dist', 'topojson-client.min.js'), world.WORLD_LAND50, world.WORLD_LAND10, world.WORLD_C50, path.join(ENGINE, 'chars.js'), path.join(ENGINE, 'bg.js'), path.join(ENGINE, 'core.js'), path.join(ENGINE, 'extra.js')].concat((S.engine || []).map((f) => path.resolve(base, f))); // S.engine: per-video drawing files
   const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${fontFace()}html,body{margin:0;background:#000;overflow:hidden}</style>${scripts.map((s) => `<script src="file://${s}"></script>`).join('')}</head><body></body></html>`;
   const page_html = path.join(work, 'index.html');
   fs.writeFileSync(page_html, html);

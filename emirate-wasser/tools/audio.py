@@ -511,6 +511,8 @@ def tone(f, dur, kind, seed=0):
 
 
 def music(mood, dur, seed=0):
+    if mood in GROOVES:
+        return GROOVES[mood](dur, seed)
     root, scale, inst, step, chords = MOODS.get(mood, MOODS["mystery"])
     sc = SCALES[scale]; r = RNG(seed)
     n = int(dur * SR) + SR * 3; out = np.zeros(n)
@@ -547,6 +549,98 @@ def music(mood, dur, seed=0):
                 tt += step * 2
     out = reverb(out, 3.0, 0.4, 3500, seed)[: int(dur * SR)]
     return fade(out, 1.5, 2.5)
+
+
+# ---------------------------------------------------------------- rhythmic grooves for Shorts (Arabic pop feel, hijaz on D)
+def _dum(seed=0):
+    n = int(0.5 * SR); t = np.arange(n) / SR
+    f = 62 + 70 * np.exp(-t * 18)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 6.5)
+    x += fft_filter(noise(n, seed), lo=120, hi=900) * np.exp(-t * 45) * 0.35
+    return x
+
+
+def _tek(seed=0, bright=1.0):
+    n = int(0.14 * SR); t = np.arange(n) / SR
+    x = fft_filter(noise(n, seed), lo=1600, hi=8000) * np.exp(-t * 55)
+    x += np.sin(2 * np.pi * 2900 * t) * np.exp(-t * 40) * 0.35 * bright
+    return x * 0.6
+
+
+def _clap(seed=0):
+    n = int(0.3 * SR); out = np.zeros(n)
+    for k, d in enumerate((0, 0.011, 0.022)):
+        m = int(0.25 * SR); t = np.arange(m) / SR
+        place(out, fft_filter(noise(m, seed + k), lo=900, hi=5200) * np.exp(-t * (60 if k < 2 else 18)), d)
+    return out * 0.7
+
+
+def _hat(seed=0):
+    n = int(0.06 * SR); t = np.arange(n) / SR
+    return fft_filter(noise(n, seed), lo=6500) * np.exp(-t * 90) * 0.16
+
+
+def _bass(f, dur, seed=0):
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = np.sin(2 * np.pi * f * t) + 0.35 * fft_filter(saw(f, t), hi=f * 3)
+    return x * np.minimum(1, t / 0.008) * np.exp(-t / (dur * 0.8))
+
+
+HIJ = {"D": 62, "Eb": 63, "F#": 66, "G": 67, "A": 69, "Bb": 70, "C": 72, "D5": 74, "Eb5": 75}
+
+
+def groove(dur, seed=0, kind="bright", bpm=100):
+    """kind: bright (full maqsum groove), dark (half-time tension), outro (bright + final hit)"""
+    r = RNG(seed); e8 = 60 / bpm / 2; bar = e8 * 8
+    n = int((dur + 3) * SR); drums = np.zeros(n); bass = np.zeros(n); mel = np.zeros(n); pad = np.zeros(n)
+    H = HIJ
+    riffs = [["A", 0, "G", "F#", "Eb", 0, "D", 0], ["D", "Eb", "F#", "G", "A", 0, "Bb", "A"],
+             ["C", 0, "Bb", "A", "G", 0, "F#", 0], ["G", "F#", "Eb", "D", "D", 0, 0, 0]]
+    bass_roots = [38, 38, 36, 38]  # D D C D
+    b = 0; t0 = 0.0
+    while t0 < dur:
+        if kind in ("bright", "outro"):
+            for i in (0, 4): place(drums, _dum(seed + b * 8 + i) * 0.9, t0 + i * e8)
+            for i in (1, 3, 6): place(drums, _tek(seed + b * 8 + i), t0 + i * e8)
+            for i in (2, 6): place(drums, _clap(seed + b + i) * 0.32, t0 + i * e8)
+            for i in range(16): place(drums, _hat(seed + i + b * 16) * (0.9 if i % 2 == 0 else 0.45), t0 + i * e8 / 2)
+            if r.random() < 0.5: place(drums, _tek(seed + b * 3 + 77, 0.6) * 0.45, t0 + 7.5 * e8)
+            root = bass_roots[b % 4]
+            for i, step in ((0, 0), (3, 7), (4, 0), (6, 12)):
+                place(bass, _bass(mtof(root + step), e8 * 1.6, seed) * (1 if i in (0, 4) else 0.7), t0 + i * e8)
+            riff = riffs[b % 4]
+            for i, nm in enumerate(riff):
+                if nm:
+                    place(mel, tone(mtof(H[nm]), e8 * 2.2, "oud", seed + b * 8 + i) * (0.9 if i % 2 == 0 else 0.7), t0 + i * e8)
+            for d in (0, 4, 7):  # soft pad D F# A
+                place(pad, tone(mtof(50 + d), bar + 0.6, "pad", seed + b) * 0.09, t0)
+        else:  # dark: half time, low pulse, sparse descending oud, dissonant pad
+            place(drums, _dum(seed + b) * 1.0, t0)
+            place(drums, _dum(seed + b + 50) * 0.55, t0 + 5 * e8)
+            for i in (2, 6): place(drums, _tek(seed + b * 8 + i, 0.5) * 0.5, t0 + i * e8)
+            for i in range(8): place(drums, _hat(seed + i + b * 8) * 0.35, t0 + i * e8)
+            place(bass, _bass(mtof(38), bar * 0.9, seed), t0)
+            riff = [["D5", 0, 0, "C", "Bb", 0, 0, 0], ["A", 0, 0, "G", "F#", 0, "Eb", 0]][b % 2]
+            for i, nm in enumerate(riff):
+                if nm: place(mel, tone(mtof(H[nm] - 12), e8 * 3, "oud", seed + b * 8 + i) * 0.8, t0 + i * e8)
+            for d in (0, 1, 7):  # D Eb A
+                place(pad, tone(mtof(50 + d), bar + 0.6, "pad", seed + b) * 0.12, t0)
+        t0 += bar; b += 1
+    mel = reverb(mel, 1.4, 0.25, 4000, seed)[:n]
+    rms = lambda x: np.sqrt(np.mean(x ** 2)) + 1e-9
+    mix_ = drums / rms(drums) * 0.10 + bass / rms(bass) * 0.07 + mel / rms(mel) * 0.085 + pad / rms(pad) * 0.03
+    if kind == "outro":  # final hit at the end
+        hit = np.zeros(int(3 * SR)); place(hit, _dum(seed + 999) * 1.4, 0)
+        for d in (0, 7, 12, 16): place(hit, tone(mtof(50 + d), 2.6, "pad", seed) * 0.25, 0)
+        place(hit, tone(mtof(74), 2.2, "oud", seed + 5) * 0.9, 0)
+        place(mix_, reverb(hit, 2.2, 0.35, 3500, seed), max(0.0, dur - 1.0))
+        mix_[int(dur * SR):] = 0
+    out = mix_[: int(dur * SR)]
+    return fade(out, 0.03, 0.5 if kind != "outro" else 0.3)
+
+
+GROOVES = {"groove": lambda d, s=0: groove(d, s, "bright"), "groove_dark": lambda d, s=0: groove(d, s, "dark"),
+           "groove_outro": lambda d, s=0: groove(d, s, "outro")}
 
 
 # ---------------------------------------------------------------- cache + mix
@@ -661,6 +755,6 @@ if __name__ == "__main__":
     elif cmd == "list":
         print("one-shots:", ", ".join(sorted(ONESHOTS)))
         print("beds:", ", ".join(sorted(BEDS)))
-        print("music moods:", ", ".join(sorted(MOODS)))
+        print("music moods:", ", ".join(sorted(MOODS) + sorted(GROOVES)))
     else:
         print(__doc__)
