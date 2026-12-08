@@ -129,5 +129,93 @@
    "end": 108.49,
    "move": "in:0.6:0.6"
   }
+ ],
+ "fade_in": 1.0,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 1.0,
+   "end": 6.8,
+   "title": "DEZEMBER 1812",
+   "sub": "Der Rückzug aus Russland"
+  },
+  {
+   "type": "lower",
+   "start": 26.6,
+   "end": 32.9,
+   "title": "JUNI 1812",
+   "sub": "Ein halbes Jahr zuvor"
+  },
+  {
+   "type": "number",
+   "start": 33.4,
+   "end": 37.9,
+   "title": "600.000",
+   "sub": "MANN"
+  },
+  {
+   "type": "lower",
+   "start": 38.3,
+   "end": 41.3,
+   "title": "NAPOLEON BONAPARTE",
+   "sub": "Kaiser der Franzosen"
+  },
+  {
+   "type": "title",
+   "start": 48.1,
+   "end": 53.9,
+   "top": "1812",
+   "title": "NAPOLEONS UNTERGANG",
+   "sub": "IN RUSSLAND"
+  },
+  {
+   "type": "lower",
+   "start": 54.6,
+   "end": 58.3,
+   "title": "EUROPA 1812",
+   "sub": "Das Kaiserreich auf dem Höhepunkt seiner Macht"
+  },
+  {
+   "type": "lower",
+   "start": 64.6,
+   "end": 67.7,
+   "title": "GROSSBRITANNIEN",
+   "sub": "Herrin der Meere"
+  },
+  {
+   "type": "lower",
+   "start": 68.0,
+   "end": 70.8,
+   "title": "RUSSLAND",
+   "sub": "Winterpalast, Sankt Petersburg"
+  },
+  {
+   "type": "lower",
+   "start": 71.2,
+   "end": 77.4,
+   "title": "DIE KONTINENTALSPERRE",
+   "sub": "Handelsverbot gegen Großbritannien, 1806"
+  },
+  {
+   "type": "lower",
+   "start": 86.6,
+   "end": 91.6,
+   "title": "ZAR ALEXANDER I.",
+   "sub": "Kaiser von Russland"
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 0,
+   "end": 26.5,
+   "vol": 0.14
+  },
+  {
+   "type": "wind",
+   "start": 41.4,
+   "end": 54.3,
+   "vol": 0.14
+  }
  ]
 }

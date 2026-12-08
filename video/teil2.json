@@ -1,0 +1,97 @@
+{
+ "audio": "assets/Teil2.mp3",
+ "audio_start": 0,
+ "audio_end": 50.5,
+ "shots": [
+  {
+   "img": "assets/S3_01.jpg",
+   "start": 0,
+   "end": 8.47,
+   "move": "in:0.55:0.5"
+  },
+  {
+   "img": "assets/S3_02.jpg",
+   "start": 8.47,
+   "end": 11.43,
+   "move": "in:0.6:0.4"
+  },
+  {
+   "img": "assets/S3_03.jpg",
+   "start": 11.43,
+   "end": 16.19,
+   "move": "out"
+  },
+  {
+   "img": "assets/S3_04.jpg",
+   "start": 16.19,
+   "end": 19.87,
+   "move": "left"
+  },
+  {
+   "img": "assets/S3_05.jpg",
+   "start": 19.87,
+   "end": 23.45,
+   "move": "right"
+  },
+  {
+   "img": "assets/S3_06.jpg",
+   "start": 23.45,
+   "end": 28.87,
+   "move": "in:0.55:0.6"
+  },
+  {
+   "img": "assets/S3_07.jpg",
+   "start": 28.87,
+   "end": 34.19,
+   "move": "in:0.3:0.5"
+  },
+  {
+   "img": "assets/S3_08.jpg",
+   "start": 34.19,
+   "end": 37.83,
+   "move": "in:0.25:0.4"
+  },
+  {
+   "img": "assets/S3_09.jpg",
+   "start": 37.83,
+   "end": 44.74,
+   "move": "in:0.6:0.4"
+  },
+  {
+   "img": "assets/S3_10.jpg",
+   "start": 44.74,
+   "end": 50.5,
+   "move": "in:0.6:0.35"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "chapter",
+   "start": 0.3,
+   "end": 4.3,
+   "top": "KAPITEL I",
+   "title": "DIE GRANDE ARMÉE"
+  },
+  {
+   "type": "lower",
+   "start": 4.7,
+   "end": 8.3,
+   "title": "24. JUNI 1812",
+   "sub": "Die Überquerung der Memel"
+  },
+  {
+   "type": "lower",
+   "start": 29.1,
+   "end": 34.0,
+   "title": "DIE RHEINBUND-TRUPPEN",
+   "sub": "Bayern · Sachsen · Württemberg · Westfalen"
+  },
+  {
+   "type": "lower",
+   "start": 38.0,
+   "end": 44.6,
+   "title": "ALBRECHT ADAM",
+   "sub": "Bayerischer Schlachtenmaler, 1786–1862"
+  }
+ ]
+}

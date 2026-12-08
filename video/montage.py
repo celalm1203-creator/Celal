@@ -1,49 +1,165 @@
 #!/usr/bin/env python3
-"""Ken-Burns montage: still images + narration -> MP4.
+"""Ken-Burns montage: still images (or clips) + narration -> MP4, with text overlays and SFX.
 
 Usage: python3 montage.py <plan.json> <output.mp4>
-plan.json: {"audio": "...", "audio_start": 0, "audio_end": 54.1,
-            "shots": [{"img": "...", "start": 0.0, "end": 7.35, "move": "in"}, ...]}
-moves: in, out, left, right, in:<fx>:<fy>  (fx/fy = focus point 0..1)
+
+plan.json keys:
+  audio, audio_start, audio_end
+  shots:    [{img, start, end, move}]   moves: in | out | left | right | in:<fx>:<fy>
+  overlays: [{type: lower|number|title|chapter, start, end, title, sub, top}]
+  ambience: [{type: wind, start, end}]
+  fade_in, fade_out: seconds of dip from/to black at the very start/end (optional)
 """
-import json, os, subprocess, sys, tempfile
+import json, math, os, subprocess, sys, tempfile
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FPS = 30
 W, H = 1920, 1080
-XF = 0.6  # crossfade seconds
-Z = 0.14  # zoom amount
+XF = 0.6   # crossfade seconds
+Z = 0.18   # zoom amount
+FONT_DIR = "/usr/share/fonts/opentype"
+F_TITLE = f"{FONT_DIR}/linux-libertine/LinLibertine_RZ.otf"     # semibold
+F_BOLD = f"{FONT_DIR}/linux-libertine/LinLibertine_RB.otf"
+F_SUB = f"{FONT_DIR}/ebgaramond/EBGaramond12-Italic.otf"
+GOLD = (222, 190, 120)
+CREAM = (245, 236, 215)
 
 
+# ---------------------------------------------------------------- camera moves
 def zoompan(move, n):
     t = f"(on/{n})"
+    e = f"({t}*{t}*(3-2*{t}))"  # smoothstep easing
     cx, cy = "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
     if move.startswith("in:"):
         _, fx, fy = move.split(":")
-        z = f"1+{Z}*{t}"
-        x = f"(iw-iw/zoom)*(0.5+({fx}-0.5)*{t})"
-        y = f"(ih-ih/zoom)*(0.5+({fy}-0.5)*{t})"
+        z = f"1+{Z}*{e}"
+        x = f"(iw-iw/zoom)*(0.5+({fx}-0.5)*{e})"
+        y = f"(ih-ih/zoom)*(0.5+({fy}-0.5)*{e})"
     elif move == "in":
-        z, x, y = f"1+{Z}*{t}", cx, cy
+        z, x, y = f"1+{Z}*{e}", cx, cy
     elif move == "out":
-        z, x, y = f"{1+Z}-{Z}*{t}", cx, cy
-    elif move == "right":  # camera pans to the right
-        z, x, y = f"{1+Z}", f"(iw-iw/zoom)*{t}", cy
+        z, x, y = f"{1+Z}-{Z}*{e}", cx, cy
+    elif move == "right":
+        z, x, y = f"{1+Z}", f"(iw-iw/zoom)*{e}", cy
     elif move == "left":
-        z, x, y = f"{1+Z}", f"(iw-iw/zoom)*(1-{t})", cy
+        z, x, y = f"{1+Z}", f"(iw-iw/zoom)*(1-{e})", cy
     else:
         raise ValueError(move)
     return f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}"
 
 
+# ---------------------------------------------------------------- text overlays
+def spaced(draw, xy, text, font, fill, spacing, anchor="l"):
+    """Draw letter-spaced text; anchor l (left) or m (centre). Returns width."""
+    widths = [draw.textlength(c, font=font) for c in text]
+    total = sum(widths) + spacing * (len(text) - 1)
+    x, y = xy
+    if anchor == "m":
+        x -= total / 2
+    for c, w in zip(text, widths):
+        draw.text((x, y), c, font=font, fill=fill)
+        x += w + spacing
+    return total
+
+
+def with_shadow(layer_fn, blur=10, strength=200):
+    """Render text via layer_fn(draw, color_override) twice: blurred shadow + crisp."""
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    layer_fn(ImageDraw.Draw(shadow), (0, 0, 0, strength))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(blur))
+    crisp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    layer_fn(ImageDraw.Draw(crisp), None)
+    return Image.alpha_composite(shadow, crisp)
+
+
+def darken(alpha_fn):
+    """Full-frame black layer whose alpha per pixel comes from alpha_fn(x, y) (0..255)."""
+    small = Image.new("L", (W // 8, H // 8))
+    px = small.load()
+    for yy in range(H // 8):
+        for xx in range(W // 8):
+            px[xx, yy] = int(max(0, min(255, alpha_fn(xx * 8, yy * 8))))
+    a = small.resize((W, H), Image.BILINEAR)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    img.putalpha(a)
+    return img
+
+
+def make_overlay(o, path):
+    typ, title, sub, top = o["type"], o.get("title", ""), o.get("sub", ""), o.get("top", "")
+    if typ == "lower":
+        bg = darken(lambda x, y: 190 * max(0, 1 - x / 1300) * max(0, min(1, (y - 700) / 160)))
+        ft, fs = ImageFont.truetype(F_TITLE, 70), ImageFont.truetype(F_SUB, 44)
+
+        def layer(d, col):
+            d.rectangle([110, 812, 250, 817], fill=col or GOLD)
+            spaced(d, (108, 830), title, ft, col or CREAM, 6)
+            if sub:
+                d.text((112, 920), sub, font=fs, fill=col or GOLD)
+        img = Image.alpha_composite(bg, with_shadow(layer, 8, 180))
+    elif typ == "number":
+        bg = darken(lambda x, y: 150 * math.exp(-(((x - W / 2) / 900) ** 2 + ((y - H / 2) / 500) ** 2)))
+        fn, fs = ImageFont.truetype(F_BOLD, 230), ImageFont.truetype(F_TITLE, 64)
+
+        def layer(d, col):
+            spaced(d, (W / 2, 330), title, fn, col or GOLD, 8, "m")
+            w = spaced(d, (W / 2, 640), sub, fs, col or CREAM, 22, "m")
+            for sx in (-1, 1):
+                x0 = W / 2 + sx * (w / 2 + 40)
+                d.rectangle([min(x0, x0 + sx * 160), 676, max(x0, x0 + sx * 160), 679], fill=col or GOLD)
+        img = Image.alpha_composite(bg, with_shadow(layer, 14, 230))
+    elif typ in ("title", "chapter"):
+        bg = darken(lambda x, y: 170 if typ == "title" else 130)
+        big = 128 if typ == "title" else 116
+        ft, fs, fk = (ImageFont.truetype(F_TITLE, big), ImageFont.truetype(F_TITLE, 62),
+                      ImageFont.truetype(F_TITLE, 46))
+
+        def layer(d, col):
+            y0 = 360 if typ == "title" else 400
+            if top:
+                spaced(d, (W / 2, y0), top, fk, col or GOLD, 18, "m")
+            d.rectangle([W / 2 - 90, y0 + 78, W / 2 + 90, y0 + 81], fill=col or GOLD)
+            spaced(d, (W / 2, y0 + 105), title, ft, col or CREAM, 10, "m")
+            if sub:
+                spaced(d, (W / 2, y0 + 105 + big + 30), sub, fs, col or GOLD, 20, "m")
+        img = Image.alpha_composite(bg, with_shadow(layer, 14, 230))
+    else:
+        raise ValueError(typ)
+    img.save(path)
+
+
+# ---------------------------------------------------------------- sound effects
+def make_sfx(tmp):
+    sr = 44100
+    boom = os.path.join(tmp, "boom.wav")
+    whoosh = os.path.join(tmp, "whoosh.wav")
+    wind = os.path.join(tmp, "wind.wav")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i",
+         f"aevalsrc='0.9*sin(2*PI*42*t)*exp(-1.8*t)+0.5*sin(2*PI*63*t)*exp(-3*t)':s={sr}:d=3",
+         "-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.6:r={sr}:d=3",
+         "-filter_complex", "[1]lowpass=f=180,afade=t=out:st=0:d=1.6[n];[0][n]amix=inputs=2:normalize=0,"
+         "afade=t=in:d=0.01,alimiter=limit=0.9", "-ac", "2", boom])
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anoisesrc=c=pink:a=0.5:r={sr}:d=1.2",
+         "-af", "bandpass=f=900:w=1200,afade=t=in:d=0.55:curve=exp,afade=t=out:st=0.55:d=0.65", "-ac", "2", whoosh])
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.7:r={sr}:d=30",
+         "-af", "lowpass=f=500,highpass=f=60,tremolo=f=0.15:d=0.6,volume=1.6", "-ac", "2", wind])
+    return {"boom": boom, "whoosh": whoosh, "wind": wind}
+
+
 def run(cmd):
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    if r.returncode:
+        sys.stderr.write(r.stderr[-3000:])
+        raise SystemExit(f"ffmpeg failed: {' '.join(cmd[:6])}...")
 
 
+# ---------------------------------------------------------------- main
 def main(plan_path, out):
     plan = json.load(open(plan_path))
     base = os.path.dirname(os.path.abspath(plan_path))
     shots = plan["shots"]
     tmp = tempfile.mkdtemp(prefix="montage_")
+
     clips = []
     for i, s in enumerate(shots):
         last = i == len(shots) - 1
@@ -52,9 +168,8 @@ def main(plan_path, out):
         src = os.path.join(base, s["img"])
         clip = os.path.join(tmp, f"c{i:03d}.mp4")
         if src.endswith(".mp4"):
-            # video clip: scale/crop, slow down if shorter than slot, trim
             vlen = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
-                     "format=duration", "-of", "csv=p=0", src]))
+                         "format=duration", "-of", "csv=p=0", src]))
             speed = min(1.0, vlen / dur)
             vf = (f"setpts=PTS/{speed},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,"
                   f"crop={W}:{H},tpad=stop_mode=clone:stop_duration={dur},trim=duration={dur},setsar=1")
@@ -69,24 +184,72 @@ def main(plan_path, out):
         clips.append((clip, dur))
         print(f"clip {i+1}/{len(shots)} {s['img']} {dur:.2f}s", flush=True)
 
-    # chain crossfades
-    inputs, fc, prev, offset = [], [], "0:v", 0.0
-    for i, (c, d) in enumerate(clips):
+    total = shots[-1]["end"] - shots[0]["start"]
+    inputs, fc = [], []
+    for c, _ in clips:
         inputs += ["-i", c]
+    prev, offset = "0:v", 0.0
     for i in range(1, len(clips)):
         offset += clips[i - 1][1] - XF
-        lab = f"v{i}"
-        fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={XF}:offset={offset:.3f}[{lab}]")
-        prev = lab
-    total = shots[-1]["end"] - shots[0]["start"]
-    grade = "vignette=PI/5,noise=alls=5:allf=t,format=yuv420p"
-    fc.append(f"[{prev}]{grade}[vout]")
+        fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={XF}:offset={offset:.3f}[x{i}]")
+        prev = f"x{i}"
+
+    # grade: contrast, slight warmth, subtle projector flicker, vignette, grain
+    fc.append(f"[{prev}]eq=contrast=1.07:saturation=1.08:eval=frame:"
+              f"brightness='0.010*sin(2*PI*t*1.3)+0.006*sin(2*PI*t*7.7)',"
+              f"vignette=PI/4.5,noise=alls=5:allf=t,format=yuva420p[g0]")
+    prev = "g0"
+
+    # text overlays
+    idx = len(clips)
+    for k, o in enumerate(plan.get("overlays", [])):
+        png = os.path.join(tmp, f"ov{k}.png")
+        make_overlay(o, png)
+        s, e = o["start"], o["end"]
+        d = e - s
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", png]
+        fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.6:alpha=1,"
+                  f"fade=t=out:st={max(0, d-0.6):.3f}:d=0.6:alpha=1,setpts=PTS+{s}/TB[o{k}]")
+        drift = "0" if o["type"] == "lower" else f"'14*max(0,1-(t-{s})/0.8)'"
+        fc.append(f"[{prev}][o{k}]overlay=x=0:y={drift}:enable='between(t,{s},{e})':eof_action=pass[ov{k}]")
+        prev = f"ov{k}"
+        idx += 1
+
+    fi, fo = plan.get("fade_in", 0), plan.get("fade_out", 0)
+    vtail = "format=yuv420p"
+    if fi:
+        vtail += f",fade=t=in:st=0:d={fi}"
+    if fo:
+        vtail += f",fade=t=out:st={total-fo:.3f}:d={fo}"
+    fc.append(f"[{prev}]{vtail}[vout]")
+
+    # audio: narration + sfx + ambience
+    sfx = make_sfx(tmp)
     a_start, a_end = plan.get("audio_start", 0), plan["audio_end"]
-    ai = len(clips)
-    fc.append(f"[{ai}:a]atrim={a_start}:{a_end},asetpts=PTS-STARTPTS,"
-              f"apad,atrim=0:{total},afade=t=out:st={total-0.4}:d=0.4[aout]")
-    cmd = ["ffmpeg", "-y", *inputs, "-i", os.path.join(base, plan["audio"]),
-           "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
+    inputs += ["-i", os.path.join(base, plan["audio"])]
+    fc.append(f"[{idx}:a]atrim={a_start}:{a_end},asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo,"
+              f"apad,atrim=0:{total}[narr]")
+    idx += 1
+    mix = ["[narr]"]
+    for k, o in enumerate(plan.get("overlays", [])):
+        kind, vol = ("whoosh", 0.22) if o["type"] == "lower" else ("boom", 0.55)
+        inputs += ["-i", sfx[kind]]
+        ms = int(o["start"] * 1000)
+        fc.append(f"[{idx}:a]volume={vol},adelay={ms}|{ms}[s{k}]")
+        mix.append(f"[s{k}]")
+        idx += 1
+    for k, a in enumerate(plan.get("ambience", [])):
+        d = a["end"] - a["start"]
+        inputs += ["-stream_loop", "-1", "-i", sfx[a["type"]]]
+        ms = int(a["start"] * 1000)
+        fc.append(f"[{idx}:a]atrim=0:{d},volume={a.get('vol', 0.12)},afade=t=in:d=1.5,"
+                  f"afade=t=out:st={max(0, d-1.5)}:d=1.5,adelay={ms}|{ms}[w{k}]")
+        mix.append(f"[w{k}]")
+        idx += 1
+    fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,"
+              f"afade=t=out:st={total-0.5:.3f}:d=0.5,alimiter=limit=0.95[aout]")
+
+    cmd = ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
            "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "192k",
            "-t", f"{total}", "-movflags", "+faststart", out]
     run(cmd)
