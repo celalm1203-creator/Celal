@@ -1,0 +1,248 @@
+{
+ "audio": "assets/Teil5.mp3",
+ "audio_start": 0,
+ "audio_end": 98.35,
+ "fade_in": 0.5,
+ "fade_out": 2.5,
+ "shots": [
+  {
+   "img": "assets/S9_01.jpg",
+   "start": 0,
+   "end": 5.0,
+   "move": "in:0.4:0.45"
+  },
+  {
+   "img": "assets/S9_02.jpg",
+   "start": 5.0,
+   "end": 10.4,
+   "move": "in:0.55:0.4"
+  },
+  {
+   "img": "assets/S9_03.jpg",
+   "start": 10.4,
+   "end": 14.6,
+   "move": "right"
+  },
+  {
+   "img": "assets/S9_flash.jpg",
+   "start": 14.6,
+   "end": 19.0,
+   "move": "out"
+  },
+  {
+   "img": "assets/S9_04.jpg",
+   "start": 19.0,
+   "end": 24.3,
+   "move": "in:0.35:0.35"
+  },
+  {
+   "img": "maps/map6.mp4",
+   "start": 24.3,
+   "end": 33.0,
+   "move": "in"
+  },
+  {
+   "img": "assets/S9_05.jpg",
+   "start": 33.0,
+   "end": 36.6,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "img": "assets/S9_06.jpg",
+   "start": 36.6,
+   "end": 43.2,
+   "move": "left"
+  },
+  {
+   "img": "assets/S9_07c.jpg",
+   "start": 43.2,
+   "end": 47.4,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S10_01.jpg",
+   "start": 47.4,
+   "end": 51.3,
+   "move": "in:0.45:0.35"
+  },
+  {
+   "img": "assets/S10_02.jpg",
+   "start": 51.3,
+   "end": 57.0,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "img": "assets/S10_03.jpg",
+   "start": 57.0,
+   "end": 61.6,
+   "move": "right"
+  },
+  {
+   "img": "assets/S10_04.jpg",
+   "start": 61.6,
+   "end": 64.1,
+   "move": "left"
+  },
+  {
+   "img": "assets/S10_05.jpg",
+   "start": 64.1,
+   "end": 70.3,
+   "move": "in:0.45:0.55"
+  },
+  {
+   "img": "assets/S10_06.jpg",
+   "start": 70.3,
+   "end": 73.6,
+   "move": "in:0.55:0.4"
+  },
+  {
+   "img": "assets/S10_07.jpg",
+   "start": 73.6,
+   "end": 78.2,
+   "move": "in:0.3:0.45"
+  },
+  {
+   "img": "assets/S10_08.jpg",
+   "start": 78.2,
+   "end": 83.6,
+   "move": "in:0.6:0.45"
+  },
+  {
+   "img": "assets/S10_09.jpg",
+   "start": 83.6,
+   "end": 90.2,
+   "move": "in:0.55:0.5"
+  },
+  {
+   "img": "assets/S10_10.jpg",
+   "start": 90.2,
+   "end": 106.5,
+   "move": "out"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "chapter",
+   "start": 0.3,
+   "end": 4.4,
+   "top": "KAPITEL VII",
+   "title": "DIE HEIMKEHR"
+  },
+  {
+   "type": "lower",
+   "start": 5.6,
+   "end": 10.0,
+   "title": "PARIS, OKTOBER 1812",
+   "sub": "Der Putschversuch des Generals Malet"
+  },
+  {
+   "type": "lower",
+   "start": 15.0,
+   "end": 18.6,
+   "title": "JUNI 1812",
+   "sub": "Ein halbes Jahr zuvor"
+  },
+  {
+   "type": "lower",
+   "start": 19.4,
+   "end": 23.8,
+   "title": "MARSCHALL MICHEL NEY",
+   "sub": "„Der Tapferste der Tapferen“"
+  },
+  {
+   "type": "number",
+   "start": 33.2,
+   "end": 36.4,
+   "title": "30.000",
+   "sub": "BAYERN ZOGEN NACH RUSSLAND"
+  },
+  {
+   "type": "lower",
+   "start": 38.8,
+   "end": 43.0,
+   "title": "VILNIUS, 2001",
+   "sub": "Ein Massengrab der Grande Armée"
+  },
+  {
+   "type": "chapter",
+   "start": 47.6,
+   "end": 51.0,
+   "top": "EPILOG",
+   "title": "DER ANFANG VOM ENDE"
+  },
+  {
+   "type": "lower",
+   "start": 51.8,
+   "end": 56.8,
+   "title": "GENERAL LUDWIG YORCK",
+   "sub": "Konvention von Tauroggen, 30. Dezember 1812"
+  },
+  {
+   "type": "lower",
+   "start": 61.9,
+   "end": 64.0,
+   "title": "DIE BEFREIUNGSKRIEGE",
+   "sub": "1813 – 1815"
+  },
+  {
+   "type": "lower",
+   "start": 64.6,
+   "end": 70.0,
+   "title": "VÖLKERSCHLACHT BEI LEIPZIG",
+   "sub": "16. – 19. Oktober 1813"
+  },
+  {
+   "type": "lower",
+   "start": 70.6,
+   "end": 73.4,
+   "title": "APRIL 1814",
+   "sub": "Abdankung in Fontainebleau"
+  },
+  {
+   "type": "lower",
+   "start": 91.0,
+   "end": 97.8,
+   "title": "KANAL ABONNIEREN",
+   "sub": "Welches Kapitel der Geschichte als Nächstes? Schreibt es in die Kommentare."
+  },
+  {
+   "type": "title",
+   "start": 99.2,
+   "end": 106.5,
+   "top": "1812",
+   "title": "NAPOLEONS UNTERGANG",
+   "sub": "IN RUSSLAND"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 64.5,
+   "vol": 0.25
+  },
+  {
+   "kind": "boom",
+   "at": 65.6,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 67.0,
+   "vol": 0.22
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 0,
+   "end": 24.3,
+   "vol": 0.12
+  },
+  {
+   "type": "wind",
+   "start": 73.6,
+   "end": 106.5,
+   "vol": 0.13
+  }
+ ]
+}

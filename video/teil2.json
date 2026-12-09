@@ -45,10 +45,10 @@
    "move": "in:0.3:0.5"
   },
   {
-   "img": "assets/S3_08.jpg",
+   "img": "assets/S3_08c.jpg",
    "start": 34.19,
    "end": 37.83,
-   "move": "in:0.25:0.4"
+   "move": "in:0.5:0.5"
   },
   {
    "img": "assets/S3_09.jpg",
@@ -94,18 +94,12 @@
   {
    "img": "assets/S4_06.jpg",
    "start": 72.84,
-   "end": 74.99,
+   "end": 76.9,
    "move": "left"
   },
   {
-   "img": "assets/S4_07.jpg",
-   "start": 74.99,
-   "end": 78.82,
-   "move": "in:0.45:0.35"
-  },
-  {
    "img": "assets/S4_08.jpg",
-   "start": 78.82,
+   "start": 76.9,
    "end": 81.26,
    "move": "in:0.4:0.5"
   },
@@ -116,10 +110,10 @@
    "move": "in:0.35:0.6"
   },
   {
-   "img": "assets/S4_10.jpg",
+   "img": "assets/S4_10c.jpg",
    "start": 84.6,
    "end": 89.08,
-   "move": "in:0.6:0.4"
+   "move": "right"
   },
   {
    "img": "assets/S4_11.jpg",
