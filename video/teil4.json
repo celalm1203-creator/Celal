@@ -1,0 +1,248 @@
+{
+ "audio": "assets/Teil4.mp3",
+ "audio_start": 0,
+ "audio_end": 101.98,
+ "fade_in": 0.5,
+ "fade_out": 1.2,
+ "shots": [
+  {
+   "img": "assets/S7_01.jpg",
+   "start": 0,
+   "end": 3.5,
+   "move": "in:0.6:0.4"
+  },
+  {
+   "img": "assets/S7_02.jpg",
+   "start": 3.5,
+   "end": 7.2,
+   "move": "left"
+  },
+  {
+   "img": "assets/S7_03.jpg",
+   "start": 7.2,
+   "end": 11.0,
+   "move": "in:0.45:0.4"
+  },
+  {
+   "img": "maps/map4.mp4",
+   "start": 11.0,
+   "end": 23.9,
+   "move": "in"
+  },
+  {
+   "img": "assets/S7_04.jpg",
+   "start": 23.9,
+   "end": 28.0,
+   "move": "in:0.6:0.5"
+  },
+  {
+   "img": "assets/S7_05.jpg",
+   "start": 28.0,
+   "end": 30.6,
+   "move": "in:0.45:0.45"
+  },
+  {
+   "img": "assets/S7_06.jpg",
+   "start": 30.6,
+   "end": 33.3,
+   "move": "out"
+  },
+  {
+   "img": "assets/S7_07c.jpg",
+   "start": 33.3,
+   "end": 40.4,
+   "move": "right"
+  },
+  {
+   "img": "assets/S7_08.jpg",
+   "start": 40.4,
+   "end": 45.0,
+   "move": "in:0.5:0.55"
+  },
+  {
+   "img": "assets/S7_09.jpg",
+   "start": 45.0,
+   "end": 46.4,
+   "move": "in:0.45:0.5"
+  },
+  {
+   "img": "assets/S7_10.jpg",
+   "start": 46.4,
+   "end": 47.8,
+   "move": "left"
+  },
+  {
+   "img": "assets/S7_11.jpg",
+   "start": 47.8,
+   "end": 50.6,
+   "move": "in:0.3:0.5"
+  },
+  {
+   "img": "maps/map5.mp4",
+   "start": 50.6,
+   "end": 60.3,
+   "move": "in"
+  },
+  {
+   "img": "assets/S8_01.jpg",
+   "start": 60.3,
+   "end": 63.0,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S8_02.jpg",
+   "start": 63.0,
+   "end": 67.5,
+   "move": "right"
+  },
+  {
+   "img": "assets/S8_03.jpg",
+   "start": 67.5,
+   "end": 71.5,
+   "move": "out"
+  },
+  {
+   "img": "assets/S8_04.jpg",
+   "start": 71.5,
+   "end": 74.9,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S8_05.jpg",
+   "start": 74.9,
+   "end": 78.6,
+   "move": "left"
+  },
+  {
+   "img": "assets/S8_06.jpg",
+   "start": 78.6,
+   "end": 81.2,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S8_07.jpg",
+   "start": 81.2,
+   "end": 86.1,
+   "move": "right"
+  },
+  {
+   "img": "assets/S8_08.jpg",
+   "start": 86.1,
+   "end": 92.0,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "img": "assets/S8_09.jpg",
+   "start": 92.0,
+   "end": 95.3,
+   "move": "left"
+  },
+  {
+   "img": "assets/S8_10.jpg",
+   "start": 95.3,
+   "end": 101.98,
+   "move": "out"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "chapter",
+   "start": 0.3,
+   "end": 3.2,
+   "top": "KAPITEL V",
+   "title": "DER RÜCKZUG"
+  },
+  {
+   "type": "lower",
+   "start": 3.9,
+   "end": 10.3,
+   "title": "19. OKTOBER 1812",
+   "sub": "Die Armee verlässt Moskau"
+  },
+  {
+   "type": "number",
+   "start": 28.3,
+   "end": 33.0,
+   "title": "−30 °C",
+   "sub": "DER RUSSISCHE WINTER"
+  },
+  {
+   "type": "lower",
+   "start": 45.2,
+   "end": 49.6,
+   "title": "DIE KOSAKEN",
+   "sub": "Leichte Reiterei der russischen Armee"
+  },
+  {
+   "type": "chapter",
+   "start": 60.4,
+   "end": 62.9,
+   "top": "KAPITEL VI",
+   "title": "DIE BERESINA"
+  },
+  {
+   "type": "lower",
+   "start": 63.4,
+   "end": 70.8,
+   "title": "GENERAL JEAN-BAPTISTE EBLÉ",
+   "sub": "Kommandeur der Pontoniere"
+  },
+  {
+   "type": "lower",
+   "start": 86.6,
+   "end": 91.3,
+   "title": "29. NOVEMBER 1812",
+   "sub": "Die Brücken werden verbrannt"
+  },
+  {
+   "type": "title",
+   "start": 93.2,
+   "end": 98.6,
+   "title": "C'EST LA BÉRÉZINA",
+   "sub": "„Das ist die Beresina“"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 78.8,
+   "vol": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 79.6,
+   "vol": 0.28
+  },
+  {
+   "kind": "boom",
+   "at": 80.5,
+   "vol": 0.32
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 23.9,
+   "end": 50.6,
+   "vol": 0.16
+  },
+  {
+   "type": "wind",
+   "start": 60.3,
+   "end": 78.6,
+   "vol": 0.12
+  },
+  {
+   "type": "fire",
+   "start": 86.1,
+   "end": 92.0,
+   "vol": 0.16
+  },
+  {
+   "type": "wind",
+   "start": 95.3,
+   "end": 101.98,
+   "vol": 0.15
+  }
+ ]
+}

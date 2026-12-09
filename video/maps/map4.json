@@ -1,0 +1,239 @@
+{
+ "title": "DER RÜCKZUG",
+ "subtitle": "Oktober – November 1812",
+ "max_size": 422000,
+ "counter_label": "HAUPTARMEE",
+ "duration": 13.5,
+ "cities": [
+  {
+   "name": "Warschau",
+   "lon": 21.01,
+   "lat": 52.23
+  },
+  {
+   "name": "Königsberg",
+   "lon": 20.51,
+   "lat": 54.71
+  },
+  {
+   "name": "Riga",
+   "lon": 24.11,
+   "lat": 56.95
+  },
+  {
+   "name": "St. Petersburg",
+   "lon": 30.32,
+   "lat": 59.94,
+   "off": [
+    14,
+    4
+   ]
+  },
+  {
+   "name": "Borodino",
+   "lon": 35.82,
+   "lat": 55.52,
+   "off": [
+    -60,
+    -60
+   ]
+  },
+  {
+   "name": "Kaluga",
+   "lon": 36.25,
+   "lat": 54.53,
+   "off": [
+    16,
+    6
+   ]
+  }
+ ],
+ "camera": {
+  "from": [
+   0.69,
+   0.53,
+   1.7
+  ],
+  "to": [
+   0.65,
+   0.53,
+   1.45
+  ],
+  "t0": 0.5,
+  "t1": 12.5
+ },
+ "legend": [
+  [
+   "Vormarsch",
+   [
+    175,
+    95,
+    85
+   ]
+  ],
+  [
+   "Rückzug",
+   [
+    28,
+    24,
+    22
+   ]
+  ],
+  [
+   "Russische Armee",
+   [
+    46,
+    92,
+    52
+   ]
+  ]
+ ],
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "color": [
+    175,
+    95,
+    85
+   ],
+   "counter": false,
+   "points": [
+    {
+     "lon": 23.9,
+     "lat": 54.9,
+     "size": 422000
+    },
+    {
+     "lon": 25.28,
+     "lat": 54.69,
+     "size": 400000
+    },
+    {
+     "lon": 30.2,
+     "lat": 55.19,
+     "size": 175000
+    },
+    {
+     "lon": 32.05,
+     "lat": 54.78,
+     "size": 145000
+    },
+    {
+     "lon": 35.82,
+     "lat": 55.52,
+     "size": 127000
+    },
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "size": 100000
+    }
+   ]
+  },
+  {
+   "start": 0.6,
+   "end": 4.2,
+   "color": [
+    28,
+    24,
+    22
+   ],
+   "points": [
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "size": 100000,
+     "name": "Moskau",
+     "date": "19. Oktober",
+     "off": [
+      18,
+      -100
+     ]
+    },
+    {
+     "lon": 36.47,
+     "lat": 55.01,
+     "size": 96000,
+     "name": "Malojaroslawez",
+     "date": "24. Oktober",
+     "off": [
+      22,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "start": 3.6,
+   "end": 5.2,
+   "color": [
+    46,
+    92,
+    52
+   ],
+   "counter": false,
+   "arrow": true,
+   "points": [
+    {
+     "lon": 36.25,
+     "lat": 54.3,
+     "size": 60000
+    },
+    {
+     "lon": 36.42,
+     "lat": 54.88,
+     "size": 60000
+    }
+   ]
+  },
+  {
+   "start": 5.4,
+   "end": 12.0,
+   "color": [
+    28,
+    24,
+    22
+   ],
+   "points": [
+    {
+     "lon": 36.47,
+     "lat": 55.01,
+     "size": 96000
+    },
+    {
+     "lon": 36.03,
+     "lat": 55.38,
+     "size": 87000,
+     "name": "Moschaisk",
+     "off": [
+      -215,
+      -62
+     ]
+    },
+    {
+     "lon": 34.3,
+     "lat": 55.09,
+     "size": 55000,
+     "name": "Wjasma",
+     "date": "3. November",
+     "off": [
+      -60,
+      20
+     ]
+    },
+    {
+     "lon": 32.05,
+     "lat": 54.66,
+     "size": 37000,
+     "name": "Smolensk",
+     "date": "9. November",
+     "off": [
+      -80,
+      20
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -79,7 +79,7 @@ def build_base():
     # river and sea names
     fi = ImageFont.truetype(F_ITAL, 52)
     for name, lon, lat in [("Ostsee", 18.6, 57.0), ("Memel", 21.3, 55.55), ("Düna", 26.6, 56.15),
-                           ("Dnjepr", 30.6, 53.5), ("Beresina", 28.95, 53.9), ("Moskwa", 36.0, 55.0)]:
+                           ("Dnjepr", 30.6, 53.5), ("Beresina", 28.95, 53.9), ("Moskwa", 38.45, 55.5)]:
         x, y = to_px(lon, lat)
         d.text((x, y), name, font=fi, fill=(70, 85, 90))
     # frame border
@@ -196,9 +196,19 @@ def render(route, out):
                 band = band.filter(ImageFilter.GaussianBlur(0.8))
                 lay.alpha_composite(band)
                 d = ImageDraw.Draw(lay)
+            if s.get("arrow") and len(pts) > 2:
+                ex, ey = P(pts[-1][0], pts[-1][1])
+                bx, by = P(pts[-3][0], pts[-3][1])
+                dx, dy = ex - bx, ey - by
+                ln = math.hypot(dx, dy) or 1
+                ux, uy = dx / ln, dy / ln
+                L = 46 * sc * (BW / W) / 2.6
+                tri = [(ex + ux * L, ey + uy * L), (ex - uy * L * 0.75, ey + ux * L * 0.75),
+                       (ex + uy * L * 0.75, ey - ux * L * 0.75)]
+                d.polygon(tri, fill=col + (240,), outline=(20, 30, 20, 255))
             if pts:
                 hx, hy = P(pts[-1][0], pts[-1][1])
-                heads.append((hx, hy, pts[-1][2], col, prog < 1, s.get("counter", True)))
+                heads.append((hx, hy, pts[-1][2], col, prog < 1 and not s.get("arrow"), s.get("counter", True)))
             # city markers appear when reached
             cum = 0.0
             for i, p in enumerate(s["points"]):
