@@ -1,7 +1,7 @@
 {
  "audio": "assets/Teil3.mp3",
  "audio_start": 0,
- "audio_end": 50.2,
+ "audio_end": 94.72,
  "fade_in": 0.5,
  "fade_out": 0.8,
  "shots": [
@@ -58,6 +58,84 @@
    "start": 44.43,
    "end": 50.2,
    "move": "in:0.3:0.35"
+  },
+  {
+   "img": "assets/S6_01.jpg",
+   "start": 50.2,
+   "end": 53.6,
+   "move": "in:0.75:0.5"
+  },
+  {
+   "img": "assets/S6_02.jpg",
+   "start": 53.6,
+   "end": 59.87,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "img": "assets/S6_03.jpg",
+   "start": 59.87,
+   "end": 64.96,
+   "move": "in:0.6:0.4"
+  },
+  {
+   "img": "assets/S6_04.jpg",
+   "start": 64.96,
+   "end": 68.4,
+   "move": "in:0.4:0.35"
+  },
+  {
+   "img": "assets/S6_05.jpg",
+   "start": 68.4,
+   "end": 71.17,
+   "move": "out"
+  },
+  {
+   "img": "assets/S6_06.jpg",
+   "start": 71.17,
+   "end": 74.51,
+   "move": "right"
+  },
+  {
+   "img": "assets/S6_07.jpg",
+   "start": 74.51,
+   "end": 76.8,
+   "move": "in:0.65:0.45"
+  },
+  {
+   "img": "assets/S6_08.jpg",
+   "start": 76.8,
+   "end": 80.91,
+   "move": "in:0.5:0.3"
+  },
+  {
+   "img": "assets/S6_09.jpg",
+   "start": 80.91,
+   "end": 83.63,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "img": "assets/S6_10.jpg",
+   "start": 83.63,
+   "end": 86.75,
+   "move": "in:0.35:0.35"
+  },
+  {
+   "img": "assets/S6_11.jpg",
+   "start": 86.75,
+   "end": 89.58,
+   "move": "in:0.55:0.3"
+  },
+  {
+   "img": "assets/S6_12.jpg",
+   "start": 89.58,
+   "end": 91.7,
+   "move": "in:0.45:0.4"
+  },
+  {
+   "img": "assets/S6_13.jpg",
+   "start": 91.7,
+   "end": 94.72,
+   "move": "left"
   }
  ],
  "overlays": [
@@ -88,6 +166,34 @@
    "end": 39.1,
    "title": "70.000",
    "sub": "TOTE UND VERWUNDETE"
+  },
+  {
+   "type": "chapter",
+   "start": 50.4,
+   "end": 53.5,
+   "top": "KAPITEL IV",
+   "title": "MOSKAU BRENNT"
+  },
+  {
+   "type": "lower",
+   "start": 54.0,
+   "end": 59.0,
+   "title": "14. SEPTEMBER 1812",
+   "sub": "Napoleon erreicht Moskau"
+  },
+  {
+   "type": "lower",
+   "start": 77.2,
+   "end": 80.6,
+   "title": "GRAF FJODOR ROSTOPTSCHIN",
+   "sub": "Gouverneur von Moskau"
+  },
+  {
+   "type": "lower",
+   "start": 81.1,
+   "end": 86.4,
+   "title": "DER KREML",
+   "sub": "Napoleons Hauptquartier in Moskau"
   }
  ],
  "sfx": [
@@ -110,6 +216,20 @@
    "kind": "boom",
    "at": 24.1,
    "vol": 0.25
+  }
+ ],
+ "ambience": [
+  {
+   "type": "fire",
+   "start": 64.8,
+   "end": 77.0,
+   "vol": 0.16
+  },
+  {
+   "type": "wind",
+   "start": 91.4,
+   "end": 94.72,
+   "vol": 0.14
   }
  ]
 }

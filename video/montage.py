@@ -7,7 +7,7 @@ plan.json keys:
   audio, audio_start, audio_end
   shots:    [{img, start, end, move}]   moves: in | out | left | right | in:<fx>:<fy>
   overlays: [{type: lower|number|title|chapter, start, end, title, sub, top}]
-  ambience: [{type: wind, start, end}]
+  ambience: [{type: wind|fire, start, end}]
   sfx:      [{kind: boom|whoosh, at, vol}]
   fade_in, fade_out: seconds of dip from/to black at the very start/end (optional)
 """
@@ -144,7 +144,13 @@ def make_sfx(tmp):
          "-af", "bandpass=f=900:w=1200,afade=t=in:d=0.55:curve=exp,afade=t=out:st=0.55:d=0.65", "-ac", "2", whoosh])
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.7:r={sr}:d=30",
          "-af", "lowpass=f=500,highpass=f=60,tremolo=f=0.15:d=0.6,volume=1.6", "-ac", "2", wind])
-    return {"boom": boom, "whoosh": whoosh, "wind": wind}
+    fire = os.path.join(tmp, "fire.wav")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.8:r={sr}:d=30",
+         "-f", "lavfi", "-i", f"anoisesrc=c=white:a=0.3:r={sr}:d=30",
+         "-filter_complex", "[0]lowpass=f=700,tremolo=f=0.4:d=0.5[r];"
+         "[1]highpass=f=2500,tremolo=f=9:d=0.9,volume=0.35[c];[r][c]amix=inputs=2:normalize=0,volume=1.4",
+         "-ac", "2", fire])
+    return {"boom": boom, "whoosh": whoosh, "wind": wind, "fire": fire}
 
 
 def run(cmd):
