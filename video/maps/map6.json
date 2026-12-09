@@ -1,0 +1,245 @@
+{
+ "title": "DIE BILANZ",
+ "subtitle": "Juni – Dezember 1812",
+ "max_size": 422000,
+ "counter_label": "HAUPTARMEE",
+ "duration": 9.3,
+ "cities": [
+  {
+   "name": "Warschau",
+   "lon": 21.01,
+   "lat": 52.23
+  },
+  {
+   "name": "Königsberg",
+   "lon": 20.51,
+   "lat": 54.71
+  },
+  {
+   "name": "Riga",
+   "lon": 24.11,
+   "lat": 56.95
+  },
+  {
+   "name": "St. Petersburg",
+   "lon": 30.32,
+   "lat": 59.94,
+   "off": [
+    14,
+    4
+   ]
+  },
+  {
+   "name": "Moskau",
+   "lon": 37.62,
+   "lat": 55.75,
+   "off": [
+    18,
+    10
+   ]
+  }
+ ],
+ "camera": {
+  "from": [
+   0.47,
+   0.54,
+   1.7
+  ],
+  "to": [
+   0.53,
+   0.53,
+   1.35
+  ],
+  "t0": 0.3,
+  "t1": 8.6
+ },
+ "legend": [
+  [
+   "Vormarsch",
+   [
+    175,
+    95,
+    85
+   ]
+  ],
+  [
+   "Rückzug",
+   [
+    28,
+    24,
+    22
+   ]
+  ]
+ ],
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "color": [
+    175,
+    95,
+    85
+   ],
+   "counter": false,
+   "points": [
+    {
+     "lon": 23.9,
+     "lat": 54.9,
+     "size": 422000
+    },
+    {
+     "lon": 25.28,
+     "lat": 54.69,
+     "size": 400000
+    },
+    {
+     "lon": 30.2,
+     "lat": 55.19,
+     "size": 175000
+    },
+    {
+     "lon": 32.05,
+     "lat": 54.78,
+     "size": 145000
+    },
+    {
+     "lon": 35.82,
+     "lat": 55.52,
+     "size": 127000
+    },
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "size": 100000
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "color": [
+    28,
+    24,
+    22
+   ],
+   "counter": false,
+   "points": [
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "size": 100000
+    },
+    {
+     "lon": 36.47,
+     "lat": 55.01,
+     "size": 96000
+    },
+    {
+     "lon": 36.03,
+     "lat": 55.38,
+     "size": 87000
+    },
+    {
+     "lon": 34.3,
+     "lat": 55.09,
+     "size": 55000
+    },
+    {
+     "lon": 32.05,
+     "lat": 54.66,
+     "size": 37000,
+     "off": [
+      -60,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "color": [
+    28,
+    24,
+    22
+   ],
+   "counter": false,
+   "points": [
+    {
+     "lon": 32.05,
+     "lat": 54.66,
+     "size": 37000
+    },
+    {
+     "lon": 30.42,
+     "lat": 54.51,
+     "size": 24000
+    },
+    {
+     "lon": 28.45,
+     "lat": 54.32,
+     "size": 24000,
+     "name": "Beresina",
+     "off": [
+      14,
+      -72
+     ]
+    }
+   ]
+  },
+  {
+   "start": 0.5,
+   "end": 5.6,
+   "color": [
+    28,
+    24,
+    22
+   ],
+   "points": [
+    {
+     "lon": 28.45,
+     "lat": 54.32,
+     "size": 24000
+    },
+    {
+     "lon": 26.85,
+     "lat": 54.31,
+     "size": 20000
+    },
+    {
+     "lon": 26.4,
+     "lat": 54.48,
+     "size": 16000,
+     "name": "Smorgon",
+     "date": "5. Dezember",
+     "off": [
+      -40,
+      22
+     ]
+    },
+    {
+     "lon": 25.28,
+     "lat": 54.58,
+     "size": 12000,
+     "name": "Wilna",
+     "date": "9. Dezember",
+     "off": [
+      -30,
+      -110
+     ]
+    },
+    {
+     "lon": 23.9,
+     "lat": 54.8,
+     "size": 10000,
+     "name": "Kowno",
+     "date": "14. Dezember",
+     "off": [
+      -90,
+      25
+     ]
+    }
+   ]
+  }
+ ]
+}
