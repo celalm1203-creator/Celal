@@ -8,6 +8,7 @@ plan.json keys:
   shots:    [{img, start, end, move}]   moves: in | out | left | right | in:<fx>:<fy>
   overlays: [{type: lower|number|title|chapter, start, end, title, sub, top}]
   ambience: [{type: wind, start, end}]
+  sfx:      [{kind: boom|whoosh, at, vol}]
   fade_in, fade_out: seconds of dip from/to black at the very start/end (optional)
 """
 import json, math, os, subprocess, sys, tempfile
@@ -237,6 +238,12 @@ def main(plan_path, out):
         ms = int(o["start"] * 1000)
         fc.append(f"[{idx}:a]volume={vol},adelay={ms}|{ms}[s{k}]")
         mix.append(f"[s{k}]")
+        idx += 1
+    for k, x in enumerate(plan.get("sfx", [])):
+        inputs += ["-i", sfx[x["kind"]]]
+        ms = int(x["at"] * 1000)
+        fc.append(f"[{idx}:a]volume={x.get('vol', 0.4)},adelay={ms}|{ms}[x{k}]")
+        mix.append(f"[x{k}]")
         idx += 1
     for k, a in enumerate(plan.get("ambience", [])):
         d = a["end"] - a["start"]
