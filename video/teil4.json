@@ -132,10 +132,10 @@
    "move": "in:0.5:0.45"
   },
   {
-   "img": "assets/S8_09.jpg",
+   "img": "assets/S8_09c.jpg",
    "start": 92.0,
    "end": 95.3,
-   "move": "left"
+   "move": "in:0.5:0.4"
   },
   {
    "img": "assets/S8_10.jpg",
