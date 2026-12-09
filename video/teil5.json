@@ -110,12 +110,12 @@
   {
    "img": "assets/S10_09.jpg",
    "start": 83.6,
-   "end": 90.2,
+   "end": 88.0,
    "move": "in:0.55:0.5"
   },
   {
    "img": "assets/S10_10.jpg",
-   "start": 90.2,
+   "start": 88.0,
    "end": 106.5,
    "move": "out"
   }
@@ -200,7 +200,7 @@
   },
   {
    "type": "lower",
-   "start": 91.0,
+   "start": 88.6,
    "end": 97.8,
    "title": "KANAL ABONNIEREN",
    "sub": "Welches Kapitel der Geschichte als Nächstes? Schreibt es in die Kommentare."

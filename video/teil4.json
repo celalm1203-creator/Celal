@@ -26,54 +26,54 @@
   {
    "img": "maps/map4.mp4",
    "start": 11.0,
-   "end": 23.9,
+   "end": 22.0,
    "move": "in"
   },
   {
    "img": "assets/S7_04.jpg",
-   "start": 23.9,
-   "end": 28.0,
+   "start": 22.0,
+   "end": 24.5,
    "move": "in:0.6:0.5"
   },
   {
    "img": "assets/S7_05.jpg",
-   "start": 28.0,
-   "end": 30.6,
+   "start": 24.5,
+   "end": 28.0,
    "move": "in:0.45:0.45"
   },
   {
    "img": "assets/S7_06.jpg",
-   "start": 30.6,
-   "end": 33.3,
+   "start": 28.0,
+   "end": 30.8,
    "move": "out"
   },
   {
    "img": "assets/S7_07c.jpg",
-   "start": 33.3,
-   "end": 40.4,
+   "start": 30.8,
+   "end": 37.1,
    "move": "right"
   },
   {
    "img": "assets/S7_08.jpg",
-   "start": 40.4,
-   "end": 45.0,
+   "start": 37.1,
+   "end": 40.6,
    "move": "in:0.5:0.55"
   },
   {
    "img": "assets/S7_09.jpg",
-   "start": 45.0,
-   "end": 46.4,
+   "start": 40.6,
+   "end": 43.6,
    "move": "in:0.45:0.5"
   },
   {
    "img": "assets/S7_10.jpg",
-   "start": 46.4,
-   "end": 47.8,
+   "start": 43.6,
+   "end": 47.6,
    "move": "left"
   },
   {
    "img": "assets/S7_11.jpg",
-   "start": 47.8,
+   "start": 47.6,
    "end": 50.6,
    "move": "in:0.3:0.5"
   },
@@ -161,15 +161,15 @@
   },
   {
    "type": "number",
-   "start": 28.3,
-   "end": 33.0,
+   "start": 24.8,
+   "end": 30.4,
    "title": "−30 °C",
    "sub": "DER RUSSISCHE WINTER"
   },
   {
    "type": "lower",
-   "start": 45.2,
-   "end": 49.6,
+   "start": 40.9,
+   "end": 45.6,
    "title": "DIE KOSAKEN",
    "sub": "Leichte Reiterei der russischen Armee"
   },
@@ -222,7 +222,7 @@
  "ambience": [
   {
    "type": "wind",
-   "start": 23.9,
+   "start": 22.0,
    "end": 50.6,
    "vol": 0.16
   },
