@@ -1,0 +1,137 @@
+{
+ "title": "DER RUSSLANDFELDZUG",
+ "max_size": 422000,
+ "counter_label": "HAUPTARMEE",
+ "cities": [
+  {
+   "name": "Warschau",
+   "lon": 21.01,
+   "lat": 52.23
+  },
+  {
+   "name": "Königsberg",
+   "lon": 20.51,
+   "lat": 54.71
+  },
+  {
+   "name": "Riga",
+   "lon": 24.11,
+   "lat": 56.95
+  },
+  {
+   "name": "St. Petersburg",
+   "lon": 30.32,
+   "lat": 59.94,
+   "off": [
+    14,
+    4
+   ]
+  }
+ ],
+ "duration": 6.52,
+ "subtitle": "Die Schlacht bei Borodino, 7. September 1812",
+ "camera": {
+  "from": [
+   0.52,
+   0.53,
+   1.35
+  ],
+  "to": [
+   0.66,
+   0.52,
+   1.65
+  ],
+  "t0": 0,
+  "t1": 6.2
+ },
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "color": [
+    150,
+    28,
+    24
+   ],
+   "points": [
+    {
+     "lon": 23.9,
+     "lat": 54.9,
+     "size": 422000,
+     "name": "Kowno",
+     "date": "24. Juni",
+     "off": [
+      -175,
+      -100
+     ]
+    },
+    {
+     "lon": 25.28,
+     "lat": 54.69,
+     "size": 400000,
+     "name": "Wilna",
+     "date": "28. Juni",
+     "off": [
+      10,
+      18
+     ]
+    },
+    {
+     "lon": 30.2,
+     "lat": 55.19,
+     "size": 175000,
+     "name": "Witebsk",
+     "date": "28. Juli",
+     "off": [
+      -40,
+      -100
+     ]
+    },
+    {
+     "lon": 32.05,
+     "lat": 54.78,
+     "size": 145000,
+     "name": "Smolensk",
+     "date": "17. August",
+     "off": [
+      10,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "start": 0.6,
+   "end": 5.6,
+   "color": [
+    150,
+    28,
+    24
+   ],
+   "points": [
+    {
+     "lon": 32.05,
+     "lat": 54.78,
+     "size": 145000,
+     "name": "Smolensk",
+     "date": "17. August",
+     "off": [
+      10,
+      18
+     ]
+    },
+    {
+     "lon": 35.82,
+     "lat": 55.52,
+     "size": 127000,
+     "name": "Borodino",
+     "date": "7. September",
+     "off": [
+      -60,
+      -100
+     ]
+    }
+   ]
+  }
+ ]
+}

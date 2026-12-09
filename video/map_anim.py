@@ -167,7 +167,10 @@ def render(route, out):
 
         heads = []
         for s, dense in segs:
-            prog = smooth((t - s["start"]) / (s["end"] - s["start"])) if t >= s["start"] else -1
+            if s["end"] <= s["start"]:
+                prog = 1.0
+            else:
+                prog = smooth((t - s["start"]) / (s["end"] - s["start"])) if t >= s["start"] else -1
             if prog < 0:
                 continue
             total = dense[-1][3]
@@ -195,7 +198,7 @@ def render(route, out):
                 d = ImageDraw.Draw(lay)
             if pts:
                 hx, hy = P(pts[-1][0], pts[-1][1])
-                heads.append((hx, hy, pts[-1][2], col, prog < 1))
+                heads.append((hx, hy, pts[-1][2], col, prog < 1, s.get("counter", True)))
             # city markers appear when reached
             cum = 0.0
             for i, p in enumerate(s["points"]):
@@ -215,7 +218,7 @@ def render(route, out):
                         d.text((px + off[0], py + off[1] + 42), p["date"], font=f_date, fill=(110, 40, 30, alpha))
 
         # glowing head
-        for hx, hy, _, col, moving in heads:
+        for hx, hy, _, col, moving, _c in heads:
             if moving:
                 r = 14 + 4 * math.sin(t * 8)
                 d.ellipse([hx - r, hy - r, hx + r, hy + r], fill=(255, 240, 200, 200), outline=col + (255,), width=4)
@@ -227,7 +230,16 @@ def render(route, out):
             d.text((92, 136), route.get("subtitle", ""), font=f_cart2, fill=(110, 40, 30))
 
         # army counter
-        if heads and route.get("counter", True):
+        cheads = [h for h in heads if h[5]]
+        if route.get("legend"):
+            lx, ly = 60, H - 60 - 52 * len(route["legend"]) - 30
+            d.rectangle([lx, ly, lx + 430, H - 60], fill=(236, 222, 188, 225), outline=INK + (255,), width=3)
+            for i, (name, c) in enumerate(route["legend"]):
+                yy = ly + 28 + i * 52
+                d.rectangle([lx + 28, yy + 8, lx + 98, yy + 24], fill=tuple(c) + (255,))
+                d.text((lx + 116, yy - 6), name, font=f_date, fill=INK)
+        if cheads and route.get("counter", True):
+            heads = cheads
             n = int(round(heads[-1][2] / 1000.0)) * 1000
             box = [W - 520, H - 200, W - 60, H - 60]
             d.rectangle(box, fill=(236, 222, 188, 225), outline=INK + (255,), width=3)

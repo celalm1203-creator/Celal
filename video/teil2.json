@@ -6,14 +6,13 @@
   {
    "img": "assets/S3_01.jpg",
    "start": 0,
-   "end": 8.47,
+   "end": 4.6,
    "move": "in:0.55:0.5"
   },
   {
-   "img": "assets/S3_02.jpg",
-   "start": 8.47,
-   "end": 11.43,
-   "move": "in:0.6:0.4"
+   "img": "maps/map1.mp4",
+   "start": 4.6,
+   "end": 11.43
   },
   {
    "img": "assets/S3_03.jpg",
@@ -70,14 +69,13 @@
    "move": "in:0.45:0.3"
   },
   {
-   "img": "assets/S4_02.jpg",
+   "img": "maps/map2.mp4",
    "start": 53.64,
-   "end": 56.84,
-   "move": "in:0.6:0.55"
+   "end": 60.5
   },
   {
    "img": "assets/S4_03.jpg",
-   "start": 56.84,
+   "start": 60.5,
    "end": 64.6,
    "move": "in:0.65:0.4"
   },
@@ -146,13 +144,6 @@
   },
   {
    "type": "lower",
-   "start": 4.7,
-   "end": 8.3,
-   "title": "24. JUNI 1812",
-   "sub": "Die Überquerung der Memel"
-  },
-  {
-   "type": "lower",
    "start": 29.1,
    "end": 34.0,
    "title": "DIE RHEINBUND-TRUPPEN",
@@ -174,8 +165,8 @@
   },
   {
    "type": "lower",
-   "start": 57.2,
-   "end": 63.2,
+   "start": 60.8,
+   "end": 64.4,
    "title": "MICHAIL BARCLAY DE TOLLY",
    "sub": "Russischer Kriegsminister und Oberbefehlshaber"
   },
