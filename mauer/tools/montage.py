@@ -36,6 +36,10 @@ def zoompan(move, n):
         z = f"1+{Z}*{e}"
         x = f"(iw-iw/zoom)*(0.5+({fx}-0.5)*{e})"
         y = f"(ih-ih/zoom)*(0.5+({fy}-0.5)*{e})"
+    elif move.startswith("zin:"):  # start already zoomed (crop away edges), then push in gently
+        _, z0, fx, fy = move.split(":")
+        z = f"{z0}+0.08*{e}"
+        x, y = f"(iw-iw/zoom)*{fx}", f"(ih-ih/zoom)*{fy}"
     elif move == "in":
         z, x, y = f"1+{Z}*{e}", cx, cy
     elif move == "out":
@@ -92,6 +96,9 @@ def darken(alpha_fn):
 
 def make_overlay(o, path):
     typ, title, sub, top = o["type"], o.get("title", ""), o.get("sub", ""), o.get("top", "")
+    if typ == "flash":  # camera flash: plain white frame, faded in/out by the caller
+        Image.new("RGBA", (W, H), (255, 252, 244, 235)).save(path)
+        return
     if typ == "lower":
         bg = darken(lambda x, y: 215 * max(0, 1 - x / 1450) * max(0, min(1, (y - 680) / 160)))
         ft, fs = ImageFont.truetype(F_TITLE, 70), ImageFont.truetype(F_SUB, 44)
@@ -168,7 +175,11 @@ def make_sfx(tmp):
          "-filter_complex", "[0]lowpass=f=700,tremolo=f=0.4:d=0.5[r];"
          "[1]highpass=f=2500,tremolo=f=9:d=0.9,volume=0.35[c];[r][c]amix=inputs=2:normalize=0,volume=1.4",
          "-ac", "2", fire])
-    return {"boom": boom, "whoosh": whoosh, "wind": wind, "fire": fire}
+    shutter = os.path.join(tmp, "shutter.wav")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i",
+         f"aevalsrc='(lt(t,0.012)+0.7*between(t,0.085,0.095))*(random(0)*2-1)':s={sr}:d=0.4",
+         "-af", "highpass=f=1200,lowpass=f=9000,aecho=0.6:0.4:9:0.25,volume=3", "-ac", "2", shutter])
+    return {"boom": boom, "whoosh": whoosh, "wind": wind, "fire": fire, "shutter": shutter}
 
 
 def run(cmd):
@@ -233,9 +244,10 @@ def main(plan_path, out):
         s, e = o["start"], o["end"]
         d = e - s
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", png]
-        fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.6:alpha=1,"
-                  f"fade=t=out:st={max(0, d-0.6):.3f}:d=0.6:alpha=1,setpts=PTS+{s}/TB[o{k}]")
-        drift = "0" if o["type"] in ("lower", "credit") else f"'14*max(0,1-(t-{s})/0.8)'"
+        fin, fout = (0.03, d - 0.05) if o["type"] == "flash" else (0.6, 0.6)
+        fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d={fin}:alpha=1,"
+                  f"fade=t=out:st={max(0, d-fout):.3f}:d={fout}:alpha=1,setpts=PTS+{s}/TB[o{k}]")
+        drift = "0" if o["type"] in ("lower", "credit", "flash") else f"'14*max(0,1-(t-{s})/0.8)'"
         fc.append(f"[{prev}][o{k}]overlay=x=0:y={drift}:enable='between(t,{s},{e})':eof_action=pass[ov{k}]")
         prev = f"ov{k}"
         idx += 1
@@ -257,7 +269,7 @@ def main(plan_path, out):
     idx += 1
     mix = ["[narr]"]
     for k, o in enumerate(plan.get("overlays", [])):
-        if o["type"] == "credit" or o.get("silent"):
+        if o["type"] in ("credit", "flash") or o.get("silent"):
             continue
         kind, vol = ("whoosh", 0.22) if o["type"] == "lower" else ("boom", 0.55)
         inputs += ["-i", sfx[kind]]
