@@ -415,6 +415,27 @@ def state(mid, t):
         s["header2"] = ("1963", "DER BEKANNTESTE GRENZÜBERGANG", ease(ramp(t, 0.05, 0.45)))
         s["pin"] = ease(ramp(t, 2.3, 0.5))
         s["pin_ring"] = (t - 2.3) if t >= 2.3 else None
+    elif mid == "M6_01":
+        # Germany again; the camera drifts south-west from Berlin onto Poessneck in Thuringia.
+        g0 = germany_view(0.97)
+        z = ease3(ramp(t, 1.2, 2.8))
+        ax, ay = g0.cx, g0.cy
+        bx, by = P(11.595, 50.698)
+        sc = math.exp(math.log(g0.s) + (math.log(g0.s * 0.42) - math.log(g0.s)) * z)
+        s["view"] = View(ax + (bx - ax) * z, ay + (by - ay) * z, sc)
+        s["zoom"] = 0.0
+        s["cols"] = {"sov": DDR, "brit": BRD, "us": BRD, "bremen": BRD, "fr": BRD, "saar": BRD}
+        s["zone_line"], s["brd_line"], s["igb"] = 0.0, 1.0, 1.0
+        far = 1 - ease(ramp(t, 1.6, 0.6))
+        s["labels"] = [
+            ("BUNDESREPUBLIK\nDEUTSCHLAND", 10.25, 49.1, ease(ramp(t, 0.2, 0.5)) * far, 32),
+            ("DDR", 12.35, 51.55, ease(ramp(t, 0.2, 0.5)) * far, 46),
+        ]
+        s["city_label"] = far
+        s["header2"] = ("1979", "EINE KLEINSTADT IN THÜRINGEN", ease(ramp(t, 0.05, 0.45)))
+        s["pin"] = ease(ramp(t, 3.7, 0.5))
+        s["pin_ring"] = (t - 3.7) if t >= 3.7 else None
+        s["pin_at"] = (11.595, 50.698, "PÖSSNECK", "Thüringen, DDR")
     return s
 
 
@@ -544,7 +565,8 @@ class Renderer:
             put(img, label("OST-BERLIN", F_BOLD, 26, (250, 232, 226), 0.14), *v.pt(*P(13.655, 52.448)),
                 s["eb_label"])
         if s.get("pin", 0) > 0:
-            x, y = v.pt(*P(13.3904, 52.5075))
+            plon, plat, ptitle, psub = s.get("pin_at", (13.3904, 52.5075, "CHECKPOINT CHARLIE", "Friedrichstraße"))
+            x, y = v.pt(*P(plon, plat))
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             od = ImageDraw.Draw(ov)
             tt = s.get("pin_ring")
@@ -558,8 +580,8 @@ class Renderer:
             a = int(255 * s["pin"])
             od.ellipse((x - 11, y - 11, x + 11, y + 11), fill=(255, 236, 200, a), outline=(30, 28, 26, a), width=3)
             img.alpha_composite(ov)
-            put(img, label("CHECKPOINT CHARLIE", F_BOLD, 40, (255, 255, 255), 0.14), x + 56, y - 34, s["pin"], "lm")
-            put(img, label("Friedrichstraße", F_ITAL, 26, INK, 0.0, 1.0), x + 62, y + 22, s["pin"], "lm")
+            put(img, label(ptitle, F_BOLD, 40, (255, 255, 255), 0.14), x + 56, y - 34, s["pin"], "lm")
+            put(img, label(psub, F_ITAL, 26, INK, 0.0, 1.0), x + 62, y + 22, s["pin"], "lm")
         for key in ("header", "header2"):
             if key in s and s[key][2] > 0:
                 yr, sub, a = s[key]
@@ -593,7 +615,7 @@ def put(img, lab, x, y, alpha, anchor="mm"):  # noqa: F811  (adds right-bottom a
     return _put(img, lab, x, y, alpha, anchor)
 
 
-DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0, "M4_01": 4.2}
+DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0, "M4_01": 4.2, "M6_01": 8.0}
 
 
 def render(mid, rnd):

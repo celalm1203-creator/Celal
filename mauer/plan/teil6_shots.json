@@ -1,0 +1,177 @@
+{
+ "teil": 6,
+ "audio": "assets/Teil6.mp3",
+ "insert_pauses": [
+  {
+   "at": 40.4,
+   "dur": 0.6
+  },
+  {
+   "at": 54.0,
+   "dur": 1.0
+  }
+ ],
+ "tail": 1.5,
+ "shots": [
+  {
+   "id": "L6_01",
+   "start": 0,
+   "end": 4.0,
+   "move": "in"
+  },
+  {
+   "id": "A6_01",
+   "start": 4.0,
+   "end": 9.0,
+   "move": "archive",
+   "credit": "Foto: Willy Pragher / Landesarchiv Baden-Württemberg, StA Freiburg W 134 Nr. 061062 / CC BY 4.0"
+  },
+  {
+   "id": "L6_02",
+   "start": 9.0,
+   "end": 12.9,
+   "move": "right"
+  },
+  {
+   "id": "A6_02",
+   "start": 12.9,
+   "end": 15.5,
+   "move": "archive",
+   "credit": "Foto: Willy Pragher / Landesarchiv Baden-Württemberg, StA Freiburg W 134 Nr. 125356 / CC BY 4.0"
+  },
+  {
+   "id": "L6_03",
+   "start": 15.5,
+   "end": 18.4,
+   "move": "in"
+  },
+  {
+   "id": "L6_04",
+   "start": 18.4,
+   "end": 22.2,
+   "move": "soft"
+  },
+  {
+   "id": "L6_05",
+   "start": 22.2,
+   "end": 24.7,
+   "move": "in"
+  },
+  {
+   "id": "L6_06",
+   "start": 24.7,
+   "end": 30.5,
+   "move": "left"
+  },
+  {
+   "id": "L6_07",
+   "start": 30.5,
+   "end": 32.9,
+   "move": "in"
+  },
+  {
+   "id": "L6_08",
+   "start": 32.9,
+   "end": 36.2,
+   "move": "in"
+  },
+  {
+   "id": "L6_09",
+   "start": 36.2,
+   "end": 40.5,
+   "move": "in"
+  },
+  {
+   "id": "L6_10",
+   "start": 40.5,
+   "end": 44.4,
+   "move": "in"
+  },
+  {
+   "id": "L6_11",
+   "start": 44.4,
+   "end": 47.8,
+   "move": "right"
+  },
+  {
+   "id": "L6_12",
+   "start": 47.8,
+   "end": 51.7,
+   "move": "in"
+  },
+  {
+   "id": "L6_13",
+   "start": 51.7,
+   "end": 54.1,
+   "move": "soft"
+  },
+  {
+   "id": "L6_14",
+   "start": 54.1,
+   "end": 59.5,
+   "move": "left"
+  },
+  {
+   "id": "M6_01",
+   "start": 59.5,
+   "end": 66.9,
+   "move": "map"
+  },
+  {
+   "id": "L6_15",
+   "start": 66.9,
+   "end": 69.7,
+   "move": "in"
+  },
+  {
+   "id": "L6_16",
+   "start": 69.7,
+   "end": 71.8,
+   "move": "in"
+  },
+  {
+   "id": "L6_17",
+   "start": 71.8,
+   "end": 72.67,
+   "move": "softout"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 4.4,
+   "end": 8.8,
+   "title": "HAUS DER MINISTERIEN",
+   "sub": "Leipziger Straße, Ost-Berlin"
+  },
+  {
+   "type": "lower",
+   "start": 15.7,
+   "end": 18.3,
+   "title": "HEINZ HOLZAPFEL",
+   "sub": "Ingenieur aus Leipzig, Juli 1965"
+  },
+  {
+   "type": "lower",
+   "start": 67.1,
+   "end": 71.6,
+   "title": "PETER STRELZYK & GÜNTER WETZEL",
+   "sub": "Pößneck, Thüringen"
+  }
+ ],
+ "sfx": [],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 44.4,
+   "end": 54.1,
+   "vol": 0.08
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 2,
+  "fade_out": 2
+ }
+}

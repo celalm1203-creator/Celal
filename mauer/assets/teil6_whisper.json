@@ -1,0 +1,985 @@
+[
+{
+"start": 0.0,
+"end": 6.68,
+"text": " Im Juli 1965 betrat ein Ingenieur aus Leipzig ein riesiges Regierungsgebäude in Ost-Berlin,",
+"words": [
+[
+0.0,
+0.28,
+" Im"
+],
+[
+0.28,
+0.7,
+" Juli"
+],
+[
+0.7,
+2.0,
+" 1965"
+],
+[
+2.0,
+2.46,
+" betrat"
+],
+[
+2.46,
+2.76,
+" ein"
+],
+[
+2.76,
+3.24,
+" Ingenieur"
+],
+[
+3.24,
+3.5,
+" aus"
+],
+[
+3.5,
+3.98,
+" Leipzig"
+],
+[
+3.98,
+4.24,
+" ein"
+],
+[
+4.24,
+4.8,
+" riesiges"
+],
+[
+4.8,
+5.74,
+" Regierungsgebäude"
+],
+[
+5.74,
+5.98,
+" in"
+],
+[
+5.98,
+6.26,
+" Ost"
+],
+[
+6.26,
+6.68,
+"-Berlin,"
+]
+]
+},
+{
+"start": 7.12,
+"end": 12.98,
+"text": " das Haus der Ministerien, mit dabei seine Frau und sein neunjähriger Sohn.",
+"words": [
+[
+7.12,
+7.4,
+" das"
+],
+[
+7.4,
+7.72,
+" Haus"
+],
+[
+7.72,
+7.94,
+" der"
+],
+[
+7.94,
+8.94,
+" Ministerien,"
+],
+[
+9.14,
+9.36,
+" mit"
+],
+[
+9.36,
+10.08,
+" dabei"
+],
+[
+10.08,
+10.64,
+" seine"
+],
+[
+10.64,
+11.02,
+" Frau"
+],
+[
+11.02,
+11.28,
+" und"
+],
+[
+11.28,
+11.4,
+" sein"
+],
+[
+11.4,
+12.12,
+" neunjähriger"
+],
+[
+12.12,
+12.98,
+" Sohn."
+]
+]
+},
+{
+"start": 13.12,
+"end": 17.74,
+"text": " Das Gebäude stand direkt an der Mauer und Heinz Holzapfel hatte einen Plan.",
+"words": [
+[
+13.12,
+13.3,
+" Das"
+],
+[
+13.3,
+13.68,
+" Gebäude"
+],
+[
+13.68,
+13.88,
+" stand"
+],
+[
+13.88,
+14.22,
+" direkt"
+],
+[
+14.22,
+14.42,
+" an"
+],
+[
+14.42,
+14.56,
+" der"
+],
+[
+14.56,
+14.92,
+" Mauer"
+],
+[
+14.92,
+15.56,
+" und"
+],
+[
+15.56,
+15.88,
+" Heinz"
+],
+[
+15.88,
+16.58,
+" Holzapfel"
+],
+[
+16.58,
+17.0,
+" hatte"
+],
+[
+17.0,
+17.46,
+" einen"
+],
+[
+17.46,
+17.74,
+" Plan."
+]
+]
+},
+{
+"start": 18.5,
+"end": 21.62,
+"text": " Die Familie versteckte sich im Haus, bis es dunkel und still war.",
+"words": [
+[
+18.5,
+18.66,
+" Die"
+],
+[
+18.66,
+19.0,
+" Familie"
+],
+[
+19.0,
+19.48,
+" versteckte"
+],
+[
+19.48,
+19.58,
+" sich"
+],
+[
+19.58,
+19.74,
+" im"
+],
+[
+19.74,
+19.98,
+" Haus,"
+],
+[
+20.04,
+20.16,
+" bis"
+],
+[
+20.16,
+20.38,
+" es"
+],
+[
+20.38,
+20.78,
+" dunkel"
+],
+[
+20.78,
+21.12,
+" und"
+],
+[
+21.12,
+21.24,
+" still"
+],
+[
+21.24,
+21.62,
+" war."
+]
+]
+},
+{
+"start": 22.34,
+"end": 24.8,
+"text": " Dann schlichen sie hinauf aufs Dach.",
+"words": [
+[
+22.34,
+22.6,
+" Dann"
+],
+[
+22.6,
+22.94,
+" schlichen"
+],
+[
+22.94,
+23.18,
+" sie"
+],
+[
+23.18,
+23.64,
+" hinauf"
+],
+[
+23.64,
+23.96,
+" aufs"
+],
+[
+23.96,
+24.8,
+" Dach."
+]
+]
+},
+{
+"start": 24.8,
+"end": 30.36,
+"text": " Holzapfel warf eine Schnur mit einem Gewicht über die Mauer hinweg nach Westen.",
+"words": [
+[
+24.8,
+25.94,
+" Holzapfel"
+],
+[
+25.94,
+26.32,
+" warf"
+],
+[
+26.32,
+26.56,
+" eine"
+],
+[
+26.56,
+26.98,
+" Schnur"
+],
+[
+26.98,
+27.1,
+" mit"
+],
+[
+27.1,
+27.36,
+" einem"
+],
+[
+27.36,
+27.72,
+" Gewicht"
+],
+[
+27.72,
+27.9,
+" über"
+],
+[
+27.9,
+28.06,
+" die"
+],
+[
+28.06,
+28.3,
+" Mauer"
+],
+[
+28.3,
+28.76,
+" hinweg"
+],
+[
+28.76,
+29.0,
+" nach"
+],
+[
+29.0,
+30.36,
+" Westen."
+]
+]
+},
+{
+"start": 30.62,
+"end": 32.04,
+"text": " Dort warteten Helfer.",
+"words": [
+[
+30.62,
+30.96,
+" Dort"
+],
+[
+30.96,
+31.56,
+" warteten"
+],
+[
+31.56,
+32.04,
+" Helfer."
+]
+]
+},
+{
+"start": 33.04,
+"end": 35.98,
+"text": " Sie knoteten einen Stahlseil an die Schnur.",
+"words": [
+[
+33.04,
+33.2,
+" Sie"
+],
+[
+33.2,
+33.74,
+" knoteten"
+],
+[
+33.74,
+34.12,
+" einen"
+],
+[
+34.12,
+34.92,
+" Stahlseil"
+],
+[
+34.92,
+35.06,
+" an"
+],
+[
+35.06,
+35.26,
+" die"
+],
+[
+35.26,
+35.98,
+" Schnur."
+]
+]
+},
+{
+"start": 36.32,
+"end": 39.5,
+"text": " Holzapfel zog es nach oben und befestigte es am Fahnenmast.",
+"words": [
+[
+36.32,
+36.9,
+" Holzapfel"
+],
+[
+36.9,
+37.14,
+" zog"
+],
+[
+37.14,
+37.3,
+" es"
+],
+[
+37.3,
+37.58,
+" nach"
+],
+[
+37.58,
+37.8,
+" oben"
+],
+[
+37.8,
+38.1,
+" und"
+],
+[
+38.1,
+38.58,
+" befestigte"
+],
+[
+38.58,
+38.72,
+" es"
+],
+[
+38.72,
+38.88,
+" am"
+],
+[
+38.88,
+39.5,
+" Fahnenmast."
+]
+]
+},
+{
+"start": 40.62,
+"end": 44.24,
+"text": " Dann hängten sich die drei an Gurte und Rollen und Glitten,",
+"words": [
+[
+40.62,
+40.94,
+" Dann"
+],
+[
+40.94,
+41.36,
+" hängten"
+],
+[
+41.36,
+41.64,
+" sich"
+],
+[
+41.64,
+41.94,
+" die"
+],
+[
+41.94,
+42.18,
+" drei"
+],
+[
+42.18,
+42.48,
+" an"
+],
+[
+42.48,
+42.94,
+" Gurte"
+],
+[
+42.94,
+43.22,
+" und"
+],
+[
+43.22,
+43.54,
+" Rollen"
+],
+[
+43.54,
+43.78,
+" und"
+],
+[
+43.78,
+44.24,
+" Glitten,"
+]
+]
+},
+{
+"start": 44.52,
+"end": 47.64,
+"text": " einer nach dem anderen über den Todesstreifen hinweg.",
+"words": [
+[
+44.52,
+44.66,
+" einer"
+],
+[
+44.66,
+44.82,
+" nach"
+],
+[
+44.82,
+45.08,
+" dem"
+],
+[
+45.08,
+45.46,
+" anderen"
+],
+[
+45.46,
+45.74,
+" über"
+],
+[
+45.74,
+46.02,
+" den"
+],
+[
+46.02,
+46.68,
+" Todesstreifen"
+],
+[
+46.68,
+47.64,
+" hinweg."
+]
+]
+},
+{
+"start": 47.96,
+"end": 51.78,
+"text": " Lautlos mitten in der Nacht direkt über den Köpfen der Grenzsoldaten.",
+"words": [
+[
+47.96,
+48.52,
+" Lautlos"
+],
+[
+48.52,
+48.84,
+" mitten"
+],
+[
+48.84,
+49.02,
+" in"
+],
+[
+49.02,
+49.16,
+" der"
+],
+[
+49.16,
+49.44,
+" Nacht"
+],
+[
+49.44,
+49.86,
+" direkt"
+],
+[
+49.86,
+50.06,
+" über"
+],
+[
+50.06,
+50.3,
+" den"
+],
+[
+50.3,
+50.56,
+" Köpfen"
+],
+[
+50.56,
+50.78,
+" der"
+],
+[
+50.78,
+51.78,
+" Grenzsoldaten."
+]
+]
+},
+{
+"start": 51.78,
+"end": 55.58,
+"text": " Alle drei kamen sicher im Westen an, die Jahre vergingen.",
+"words": [
+[
+51.78,
+52.14,
+" Alle"
+],
+[
+52.14,
+52.44,
+" drei"
+],
+[
+52.44,
+52.9,
+" kamen"
+],
+[
+52.9,
+53.1,
+" sicher"
+],
+[
+53.1,
+53.3,
+" im"
+],
+[
+53.3,
+53.76,
+" Westen"
+],
+[
+53.76,
+54.08,
+" an,"
+],
+[
+54.2,
+54.34,
+" die"
+],
+[
+54.34,
+54.58,
+" Jahre"
+],
+[
+54.58,
+55.58,
+" vergingen."
+]
+]
+},
+{
+"start": 55.74,
+"end": 59.44,
+"text": " Die Mauer wurde immer perfekter, die Fluchten immer seltener.",
+"words": [
+[
+55.74,
+55.88,
+" Die"
+],
+[
+55.88,
+56.12,
+" Mauer"
+],
+[
+56.12,
+56.38,
+" wurde"
+],
+[
+56.38,
+56.72,
+" immer"
+],
+[
+56.72,
+57.28,
+" perfekter,"
+],
+[
+57.38,
+57.64,
+" die"
+],
+[
+57.64,
+58.2,
+" Fluchten"
+],
+[
+58.2,
+58.58,
+" immer"
+],
+[
+58.58,
+59.44,
+" seltener."
+]
+]
+},
+{
+"start": 59.58,
+"end": 64.12,
+"text": " Doch in der kleinen Stadt Pösnek in Thüringen schmiedeten zwei Freunde",
+"words": [
+[
+59.58,
+59.8,
+" Doch"
+],
+[
+59.8,
+60.0,
+" in"
+],
+[
+60.0,
+60.14,
+" der"
+],
+[
+60.14,
+60.44,
+" kleinen"
+],
+[
+60.44,
+60.74,
+" Stadt"
+],
+[
+60.74,
+61.36,
+" Pösnek"
+],
+[
+61.36,
+61.64,
+" in"
+],
+[
+61.64,
+62.16,
+" Thüringen"
+],
+[
+62.16,
+63.06,
+" schmiedeten"
+],
+[
+63.06,
+63.66,
+" zwei"
+],
+[
+63.66,
+64.12,
+" Freunde"
+]
+]
+},
+{
+"start": 64.12,
+"end": 66.28,
+"text": " den vielleicht verrücktesten Plan von allen.",
+"words": [
+[
+64.12,
+64.4,
+" den"
+],
+[
+64.4,
+64.82,
+" vielleicht"
+],
+[
+64.82,
+65.54,
+" verrücktesten"
+],
+[
+65.54,
+65.72,
+" Plan"
+],
+[
+65.72,
+66.0,
+" von"
+],
+[
+66.0,
+66.28,
+" allen."
+]
+]
+},
+{
+"start": 66.96,
+"end": 69.34,
+"text": " Peter Strellzüg und Günther Wetzel.",
+"words": [
+[
+66.96,
+67.18,
+" Peter"
+],
+[
+67.18,
+67.84,
+" Strellzüg"
+],
+[
+67.84,
+68.36,
+" und"
+],
+[
+68.36,
+68.72,
+" Günther"
+],
+[
+68.72,
+69.34,
+" Wetzel."
+]
+]
+},
+{
+"start": 69.76,
+"end": 71.66,
+"text": " Ein Elektriker und ein Maurer.",
+"words": [
+[
+69.76,
+69.94,
+" Ein"
+],
+[
+69.94,
+70.58,
+" Elektriker"
+],
+[
+70.58,
+71.1,
+" und"
+],
+[
+71.1,
+71.32,
+" ein"
+],
+[
+71.32,
+71.66,
+" Maurer."
+]
+]
+},
+{
+"start": 71.84,
+"end": 73.38,
+"text": " Sie wollten fliegen, wollten...",
+"words": [
+[
+71.84,
+71.84,
+" Sie"
+],
+[
+71.84,
+72.02,
+" wollten"
+],
+[
+72.02,
+72.56,
+" fliegen,"
+],
+[
+73.04,
+73.38,
+" wollten..."
+]
+]
+}
+]
