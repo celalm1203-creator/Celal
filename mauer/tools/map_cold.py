@@ -380,6 +380,22 @@ def state(mid, t):
         s["wb_label"] = ease(ramp(t, 6.45, 0.5))
         s["eb_label"] = ease(ramp(t, 6.85, 0.5))
         s["credit"] = ease(ramp(t, 4.6, 0.6))
+    elif mid == "M2_01":
+        # Picks up where M1_03 ends; the 1961 border closes around West Berlin.
+        bx, by = P(13.40, 52.505)
+        s["view"] = View(bx, by, 0.072 * (1 - 0.035 * ease(t / 3.0)))
+        s["zoom"] = 1.0
+        s["cols"] = {"sov": DDR, "brit": BRD, "us": BRD, "bremen": BRD, "fr": BRD, "saar": FR}
+        s["zone_line"], s["brd_line"], s["igb"] = 0.0, 1.0, 1.0
+        s["city_label"] = 0.0
+        s["ddr_side"] = 1.0
+        s["wb_fill"], s["eb_fill"] = WB_HI, EB_HI
+        w = ease(ramp(t, 0.3, 2.0))
+        s["wall"] = w
+        s["sector"] = 1 - w
+        s["wb_glow"] = 0.35
+        s["wb_label"], s["eb_label"], s["credit"] = 1.0, 1.0, 1.0
+        s["header2"] = ("1961", "DIE STADT WIRD GETEILT", ease(ramp(t, 0.05, 0.45)))
     return s
 
 
@@ -392,6 +408,24 @@ class Renderer:
         r = np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2))
         self.vig = (1 - 0.42 * np.clip(r - 0.35, 0, None) ** 1.6)[..., None].astype(np.float32)
         self.rng = np.random.default_rng(7)
+
+    def wall_part(self, v, f):
+        """The West-Berlin boundary drawn up to fraction f, starting at the Brandenburger Tor."""
+        if not hasattr(self, "_wall"):
+            sx, sy = P(13.3777, 52.5163)
+            self._wall = []
+            for a in self.G["wb_lines"]:
+                i = int(np.argmin(np.hypot(a[:, 0] - sx, a[:, 1] - sy)))
+                if np.allclose(a[0], a[-1]):
+                    a = np.concatenate([a[i:], a[1:i + 1]])
+                c = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(a, axis=0).T))])
+                self._wall.append((a, c / c[-1]))
+        out = []
+        for a, c in self._wall:
+            n = int(np.searchsorted(c, f, side="right"))
+            if n >= 2:
+                out.append(a[:n])
+        return out
 
     def frame(self, mid, t):
         G, s = self.G, state(mid, t)
@@ -433,6 +467,18 @@ class Renderer:
             img.alpha_composite(gl)
             ln = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             stroke(ImageDraw.Draw(ln), v, G["wb_lines"], (214, 234, 255), 3, 255 * s["wb_glow"], k=1)
+            img.alpha_composite(ln)
+
+        if s.get("wall", 0) > 0:
+            part = self.wall_part(v, s["wall"])
+            gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            stroke(ImageDraw.Draw(gl), v, part, (255, 236, 200), 12, 255, k=1)
+            gl = gl.filter(ImageFilter.GaussianBlur(7))
+            img.alpha_composite(gl)
+            ln = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ld = ImageDraw.Draw(ln)
+            stroke(ld, v, part, (40, 38, 36), 9, 255, k=1)
+            stroke(ld, v, part, (250, 244, 230), 4, 255, k=1)
             img.alpha_composite(ln)
 
         # sea and neighbour names (fade out while zooming)
@@ -511,7 +557,7 @@ def put(img, lab, x, y, alpha, anchor="mm"):  # noqa: F811  (adds right-bottom a
     return _put(img, lab, x, y, alpha, anchor)
 
 
-DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9}
+DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0}
 
 
 def render(mid, rnd):
