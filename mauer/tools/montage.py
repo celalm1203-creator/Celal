@@ -93,7 +93,7 @@ def darken(alpha_fn):
 def make_overlay(o, path):
     typ, title, sub, top = o["type"], o.get("title", ""), o.get("sub", ""), o.get("top", "")
     if typ == "lower":
-        bg = darken(lambda x, y: 190 * max(0, 1 - x / 1300) * max(0, min(1, (y - 700) / 160)))
+        bg = darken(lambda x, y: 215 * max(0, 1 - x / 1450) * max(0, min(1, (y - 680) / 160)))
         ft, fs = ImageFont.truetype(F_TITLE, 70), ImageFont.truetype(F_SUB, 44)
 
         def layer(d, col):
@@ -116,6 +116,12 @@ def make_overlay(o, path):
     elif typ in ("title", "chapter"):
         bg = darken(lambda x, y: 170 if typ == "title" else 130)
         big = 128 if typ == "title" else 116
+        probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+        while big > 60:  # shrink long titles until they fit with a safe margin
+            ft = ImageFont.truetype(F_TITLE, big)
+            if sum(probe.textlength(c, font=ft) for c in title) + 10 * (len(title) - 1) <= W - 240:
+                break
+            big -= 4
         ft, fs, fk = (ImageFont.truetype(F_TITLE, big), ImageFont.truetype(F_TITLE, 62),
                       ImageFont.truetype(F_TITLE, 46))
 
