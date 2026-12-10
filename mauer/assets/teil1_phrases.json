@@ -1,0 +1,310 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.96,
+  "text": "Eine Nacht im September neunzehnhundertneunundsiebzig.",
+  "matched": "4/5"
+ },
+ {
+  "i": 1,
+  "start": 3.74,
+  "end": 8.84,
+  "text": "Über einem dunklen Wald in Thüringen steigt ein riesiger Ballon in den Himmel.",
+  "matched": "13/13"
+ },
+ {
+  "i": 2,
+  "start": 9.08,
+  "end": 11.02,
+  "text": "Genäht wurde er heimlich zu Hause,",
+  "matched": "6/6"
+ },
+ {
+  "i": 3,
+  "start": 11.16,
+  "end": 11.98,
+  "text": "Stück für Stück,",
+  "matched": "3/3"
+ },
+ {
+  "i": 4,
+  "start": 11.98,
+  "end": 13.82,
+  "text": "auf einer einfachen Nähmaschine.",
+  "matched": "4/4"
+ },
+ {
+  "i": 5,
+  "start": 14.78,
+  "end": 15.6,
+  "text": "Unter dem Ballon,",
+  "matched": "3/3"
+ },
+ {
+  "i": 6,
+  "start": 15.6,
+  "end": 17.9,
+  "text": "auf einer winzigen Plattform aus Stahl,",
+  "matched": "6/6"
+ },
+ {
+  "i": 7,
+  "start": 17.9,
+  "end": 19.12,
+  "text": "stehen acht Menschen.",
+  "matched": "3/3"
+ },
+ {
+  "i": 8,
+  "start": 19.6,
+  "end": 20.3,
+  "text": "Zwei Väter,",
+  "matched": "2/2"
+ },
+ {
+  "i": 9,
+  "start": 20.6,
+  "end": 22.02,
+  "text": "zwei Mütter und vier Kinder.",
+  "matched": "5/5"
+ },
+ {
+  "i": 10,
+  "start": 22.54,
+  "end": 26.06,
+  "text": "Unter ihnen liegt eine der am stärksten bewachten Grenzen der Welt.",
+  "matched": "10/11"
+ },
+ {
+  "i": 11,
+  "start": 26.74,
+  "end": 27.34,
+  "text": "Zäune,",
+  "matched": "1/1"
+ },
+ {
+  "i": 12,
+  "start": 27.56,
+  "end": 28.26,
+  "text": "Wachtürme,",
+  "matched": "1/1"
+ },
+ {
+  "i": 13,
+  "start": 28.6,
+  "end": 30.64,
+  "text": "Minen und Suchscheinwerfer.",
+  "matched": "3/3"
+ },
+ {
+  "i": 14,
+  "start": 31.0,
+  "end": 32.22,
+  "text": "Werden sie entdeckt,",
+  "matched": "3/3"
+ },
+ {
+  "i": 15,
+  "start": 32.46,
+  "end": 33.64,
+  "text": "droht ihnen das Gefängnis.",
+  "matched": "4/4"
+ },
+ {
+  "i": 16,
+  "start": 33.94,
+  "end": 34.86,
+  "text": "Reißt der Ballon,",
+  "matched": "3/3"
+ },
+ {
+  "i": 17,
+  "start": 35.22,
+  "end": 35.8,
+  "text": "sterben sie alle.",
+  "matched": "3/3"
+ },
+ {
+  "i": 18,
+  "start": 35.92,
+  "end": 36.66,
+  "text": "Ob sie es schaffen,",
+  "matched": "4/4"
+ },
+ {
+  "i": 19,
+  "start": 36.86,
+  "end": 37.64,
+  "text": "erfährst du später.",
+  "matched": "3/3"
+ },
+ {
+  "i": 20,
+  "start": 38.64,
+  "end": 40.28,
+  "text": "Denn sie waren nicht die Einzigen.",
+  "matched": "6/6"
+ },
+ {
+  "i": 21,
+  "start": 40.46,
+  "end": 42.82,
+  "text": "Andere gruben Tunnel unter der Grenze hindurch.",
+  "matched": "7/7"
+ },
+ {
+  "i": 22,
+  "start": 43.34,
+  "end": 46.66,
+  "text": "Einer fuhr mit einem Sportwagen unter einem Schlagbaum durch.",
+  "matched": "9/9"
+ },
+ {
+  "i": 23,
+  "start": 46.66,
+  "end": 50.94,
+  "text": "Und eine Familie rutschte nachts an einem Stahlseil über die Berliner Mauer.",
+  "matched": "12/12"
+ },
+ {
+  "i": 24,
+  "start": 51.72,
+  "end": 54.24,
+  "text": "Das sind die verrücktesten Fluchten aus der DDR.",
+  "matched": "8/8"
+ },
+ {
+  "i": 25,
+  "start": 54.9,
+  "end": 58.18,
+  "text": "Aber warum riskierten ganz normale Menschen ihr Leben,",
+  "matched": "8/8"
+ },
+ {
+  "i": 26,
+  "start": 58.36,
+  "end": 60.06,
+  "text": "nur um ihr eigenes Land zu verlassen?",
+  "matched": "7/7"
+ },
+ {
+  "i": 27,
+  "start": 60.86,
+  "end": 63.62,
+  "text": "Die Antwort beginnt im Jahr neunzehnhundertfünfundvierzig.",
+  "matched": "5/6"
+ },
+ {
+  "i": 28,
+  "start": 64.9,
+  "end": 68.7,
+  "text": "Deutschland lag in Trümmern und wurde von den Siegermächten aufgeteilt.",
+  "matched": "10/10"
+ },
+ {
+  "i": 29,
+  "start": 70.62,
+  "end": 72.86,
+  "text": "Neunzehnhundertneunundvierzig entstanden zwei Staaten:",
+  "matched": "3/4"
+ },
+ {
+  "i": 30,
+  "start": 73.24,
+  "end": 74.82,
+  "text": "im Westen die Bundesrepublik,",
+  "matched": "4/4"
+ },
+ {
+  "i": 31,
+  "start": 75.16,
+  "end": 76.84,
+  "text": "im Osten die DDR,",
+  "matched": "4/4"
+ },
+ {
+  "i": 32,
+  "start": 76.84,
+  "end": 78.88,
+  "text": "fest im Griff der Sowjetunion.",
+  "matched": "5/5"
+ },
+ {
+  "i": 33,
+  "start": 79.72,
+  "end": 82.22,
+  "text": "In der DDR gab es keine freien Wahlen.",
+  "matched": "8/8"
+ },
+ {
+  "i": 34,
+  "start": 82.5,
+  "end": 86.06,
+  "text": "Die Stasi hörte Telefone ab und öffnete Briefe.",
+  "matched": "8/8"
+ },
+ {
+  "i": 35,
+  "start": 86.24,
+  "end": 89.28,
+  "text": "Und im Westen lockten Freiheit und Wohlstand.",
+  "matched": "7/7"
+ },
+ {
+  "i": 36,
+  "start": 89.84,
+  "end": 95.82,
+  "text": "Bis neunzehnhunderteinundsechzig verließen rund zwei Komma sieben Millionen Menschen die DDR,",
+  "matched": "7/11"
+ },
+ {
+  "i": 37,
+  "start": 96.5,
+  "end": 97.62,
+  "text": "vor allem junge Ärzte,",
+  "matched": "4/4"
+ },
+ {
+  "i": 38,
+  "start": 97.78,
+  "end": 99.1,
+  "text": "Ingenieure und Facharbeiter.",
+  "matched": "3/3"
+ },
+ {
+  "i": 39,
+  "start": 99.66,
+  "end": 102.04,
+  "text": "Das größte Schlupfloch war Berlin.",
+  "matched": "5/5"
+ },
+ {
+  "i": 40,
+  "start": 102.66,
+  "end": 105.24,
+  "text": "Die Stadt lag mitten in der DDR,",
+  "matched": "7/7"
+ },
+ {
+  "i": 41,
+  "start": 105.62,
+  "end": 107.64,
+  "text": "aber ihr Westteil gehörte zum Westen.",
+  "matched": "6/6"
+ },
+ {
+  "i": 42,
+  "start": 107.82,
+  "end": 109.72,
+  "text": "Man musste nur in die S-Bahn steigen,",
+  "matched": "6/7"
+ },
+ {
+  "i": 43,
+  "start": 109.72,
+  "end": 112.48,
+  "text": "und ein paar Minuten später war man frei.",
+  "matched": "8/8"
+ }
+]
