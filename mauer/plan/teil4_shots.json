@@ -1,0 +1,200 @@
+{
+ "teil": 4,
+ "audio": "assets/Teil4.mp3",
+ "insert_pauses": [
+  {
+   "at": 69.6,
+   "dur": 0.6
+  },
+  {
+   "at": 81.75,
+   "dur": 0.4
+  }
+ ],
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "L4_01",
+   "start": 0.0,
+   "end": 3.6,
+   "move": "in"
+  },
+  {
+   "id": "L4_02",
+   "start": 3.6,
+   "end": 6.7,
+   "move": "right"
+  },
+  {
+   "id": "L4_03",
+   "start": 6.7,
+   "end": 10.2,
+   "move": "in"
+  },
+  {
+   "id": "L4_04",
+   "start": 10.2,
+   "end": 13.4,
+   "move": "in:0.5:0.55"
+  },
+  {
+   "id": "L4_05",
+   "start": 13.4,
+   "end": 16.9,
+   "move": "left"
+  },
+  {
+   "id": "L4_06",
+   "start": 16.9,
+   "end": 19.0,
+   "move": "soft"
+  },
+  {
+   "id": "M4_01",
+   "start": 19.0,
+   "end": 22.6,
+   "move": "map"
+  },
+  {
+   "id": "A4_01",
+   "start": 22.6,
+   "end": 25.9,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-88832-0001 / Stöhr / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "L4_07",
+   "start": 25.9,
+   "end": 29.3,
+   "move": "in"
+  },
+  {
+   "id": "L4_08",
+   "start": 29.3,
+   "end": 34.3,
+   "move": "soft"
+  },
+  {
+   "id": "L4_09",
+   "start": 34.3,
+   "end": 39.6,
+   "move": "right"
+  },
+  {
+   "id": "L4_10",
+   "start": 39.6,
+   "end": 42.7,
+   "move": "in"
+  },
+  {
+   "id": "L4_11",
+   "start": 42.7,
+   "end": 49.8,
+   "move": "left"
+  },
+  {
+   "id": "L4_12",
+   "start": 49.8,
+   "end": 53.3,
+   "move": "in"
+  },
+  {
+   "id": "L4_13",
+   "start": 53.3,
+   "end": 57.0,
+   "move": "soft"
+  },
+  {
+   "id": "L4_14",
+   "start": 57.0,
+   "end": 61.6,
+   "move": "in"
+  },
+  {
+   "id": "L4_15",
+   "start": 61.6,
+   "end": 63.2,
+   "move": "in"
+  },
+  {
+   "id": "L4_16",
+   "start": 63.2,
+   "end": 65.0,
+   "move": "in"
+  },
+  {
+   "id": "L4_17",
+   "start": 65.0,
+   "end": 69.8,
+   "move": "in"
+  },
+  {
+   "id": "L4_18",
+   "start": 69.8,
+   "end": 73.4,
+   "move": "in"
+  },
+  {
+   "id": "L4_19",
+   "start": 73.4,
+   "end": 76.0,
+   "move": "in"
+  },
+  {
+   "id": "L4_20",
+   "start": 76.0,
+   "end": 78.6,
+   "move": "in"
+  },
+  {
+   "id": "L4_21",
+   "start": 78.6,
+   "end": 81.8,
+   "move": "right"
+  },
+  {
+   "id": "L4_22",
+   "start": 81.8,
+   "end": 83.43,
+   "move": "softout"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 3.9,
+   "end": 6.5,
+   "title": "HEINZ MEIXNER",
+   "sub": "Österreicher, Frühjahr 1963"
+  },
+  {
+   "type": "number",
+   "start": 30.0,
+   "end": 33.6,
+   "title": "95 cm",
+   "sub": "HÖHE DES SCHLAGBAUMS"
+  },
+  {
+   "type": "lower",
+   "start": 45.0,
+   "end": 49.6,
+   "title": "AUSTIN-HEALEY SPRITE",
+   "sub": "britischer Sportwagen"
+  },
+  {
+   "type": "lower",
+   "start": 57.3,
+   "end": 61.4,
+   "title": "5. MAI 1963",
+   "sub": "Checkpoint Charlie"
+  }
+ ],
+ "ambience": [],
+ "sfx": [],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 2,
+  "fade_out": 2
+ }
+}

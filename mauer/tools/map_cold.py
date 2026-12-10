@@ -396,6 +396,25 @@ def state(mid, t):
         s["wb_glow"] = 0.35
         s["wb_label"], s["eb_label"], s["credit"] = 1.0, 1.0, 1.0
         s["header2"] = ("1961", "DIE STADT WIRD GETEILT", ease(ramp(t, 0.05, 0.45)))
+    elif mid == "M4_01":
+        # The finished border, then a zoom onto the crossing in the Friedrichstrasse.
+        z = ease3(ramp(t, 0.5, 2.2))
+        ax, ay = P(13.40, 52.505)
+        bx, by = P(13.3904, 52.5075)
+        sc = math.exp(math.log(0.072) + (math.log(0.036) - math.log(0.072)) * z)
+        s["view"] = View(ax + (bx - ax) * z, ay + (by - ay) * z, sc)
+        s["zoom"] = 1.0
+        s["cols"] = {"sov": DDR, "brit": BRD, "us": BRD, "bremen": BRD, "fr": BRD, "saar": FR}
+        s["zone_line"], s["brd_line"], s["igb"] = 0.0, 1.0, 1.0
+        s["city_label"] = 0.0
+        s["ddr_side"] = 1 - ease(ramp(t, 0.5, 0.6))
+        s["wb_fill"], s["eb_fill"] = WB_HI, EB_HI
+        s["wall"], s["sector"], s["wb_glow"] = 1.0, 0.0, 0.35
+        s["wb_label"] = s["eb_label"] = 1 - ease(ramp(t, 0.6, 0.5))
+        s["credit"] = 1.0
+        s["header2"] = ("1963", "DER BEKANNTESTE GRENZÜBERGANG", ease(ramp(t, 0.05, 0.45)))
+        s["pin"] = ease(ramp(t, 2.3, 0.5))
+        s["pin_ring"] = (t - 2.3) if t >= 2.3 else None
     return s
 
 
@@ -524,6 +543,23 @@ class Renderer:
         if s.get("eb_label", 0) > 0:
             put(img, label("OST-BERLIN", F_BOLD, 26, (250, 232, 226), 0.14), *v.pt(*P(13.655, 52.448)),
                 s["eb_label"])
+        if s.get("pin", 0) > 0:
+            x, y = v.pt(*P(13.3904, 52.5075))
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            od = ImageDraw.Draw(ov)
+            tt = s.get("pin_ring")
+            if tt is not None:
+                for k2 in range(3):
+                    u = ((tt - 0.45 * k2) % 1.35) / 1.35 if tt - 0.45 * k2 >= 0 else None
+                    if u is not None:
+                        rr = 14 + 60 * ease(u)
+                        od.ellipse((x - rr, y - rr, x + rr, y + rr), outline=(255, 236, 200, int(220 * (1 - u))),
+                                   width=3)
+            a = int(255 * s["pin"])
+            od.ellipse((x - 11, y - 11, x + 11, y + 11), fill=(255, 236, 200, a), outline=(30, 28, 26, a), width=3)
+            img.alpha_composite(ov)
+            put(img, label("CHECKPOINT CHARLIE", F_BOLD, 40, (255, 255, 255), 0.14), x + 56, y - 34, s["pin"], "lm")
+            put(img, label("Friedrichstraße", F_ITAL, 26, INK, 0.0, 1.0), x + 62, y + 22, s["pin"], "lm")
         for key in ("header", "header2"):
             if key in s and s[key][2] > 0:
                 yr, sub, a = s[key]
@@ -557,7 +593,7 @@ def put(img, lab, x, y, alpha, anchor="mm"):  # noqa: F811  (adds right-bottom a
     return _put(img, lab, x, y, alpha, anchor)
 
 
-DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0}
+DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0, "M4_01": 4.2}
 
 
 def render(mid, rnd):
