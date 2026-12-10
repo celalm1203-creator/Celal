@@ -1,0 +1,934 @@
+[
+{
+"start": 0.0,
+"end": 4.08,
+"text": " Andere wollten nicht über die Grenze, sie wollten darunter hindurch.",
+"words": [
+[
+0.0,
+0.68,
+" Andere"
+],
+[
+0.68,
+0.96,
+" wollten"
+],
+[
+0.96,
+1.24,
+" nicht"
+],
+[
+1.24,
+1.48,
+" über"
+],
+[
+1.48,
+1.68,
+" die"
+],
+[
+1.68,
+2.26,
+" Grenze,"
+],
+[
+2.44,
+2.64,
+" sie"
+],
+[
+2.64,
+2.94,
+" wollten"
+],
+[
+2.94,
+3.44,
+" darunter"
+],
+[
+3.44,
+4.08,
+" hindurch."
+]
+]
+},
+{
+"start": 4.88,
+"end": 11.54,
+"text": " Im Frühjahr 1964 begann eine Gruppe junger Westberliner, die meisten von ihnen Studenten,",
+"words": [
+[
+4.88,
+5.04,
+" Im"
+],
+[
+5.04,
+5.9,
+" Frühjahr"
+],
+[
+5.9,
+7.06,
+" 1964"
+],
+[
+7.06,
+7.6,
+" begann"
+],
+[
+7.6,
+7.88,
+" eine"
+],
+[
+7.88,
+8.36,
+" Gruppe"
+],
+[
+8.36,
+8.72,
+" junger"
+],
+[
+8.72,
+9.38,
+" Westberliner,"
+],
+[
+9.5,
+9.8,
+" die"
+],
+[
+9.8,
+10.14,
+" meisten"
+],
+[
+10.14,
+10.3,
+" von"
+],
+[
+10.3,
+10.6,
+" ihnen"
+],
+[
+10.6,
+11.54,
+" Studenten,"
+]
+]
+},
+{
+"start": 11.64,
+"end": 12.9,
+"text": " mit einem gewagten Projekt.",
+"words": [
+[
+11.64,
+11.8,
+" mit"
+],
+[
+11.8,
+11.98,
+" einem"
+],
+[
+11.98,
+12.5,
+" gewagten"
+],
+[
+12.5,
+12.9,
+" Projekt."
+]
+]
+},
+{
+"start": 13.7,
+"end": 20.4,
+"text": " Im Keller einer stillgelegten Bäckerei in der Bernauer Straße fingen sie an zu graben.",
+"words": [
+[
+13.7,
+13.96,
+" Im"
+],
+[
+13.96,
+14.24,
+" Keller"
+],
+[
+14.24,
+14.58,
+" einer"
+],
+[
+14.58,
+15.28,
+" stillgelegten"
+],
+[
+15.28,
+15.88,
+" Bäckerei"
+],
+[
+15.88,
+16.24,
+" in"
+],
+[
+16.24,
+16.48,
+" der"
+],
+[
+16.48,
+17.14,
+" Bernauer"
+],
+[
+17.14,
+17.62,
+" Straße"
+],
+[
+17.62,
+18.18,
+" fingen"
+],
+[
+18.18,
+18.36,
+" sie"
+],
+[
+18.36,
+18.76,
+" an"
+],
+[
+18.76,
+18.98,
+" zu"
+],
+[
+18.98,
+20.4,
+" graben."
+]
+]
+},
+{
+"start": 20.6,
+"end": 26.18,
+"text": " Erst senkrecht nach unten, zwölf Meter tief, dann waagerecht Richtung Osten.",
+"words": [
+[
+20.6,
+20.86,
+" Erst"
+],
+[
+20.86,
+21.4,
+" senkrecht"
+],
+[
+21.4,
+21.6,
+" nach"
+],
+[
+21.6,
+21.92,
+" unten,"
+],
+[
+22.12,
+22.44,
+" zwölf"
+],
+[
+22.44,
+22.66,
+" Meter"
+],
+[
+22.66,
+23.06,
+" tief,"
+],
+[
+23.94,
+24.6,
+" dann"
+],
+[
+24.6,
+25.26,
+" waagerecht"
+],
+[
+25.26,
+25.62,
+" Richtung"
+],
+[
+25.62,
+26.18,
+" Osten."
+]
+]
+},
+{
+"start": 26.92,
+"end": 33.62,
+"text": " Monatelang schufteten sie mit Schaufeln und Eimern, im Dunkeln, im Lehm, in ständiger Angst entdeckt zu werden.",
+"words": [
+[
+26.92,
+27.56,
+" Monatelang"
+],
+[
+27.56,
+28.12,
+" schufteten"
+],
+[
+28.12,
+28.36,
+" sie"
+],
+[
+28.36,
+28.76,
+" mit"
+],
+[
+28.76,
+29.3,
+" Schaufeln"
+],
+[
+29.3,
+29.5,
+" und"
+],
+[
+29.5,
+30.36,
+" Eimern,"
+],
+[
+30.52,
+30.76,
+" im"
+],
+[
+30.76,
+31.24,
+" Dunkeln,"
+],
+[
+31.3,
+31.54,
+" im"
+],
+[
+31.54,
+31.78,
+" Lehm,"
+],
+[
+31.92,
+32.08,
+" in"
+],
+[
+32.08,
+32.4,
+" ständiger"
+],
+[
+32.4,
+32.76,
+" Angst"
+],
+[
+32.76,
+33.14,
+" entdeckt"
+],
+[
+33.14,
+33.38,
+" zu"
+],
+[
+33.38,
+33.62,
+" werden."
+]
+]
+},
+{
+"start": 34.2,
+"end": 36.72,
+"text": " Über ihren Köpfen lag der Todesstreifen.",
+"words": [
+[
+34.2,
+34.36,
+" Über"
+],
+[
+34.36,
+34.68,
+" ihren"
+],
+[
+34.68,
+35.2,
+" Köpfen"
+],
+[
+35.2,
+35.56,
+" lag"
+],
+[
+35.56,
+35.88,
+" der"
+],
+[
+35.88,
+36.72,
+" Todesstreifen."
+]
+]
+},
+{
+"start": 37.44,
+"end": 41.6,
+"text": " Nach einem halben Jahr war der Tunnel 145 Meter lang.",
+"words": [
+[
+37.44,
+37.62,
+" Nach"
+],
+[
+37.62,
+37.92,
+" einem"
+],
+[
+37.92,
+38.2,
+" halben"
+],
+[
+38.2,
+38.66,
+" Jahr"
+],
+[
+38.66,
+38.92,
+" war"
+],
+[
+38.92,
+39.08,
+" der"
+],
+[
+39.08,
+39.64,
+" Tunnel"
+],
+[
+39.64,
+41.0,
+" 145"
+],
+[
+41.0,
+41.22,
+" Meter"
+],
+[
+41.22,
+41.6,
+" lang."
+]
+]
+},
+{
+"start": 42.38,
+"end": 46.98,
+"text": " Er endete in einem alten Toilettenhäuschen auf einem Hinterhof in Ostberlin.",
+"words": [
+[
+42.38,
+42.62,
+" Er"
+],
+[
+42.62,
+43.08,
+" endete"
+],
+[
+43.08,
+43.3,
+" in"
+],
+[
+43.3,
+43.6,
+" einem"
+],
+[
+43.6,
+44.0,
+" alten"
+],
+[
+44.0,
+44.84,
+" Toilettenhäuschen"
+],
+[
+44.84,
+45.06,
+" auf"
+],
+[
+45.06,
+45.3,
+" einem"
+],
+[
+45.3,
+45.94,
+" Hinterhof"
+],
+[
+45.94,
+46.32,
+" in"
+],
+[
+46.32,
+46.98,
+" Ostberlin."
+]
+]
+},
+{
+"start": 47.88,
+"end": 55.66,
+"text": " In den Nächten vom 3. und 4. Oktober 1964 krochen 57 Menschen durch den engen Gang in den Westen.",
+"words": [
+[
+47.88,
+48.04,
+" In"
+],
+[
+48.04,
+48.2,
+" den"
+],
+[
+48.2,
+48.52,
+" Nächten"
+],
+[
+48.52,
+48.74,
+" vom"
+],
+[
+48.74,
+49.04,
+" 3."
+],
+[
+49.22,
+49.28,
+" und"
+],
+[
+49.28,
+49.58,
+" 4."
+],
+[
+49.66,
+50.3,
+" Oktober"
+],
+[
+50.3,
+51.72,
+" 1964"
+],
+[
+51.72,
+52.3,
+" krochen"
+],
+[
+52.3,
+53.28,
+" 57"
+],
+[
+53.28,
+53.78,
+" Menschen"
+],
+[
+53.78,
+54.14,
+" durch"
+],
+[
+54.14,
+54.34,
+" den"
+],
+[
+54.34,
+54.7,
+" engen"
+],
+[
+54.7,
+54.86,
+" Gang"
+],
+[
+54.86,
+55.02,
+" in"
+],
+[
+55.02,
+55.18,
+" den"
+],
+[
+55.18,
+55.66,
+" Westen."
+]
+]
+},
+{
+"start": 55.66,
+"end": 59.02,
+"text": " Männer, Frauen, Kinder und Alte.",
+"words": [
+[
+55.66,
+56.46,
+" Männer,"
+],
+[
+56.82,
+57.22,
+" Frauen,"
+],
+[
+57.72,
+57.9,
+" Kinder"
+],
+[
+57.9,
+58.32,
+" und"
+],
+[
+58.32,
+59.02,
+" Alte."
+]
+]
+},
+{
+"start": 59.28,
+"end": 61.98,
+"text": " Deshalb heißt er bis heute Tunnel 57.",
+"words": [
+[
+59.28,
+59.44,
+" Deshalb"
+],
+[
+59.44,
+59.66,
+" heißt"
+],
+[
+59.66,
+59.86,
+" er"
+],
+[
+59.86,
+60.02,
+" bis"
+],
+[
+60.02,
+60.56,
+" heute"
+],
+[
+60.56,
+61.26,
+" Tunnel"
+],
+[
+61.26,
+61.98,
+" 57."
+]
+]
+},
+{
+"start": 62.84,
+"end": 64.86,
+"text": " Doch in der zweiten Nacht flog alles auf.",
+"words": [
+[
+62.84,
+63.0,
+" Doch"
+],
+[
+63.0,
+63.16,
+" in"
+],
+[
+63.16,
+63.38,
+" der"
+],
+[
+63.38,
+63.64,
+" zweiten"
+],
+[
+63.64,
+63.94,
+" Nacht"
+],
+[
+63.94,
+64.24,
+" flog"
+],
+[
+64.24,
+64.46,
+" alles"
+],
+[
+64.46,
+64.86,
+" auf."
+]
+]
+},
+{
+"start": 65.52,
+"end": 67.54,
+"text": " Die Stasi hatte von dem Tunnel erfahren.",
+"words": [
+[
+65.52,
+65.72,
+" Die"
+],
+[
+65.72,
+66.04,
+" Stasi"
+],
+[
+66.04,
+66.36,
+" hatte"
+],
+[
+66.36,
+66.58,
+" von"
+],
+[
+66.58,
+66.8,
+" dem"
+],
+[
+66.8,
+67.08,
+" Tunnel"
+],
+[
+67.08,
+67.54,
+" erfahren."
+]
+]
+},
+{
+"start": 67.9,
+"end": 74.24,
+"text": " Im Hof fielen Schüsse und ein junger DDR-Grenzsoldat, Egon Schulz, kam ums Leben.",
+"words": [
+[
+67.9,
+68.04,
+" Im"
+],
+[
+68.04,
+68.36,
+" Hof"
+],
+[
+68.36,
+68.68,
+" fielen"
+],
+[
+68.68,
+69.22,
+" Schüsse"
+],
+[
+69.22,
+69.52,
+" und"
+],
+[
+69.52,
+69.7,
+" ein"
+],
+[
+69.7,
+70.68,
+" junger"
+],
+[
+70.68,
+71.26,
+" DDR"
+],
+[
+71.26,
+72.38,
+"-Grenzsoldat,"
+],
+[
+72.56,
+72.72,
+" Egon"
+],
+[
+72.72,
+73.36,
+" Schulz,"
+],
+[
+73.6,
+73.68,
+" kam"
+],
+[
+73.68,
+74.0,
+" ums"
+],
+[
+74.0,
+74.24,
+" Leben."
+]
+]
+},
+{
+"start": 75.06,
+"end": 77.4,
+"text": " Erst nach dem Ende der DDR kam heraus,",
+"words": [
+[
+75.06,
+75.28,
+" Erst"
+],
+[
+75.28,
+75.54,
+" nach"
+],
+[
+75.54,
+75.72,
+" dem"
+],
+[
+75.72,
+76.1,
+" Ende"
+],
+[
+76.1,
+76.5,
+" der"
+],
+[
+76.5,
+76.98,
+" DDR"
+],
+[
+76.98,
+77.24,
+" kam"
+],
+[
+77.24,
+77.4,
+" heraus,"
+]
+]
+}
+]
