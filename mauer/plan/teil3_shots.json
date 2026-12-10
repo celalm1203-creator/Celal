@@ -1,0 +1,215 @@
+{
+ "teil": 3,
+ "audio": "assets/Teil3.mp3",
+ "insert_pauses": [
+  {
+   "at": 42.34,
+   "dur": 0.8
+  },
+  {
+   "at": 46.8,
+   "dur": 0.5
+  },
+  {
+   "at": 89.84,
+   "dur": 1.2
+  }
+ ],
+ "shots": [
+  {
+   "id": "L3_01",
+   "start": 0.0,
+   "end": 4.45,
+   "move": "in"
+  },
+  {
+   "id": "A3_01",
+   "start": 4.45,
+   "end": 8.7,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-33809-0001 / Hans-Günter Quaschinsky / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "M3_01",
+   "start": 8.7,
+   "end": 12.45,
+   "move": "map"
+  },
+  {
+   "id": "L3_02",
+   "start": 12.45,
+   "end": 16.3,
+   "move": "in"
+  },
+  {
+   "id": "L3_03",
+   "start": 16.3,
+   "end": 19.35,
+   "move": "left"
+  },
+  {
+   "id": "L3_04",
+   "start": 19.35,
+   "end": 22.95,
+   "move": "in"
+  },
+  {
+   "id": "L3_05",
+   "start": 22.95,
+   "end": 25.5,
+   "move": "right"
+  },
+  {
+   "id": "L3_06",
+   "start": 25.5,
+   "end": 29.0,
+   "move": "in"
+  },
+  {
+   "id": "L3_07",
+   "start": 29.0,
+   "end": 31.95,
+   "move": "soft"
+  },
+  {
+   "id": "L3_08",
+   "start": 31.95,
+   "end": 37.6,
+   "move": "in"
+  },
+  {
+   "id": "L3_09",
+   "start": 37.6,
+   "end": 40.8,
+   "move": "left"
+  },
+  {
+   "id": "L3_10",
+   "start": 40.8,
+   "end": 47.3,
+   "move": "softout"
+  },
+  {
+   "id": "L3_11",
+   "start": 47.3,
+   "end": 53.1,
+   "move": "in"
+  },
+  {
+   "id": "A3_02",
+   "start": 53.1,
+   "end": 56.45,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 173-1321 / Helmut J. Wolf / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "L3_12",
+   "start": 56.45,
+   "end": 61.1,
+   "move": "right"
+  },
+  {
+   "id": "L3_13",
+   "start": 61.1,
+   "end": 63.4,
+   "move": "in"
+  },
+  {
+   "id": "L3_14",
+   "start": 63.4,
+   "end": 66.9,
+   "move": "in"
+  },
+  {
+   "id": "L3_15",
+   "start": 66.9,
+   "end": 72.3,
+   "move": "in"
+  },
+  {
+   "id": "L3_16",
+   "start": 72.3,
+   "end": 75.2,
+   "move": "soft"
+  },
+  {
+   "id": "L3_17",
+   "start": 75.2,
+   "end": 79.75,
+   "move": "out"
+  },
+  {
+   "id": "L3_18",
+   "start": 79.75,
+   "end": 83.2,
+   "move": "in"
+  },
+  {
+   "id": "L3_19",
+   "start": 83.2,
+   "end": 86.4,
+   "move": "left"
+  },
+  {
+   "id": "L3_20",
+   "start": 86.4,
+   "end": 88.55,
+   "move": "in"
+  },
+  {
+   "id": "L3_21",
+   "start": 88.55,
+   "end": 89.9,
+   "move": "softout"
+  },
+  {
+   "id": "L3_22",
+   "start": 89.9,
+   "end": 91.8,
+   "move": "right"
+  },
+  {
+   "id": "L3_23",
+   "start": 91.8,
+   "end": 93.65,
+   "move": "in"
+  },
+  {
+   "id": "L3_24",
+   "start": 93.65,
+   "end": 95.6,
+   "move": "in"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 32.2,
+   "end": 37.4,
+   "title": "IDA SIEKMANN",
+   "sub": "Bernauer Straße 48, 22. August 1961"
+  },
+  {
+   "type": "lower",
+   "start": 67.2,
+   "end": 72.1,
+   "title": "PETER FECHTER",
+   "sub": "18 Jahre alt, 17. August 1962"
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 56.4,
+   "end": 72.3,
+   "vol": 0.08
+  }
+ ],
+ "sfx": [],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 2,
+  "fade_out": 2
+ }
+}
