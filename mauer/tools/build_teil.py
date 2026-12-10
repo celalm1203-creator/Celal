@@ -10,6 +10,7 @@
 Everything is handed to montage.py (Ken Burns, crossfades, grade, overlays, sound).
 """
 import json, os, subprocess, sys
+import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -77,6 +78,9 @@ def cleaned_leonardo(src, boxes, out):
     for x0, y0, x1, y1 in boxes:  # boxes in source pixels
         region = im.crop((x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(9))
         im.paste(region, (x0, y0))
+    hsv = np.asarray(im.convert("HSV"), np.float32)
+    if hsv[..., 1].mean() < 18:  # a black-and-white Leonardo image: give it the cold night toning
+        im = ImageOps.colorize(im.convert("L"), black=(8, 12, 16), mid=(104, 112, 116), white=(236, 230, 214))
     im.save(out, quality=95)
 
 
