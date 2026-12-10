@@ -209,8 +209,15 @@
   {
    "id": "L4_11",
    "start": 42.7,
+   "end": 45.0,
+   "move": "in"
+  },
+  {
+   "id": "A4_02",
+   "start": 45.0,
    "end": 49.8,
-   "move": "left"
+   "move": "archive",
+   "credit": "Foto: Wikimedia Commons, 1959 Austin Healey Sprite / CC BY-SA 4.0"
   },
   {
    "id": "L4_12",
