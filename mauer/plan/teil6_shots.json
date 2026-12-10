@@ -17,7 +17,33 @@
    "id": "L6_01",
    "start": 0,
    "end": 4.0,
-   "move": "in"
+   "move": "zin:1.4:0.5:1.0",
+   "blur": [
+    [
+     575,
+     380,
+     625,
+     425
+    ],
+    [
+     945,
+     378,
+     1045,
+     435
+    ],
+    [
+     1028,
+     335,
+     1062,
+     372
+    ],
+    [
+     160,
+     150,
+     240,
+     190
+    ]
+   ]
   },
   {
    "id": "A6_01",
@@ -37,7 +63,7 @@
    "start": 12.9,
    "end": 15.5,
    "move": "archive",
-   "credit": "Foto: Willy Pragher / Landesarchiv Baden-Württemberg, StA Freiburg W 134 Nr. 125356 / CC BY 4.0"
+   "credit": "Foto: Fortepan / Urbán Tamás / CC BY-SA 3.0"
   },
   {
    "id": "L6_03",
@@ -61,7 +87,15 @@
    "id": "L6_06",
    "start": 24.7,
    "end": 30.5,
-   "move": "left"
+   "move": "zin:1.7:0.0:0.3",
+   "blur": [
+    [
+     640,
+     340,
+     800,
+     400
+    ]
+   ]
   },
   {
    "id": "L6_07",
@@ -73,7 +107,7 @@
    "id": "L6_08",
    "start": 32.9,
    "end": 36.2,
-   "move": "in"
+   "move": "zin:1.6:0.5:0.0"
   },
   {
    "id": "L6_09",
