@@ -1,0 +1,204 @@
+{
+ "teil": 5,
+ "audio": "assets/Teil5.mp3",
+ "insert_pauses": [
+  {
+   "at": 62.5,
+   "dur": 0.6
+  },
+  {
+   "at": 83.0,
+   "dur": 0.5
+  }
+ ],
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "L5_01",
+   "start": 0,
+   "end": 4.8,
+   "move": "in"
+  },
+  {
+   "id": "L5_02",
+   "start": 4.8,
+   "end": 13.6,
+   "move": "right"
+  },
+  {
+   "id": "L5_03",
+   "start": 13.6,
+   "end": 20.5,
+   "move": "in"
+  },
+  {
+   "id": "L5_04",
+   "start": 20.5,
+   "end": 23.8,
+   "move": "in"
+  },
+  {
+   "id": "L5_05",
+   "start": 23.8,
+   "end": 26.8,
+   "move": "in"
+  },
+  {
+   "id": "L5_06",
+   "start": 26.8,
+   "end": 30.4,
+   "move": "left"
+  },
+  {
+   "id": "L5_07",
+   "start": 30.4,
+   "end": 34.1,
+   "move": "soft"
+  },
+  {
+   "id": "L5_08",
+   "start": 34.1,
+   "end": 37.3,
+   "move": "right"
+  },
+  {
+   "id": "A5_01",
+   "start": 37.3,
+   "end": 42.3,
+   "move": "archive",
+   "credit": "Foto: N-Lange.de / Wikimedia Commons / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "L5_09",
+   "start": 42.3,
+   "end": 47.8,
+   "move": "in"
+  },
+  {
+   "id": "L5_10",
+   "start": 47.8,
+   "end": 51.6,
+   "move": "in"
+  },
+  {
+   "id": "L5_11",
+   "start": 51.6,
+   "end": 55.6,
+   "move": "in"
+  },
+  {
+   "id": "L5_12",
+   "start": 55.6,
+   "end": 58.9,
+   "move": "left"
+  },
+  {
+   "id": "L5_13",
+   "start": 58.9,
+   "end": 62.7,
+   "move": "in"
+  },
+  {
+   "id": "L5_14",
+   "start": 62.7,
+   "end": 65.4,
+   "move": "in"
+  },
+  {
+   "id": "L5_15",
+   "start": 65.4,
+   "end": 67.8,
+   "move": "right"
+  },
+  {
+   "id": "L5_16",
+   "start": 67.8,
+   "end": 72.5,
+   "move": "in"
+  },
+  {
+   "id": "A5_02",
+   "start": 72.5,
+   "end": 78.7,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-C1005-0010-001 / o.Ang. / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "L5_17",
+   "start": 78.7,
+   "end": 83.1,
+   "move": "soft"
+  },
+  {
+   "id": "A5_03",
+   "start": 83.1,
+   "end": 88.0,
+   "move": "archive",
+   "credit": "Foto: NASA / gemeinfrei"
+  },
+  {
+   "id": "L5_18",
+   "start": 88.0,
+   "end": 91.77,
+   "move": "softout"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "number",
+   "start": 21.0,
+   "end": 24.0,
+   "title": "12 m",
+   "sub": "TIEF UNTER DER ERDE"
+  },
+  {
+   "type": "number",
+   "start": 38.0,
+   "end": 42.0,
+   "title": "145 m",
+   "sub": "LÄNGE DES TUNNELS"
+  },
+  {
+   "type": "lower",
+   "start": 48.1,
+   "end": 51.5,
+   "title": "OKTOBER 1964",
+   "sub": "Bernauer Straße, Berlin"
+  },
+  {
+   "type": "number",
+   "start": 52.4,
+   "end": 55.5,
+   "title": "57",
+   "sub": "MENSCHEN IN ZWEI NÄCHTEN"
+  },
+  {
+   "type": "lower",
+   "start": 72.8,
+   "end": 78.4,
+   "title": "EGON SCHULTZ",
+   "sub": "DDR-Grenzsoldat, 21 Jahre alt"
+  },
+  {
+   "type": "lower",
+   "start": 84.6,
+   "end": 87.9,
+   "title": "REINHARD FURRER",
+   "sub": "Fluchthelfer, später Astronaut"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 68.5,
+   "vol": 0.3
+  }
+ ],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 2,
+  "fade_out": 2
+ }
+}
