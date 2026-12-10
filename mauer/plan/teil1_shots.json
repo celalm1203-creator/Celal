@@ -21,13 +21,29 @@
    "id": "L1_02",
    "start": 3.6,
    "end": 8.95,
-   "move": "out"
+   "move": "out",
+   "blur": [
+    [
+     662,
+     598,
+     712,
+     626
+    ]
+   ]
   },
   {
    "id": "L1_03",
    "start": 8.95,
    "end": 11.9,
-   "move": "in:0.5:0.5"
+   "move": "in:0.5:0.5",
+   "blur": [
+    [
+     495,
+     300,
+     612,
+     342
+    ]
+   ]
   },
   {
    "id": "L1_04",
@@ -74,12 +90,12 @@
   {
    "id": "L1_11",
    "start": 33.8,
-   "end": 35.85,
+   "end": 35.9,
    "move": "in:0.5:0.5"
   },
   {
    "id": "L1_12",
-   "start": 35.85,
+   "start": 35.9,
    "end": 38.45,
    "move": "out"
   },
@@ -129,13 +145,15 @@
    "id": "A1_01",
    "start": 60.7,
    "end": 64.75,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-M1015-335 / Otto Donath / CC BY-SA 3.0 DE"
   },
   {
    "id": "A1_02",
    "start": 64.75,
    "end": 66.4,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-M1203-303 / Otto Donath / CC BY-SA 3.0 DE"
   },
   {
    "id": "M1_01",
@@ -153,13 +171,15 @@
    "id": "A1_03",
    "start": 76.8,
    "end": 79.6,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-S88799 / Eva Kemlein / CC BY-SA 3.0 DE"
   },
   {
    "id": "A1_04",
    "start": 79.6,
    "end": 82.4,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-08039-0001 / Heinz Funck / CC BY-SA 3.0 DE"
   },
   {
    "id": "L1_20",
@@ -171,19 +191,22 @@
    "id": "A1_05",
    "start": 86.15,
    "end": 89.7,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, B 145 Bild-P060400 / CC BY-SA 3.0 DE"
   },
   {
    "id": "A1_06",
    "start": 89.7,
    "end": 93.4,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, B 145 Bild-P060305 / CC BY-SA 3.0 DE"
   },
   {
    "id": "A1_07",
    "start": 93.4,
    "end": 96.4,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, B 145 Bild-F005835-0004 / Simon Müller / CC BY-SA 3.0 DE"
   },
   {
    "id": "L1_21",
@@ -201,7 +224,8 @@
    "id": "A1_08",
    "start": 107.7,
    "end": 109.7,
-   "move": "archive"
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-60016-0001 / Peter Heinz Junge / CC BY-SA 3.0 DE"
   },
   {
    "id": "L1_22",
@@ -221,7 +245,7 @@
   {
    "type": "title",
    "start": 51.8,
-   "end": 56.2,
+   "end": 54.7,
    "top": "1961 – 1989",
    "title": "DIE VERRÜCKTESTEN FLUCHTEN",
    "sub": "AUS DER DDR"
@@ -268,5 +292,45 @@
    "title": "2,7 MILLIONEN",
    "sub": "FLÜCHTLINGE 1949–1961"
   }
- ]
+ ],
+ "teil": 1,
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 54.4,
+   "vol": 0.1
+  },
+  {
+   "type": "fire",
+   "start": 3.6,
+   "end": 8.95,
+   "vol": 0.09
+  },
+  {
+   "type": "fire",
+   "start": 14.6,
+   "end": 22.4,
+   "vol": 0.11
+  },
+  {
+   "type": "fire",
+   "start": 33.8,
+   "end": 35.9,
+   "vol": 0.13
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 35.82,
+   "vol": 0.3
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 2
+ }
 }

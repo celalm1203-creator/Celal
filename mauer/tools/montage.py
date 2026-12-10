@@ -40,6 +40,10 @@ def zoompan(move, n):
         z, x, y = f"1+{Z}*{e}", cx, cy
     elif move == "out":
         z, x, y = f"{1+Z}-{Z}*{e}", cx, cy
+    elif move == "soft":
+        z, x, y = f"1+0.07*{e}", cx, cy
+    elif move == "softout":
+        z, x, y = f"1.07-0.07*{e}", cx, cy
     elif move == "right":
         z, x, y = f"{1+Z}", f"(iw-iw/zoom)*{e}", cy
     elif move == "left":
@@ -124,6 +128,14 @@ def make_overlay(o, path):
             if sub:
                 spaced(d, (W / 2, y0 + 105 + big + 30), sub, fs, col or GOLD, 20, "m")
         img = Image.alpha_composite(bg, with_shadow(layer, 14, 230))
+    elif typ == "credit":
+        fc = ImageFont.truetype(F_SUB, 24)
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+        def layer(d, col):
+            tw = d.textlength(title, font=fc)
+            d.text((W - 60 - tw, H - 58), title, font=fc, fill=col or (215, 210, 200, 235))
+        img = with_shadow(layer, 4, 220)
     else:
         raise ValueError(typ)
     img.save(path)
@@ -217,7 +229,7 @@ def main(plan_path, out):
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", png]
         fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.6:alpha=1,"
                   f"fade=t=out:st={max(0, d-0.6):.3f}:d=0.6:alpha=1,setpts=PTS+{s}/TB[o{k}]")
-        drift = "0" if o["type"] == "lower" else f"'14*max(0,1-(t-{s})/0.8)'"
+        drift = "0" if o["type"] in ("lower", "credit") else f"'14*max(0,1-(t-{s})/0.8)'"
         fc.append(f"[{prev}][o{k}]overlay=x=0:y={drift}:enable='between(t,{s},{e})':eof_action=pass[ov{k}]")
         prev = f"ov{k}"
         idx += 1
@@ -239,6 +251,8 @@ def main(plan_path, out):
     idx += 1
     mix = ["[narr]"]
     for k, o in enumerate(plan.get("overlays", [])):
+        if o["type"] == "credit" or o.get("silent"):
+            continue
         kind, vol = ("whoosh", 0.22) if o["type"] == "lower" else ("boom", 0.55)
         inputs += ["-i", sfx[kind]]
         ms = int(o["start"] * 1000)
@@ -246,7 +260,7 @@ def main(plan_path, out):
         mix.append(f"[s{k}]")
         idx += 1
     for k, x in enumerate(plan.get("sfx", [])):
-        inputs += ["-i", sfx[x["kind"]]]
+        inputs += ["-i", sfx[x["kind"]] if x["kind"] in sfx else os.path.join(base, x["kind"])]
         ms = int(x["at"] * 1000)
         fc.append(f"[{idx}:a]volume={x.get('vol', 0.4)},adelay={ms}|{ms}[x{k}]")
         mix.append(f"[x{k}]")
@@ -258,6 +272,14 @@ def main(plan_path, out):
         fc.append(f"[{idx}:a]atrim=0:{d},volume={a.get('vol', 0.12)},afade=t=in:d=1.5,"
                   f"afade=t=out:st={max(0, d-1.5)}:d=1.5,adelay={ms}|{ms}[w{k}]")
         mix.append(f"[w{k}]")
+        idx += 1
+    mus = plan.get("music")
+    if mus:
+        inputs += ["-stream_loop", "-1", "-i", os.path.join(base, mus["file"])]
+        fc.append(f"[{idx}:a]atrim=0:{total},volume={mus.get('vol', 0.1)},afade=t=in:d={mus.get('fade_in', 2)},"
+                  f"afade=t=out:st={max(0, total-mus.get('fade_out', 2)):.3f}:d={mus.get('fade_out', 2)},"
+                  f"aformat=channel_layouts=stereo[mus]")
+        mix.append("[mus]")
         idx += 1
     fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,"
               f"afade=t=out:st={total-0.5:.3f}:d=0.5,alimiter=limit=0.95[aout]")
