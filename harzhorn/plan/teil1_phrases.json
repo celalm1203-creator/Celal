@@ -1,0 +1,212 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.08,
+  "text": "Sommer zweitausendacht.",
+  "matched": "2/2"
+ },
+ {
+  "i": 1,
+  "start": 2.9,
+  "end": 6.88,
+  "text": "Zwei Männer streifen mit Metalldetektoren durch einen Wald in Niedersachsen,",
+  "matched": "10/10"
+ },
+ {
+  "i": 2,
+  "start": 7.38,
+  "end": 10.78,
+  "text": "an einem bewaldeten Höhenzug namens Harzhorn.",
+  "matched": "6/6"
+ },
+ {
+  "i": 3,
+  "start": 11.36,
+  "end": 14.12,
+  "text": "Sie suchen nach den Resten einer mittelalterlichen Burg.",
+  "matched": "8/8"
+ },
+ {
+  "i": 4,
+  "start": 14.94,
+  "end": 16.48,
+  "text": "Plötzlich piept das Gerät.",
+  "matched": "4/4"
+ },
+ {
+  "i": 5,
+  "start": 17.02,
+  "end": 18.94,
+  "text": "Im Boden steckt ein seltsames,",
+  "matched": "5/5"
+ },
+ {
+  "i": 6,
+  "start": 19.14,
+  "end": 20.2,
+  "text": "verrostetes Stück Eisen.",
+  "matched": "3/3"
+ },
+ {
+  "i": 7,
+  "start": 20.5,
+  "end": 21.46,
+  "text": "Die beiden rätseln.",
+  "matched": "3/3"
+ },
+ {
+  "i": 8,
+  "start": 21.48,
+  "end": 22.72,
+  "text": "Ein alter Kerzenhalter vielleicht?",
+  "matched": "4/4"
+ },
+ {
+  "i": 9,
+  "start": 23.34,
+  "end": 25.04,
+  "text": "Sie stellen ein Foto ins Internet und fragen,",
+  "matched": "8/8"
+ },
+ {
+  "i": 10,
+  "start": 25.14,
+  "end": 25.76,
+  "text": "was das sein könnte.",
+  "matched": "4/4"
+ },
+ {
+  "i": 11,
+  "start": 25.88,
+  "end": 26.86,
+  "text": "Die Antwort verblüfft sie:",
+  "matched": "4/4"
+ },
+ {
+  "i": 12,
+  "start": 27.14,
+  "end": 29.04,
+  "text": "Das Ding könnte römisch sein.",
+  "matched": "5/5"
+ },
+ {
+  "i": 13,
+  "start": 29.2,
+  "end": 29.66,
+  "text": "Römisch?",
+  "matched": "1/1"
+ },
+ {
+  "i": 14,
+  "start": 29.74,
+  "end": 30.08,
+  "text": "Hier,",
+  "matched": "1/1"
+ },
+ {
+  "i": 15,
+  "start": 30.2,
+  "end": 31.2,
+  "text": "mitten in Norddeutschland?",
+  "matched": "3/3"
+ },
+ {
+  "i": 16,
+  "start": 31.32,
+  "end": 32.36,
+  "text": "Das kann eigentlich nicht sein.",
+  "matched": "5/5"
+ },
+ {
+  "i": 17,
+  "start": 32.42,
+  "end": 33.9,
+  "text": "Denn in den Geschichtsbüchern steht:",
+  "matched": "5/5"
+ },
+ {
+  "i": 18,
+  "start": 33.9,
+  "end": 42.52,
+  "text": "Nach einer vernichtenden Niederlage im Jahr neun nach Christus wagten sich die Römer nie wieder so tief nach Germanien hinein.",
+  "matched": "20/20"
+ },
+ {
+  "i": 19,
+  "start": 42.7,
+  "end": 44.06,
+  "text": "Die beiden Männer ahnen noch nicht,",
+  "matched": "6/6"
+ },
+ {
+  "i": 20,
+  "start": 44.08,
+  "end": 45.24,
+  "text": "was unter ihren Füßen liegt.",
+  "matched": "5/5"
+ },
+ {
+  "i": 21,
+  "start": 45.76,
+  "end": 46.6,
+  "text": "Ein Schlachtfeld.",
+  "matched": "2/2"
+ },
+ {
+  "i": 22,
+  "start": 47.28,
+  "end": 48.38,
+  "text": "Mit Pfeilspitzen,",
+  "matched": "2/2"
+ },
+ {
+  "i": 23,
+  "start": 48.58,
+  "end": 50.16,
+  "text": "Katapultgeschossen und Münzen.",
+  "matched": "3/3"
+ },
+ {
+  "i": 24,
+  "start": 50.86,
+  "end": 51.4,
+  "text": "Ein Kampf,",
+  "matched": "2/2"
+ },
+ {
+  "i": 25,
+  "start": 51.42,
+  "end": 53.46,
+  "text": "von dem niemand etwas wusste.",
+  "matched": "5/5"
+ },
+ {
+  "i": 26,
+  "start": 53.62,
+  "end": 56.3,
+  "text": "Und dieser Fund wird ein Kapitel der Geschichte umschreiben.",
+  "matched": "9/9"
+ },
+ {
+  "i": 27,
+  "start": 56.92,
+  "end": 58.14,
+  "text": "Was ist am Harzhorn passiert?",
+  "matched": "5/5"
+ },
+ {
+  "i": 28,
+  "start": 58.9,
+  "end": 60.2,
+  "text": "Wer hat hier gekämpft?",
+  "matched": "4/4"
+ },
+ {
+  "i": 29,
+  "start": 60.6,
+  "end": 64.56,
+  "text": "Und warum hat fast zweitausend Jahre lang niemand davon gewusst?",
+  "matched": "9/10"
+ }
+]
