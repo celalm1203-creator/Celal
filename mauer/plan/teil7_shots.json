@@ -205,13 +205,7 @@
    "sub": "Nach der Flucht, November 1979"
   }
  ],
- "sfx": [
-  {
-   "kind": "fire",
-   "at": 57.0,
-   "vol": 0.35
-  }
- ],
+ "sfx": [],
  "ambience": [
   {
    "type": "wind",
