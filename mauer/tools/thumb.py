@@ -60,3 +60,52 @@ grad_left(t, 220, 0.55)
 text(t, (50, 250), 'FLUCHT', 150, YEL)
 text(t, (55, 420), 'AUS DER DDR', 92, (255, 255, 255))
 t.convert('RGB').save('build/thumb/T3_mauer.jpg', quality=92)
+
+# ---------------- second round
+RED = (230, 30, 30)
+def arrow(img, p0, p1, w=22, col=RED):
+    import math
+    d = ImageDraw.Draw(img)
+    ang = math.atan2(p1[1] - p0[1], p1[0] - p0[0]); hl = w * 2.6
+    base = (p1[0] - hl * math.cos(ang), p1[1] - hl * math.sin(ang))
+    for ww, c in ((w + 10, (0, 0, 0)), (w, col)):
+        d.line([p0, base], fill=c, width=ww)
+        k = 1.0 if c == col else 1.25
+        pts = [p1, (base[0] + k * hl * .55 * math.cos(ang + 1.57), base[1] + k * hl * .55 * math.sin(ang + 1.57)),
+               (base[0] + k * hl * .55 * math.cos(ang - 1.57), base[1] + k * hl * .55 * math.sin(ang - 1.57))]
+        d.polygon(pts, fill=c)
+
+def vignette(img, a=170):
+    m = Image.new('L', (W, H), 0); dd = ImageDraw.Draw(m)
+    dd.ellipse([-200, -150, W + 200, H + 150], fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(140))
+    blk = Image.new('RGBA', (W, H), (0, 0, 0, a)); blk.putalpha(Image.eval(m, lambda v: int(a * (1 - v / 255))))
+    img.alpha_composite(blk)
+
+# T4: car under the barrier
+t = punch(cover(A + 'teil4/L4_20.jpg', W, H, .5, .55, 1.15), 1.3, 1.25).convert('RGBA')
+vignette(t, 200)
+text(t, (W // 2, 120), 'UNTER DER SCHRANKE', 96, (255, 255, 255), 'mm')
+text(t, (W // 2, 230), 'DURCH?!', 120, YEL, 'mm')
+arrow(t, (300, 560), (560, 440))
+t.convert('RGB').save('build/thumb/T4_schranke.jpg', quality=92)
+
+# T5: real family photo + balloon
+t = punch(cover(A + 'teil7/L7_12.jpg', W, H, .5, .45, 1.1), 1.3, 1.3).convert('RGBA')
+ph = Image.open(A + 'teil7/screens/A7_01_crop.png').convert('RGB'); ph.thumbnail((560, 400))
+ph = punch(ph, 1.2, 1.0, 1.05)
+fr = Image.new('RGBA', (ph.width + 24, ph.height + 24), (245, 240, 228, 255)); fr.paste(ph, (12, 12))
+fr = fr.rotate(4, expand=True, resample=Image.BICUBIC)
+sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh.paste((0, 0, 0, 180), (40, 300, 40 + fr.width, 300 + fr.height))
+t.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
+t.alpha_composite(fr, (25, 285))
+text(t, (40, 40), 'MIT DEM BALLON', 92, (255, 255, 255))
+text(t, (40, 150), 'AUS DER DDR', 110, YEL)
+t.convert('RGB').save('build/thumb/T5_ballon_echt.jpg', quality=92)
+
+# T6: real 1989 photo, close faces
+t = punch(cover(A + 'teil8/screens/A8_05_crop.png', W, H, .5, .3, 1.0), 1.2, 1.3).convert('RGBA')
+vignette(t, 150)
+band = Image.new('RGBA', (W, 170), (200, 20, 20, 235)); t.alpha_composite(band, (0, H - 170))
+text(t, (W // 2, H - 85), 'DIE MAUER IST WEG!', 100, (255, 255, 255), 'mm', 6)
+t.convert('RGB').save('build/thumb/T6_mauerfall.jpg', quality=92)
