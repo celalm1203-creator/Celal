@@ -109,3 +109,53 @@ vignette(t, 150)
 band = Image.new('RGBA', (W, 170), (200, 20, 20, 235)); t.alpha_composite(band, (0, H - 170))
 text(t, (W // 2, H - 85), 'DIE MAUER IST WEG!', 100, (255, 255, 255), 'mm', 6)
 t.convert('RGB').save('build/thumb/T6_mauerfall.jpg', quality=92)
+
+# ---------------- third round: dark, cinematic, real archive photos
+import random
+def grade(im, tint=(0.85, 0.95, 1.05), gamma=1.35, c=1.35):
+    im = ImageEnhance.Contrast(im.convert('L').convert('RGB')).enhance(c)
+    im = im.point(lambda v: int(255 * (v / 255) ** gamma))
+    r, g, b = im.split()
+    r = r.point(lambda v: min(255, int(v * tint[0]))); g = g.point(lambda v: min(255, int(v * tint[1])))
+    b = b.point(lambda v: min(255, int(v * tint[2]) + 6))
+    return Image.merge('RGB', (r, g, b))
+
+def grain(img, amt=14):
+    random.seed(1)
+    n = Image.effect_noise((W, H), amt).convert('RGB')
+    return Image.blend(img.convert('RGB'), Image.composite(n, img.convert('RGB'), Image.new('L', (W, H), 40)), 0.35).convert('RGBA')
+
+def elegant(img, xy, s, size, fill, spacing=14, anchor='l', font=None):
+    f = ImageFont.truetype(font or montage.F_TITLE, size)
+    d = ImageDraw.Draw(img)
+    total = sum(d.textlength(ch, font=f) for ch in s) + spacing * (len(s) - 1)
+    x = xy[0] - (total / 2 if anchor == 'm' else 0)
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    xx = x
+    for ch in s:
+        sd.text((xx + 3, xy[1] + 4), ch, font=f, fill=(0, 0, 0, 230)); xx += d.textlength(ch, font=f) + spacing
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
+    for ch in s:
+        d.text((x, xy[1]), ch, font=f, fill=fill); x += d.textlength(ch, font=f) + spacing
+    return total
+
+CREAM = (236, 228, 210)
+def grad_bottom(img, a=245, start=0.35):
+    g = Image.new('L', (1, H))
+    for y in range(H):
+        g.putpixel((0, y), int(a * min(1, max(0, (y / H - start) / (1 - start)) ** 1.2)))
+    blk = Image.new('RGBA', (W, H), (4, 6, 10, 0)); blk.putalpha(g.resize((W, H))); img.alpha_composite(blk)
+
+def dark_thumb(src, out, fx, fy, z, big, small, top='1961 – 1989', gamma=1.75):
+    t = grade(cover(src, W, H, fx, fy, z), (0.82, 0.93, 1.04), gamma, 1.4).convert('RGBA')
+    vignette(t, 250)
+    grad_bottom(t)
+    t = grain(t)
+    elegant(t, (W // 2, 455), top, 32, (205, 60, 50), 12, 'm')
+    elegant(t, (W // 2, 500), big, 120, CREAM, 18, 'm', montage.F_BOLD)
+    elegant(t, (W // 2, 640), small, 40, (195, 185, 165), 16, 'm')
+    t.convert('RGB').save(out, quality=93)
+
+dark_thumb(A + 'teil2/A2_05.jpg', 'build/thumb/D1_brandenburger_tor.jpg', .5, .3, 1.05, 'FLUCHT', 'AUS DER DDR')
+dark_thumb(A + 'teil2/screens/A2_04_crop.png', 'build/thumb/D2_ueber_die_mauer.jpg', .6, .25, 1.1, 'GETRENNT', 'DIE VERRÜCKTESTEN FLUCHTEN')
+dark_thumb(A + 'teil3/screens/A3_02_crop.png', 'build/thumb/D3_mauerbau.jpg', .7, .2, 1.05, 'EINGEMAUERT', 'UND TROTZDEM GEFLOHEN')
