@@ -1,0 +1,181 @@
+{
+ "teil": 8,
+ "audio": "assets/Teil8.mp3",
+ "insert_pauses": [
+  {
+   "at": 26.0,
+   "dur": 0.6
+  },
+  {
+   "at": 40.3,
+   "dur": 0.8
+  },
+  {
+   "at": 51.4,
+   "dur": 1.0
+  },
+  {
+   "at": 60.0,
+   "dur": 0.5
+  }
+ ],
+ "tail": 3.0,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 3.0,
+   "end": 8.4,
+   "title": "HERBST 1989",
+   "sub": "Demonstration in Ost-Berlin, 4. November"
+  },
+  {
+   "type": "lower",
+   "start": 9.0,
+   "end": 15.6,
+   "title": "9. NOVEMBER 1989",
+   "sub": "Pressekonferenz mit Günter Schabowski"
+  },
+  {
+   "type": "title",
+   "start": 22.8,
+   "end": 25.9,
+   "top": "GÜNTER SCHABOWSKI",
+   "title": "„… SOFORT, UNVERZÜGLICH.“"
+  },
+  {
+   "type": "number",
+   "start": 40.9,
+   "end": 43.9,
+   "title": "28 JAHRE",
+   "sub": "1961 – 1989"
+  },
+  {
+   "type": "number",
+   "start": 44.4,
+   "end": 48.6,
+   "title": "≈ 5.000",
+   "sub": "GELUNGENE FLUCHTEN"
+  },
+  {
+   "type": "number",
+   "start": 49.0,
+   "end": 51.3,
+   "title": "140",
+   "sub": "MINDESTENS – TOTE AN DER MAUER"
+  },
+  {
+   "type": "title",
+   "start": 60.2,
+   "end": 66.9,
+   "title": "WELCHE FLUCHT WAR DIE VERRÜCKTESTE?",
+   "sub": "Schreib es in die Kommentare"
+  }
+ ],
+ "sfx": [],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L8_01",
+   "start": 0,
+   "end": 2.6,
+   "move": "in"
+  },
+  {
+   "id": "A8_01",
+   "start": 2.6,
+   "end": 8.6,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-1989-1104-437 / Bernd Settnik / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "A8_02",
+   "start": 8.6,
+   "end": 15.9,
+   "move": "archive",
+   "credit": "Foto: Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann / CC BY-SA 3.0 DE"
+  },
+  {
+   "id": "L8_02",
+   "start": 15.9,
+   "end": 19.6,
+   "move": "in"
+  },
+  {
+   "id": "L8_03",
+   "start": 19.6,
+   "end": 26.0,
+   "move": "soft"
+  },
+  {
+   "id": "L8_04",
+   "start": 26.0,
+   "end": 31.6,
+   "move": "right"
+  },
+  {
+   "id": "L8_05",
+   "start": 31.6,
+   "end": 34.4,
+   "move": "in"
+  },
+  {
+   "id": "A8_03",
+   "start": 34.4,
+   "end": 37.2,
+   "move": "archive",
+   "credit": "Foto: Vietinghoff / Wikimedia Commons / CC BY-SA 4.0"
+  },
+  {
+   "id": "A8_05",
+   "start": 37.2,
+   "end": 40.3,
+   "move": "archive",
+   "credit": "Foto: Vietinghoff / Wikimedia Commons / CC BY-SA 4.0"
+  },
+  {
+   "id": "A8_04",
+   "start": 40.3,
+   "end": 44.1,
+   "move": "archive",
+   "credit": "Foto: Superikonoskop / Wikimedia Commons / CC BY-SA 3.0"
+  },
+  {
+   "id": "L8_06",
+   "start": 44.1,
+   "end": 48.7,
+   "move": "soft"
+  },
+  {
+   "id": "L8_07",
+   "start": 48.7,
+   "end": 51.4,
+   "move": "in"
+  },
+  {
+   "id": "A8_07",
+   "start": 51.4,
+   "end": 56.6,
+   "move": "archive",
+   "credit": "Foto: Raphaël Thiémard / Wikimedia Commons / CC BY-SA 2.0"
+  },
+  {
+   "id": "A8_06",
+   "start": 56.6,
+   "end": 60.0,
+   "move": "archive",
+   "credit": "Foto: Raphaël Thiémard / Wikimedia Commons / CC BY-SA 2.0"
+  },
+  {
+   "id": "L8_08",
+   "start": 60.0,
+   "end": 63.95,
+   "move": "softout"
+  }
+ ]
+}
