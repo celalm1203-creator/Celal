@@ -9,11 +9,13 @@
 
 ## Beschreibung
 
-Ein selbstgenähter Heißluftballon, ein Sportwagen unter dem Schlagbaum, ein Tunnel unter der Bernauer Straße und eine Seilbahn vom Dach eines Ministeriums: 28 Jahre lang trennte die Berliner Mauer Familien, Freunde und ein ganzes Land. Doch immer wieder fanden Menschen unglaubliche Wege in die Freiheit.
+Drüber. Drunter. Durch! 28 Jahre lang war die Berliner Mauer fast unüberwindbar – und trotzdem fanden Menschen immer wieder einen Weg in die Freiheit.
 
-In diesem Video erzählen wir die verrücktesten Fluchten aus der DDR, vom Mauerbau 1961 bis zum Fall der Mauer am 9. November 1989.
+Ein Sprung aus dem Fenster in der Bernauer Straße. Ein Sportwagen, der unter dem Schlagbaum am Checkpoint Charlie hindurchrast. Ein 145 Meter langer Tunnel, durch den 57 Menschen fliehen. Eine Familie, die an einem Stahlseil vom Dach eines Ministeriums über die Mauer gleitet. Und zwei Familien, die in einem selbstgenähten Heißluftballon nachts über die Grenze fliegen.
 
-Welche Flucht findest du am verrücktesten? Schreib es in die Kommentare!
+In diesem Video erzählen wir die 5 verrücktesten Fluchten aus der DDR – vom Mauerbau am 13. August 1961 bis zum Fall der Mauer am 9. November 1989.
+
+👉 Welche Flucht findest du am verrücktesten? Schreib es in die Kommentare!
 
 ### Kapitel
 0:00 Einleitung – Deutschland nach 1945
@@ -58,7 +60,7 @@ Archivfotos wurden zugeschnitten, gerahmt und farblich angepasst.
 Eigene Karten. Geodaten: Natural Earth (gemeinfrei) · Amt für Statistik Berlin-Brandenburg (CC BY) · Geoportal Berlin, Mauerverlauf (GeoNutzV-Berlin, bearbeitet)
 
 ### Hinweis
-Einige Szenen sind mit KI erzeugte Illustrationen und keine echten Fotos. Echte Archivfotos sind im Video mit Quellenangabe gekennzeichnet.
+Einige Szenen sind KI-generierte Illustrationen und keine echten Fotos. Echte Archivfotos sind im Video mit Quellenangabe gekennzeichnet.
 Erzählstimme: KI-Stimme (ElevenLabs).
 
 #DDR #BerlinerMauer #Geschichte #Mauerfall #Flucht #ColdWar #Ballonflucht
