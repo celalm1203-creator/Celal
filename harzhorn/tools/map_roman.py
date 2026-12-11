@@ -395,7 +395,7 @@ def scene(mid, V):
             for g in V.states.values():
                 for ln in lines(g):
                     d.line([P(*c) for c in ln], fill=INK + (55,), width=int(1 * SS))
-            k = ramp(t, 0.0, 0.6) * (1 - 0.6 * ramp(t, 2.0, 1.0))
+            k = ramp(t, 0.0, 0.5) * (1 - 0.6 * ramp(t, 1.8, 1.0))
             fill = Image.new("RGBA", lay.size, (0, 0, 0, 0))
             fd = ImageDraw.Draw(fill)
             for p in polys(ns):
@@ -404,20 +404,20 @@ def scene(mid, V):
             for p in polys(ns):
                 d.line([P(*c) for c in p.exterior.coords], fill=GOLD + (int(235 * k),), width=int(3 * SS), joint="curve")
             x, y = P(9.2, 52.75)
-            put(lay, label("NIEDERSACHSEN", 34), x, y, ramp(t, 0.15, 0.5) * (1 - ramp(t, 1.4, 0.5)))
+            put(lay, label("NIEDERSACHSEN", 34), x, y, ramp(t, 0.1, 0.45) * (1 - ramp(t, 1.2, 0.5)))
             for name, lon, lat in [("Hannover", 9.73, 52.375), ("Göttingen", 9.93, 51.54), ("Braunschweig", 10.52, 52.27)]:
                 x, y = P(lon, lat)
-                al = ramp(t, 2.2, 0.5)
+                al = ramp(t, 1.9, 0.5)
                 dot(d, x, y, al)
                 put(lay, label(name, 26, tracking=0.03), x + 14 * SS, y, al, "lm")
             x, y = P(10.62, 51.74)
-            put(lay, label("HARZ", 30, (88, 64, 40), F_ITAL, 0.5), x, y, ramp(t, 2.4, 0.5))
+            put(lay, label("HARZ", 30, (88, 64, 40), F_ITAL, 0.5), x, y, ramp(t, 2.1, 0.5))
             x, y = P(*HARZHORN)
-            pin(d, x, y, t, 3.05)
-            put(lay, label("HARZHORN", 40), x - 22 * SS, y - 34 * SS, ramp(t, 3.2, 0.4), "rb")
-            put(lay, label("bei Kalefeld", 24, (90, 60, 40), F_ITAL, 0.02), x - 22 * SS, y - 30 * SS, ramp(t, 3.4, 0.4), "rt")
-        return dict(dur=4.9, roman=lambda t: 0.0, draw=draw,
-                    cam=Cam([(0.0, 9.6, 52.25, 9.0), (0.7, 9.6, 52.25, 8.6), (3.0, 10.02, 51.83, 2.9), (4.9, 10.06, 51.81, 2.7)]))
+            pin(d, x, y, t, 2.7)
+            put(lay, label("HARZHORN", 40), x - 22 * SS, y - 34 * SS, ramp(t, 2.85, 0.4), "rb")
+            put(lay, label("bei Kalefeld", 24, (90, 60, 40), F_ITAL, 0.02), x - 22 * SS, y - 30 * SS, ramp(t, 3.05, 0.4), "rt")
+        return dict(dur=5.05, roman=lambda t: 0.0, draw=draw,
+                    cam=Cam([(0.0, 9.6, 52.25, 9.0), (0.5, 9.6, 52.25, 8.6), (2.7, 10.02, 51.83, 2.9), (5.05, 10.06, 51.81, 2.65)]))
 
     if mid in ("M1_02", "M1_03"):
         rhine, nederrijn, limes, danube = frontier()
@@ -443,24 +443,24 @@ def scene(mid, V):
                 put(lay, label(name, 24, RIVER_TXT, F_ITAL, 0.08), x, y, 0.95)
             if not m2:
                 x, y = P(12.6, 52.42)
-                put(lay, label("GERMANIEN", 46, INK, F_CAPS, 0.3), x, y, ramp(t, 3.2, 0.7))
+                put(lay, label("GERMANIEN", 46, INK, F_CAPS, 0.3), x, y, ramp(t, 1.9, 0.7))
                 kx, ky = P(*KALKRIESE)
                 sa = ramp(t, 0.2, 0.4)
                 swords(d, kx, ky, 28 * SS, sa)
                 put(lay, label("VARUSSCHLACHT", 30), kx, ky - 36 * SS, sa, "mb")
                 put(lay, label("9 n. Chr.", 30, RED, F_ITAL, 0.04), kx + 36 * SS, ky, ramp(t, 0.45, 0.4), "lm")
                 route = [(7.85, 52.2), (7.35, 51.92), (6.95, 51.74), (6.72, 51.64)]
-                arrow(d, [P(*c) for c in route], ramp(t, 1.0, 1.4), ROMAN, 15 * SS)
+                arrow(d, [P(*c) for c in route], ramp(t, 0.6, 1.3), ROMAN, 15 * SS)
             x, y = P(*HARZHORN)
             pin(d, x, y, t, 0.0 if m2 else -2)
             if not m2:
-                pulse(d, x, y, t, 3.7)
+                pulse(d, x, y, t, 2.85)
             put(lay, label("HARZHORN", 32), x + 22 * SS, y - 16 * SS, 1.0, "lb")
             if m2:
-                put(lay, label("?", 84, RED, F_BOLD, 0), x + 24 * SS, y + 2 * SS, ramp(t, 2.1, 0.3), "lt")
+                put(lay, label("?", 84, RED, F_BOLD, 0), x + 24 * SS, y + 2 * SS, ramp(t, 3.2, 0.3), "lt")
         if m2:
-            return dict(dur=3.9, roman=lambda t: ramp(t, t_rom, 1.0), draw=draw,
-                        cam=Cam([(0.0, 9.3, 50.6, 12.6), (3.9, 9.25, 50.58, 12.0)]))
+            return dict(dur=5.17, roman=lambda t: ramp(t, t_rom, 1.0), draw=draw,
+                        cam=Cam([(0.0, 9.3, 50.6, 12.6), (5.17, 9.25, 50.58, 11.9)]))
         return dict(dur=5.7, roman=lambda t: 1.0, draw=draw,
                     cam=Cam([(0.0, 9.25, 50.58, 12.0), (5.7, 9.2, 50.9, 11.4)]))
 

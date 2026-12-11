@@ -11,7 +11,7 @@
 - Mətn yoxlaması (11.12.2026): 8 hissənin hamısı mənbələrlə yoxlanıb, `script_tts/` son variantdır. Düzəlişlər:
   ilk tapıntı 2000-ci ildə (2008 yox), forumdakı foto 2008-də; Varusdan sonra Germanicusun yürüşləri (Teil 1, 2, 5);
   Limes sonradan tikilib (Teil 2); Maximinus imperator kimi Romaya heç getməyib (Teil 4); „fast achtzehnhundert Jahre“.
-  Köhnə Teil1.mp3 köhnə mətnlə səsləndirilib, yeni mətnlə yenidən səsləndirilməlidir.
+  Teil1.mp3 yeni mətnlə yenidən səsləndirilib (81 s), transkripsiya mətnlə tam üst-üstə düşür.
 
 ## Əmrlər
 ```

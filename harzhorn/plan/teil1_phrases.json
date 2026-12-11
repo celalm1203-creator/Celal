@@ -2,211 +2,218 @@
  {
   "i": 0,
   "start": 0.0,
-  "end": 2.08,
-  "text": "Sommer zweitausendacht.",
-  "matched": "2/2"
+  "end": 7.2,
+  "text": "Im Jahr zweitausend streifen zwei Männer mit Metalldetektoren durch einen Wald in Niedersachsen,",
+  "matched": "13/13"
  },
  {
   "i": 1,
-  "start": 2.9,
-  "end": 6.88,
-  "text": "Zwei Männer streifen mit Metalldetektoren durch einen Wald in Niedersachsen,",
-  "matched": "10/10"
- },
- {
-  "i": 2,
-  "start": 7.38,
-  "end": 10.78,
+  "start": 7.32,
+  "end": 9.8,
   "text": "an einem bewaldeten Höhenzug namens Harzhorn.",
   "matched": "6/6"
  },
  {
-  "i": 3,
-  "start": 11.36,
-  "end": 14.12,
+  "i": 2,
+  "start": 10.88,
+  "end": 14.22,
   "text": "Sie suchen nach den Resten einer mittelalterlichen Burg.",
   "matched": "8/8"
  },
  {
-  "i": 4,
-  "start": 14.94,
-  "end": 16.48,
+  "i": 3,
+  "start": 15.68,
+  "end": 18.3,
   "text": "Plötzlich piept das Gerät.",
   "matched": "4/4"
  },
  {
-  "i": 5,
-  "start": 17.02,
-  "end": 18.94,
+  "i": 4,
+  "start": 18.52,
+  "end": 20.12,
   "text": "Im Boden steckt ein seltsames,",
   "matched": "5/5"
  },
  {
-  "i": 6,
-  "start": 19.14,
-  "end": 20.2,
+  "i": 5,
+  "start": 20.3,
+  "end": 21.56,
   "text": "verrostetes Stück Eisen.",
   "matched": "3/3"
  },
  {
-  "i": 7,
-  "start": 20.5,
-  "end": 21.46,
+  "i": 6,
+  "start": 22.08,
+  "end": 23.6,
   "text": "Die beiden rätseln.",
   "matched": "3/3"
  },
  {
-  "i": 8,
-  "start": 21.48,
-  "end": 22.72,
+  "i": 7,
+  "start": 23.78,
+  "end": 25.38,
   "text": "Ein alter Kerzenhalter vielleicht?",
   "matched": "4/4"
  },
  {
+  "i": 8,
+  "start": 25.98,
+  "end": 30.66,
+  "text": "Erst acht Jahre später tauchen Fotos der Funde in einem Internetforum auf,",
+  "matched": "12/12"
+ },
+ {
   "i": 9,
-  "start": 23.34,
-  "end": 25.04,
-  "text": "Sie stellen ein Foto ins Internet und fragen,",
-  "matched": "8/8"
+  "start": 30.82,
+  "end": 31.56,
+  "text": "mit der Frage,",
+  "matched": "3/3"
  },
  {
   "i": 10,
-  "start": 25.14,
-  "end": 25.76,
+  "start": 31.74,
+  "end": 32.68,
   "text": "was das sein könnte.",
   "matched": "4/4"
  },
  {
   "i": 11,
-  "start": 25.88,
-  "end": 26.86,
-  "text": "Die Antwort verblüfft sie:",
+  "start": 33.56,
+  "end": 34.7,
+  "text": "Die Antwort ist verblüffend:",
   "matched": "4/4"
  },
  {
   "i": 12,
-  "start": 27.14,
-  "end": 29.04,
-  "text": "Das Ding könnte römisch sein.",
-  "matched": "5/5"
+  "start": 35.7,
+  "end": 36.48,
+  "text": "Das Ding ist römisch.",
+  "matched": "4/4"
  },
  {
   "i": 13,
-  "start": 29.2,
-  "end": 29.66,
+  "start": 36.64,
+  "end": 37.22,
   "text": "Römisch?",
   "matched": "1/1"
  },
  {
   "i": 14,
-  "start": 29.74,
-  "end": 30.08,
+  "start": 37.5,
+  "end": 37.9,
   "text": "Hier,",
   "matched": "1/1"
  },
  {
   "i": 15,
-  "start": 30.2,
-  "end": 31.2,
+  "start": 38.0,
+  "end": 39.0,
   "text": "mitten in Norddeutschland?",
   "matched": "3/3"
  },
  {
   "i": 16,
-  "start": 31.32,
-  "end": 32.36,
+  "start": 39.8,
+  "end": 41.1,
   "text": "Das kann eigentlich nicht sein.",
   "matched": "5/5"
  },
  {
   "i": 17,
-  "start": 32.42,
-  "end": 33.9,
+  "start": 41.14,
+  "end": 42.64,
   "text": "Denn in den Geschichtsbüchern steht:",
   "matched": "5/5"
  },
  {
   "i": 18,
-  "start": 33.9,
-  "end": 42.52,
-  "text": "Nach einer vernichtenden Niederlage im Jahr neun nach Christus wagten sich die Römer nie wieder so tief nach Germanien hinein.",
-  "matched": "20/20"
+  "start": 43.22,
+  "end": 49.56,
+  "text": "Nach einer vernichtenden Niederlage im Jahr neun nach Christus gab Rom die Eroberung Germaniens bald auf.",
+  "matched": "16/16"
  },
  {
   "i": 19,
-  "start": 42.7,
-  "end": 44.06,
-  "text": "Die beiden Männer ahnen noch nicht,",
-  "matched": "6/6"
+  "start": 50.32,
+  "end": 55.28,
+  "text": "So tief ins Land kam danach nie wieder ein großes römisches Heer.",
+  "matched": "12/12"
  },
  {
   "i": 20,
-  "start": 44.08,
-  "end": 45.24,
+  "start": 55.56,
+  "end": 58.02,
+  "text": "Damals im Wald ahnen die beiden Männer noch nicht,",
+  "matched": "9/9"
+ },
+ {
+  "i": 21,
+  "start": 58.04,
+  "end": 59.66,
   "text": "was unter ihren Füßen liegt.",
   "matched": "5/5"
  },
  {
-  "i": 21,
-  "start": 45.76,
-  "end": 46.6,
+  "i": 22,
+  "start": 60.44,
+  "end": 61.26,
   "text": "Ein Schlachtfeld.",
   "matched": "2/2"
  },
  {
-  "i": 22,
-  "start": 47.28,
-  "end": 48.38,
+  "i": 23,
+  "start": 61.26,
+  "end": 63.02,
   "text": "Mit Pfeilspitzen,",
   "matched": "2/2"
  },
  {
-  "i": 23,
-  "start": 48.58,
-  "end": 50.16,
+  "i": 24,
+  "start": 63.22,
+  "end": 65.14,
   "text": "Katapultgeschossen und Münzen.",
-  "matched": "3/3"
+  "matched": "2/3"
  },
  {
-  "i": 24,
-  "start": 50.86,
-  "end": 51.4,
+  "i": 25,
+  "start": 65.84,
+  "end": 66.48,
   "text": "Ein Kampf,",
   "matched": "2/2"
  },
  {
-  "i": 25,
-  "start": 51.42,
-  "end": 53.46,
+  "i": 26,
+  "start": 66.5,
+  "end": 68.36,
   "text": "von dem niemand etwas wusste.",
   "matched": "5/5"
  },
  {
-  "i": 26,
-  "start": 53.62,
-  "end": 56.3,
+  "i": 27,
+  "start": 69.08,
+  "end": 72.42,
   "text": "Und dieser Fund wird ein Kapitel der Geschichte umschreiben.",
   "matched": "9/9"
  },
  {
-  "i": 27,
-  "start": 56.92,
-  "end": 58.14,
+  "i": 28,
+  "start": 73.38,
+  "end": 75.0,
   "text": "Was ist am Harzhorn passiert?",
   "matched": "5/5"
  },
  {
-  "i": 28,
-  "start": 58.9,
-  "end": 60.2,
+  "i": 29,
+  "start": 75.1,
+  "end": 76.4,
   "text": "Wer hat hier gekämpft?",
   "matched": "4/4"
  },
  {
-  "i": 29,
-  "start": 60.6,
-  "end": 64.56,
-  "text": "Und warum hat fast zweitausend Jahre lang niemand davon gewusst?",
+  "i": 30,
+  "start": 76.4,
+  "end": 80.54,
+  "text": "Und warum hat fast achtzehnhundert Jahre lang niemand davon gewusst?",
   "matched": "9/10"
  }
 ]

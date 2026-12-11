@@ -1,861 +1,1033 @@
 [
 {
 "start": 0.0,
-"end": 6.18,
-"text": " Sommer zweitausendacht. Zwei Männer streifen mit Metalldetektoren durch einen Wald in",
+"end": 7.2,
+"text": " Im Jahr zweitausend streifen zwei Männer mit Metalldetektoren durch einen Wald in Niedersachsen,",
 "words": [
 [
 0.0,
-0.64,
-" Sommer"
-],
-[
-0.64,
-2.08,
-" zweitausendacht."
-],
-[
-2.9,
-3.1,
-" Zwei"
-],
-[
-3.1,
-3.36,
-" Männer"
-],
-[
-3.36,
-3.86,
-" streifen"
-],
-[
-3.86,
-4.12,
-" mit"
-],
-[
-4.12,
-4.92,
-" Metalldetektoren"
-],
-[
-4.92,
-5.16,
-" durch"
-],
-[
-5.16,
-5.4,
-" einen"
-],
-[
-5.4,
-5.82,
-" Wald"
-],
-[
-5.82,
-6.18,
-" in"
-]
-]
-},
-{
-"start": 6.18,
-"end": 12.68,
-"text": " Niedersachsen, an einem bewaldeten Höhenzug namens Harzhorn. Sie suchen nach den Resten",
-"words": [
-[
-6.18,
-6.88,
-" Niedersachsen,"
-],
-[
-7.38,
-7.44,
-" an"
-],
-[
-7.44,
-7.66,
-" einem"
-],
-[
-7.66,
-8.3,
-" bewaldeten"
-],
-[
-8.3,
-9.24,
-" Höhenzug"
-],
-[
-9.24,
-10.18,
-" namens"
-],
-[
-10.18,
-10.78,
-" Harzhorn."
-],
-[
-11.36,
-11.52,
-" Sie"
-],
-[
-11.52,
-11.76,
-" suchen"
-],
-[
-11.76,
-11.98,
-" nach"
-],
-[
-11.98,
-12.2,
-" den"
-],
-[
-12.2,
-12.68,
-" Resten"
-]
-]
-},
-{
-"start": 12.68,
-"end": 18.94,
-"text": " einer mittelalterlichen Burg. Plötzlich piept das Gerät. Im Boden steckt ein seltsames,",
-"words": [
-[
-12.68,
-12.96,
-" einer"
-],
-[
-12.96,
-13.76,
-" mittelalterlichen"
-],
-[
-13.76,
-14.12,
-" Burg."
-],
-[
-14.94,
-15.5,
-" Plötzlich"
-],
-[
-15.5,
-15.9,
-" piept"
-],
-[
-15.9,
-16.1,
-" das"
-],
-[
-16.1,
-16.48,
-" Gerät."
-],
-[
-17.02,
-17.24,
+0.22,
 " Im"
 ],
 [
-17.24,
-17.48,
-" Boden"
-],
-[
-17.48,
-17.9,
-" steckt"
-],
-[
-17.9,
-18.26,
-" ein"
-],
-[
-18.26,
-18.94,
-" seltsames,"
-]
-]
-},
-{
-"start": 19.14,
-"end": 23.56,
-"text": " verrostetes Stück Eisen. Die beiden rätseln. Ein alter Kerzenhalter vielleicht? Sie",
-"words": [
-[
-19.14,
-19.6,
-" verrostetes"
-],
-[
-19.6,
-19.86,
-" Stück"
-],
-[
-19.86,
-20.2,
-" Eisen."
-],
-[
-20.5,
-20.66,
-" Die"
-],
-[
-20.66,
-20.94,
-" beiden"
-],
-[
-20.94,
-21.46,
-" rätseln."
-],
-[
-21.48,
-21.64,
-" Ein"
-],
-[
-21.64,
-21.84,
-" alter"
-],
-[
-21.84,
-22.36,
-" Kerzenhalter"
-],
-[
-22.36,
-22.72,
-" vielleicht?"
-],
-[
-23.34,
-23.56,
-" Sie"
-]
-]
-},
-{
-"start": 23.56,
-"end": 26.62,
-"text": " stellen ein Foto ins Internet und fragen, was das sein könnte. Die Antwort verblüfft",
-"words": [
-[
-23.56,
-23.7,
-" stellen"
-],
-[
-23.7,
-23.92,
-" ein"
-],
-[
-23.92,
-24.14,
-" Foto"
-],
-[
-24.14,
-24.3,
-" ins"
-],
-[
-24.3,
-24.6,
-" Internet"
-],
-[
-24.6,
-24.78,
-" und"
-],
-[
-24.78,
-25.04,
-" fragen,"
-],
-[
-25.14,
-25.22,
-" was"
-],
-[
-25.22,
-25.4,
-" das"
-],
-[
-25.4,
-25.62,
-" sein"
-],
-[
-25.62,
-25.76,
-" könnte."
-],
-[
-25.88,
-25.98,
-" Die"
-],
-[
-25.98,
-26.24,
-" Antwort"
-],
-[
-26.24,
-26.62,
-" verblüfft"
-]
-]
-},
-{
-"start": 26.62,
-"end": 31.62,
-"text": " sie. Das Ding könnte römisch sein. Römisch? Hier, mitten in Norddeutschland? Das kann",
-"words": [
-[
-26.62,
-26.86,
-" sie."
-],
-[
-27.14,
-27.32,
-" Das"
-],
-[
-27.32,
-27.64,
-" Ding"
-],
-[
-27.64,
-28.18,
-" könnte"
-],
-[
-28.18,
-28.72,
-" römisch"
-],
-[
-28.72,
-29.04,
-" sein."
-],
-[
-29.2,
-29.66,
-" Römisch?"
-],
-[
-29.74,
-30.08,
-" Hier,"
-],
-[
-30.2,
-30.36,
-" mitten"
-],
-[
-30.36,
-30.64,
-" in"
-],
-[
-30.64,
-31.2,
-" Norddeutschland?"
-],
-[
-31.32,
-31.48,
-" Das"
-],
-[
-31.48,
-31.62,
-" kann"
-]
-]
-},
-{
-"start": 31.62,
-"end": 35.98,
-"text": " eigentlich nicht sein. Denn in den Geschichtsbüchern steht nach einer vernichtenden Niederlage",
-"words": [
-[
-31.62,
-31.98,
-" eigentlich"
-],
-[
-31.98,
-32.18,
-" nicht"
-],
-[
-32.18,
-32.36,
-" sein."
-],
-[
-32.42,
-32.8,
-" Denn"
-],
-[
-32.8,
-32.96,
-" in"
-],
-[
-32.96,
-33.14,
-" den"
-],
-[
-33.14,
-33.68,
-" Geschichtsbüchern"
-],
-[
-33.68,
-33.9,
-" steht"
-],
-[
-33.9,
-34.32,
-" nach"
-],
-[
-34.32,
-34.78,
-" einer"
-],
-[
-34.78,
-35.28,
-" vernichtenden"
-],
-[
-35.28,
-35.98,
-" Niederlage"
-]
-]
-},
-{
-"start": 35.98,
-"end": 41.52,
-"text": " im Jahr neun nach Christus wagten sich die Römer nie wieder so tief nach Germanien",
-"words": [
-[
-35.98,
-36.22,
-" im"
-],
-[
-36.22,
-36.52,
+0.22,
+0.62,
 " Jahr"
 ],
 [
-36.52,
-36.82,
-" neun"
+0.62,
+1.44,
+" zweitausend"
 ],
 [
-36.82,
-37.02,
-" nach"
+1.44,
+2.16,
+" streifen"
 ],
 [
-37.02,
-37.54,
-" Christus"
+2.16,
+2.78,
+" zwei"
 ],
 [
-37.54,
-37.96,
-" wagten"
+2.78,
+3.18,
+" Männer"
 ],
 [
-37.96,
-38.62,
-" sich"
+3.18,
+3.8,
+" mit"
 ],
 [
-38.62,
-38.88,
-" die"
+3.8,
+4.7,
+" Metalldetektoren"
 ],
 [
-38.88,
-39.28,
-" Römer"
+4.7,
+4.98,
+" durch"
 ],
 [
-39.28,
-39.8,
-" nie"
+4.98,
+5.34,
+" einen"
 ],
 [
-39.8,
-40.12,
-" wieder"
+5.34,
+5.8,
+" Wald"
 ],
 [
-40.12,
-40.38,
-" so"
+5.8,
+6.58,
+" in"
 ],
 [
-40.38,
-40.6,
-" tief"
-],
-[
-40.6,
-41.06,
-" nach"
-],
-[
-41.06,
-41.52,
-" Germanien"
+6.58,
+7.2,
+" Niedersachsen,"
 ]
 ]
 },
 {
-"start": 41.52,
-"end": 45.24,
-"text": " hinein. Die beiden Männer ahnen noch nicht, was unter ihren Füßen liegt.",
+"start": 7.32,
+"end": 9.8,
+"text": " an einem bewaldeten Höhenzug namens Harzhorn.",
 "words": [
 [
-41.52,
-42.52,
-" hinein."
+7.32,
+7.36,
+" an"
 ],
 [
-42.7,
-42.84,
+7.36,
+7.56,
+" einem"
+],
+[
+7.56,
+8.12,
+" bewaldeten"
+],
+[
+8.12,
+8.82,
+" Höhenzug"
+],
+[
+8.82,
+9.26,
+" namens"
+],
+[
+9.26,
+9.8,
+" Harzhorn."
+]
+]
+},
+{
+"start": 10.88,
+"end": 14.22,
+"text": " Sie suchen nach den Resten einer mittelalterlichen Burg.",
+"words": [
+[
+10.88,
+11.02,
+" Sie"
+],
+[
+11.02,
+11.26,
+" suchen"
+],
+[
+11.26,
+11.44,
+" nach"
+],
+[
+11.44,
+11.66,
+" den"
+],
+[
+11.66,
+12.72,
+" Resten"
+],
+[
+12.72,
+13.1,
+" einer"
+],
+[
+13.1,
+13.88,
+" mittelalterlichen"
+],
+[
+13.88,
+14.22,
+" Burg."
+]
+]
+},
+{
+"start": 15.68,
+"end": 18.3,
+"text": " Plötzlich piept das Gerät.",
+"words": [
+[
+15.68,
+16.52,
+" Plötzlich"
+],
+[
+16.52,
+17.02,
+" piept"
+],
+[
+17.02,
+17.26,
+" das"
+],
+[
+17.26,
+18.3,
+" Gerät."
+]
+]
+},
+{
+"start": 18.52,
+"end": 21.56,
+"text": " Im Boden steckt ein seltsames, verrostetes Stück Eisen.",
+"words": [
+[
+18.52,
+18.72,
+" Im"
+],
+[
+18.72,
+19.0,
+" Boden"
+],
+[
+19.0,
+19.28,
+" steckt"
+],
+[
+19.28,
+19.54,
+" ein"
+],
+[
+19.54,
+20.12,
+" seltsames,"
+],
+[
+20.3,
+20.8,
+" verrostetes"
+],
+[
+20.8,
+21.12,
+" Stück"
+],
+[
+21.12,
+21.56,
+" Eisen."
+]
+]
+},
+{
+"start": 22.08,
+"end": 23.6,
+"text": " Die beiden rätseln.",
+"words": [
+[
+22.08,
+22.22,
 " Die"
 ],
 [
-42.84,
-43.08,
+22.22,
+22.54,
 " beiden"
 ],
 [
-43.08,
-43.38,
-" Männer"
+22.54,
+23.6,
+" rätseln."
+]
+]
+},
+{
+"start": 23.78,
+"end": 25.38,
+"text": " Ein alter Kerzenhalter vielleicht?",
+"words": [
+[
+23.78,
+23.98,
+" Ein"
 ],
 [
-43.38,
-43.7,
-" ahnen"
+23.98,
+24.26,
+" alter"
 ],
 [
-43.7,
-43.92,
-" noch"
+24.26,
+24.94,
+" Kerzenhalter"
 ],
 [
-43.92,
-44.06,
-" nicht,"
+24.94,
+25.38,
+" vielleicht?"
+]
+]
+},
+{
+"start": 25.98,
+"end": 30.66,
+"text": " Erst acht Jahre später tauchen Fotos der Funde in einem Internetforum auf,",
+"words": [
+[
+25.98,
+26.56,
+" Erst"
 ],
 [
-44.08,
-44.22,
+26.56,
+26.8,
+" acht"
+],
+[
+26.8,
+27.04,
+" Jahre"
+],
+[
+27.04,
+27.58,
+" später"
+],
+[
+27.58,
+27.96,
+" tauchen"
+],
+[
+27.96,
+28.42,
+" Fotos"
+],
+[
+28.42,
+28.68,
+" der"
+],
+[
+28.68,
+29.02,
+" Funde"
+],
+[
+29.02,
+29.38,
+" in"
+],
+[
+29.38,
+29.64,
+" einem"
+],
+[
+29.64,
+30.36,
+" Internetforum"
+],
+[
+30.36,
+30.66,
+" auf,"
+]
+]
+},
+{
+"start": 30.82,
+"end": 32.68,
+"text": " mit der Frage, was das sein könnte.",
+"words": [
+[
+30.82,
+30.9,
+" mit"
+],
+[
+30.9,
+31.2,
+" der"
+],
+[
+31.2,
+31.56,
+" Frage,"
+],
+[
+31.74,
+31.92,
 " was"
 ],
 [
-44.22,
-44.42,
+31.92,
+32.1,
+" das"
+],
+[
+32.1,
+32.34,
+" sein"
+],
+[
+32.34,
+32.68,
+" könnte."
+]
+]
+},
+{
+"start": 33.56,
+"end": 34.7,
+"text": " Die Antwort ist verblüffend.",
+"words": [
+[
+33.56,
+33.68,
+" Die"
+],
+[
+33.68,
+33.96,
+" Antwort"
+],
+[
+33.96,
+34.18,
+" ist"
+],
+[
+34.18,
+34.7,
+" verblüffend."
+]
+]
+},
+{
+"start": 35.7,
+"end": 36.48,
+"text": " Das Ding ist römisch.",
+"words": [
+[
+35.7,
+35.78,
+" Das"
+],
+[
+35.78,
+35.92,
+" Ding"
+],
+[
+35.92,
+36.1,
+" ist"
+],
+[
+36.1,
+36.48,
+" römisch."
+]
+]
+},
+{
+"start": 36.64,
+"end": 37.22,
+"text": " römisch?",
+"words": [
+[
+36.64,
+37.22,
+" römisch?"
+]
+]
+},
+{
+"start": 37.5,
+"end": 39.0,
+"text": " Hier, mitten in Norddeutschland?",
+"words": [
+[
+37.5,
+37.9,
+" Hier,"
+],
+[
+38.0,
+38.16,
+" mitten"
+],
+[
+38.16,
+38.36,
+" in"
+],
+[
+38.36,
+39.0,
+" Norddeutschland?"
+]
+]
+},
+{
+"start": 39.8,
+"end": 41.1,
+"text": " Das kann eigentlich nicht sein.",
+"words": [
+[
+39.8,
+40.04,
+" Das"
+],
+[
+40.04,
+40.26,
+" kann"
+],
+[
+40.26,
+40.68,
+" eigentlich"
+],
+[
+40.68,
+40.92,
+" nicht"
+],
+[
+40.92,
+41.1,
+" sein."
+]
+]
+},
+{
+"start": 41.14,
+"end": 42.64,
+"text": " Denn in den Geschichtsbüchern steht",
+"words": [
+[
+41.14,
+41.3,
+" Denn"
+],
+[
+41.3,
+41.46,
+" in"
+],
+[
+41.46,
+41.66,
+" den"
+],
+[
+41.66,
+42.28,
+" Geschichtsbüchern"
+],
+[
+42.28,
+42.64,
+" steht"
+]
+]
+},
+{
+"start": 43.22,
+"end": 49.56,
+"text": " Nach einer vernichtenden Niederlage im Jahr neun nach Christus gab Rom die Eroberung Germaniens bald auf.",
+"words": [
+[
+43.22,
+43.54,
+" Nach"
+],
+[
+43.54,
+43.88,
+" einer"
+],
+[
+43.88,
+44.78,
+" vernichtenden"
+],
+[
+44.78,
+45.48,
+" Niederlage"
+],
+[
+45.48,
+45.66,
+" im"
+],
+[
+45.66,
+45.96,
+" Jahr"
+],
+[
+45.96,
+46.3,
+" neun"
+],
+[
+46.3,
+46.48,
+" nach"
+],
+[
+46.48,
+47.04,
+" Christus"
+],
+[
+47.04,
+47.22,
+" gab"
+],
+[
+47.22,
+47.48,
+" Rom"
+],
+[
+47.48,
+47.68,
+" die"
+],
+[
+47.68,
+48.3,
+" Eroberung"
+],
+[
+48.3,
+48.86,
+" Germaniens"
+],
+[
+48.86,
+49.18,
+" bald"
+],
+[
+49.18,
+49.56,
+" auf."
+]
+]
+},
+{
+"start": 50.32,
+"end": 55.28,
+"text": " So tief ins Land kam danach nie wieder ein großes römisches Heer.",
+"words": [
+[
+50.32,
+50.96,
+" So"
+],
+[
+50.96,
+51.18,
+" tief"
+],
+[
+51.18,
+51.4,
+" ins"
+],
+[
+51.4,
+51.72,
+" Land"
+],
+[
+51.72,
+51.96,
+" kam"
+],
+[
+51.96,
+52.4,
+" danach"
+],
+[
+52.4,
+52.68,
+" nie"
+],
+[
+52.68,
+52.96,
+" wieder"
+],
+[
+52.96,
+53.28,
+" ein"
+],
+[
+53.28,
+53.72,
+" großes"
+],
+[
+53.72,
+54.18,
+" römisches"
+],
+[
+54.18,
+55.28,
+" Heer."
+]
+]
+},
+{
+"start": 55.56,
+"end": 59.66,
+"text": " Damals im Wald ahnen die beiden Männer noch nicht, was unter ihren Füßen liegt.",
+"words": [
+[
+55.56,
+55.8,
+" Damals"
+],
+[
+55.8,
+56.02,
+" im"
+],
+[
+56.02,
+56.38,
+" Wald"
+],
+[
+56.38,
+56.88,
+" ahnen"
+],
+[
+56.88,
+57.1,
+" die"
+],
+[
+57.1,
+57.36,
+" beiden"
+],
+[
+57.36,
+57.54,
+" Männer"
+],
+[
+57.54,
+57.82,
+" noch"
+],
+[
+57.82,
+58.02,
+" nicht,"
+],
+[
+58.04,
+58.46,
+" was"
+],
+[
+58.46,
+58.74,
 " unter"
 ],
 [
-44.42,
-44.68,
+58.74,
+59.04,
 " ihren"
 ],
 [
-44.68,
-44.96,
+59.04,
+59.36,
 " Füßen"
 ],
 [
-44.96,
-45.24,
+59.36,
+59.66,
 " liegt."
 ]
 ]
 },
 {
-"start": 45.76,
-"end": 51.4,
-"text": " Ein Schlachtfeld. Mit Pfeilspitzen, Katapultgeschossen und Münzen. Ein Kampf,",
+"start": 60.44,
+"end": 65.14,
+"text": " Ein Schlachtfeld mit Pfeilspitzen, Katapult geschossen und Münzen.",
 "words": [
 [
-45.76,
-45.96,
+60.44,
+60.58,
 " Ein"
 ],
 [
-45.96,
-46.6,
-" Schlachtfeld."
+60.58,
+61.26,
+" Schlachtfeld"
 ],
 [
-47.28,
-47.48,
-" Mit"
+61.26,
+61.98,
+" mit"
 ],
 [
-47.48,
-48.38,
+61.98,
+63.02,
 " Pfeilspitzen,"
 ],
 [
-48.58,
-49.46,
-" Katapultgeschossen"
+63.22,
+63.62,
+" Katapult"
 ],
 [
-49.46,
-49.7,
+63.62,
+64.14,
+" geschossen"
+],
+[
+64.14,
+64.54,
 " und"
 ],
 [
-49.7,
-50.16,
+64.54,
+65.14,
 " Münzen."
-],
+]
+]
+},
+{
+"start": 65.84,
+"end": 68.36,
+"text": " Ein Kampf, von dem niemand etwas wusste.",
+"words": [
 [
-50.86,
-51.08,
+65.84,
+66.06,
 " Ein"
 ],
 [
-51.08,
-51.4,
+66.06,
+66.48,
 " Kampf,"
-]
-]
-},
-{
-"start": 51.42,
-"end": 55.78,
-"text": " von dem niemand etwas wusste. Und dieser Fund wird ein Kapitel der Geschichte",
-"words": [
+],
 [
-51.42,
-51.62,
+66.5,
+66.74,
 " von"
 ],
 [
-51.62,
-51.78,
+66.74,
+67.02,
 " dem"
 ],
 [
-51.78,
-52.1,
+67.02,
+67.4,
 " niemand"
 ],
 [
-52.1,
-52.4,
+67.4,
+67.72,
 " etwas"
 ],
 [
-52.4,
-53.46,
+67.72,
+68.36,
 " wusste."
-],
+]
+]
+},
+{
+"start": 69.08,
+"end": 72.42,
+"text": " Und dieser Fund wird ein Kapitel der Geschichte umschreiben.",
+"words": [
 [
-53.62,
-53.84,
+69.08,
+69.44,
 " Und"
 ],
 [
-53.84,
-54.06,
+69.44,
+69.76,
 " dieser"
 ],
 [
-54.06,
-54.42,
+69.76,
+70.04,
 " Fund"
 ],
 [
-54.42,
-54.82,
+70.04,
+70.24,
 " wird"
 ],
 [
-54.82,
-54.98,
+70.24,
+70.48,
 " ein"
 ],
 [
-54.98,
-55.3,
+70.48,
+71.08,
 " Kapitel"
 ],
 [
-55.3,
-55.48,
+71.08,
+71.5,
 " der"
 ],
 [
-55.48,
-55.78,
+71.5,
+71.86,
 " Geschichte"
+],
+[
+71.86,
+72.42,
+" umschreiben."
 ]
 ]
 },
 {
-"start": 55.78,
-"end": 61.86,
-"text": " umschreiben. Was ist am Harzhorn passiert? Wer hat hier gekämpft? Und warum hat fast",
+"start": 73.38,
+"end": 75.0,
+"text": " Was ist am Harzhorn passiert?",
 "words": [
 [
-55.78,
-56.3,
-" umschreiben."
-],
-[
-56.92,
-57.1,
+73.38,
+73.68,
 " Was"
 ],
 [
-57.1,
-57.26,
+73.68,
+73.96,
 " ist"
 ],
 [
-57.26,
-57.36,
+73.96,
+74.14,
 " am"
 ],
 [
-57.36,
-57.72,
+74.14,
+74.56,
 " Harzhorn"
 ],
 [
-57.72,
-58.14,
+74.56,
+75.0,
 " passiert?"
-],
-[
-58.9,
-59.08,
-" Wer"
-],
-[
-59.08,
-59.26,
-" hat"
-],
-[
-59.26,
-59.5,
-" hier"
-],
-[
-59.5,
-60.2,
-" gekämpft?"
-],
-[
-60.6,
-60.82,
-" Und"
-],
-[
-60.82,
-61.3,
-" warum"
-],
-[
-61.3,
-61.54,
-" hat"
-],
-[
-61.54,
-61.86,
-" fast"
 ]
 ]
 },
 {
-"start": 61.86,
-"end": 64.56,
-"text": " 2000 Jahre lang niemand davon gewusst?",
+"start": 75.1,
+"end": 76.4,
+"text": " Wer hat hier gekämpft?",
 "words": [
 [
-61.86,
-62.5,
-" 2000"
+75.1,
+75.36,
+" Wer"
 ],
 [
-62.5,
-62.94,
+75.36,
+75.58,
+" hat"
+],
+[
+75.58,
+75.86,
+" hier"
+],
+[
+75.86,
+76.4,
+" gekämpft?"
+]
+]
+},
+{
+"start": 76.4,
+"end": 80.54,
+"text": " Und warum hat fast 1800 Jahre lang niemand davon gewusst?",
+"words": [
+[
+76.4,
+76.92,
+" Und"
+],
+[
+76.92,
+77.48,
+" warum"
+],
+[
+77.48,
+77.72,
+" hat"
+],
+[
+77.72,
+77.98,
+" fast"
+],
+[
+77.98,
+78.56,
+" 1800"
+],
+[
+78.56,
+79.02,
 " Jahre"
 ],
 [
-62.94,
-63.36,
+79.02,
+79.42,
 " lang"
 ],
 [
-63.36,
-63.86,
+79.42,
+79.84,
 " niemand"
 ],
 [
-63.86,
-64.16,
+79.84,
+80.16,
 " davon"
 ],
 [
-64.16,
-64.56,
+80.16,
+80.54,
 " gewusst?"
 ]
 ]
