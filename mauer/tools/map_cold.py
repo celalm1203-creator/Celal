@@ -436,6 +436,26 @@ def state(mid, t):
         s["pin"] = ease(ramp(t, 3.7, 0.5))
         s["pin_ring"] = (t - 3.7) if t >= 3.7 else None
         s["pin_at"] = (11.595, 50.698, "PÖSSNECK", "Thüringen, DDR")
+    elif mid == "M7_01":
+        # From Poessneck down to the border: the balloon's night flight to Naila.
+        g0 = germany_view(0.97)
+        z = ease3(ramp(t, 0.2, 1.9))
+        ax, ay = P(11.595, 50.698)
+        bx, by = P(11.62, 50.40)
+        s0, s1 = g0.s * 0.42, g0.s * 0.05
+        sc = math.exp(math.log(s0) + (math.log(s1) - math.log(s0)) * z)
+        s["view"] = View(ax + (bx - ax) * z, ay + (by - ay) * z, sc)
+        s["zoom"] = 0.0
+        s["cols"] = {"sov": DDR, "brit": BRD, "us": BRD, "bremen": BRD, "fr": BRD, "saar": BRD}
+        s["zone_line"], s["brd_line"], s["igb"] = 0.0, 1.0, 1.0
+        lab = ease(ramp(t, 1.6, 0.5))
+        s["labels"] = [("DDR", 11.80, 50.49, lab, 46), ("BAYERN", 11.48, 50.27, lab, 46)]
+        s["city_label"] = 0.0
+        s["header2"] = ("16. SEPTEMBER 1979", "DER FLUG IN DIE FREIHEIT", ease(ramp(t, 0.05, 0.45)))
+        s["flight"] = ease(ramp(t, 2.2, 3.6))
+        s["pin"] = ease(ramp(t, 5.7, 0.5))
+        s["pin_ring"] = (t - 5.7) if t >= 5.7 else None
+        s["pin_at"] = (11.71, 50.29, "NAILA", "Bayern, BRD")
     return s
 
 
@@ -564,6 +584,26 @@ class Renderer:
         if s.get("eb_label", 0) > 0:
             put(img, label("OST-BERLIN", F_BOLD, 26, (250, 232, 226), 0.14), *v.pt(*P(13.655, 52.448)),
                 s["eb_label"])
+        if s.get("flight", 0) > 0:
+            u = np.linspace(0, 1, 120)
+            a0, a1 = np.array(P(11.60, 50.52)), np.array(P(11.71, 50.29))
+            nrm = np.array([-(a1 - a0)[1], (a1 - a0)[0]])
+            path = a0[None] + (a1 - a0)[None] * u[:, None] + nrm[None] * (0.12 * np.sin(np.pi * u))[:, None]
+            n = max(2, int(len(path) * s["flight"]))
+            dr2 = ImageDraw.Draw(img, "RGBA")
+            q = v.px(path[:n], 1)
+            for i in range(0, len(q) - 1, 2):
+                dr2.line((*q[i], *q[i + 1]), fill=(255, 236, 200, 240), width=5)
+            x0, y0 = v.pt(*path[0])
+            dr2.ellipse((x0 - 9, y0 - 9, x0 + 9, y0 + 9), fill=(250, 246, 236, 255), outline=(30, 28, 26, 255), width=3)
+            hx, hy = q[-1]
+            r = 16
+            if s.get("pin", 0) > 0.5:
+                hx, hy = hx, hy - 40 * (s["pin"] - 0.5)
+            dr2.line((hx - 6, hy - 14, hx - 3, hy - 2), fill=(30, 28, 26, 255), width=2)
+            dr2.line((hx + 6, hy - 14, hx + 3, hy - 2), fill=(30, 28, 26, 255), width=2)
+            dr2.ellipse((hx - r, hy - 2 * r - 12, hx + r, hy - 12), fill=(214, 120, 60, 255), outline=(30, 28, 26, 255), width=3)
+            dr2.rectangle((hx - 5, hy - 2, hx + 5, hy + 6), fill=(90, 66, 44, 255), outline=(30, 28, 26, 255))
         if s.get("pin", 0) > 0:
             plon, plat, ptitle, psub = s.get("pin_at", (13.3904, 52.5075, "CHECKPOINT CHARLIE", "Friedrichstraße"))
             x, y = v.pt(*P(plon, plat))
@@ -615,7 +655,7 @@ def put(img, lab, x, y, alpha, anchor="mm"):  # noqa: F811  (adds right-bottom a
     return _put(img, lab, x, y, alpha, anchor)
 
 
-DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0, "M4_01": 4.2, "M6_01": 8.0}
+DUR = {"M1_01": 4.8, "M1_02": 7.0, "M1_03": 8.9, "M2_01": 3.0, "M4_01": 4.2, "M6_01": 8.0, "M7_01": 7.1}
 
 
 def render(mid, rnd):
