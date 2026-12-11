@@ -8,8 +8,10 @@
   repoda saxlanmır, `tools/fetch_dem.py` ilə yenidən yüklənir (əmrlər faylın başında).
 - Montaj: Mauer layihəsinin alətləri (`tools/build_teil.py`, `tools/montage.py`), musiqi `tools/music.py`.
 - İş qaydası: mətn hissə-hissə → istifadəçi səsləndirir → hər MP3-dən sonra söz-söz şəkil siyahısı → şəkillər gəlir → render.
-- Fakt qeydi (Teil 1): ilk tapıntı (hipposandal) əslində **2000-ci ildə** olub; tapıntılar alimlərə **2008 yayında** çatıb.
-  Səsləndirilmiş mətn „Sommer zweitausendacht“ deyir. Ekranda ayrıca tarix yazısı qoymuram.
+- Mətn yoxlaması (11.12.2026): 8 hissənin hamısı mənbələrlə yoxlanıb, `script_tts/` son variantdır. Düzəlişlər:
+  ilk tapıntı 2000-ci ildə (2008 yox), forumdakı foto 2008-də; Varusdan sonra Germanicusun yürüşləri (Teil 1, 2, 5);
+  Limes sonradan tikilib (Teil 2); Maximinus imperator kimi Romaya heç getməyib (Teil 4); „fast achtzehnhundert Jahre“.
+  Köhnə Teil1.mp3 köhnə mətnlə səsləndirilib, yeni mətnlə yenidən səsləndirilməlidir.
 
 ## Əmrlər
 ```
