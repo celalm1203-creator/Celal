@@ -528,6 +528,16 @@ M5_03_T = dict(back=0.3, forscher=3.0, zoom=3.7, pass_=5.3, harzhorn=8.0, dur=11
 ROUTE_N = [MAINZ, (8.55, 50.45), (8.95, 50.85), (9.35, 51.3), (9.62, 51.75), (9.82, 52.15), (9.98, 52.45)]
 ROUTE_S = [(9.98, 52.45), (10.13, 52.25), (10.15, 52.05), (10.1, 51.92), (10.078, 51.858), (10.072, 51.836),
            (10.0705, 51.821), (10.074, 51.806), (10.079, 51.796)]  # through the gap between Vogelberg and Kahlberg
+# Teil 6: the battle on the close relief (positions simplified; the find areas show where the fighting was)
+M6_01_T = dict(col=0.3, pass_=3.2, germ=5.5, sperre=8.1, dur=10.7)
+M6_02_T = dict(fire=0.0, arch=1.0, attack=2.8, dur=6.6)
+M6_03_T = dict(brk=1.1, south=2.6, frei=3.3, dur=5.0)
+ROMAN_STOP = [(10.079, 51.862), (10.077, 51.852), (10.074, 51.8425)]
+PASS_THROUGH = [(10.074, 51.8425), (10.072, 51.836), (10.0705, 51.821), (10.074, 51.806), (10.079, 51.796), (10.083, 51.785)]
+SPERRE = [(10.0635, 51.8232), (10.0785, 51.8245)]
+GUNS = [(10.084, 51.8418), (10.094, 51.8422), (10.104, 51.8415)]
+ARCHERS = [(10.079, 51.8432), (10.089, 51.8438), (10.099, 51.8436)]
+RIDGE_T = [(10.077, 51.8318), (10.084, 51.8326), (10.089, 51.8332), (10.095, 51.8334), (10.101, 51.8333), (10.106, 51.8328)]
 ROUTE_S_ON = [(10.055, 51.785), (9.85, 51.55), (9.6, 51.1), (9.1, 50.6), (8.5, 50.1)]
 
 
@@ -1098,6 +1108,119 @@ def scene(mid, V):
         return dict(dur=T["dur"], roman=lambda t: 1.0 - ramp(t, T["zoom"], 1.2), draw=draw,
                     cam=Cam([(0.0, 9.55, 51.6, 6.6), (T["zoom"], 9.95, 51.95, 4.2), (T["zoom"] + 3.0, 10.084, 51.824, 0.15),
                              (T["dur"], 10.084, 51.823, 0.14)]))
+
+    if mid in ("M6_01", "M6_02", "M6_03"):  # blockade at the Harzhorn, artillery and assault, breakthrough
+        kx = 1 / (111.32 * math.cos(math.radians(51.83)))
+        ky = 1 / 111.2
+        T = {"M6_01": M6_01_T, "M6_02": M6_02_T, "M6_03": M6_03_T}[mid]
+        GERM = (70, 52, 30)
+
+        def bez(p0, p1, lift, s):
+            mx, my = (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2 - lift
+            u = 1 - s
+            return (u * u * p0[0] + 2 * u * s * mx + s * s * p1[0], u * u * p0[1] + 2 * u * s * my + s * s * p1[1])
+
+        def draw(t, lay, d, P):
+            first, second, third = mid == "M6_01", mid == "M6_02", mid == "M6_03"
+            # hills
+            for name, (lon, lat), anc, dy in (("Vogelberg", VOGELBERG, "mb", -14), ("Harzhorn", HARZHORN_TOP, "mb", -14),
+                                              ("Kahlberg", KAHLBERG, "mt", 14)):
+                x, y = P(lon, lat)
+                tri = 8 * SS
+                d.polygon([(x, y - tri), (x - tri, y + tri * 0.7), (x + tri, y + tri * 0.7)], fill=INK + (220,))
+                put(lay, label(name, 34, INK, F_ITAL, 0.03), x, y + dy * SS, 1.0, anc)
+            # Germanic positions on the ridge
+            ga = ramp(t, T["germ"], 0.8) if first else (1.0 - 0.55 * ramp(t, T["brk"], 1.0) if third else 1.0)
+            if ga > 0:
+                band = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+                bd = ImageDraw.Draw(band)
+                c, ax, ay = FIND_AREAS[0]
+                pts = [P(c[0] + ax * 0.95 * kx * math.cos(q), c[1] + ay * 1.1 * ky * math.sin(q)) for q in np.linspace(0, 2 * math.pi, 80)]
+                bd.polygon(pts, fill=GERM + (int(105 * ga),))
+                lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(6 * SS)))
+                for i, q in enumerate(RIDGE_T):  # small spear marks for warriors
+                    x, y = P(*q)
+                    for k in (-1, 0, 1):
+                        xx = x + k * 13 * SS
+                        d.line([(xx, y + 9 * SS), (xx, y - 9 * SS)], fill=GERM + (int(235 * ga),), width=int(3 * SS))
+                        d.polygon([(xx, y - 15 * SS), (xx - 4 * SS, y - 7 * SS), (xx + 4 * SS, y - 7 * SS)], fill=GERM + (int(235 * ga),))
+                x, y = P(10.0915, 51.8268)
+                put(lay, label("GERMANEN", 40, GERM, F_CAPS, 0.2), x, y, ga, "mm")
+            # the blockade across the pass
+            sa = ramp(t, T["sperre"], 0.6) if first else 1.0
+            if sa > 0:
+                (x0, y0), (x1, y1) = P(*SPERRE[0]), P(*SPERRE[1])
+                gap = 46 * SS * ramp(t, T["brk"], 0.8) if third else 0
+                mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+                ux, uy = (x1 - x0), (y1 - y0)
+                ln = math.hypot(ux, uy)
+                ux, uy = ux / ln, uy / ln
+                al = int(240 * sa * (1 - 0.6 * ramp(t, T["brk"] + 0.6, 1.0) if third else sa))
+                for sx, ex in (((x0, y0), (mx - ux * gap, my - uy * gap)), ((mx + ux * gap, my + uy * gap), (x1, y1))):
+                    d.line([sx, ex], fill=GERM + (al,), width=int(11 * SS))
+                    for k in np.linspace(0, 1, 7):  # stakes
+                        px, py = sx[0] + (ex[0] - sx[0]) * k, sx[1] + (ex[1] - sx[1]) * k
+                        d.line([(px - 7 * SS, py + 9 * SS), (px + 7 * SS, py - 9 * SS)], fill=GERM + (al,), width=int(3 * SS))
+                put(lay, label("Sperre", 36, GERM, F_ITAL, 0.03), x0 - 16 * SS, y0, sa * (1 - ramp(t, T["brk"], 0.6) if third else 1), "rm")
+            # the Roman column, stopped before the pass
+            prog = ramp(t, T["col"], 2.8) if first else 1.0
+            if not third:
+                arrow(d, [P(*q) for q in ROMAN_STOP], prog, ROMAN, 30 * SS)
+            x, y = P(10.0755, 51.8465)
+            put(lay, label("RÖMER", 40, (118, 22, 16), F_CAPS, 0.2), x + 34 * SS, y, ramp(t, T["col"] + 1.5, 0.5) if first else 1.0, "lm")
+            if first:
+                x, y = P(10.0715, 51.8275)
+                put(lay, label("Pass", 38, (118, 22, 16), F_ITAL, 0.03), x + 26 * SS, y, ramp(t, T["pass_"], 0.5), "lm")
+                pulse(d, x, y, t, T["pass_"], 20)
+            if second:
+                # artillery and archers firing onto the ridge, then the assault up the slope
+                for gi, g in enumerate(GUNS):
+                    x, y = P(*g)
+                    r = 9 * SS
+                    d.rectangle([x - r, y - r * 0.7, x + r, y + r * 0.7], fill=ROMAN + (240,), outline=PAPER + (230,), width=int(2 * SS))
+                    for j in range(3):
+                        tgt = RIDGE_T[(gi * 2 + j) % len(RIDGE_T)]
+                        sp = ((t - T["fire"]) * 0.9 + j / 3 + gi * 0.21) % 1.0
+                        a0, a1 = P(*g), P(*tgt)
+                        pts = [bez(a0, a1, 70 * SS, max(0, sp - 0.12) + k * 0.02) for k in range(7) if max(0, sp - 0.12) + k * 0.02 <= sp]
+                        if len(pts) > 1:
+                            d.line(pts, fill=INK + (230,), width=int(4 * SS))
+                        if sp > 0.92:
+                            x2, y2 = a1
+                            rr = (sp - 0.92) * 300 * SS
+                            d.ellipse([x2 - rr, y2 - rr, x2 + rr, y2 + rr], outline=INK + (int(200 * (1 - (sp - 0.92) / 0.08)),), width=int(2 * SS))
+                aa = ramp(t, T["arch"], 0.4)
+                for ai, g in enumerate(ARCHERS):
+                    x, y = P(*g)
+                    d.ellipse([x - 6 * SS, y - 6 * SS, x + 6 * SS, y + 6 * SS], fill=(150, 60, 30, int(240 * aa)))
+                    if aa > 0.5:
+                        for j in range(4):
+                            tgt = RIDGE_T[(ai * 2 + j + 1) % len(RIDGE_T)]
+                            sp = ((t - T["arch"]) * 1.3 + j / 4 + ai * 0.13) % 1.0
+                            a0, a1 = P(*g), P(*tgt)
+                            pts = [bez(a0, a1, 110 * SS, max(0, sp - 0.08) + k * 0.016) for k in range(6) if max(0, sp - 0.08) + k * 0.016 <= sp]
+                            if len(pts) > 1:
+                                d.line(pts, fill=(150, 60, 30, 210), width=int(2 * SS))
+                x, y = P(*GUNS[2])
+                put(lay, label("Geschütze", 32, (118, 22, 16), F_ITAL, 0.03), x + 20 * SS, y, 1.0, "lm")
+                x, y = P(*ARCHERS[0])
+                x, y = P(*ARCHERS[1])
+                put(lay, label("Bogenschützen", 30, (150, 60, 30), F_ITAL, 0.03), x, y - 14 * SS, aa, "mb")
+                ka = ramp(t, T["attack"], 2.6)
+                for st, en in (((10.086, 51.8405), (10.088, 51.8337)), ((10.096, 51.841), (10.096, 51.8339)),
+                               ((10.106, 51.8402), (10.104, 51.8334))):
+                    arrow(d, [P(*st), P((st[0] + en[0]) / 2 + 0.0008, (st[1] + en[1]) / 2), P(*en)], ka, ROMAN, 20 * SS)
+                x, y = P(10.111, 51.8372)
+                put(lay, label("Angriff", 40, (118, 22, 16), F_ITAL, 0.03), x, y, ramp(t, T["attack"] + 0.4, 0.5), "lm")
+            if third:
+                kp = ramp(t, T["brk"], 2.4)
+                arrow(d, [P(*q) for q in ROMAN_STOP + PASS_THROUGH[1:]], 0.28 + 0.72 * kp, ROMAN, 30 * SS)
+                x, y = P(10.079, 51.802)
+                put(lay, label("Weg nach Süden frei", 38, (118, 22, 16), F_ITAL, 0.03), x + 30 * SS, y, ramp(t, T["frei"], 0.5), "lm")
+        cams = {"M6_01": [(0.0, 10.082, 51.829, 0.145), (T["dur"], 10.081, 51.828, 0.13)],
+                "M6_02": [(0.0, 10.09, 51.835, 0.105), (T["dur"], 10.091, 51.836, 0.095)],
+                "M6_03": [(0.0, 10.082, 51.826, 0.13), (T["dur"], 10.080, 51.822, 0.135)]}[mid]
+        return dict(dur=T["dur"], roman=lambda t: 0.0, draw=draw, cam=Cam(cams))
 
     raise SystemExit(f"unknown map {mid}")
 

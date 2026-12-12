@@ -1,0 +1,145 @@
+{
+ "teil": 6,
+ "audio": "assets/Teil6.mp3",
+ "insert_pauses": [],
+ "tail": 3.5,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 21.2,
+   "end": 25.3,
+   "title": "VARUSSCHLACHT",
+   "sub": "9 n. Chr., Teutoburger Wald"
+  },
+  {
+   "type": "number",
+   "start": 70.1,
+   "end": 75.4,
+   "title": "fast 1800 Jahre",
+   "sub": "VERGESSEN"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 39.2,
+   "vol": 0.3
+  },
+  {
+   "kind": "boom",
+   "at": 59.3,
+   "vol": 0.3
+  }
+ ],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil6.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L6_01",
+   "start": 0.0,
+   "end": 2.3,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "M6_01",
+   "start": 2.3,
+   "end": 12.4
+  },
+  {
+   "id": "L6_02",
+   "start": 12.4,
+   "end": 15.7,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L6_03",
+   "start": 15.7,
+   "end": 20.9,
+   "move": "right"
+  },
+  {
+   "id": "A6_01",
+   "start": 20.9,
+   "end": 25.6,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Gemälde: Otto Albert Koch, Varusschlacht (1909) / gemeinfrei",
+   "src": "assets/teil2/A2_01.jpg"
+  },
+  {
+   "id": "L6_04",
+   "start": 25.6,
+   "end": 29.0,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L6_05",
+   "start": 29.0,
+   "end": 32.9,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L6_06",
+   "start": 32.9,
+   "end": 39.0,
+   "move": "in:0.55:0.5"
+  },
+  {
+   "id": "L6_07",
+   "start": 39.0,
+   "end": 42.8,
+   "move": "in:0.5:0.35"
+  },
+  {
+   "id": "M6_02",
+   "start": 42.8,
+   "end": 48.8
+  },
+  {
+   "id": "L6_08",
+   "start": 48.8,
+   "end": 53.1,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L6_09",
+   "start": 53.1,
+   "end": 55.6,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L6_10",
+   "start": 55.6,
+   "end": 58.0,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "M6_03",
+   "start": 58.0,
+   "end": 62.4
+  },
+  {
+   "id": "L6_11",
+   "start": 62.4,
+   "end": 66.0,
+   "move": "left"
+  },
+  {
+   "id": "L6_12",
+   "start": 66.0,
+   "end": 70.0,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L6_13",
+   "start": 70.0,
+   "end": 72.25,
+   "move": "out"
+  }
+ ]
+}

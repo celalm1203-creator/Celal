@@ -37,6 +37,10 @@
   M5_01: Maynsdan şimala „vermutete Route“; M5_02: Harzhorn Limesdən rund 170 km; M5_03: geri yürüş, sonra
   z15 relyefdə Vogelberg ilə Kahlberg arasından keçən ox, „Engpass“. Vaxtlar `M5_01_T` / `M5_02_T` / `M5_03_T`.
   Musiqi `sound/bed_teil5.wav` (88 s, seed 7).
+- Teil 6 (72 s): 17 kadr: 13 Leonardo (BILDER_TEIL6.md), 1 arxiv (Koch, Teil 2-dəki, `src`), 3 xəritə. TTS düzgündür.
+  M6_01: z15 relyef: romalılar şimaldan, keçid, germanlar Harzhorn silsiləsində (tapıntı sahəsi 1), sədd keçiddə.
+  M6_02: katapult və oxçu atəşi silsiləyə, yamaca üç hücum oxu. M6_03: sədd yarılır, ox cənuba. Vaxtlar `M6_0x_T`.
+  Mövqelər sadələşdirilib (dəqiq yerlər tapıntılardan bəlli deyil). Musiqi `sound/bed_teil6.wav` (seed 8).
 - Hamısını birləşdirmək: `python3 tools/join_all.py out/harzhorn_gesamt.mp4 out/teil1.mp4 out/teil2.mp4 …` (-14 LUFS).
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
@@ -57,4 +61,6 @@ python3 tools/map_roman.py M3_01 M3_02
 python3 tools/build_teil.py plan/teil3_shots.json out/teil3.mp4
 python3 tools/map_roman.py M5_01 M5_02 M5_03
 python3 tools/build_teil.py plan/teil5_shots.json out/teil5.mp4
+python3 tools/map_roman.py M6_01 M6_02 M6_03
+python3 tools/build_teil.py plan/teil6_shots.json out/teil6.mp4
 ```
