@@ -30,7 +30,7 @@
   Whisper bu hissədə skript promptu ilə ilk 28 s-ni uydurdu: `teil4_whisper.json` promptsuz çıxarılıb (doğru).
   „Limes“ yenə „Laims“ oxunub (11,6 s, formantlar /aɪ/): bir cümlə yenidən səsləndirilməlidir.
   Leonardo L4_01–L4_16 gəlib. L4_01 (St. Peter günbəzi) və L4_16 (masa lampası) `zin` ilə kəsilib, L4_14 (müasir Roma)
-  də aşağıdan kəsilib, yeni prompt verilib. L4_17 gəlməyib: müvəqqəti `src: assets/teil4/L4_15.jpg`.
+  də aşağıdan kəsilib, yeni prompt verilib. L4_17 sonradan gəlib.
   M4_01: Limes üzərindən basqın oxları + yanan kəndlər; M4_02: İtaliyadan Mogontiacum-a (Mainz) ox. Vaxtlar `M4_01_T` / `M4_02_T`.
 - Hamısını birləşdirmək: `python3 tools/join_all.py out/harzhorn_gesamt.mp4 out/teil1.mp4 out/teil2.mp4 …` (-14 LUFS).
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.

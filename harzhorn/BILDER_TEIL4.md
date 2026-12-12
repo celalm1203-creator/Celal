@@ -114,6 +114,5 @@ A giant Roman soldier-emperor in a red cloak seen from behind, standing on the b
 Ancient Rome in the 3rd century AD seen from far away at evening: the Aurelian-era city with flat red-tiled roofs, marble temples with columns, aqueduct arches and the Colosseum in golden haze, no domes and no churches, an empty paved Roman road lined with stone tombs and umbrella pines leads towards the city, nobody on the road, melancholy, realistic oil painting, cinematic composition, muted earthy colors, dramatic natural light, fine brushwork, highly detailed
 ```
 
-**L4_17** (1:16–1:20): „Er wollte Rache.“ hələ gəlməyib. Prompt yuxarıdadır (21-ci kadr). Müvəqqəti olaraq L4_15 yaxından göstərilir.
 
 Qeyd: L4_01-də də solda Müqəddəs Pyotr günbəzi var idi, L4_16-da masa lampası. Hər iki kadr elə kəsilib ki, bunlar görünmür; yenidən yaratmaq lazım deyil.
