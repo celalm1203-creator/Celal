@@ -949,7 +949,7 @@ def scene(mid, V):
     if mid == "M4_02":  # "Emperor Severus Alexander marched with his army to the Rhine"
         rhine, nederrijn, limes, danube = frontier()
         T = M4_02_T
-        route = [(10.45, 45.75), (10.25, 46.15), (9.75, 46.7), (9.55, 47.45), (9.0, 47.75), (8.5, 48.35),
+        route = [(10.4, 46.05), (10.2, 46.35), (9.75, 46.7), (9.55, 47.45), (9.0, 47.75), (8.5, 48.35),
                  (8.3, 49.0), (8.33, 49.6), (MAINZ[0] + 0.03, MAINZ[1] - 0.07)]
         rhine_s = river_part({"Rhine", "Rhein", "Rhin"}, MAINZ, (8.86, 47.66))
 
@@ -988,7 +988,7 @@ def scene(mid, V):
             put(lay, label("heute Mainz", 26, (90, 60, 40), F_ITAL, 0.02), mx + 24 * SS, my + 2 * SS,
                 ramp(t, T["rhein"] + 0.2, 0.4), "lt")
         return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw,
-                    cam=Cam([(0.0, 9.4, 47.45, 10.6), (T["dur"], 8.95, 48.7, 9.2)]))
+                    cam=Cam([(0.0, 9.35, 47.85, 10.4), (T["dur"], 8.95, 48.7, 9.2)]))
 
     raise SystemExit(f"unknown map {mid}")
 
