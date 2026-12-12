@@ -128,5 +128,3 @@ Roman soldiers of the 3rd century AD operating a large wooden ballista on a fore
 ```
 Extreme macro close-up of a corroded fragment of Roman chain mail armor, hundreds of tiny iron rings, each smaller than a fingernail, interlinked in a dense woven pattern like fabric, rusted together into a stiff brown lump, lying on dark forest soil, a small archaeologist's brush beside it for scale, soft light, realistic oil painting, cinematic composition, muted earthy colors, dramatic natural light, fine brushwork, highly detailed
 ```
-
-**L3_17** (1:18–1:23): hələ gəlməyib, prompt yuxarıdadır (26-cı kadr). Müvəqqəti olaraq Teil 1-in L1_15 şəkli qoyulub.

@@ -385,8 +385,7 @@
    "id": "L3_17",
    "start": 77.7,
    "end": 82.36,
-   "move": "softout",
-   "src": "assets/teil1/L1_15.jpg"
+   "move": "in:0.5:0.4"
   }
  ]
 }
