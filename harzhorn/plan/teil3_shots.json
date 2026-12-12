@@ -12,13 +12,6 @@
    "sub": "LANDKREIS NORTHEIM"
   },
   {
-   "type": "lower",
-   "start": 54.5,
-   "end": 56.95,
-   "title": "SEVERUS ALEXANDER",
-   "sub": "römischer Kaiser 222–235"
-  },
-  {
    "type": "number",
    "start": 63.3,
    "end": 66.25,
