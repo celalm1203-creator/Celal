@@ -1,0 +1,198 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.0,
+  "text": "Um das zu verstehen,",
+  "matched": "4/4"
+ },
+ {
+  "i": 1,
+  "start": 1.28,
+  "end": 5.12,
+  "text": "müssen wir zurück in das Jahr neun nach Christus.",
+  "matched": "9/9"
+ },
+ {
+  "i": 2,
+  "start": 5.46,
+  "end": 9.56,
+  "text": "Damals wollte Rom das Land zwischen Rhein und Elbe zu einer neuen Provinz machen.",
+  "matched": "14/14"
+ },
+ {
+  "i": 3,
+  "start": 10.36,
+  "end": 19.38,
+  "text": "Doch im Teutoburger Wald lockte der germanische Fürst Arminius den römischen Statthalter Varus in eine Falle.",
+  "matched": "16/16"
+ },
+ {
+  "i": 4,
+  "start": 19.74,
+  "end": 21.54,
+  "text": "Drei ganze Legionen wurden vernichtet.",
+  "matched": "5/5"
+ },
+ {
+  "i": 5,
+  "start": 21.68,
+  "end": 24.0,
+  "text": "Der Schock in Rom war gewaltig.",
+  "matched": "6/6"
+ },
+ {
+  "i": 6,
+  "start": 24.3,
+  "end": 26.92,
+  "text": "Kaiser Augustus soll verzweifelt gerufen haben:",
+  "matched": "6/6"
+ },
+ {
+  "i": 7,
+  "start": 27.34,
+  "end": 27.98,
+  "text": "Varus,",
+  "matched": "1/1"
+ },
+ {
+  "i": 8,
+  "start": 28.02,
+  "end": 29.5,
+  "text": "gib mir meine Legionen zurück!",
+  "matched": "5/5"
+ },
+ {
+  "i": 9,
+  "start": 30.3,
+  "end": 34.5,
+  "text": "Einige Jahre lang schickte Rom noch Rachefeldzüge über den Rhein.",
+  "matched": "10/10"
+ },
+ {
+  "i": 10,
+  "start": 35.28,
+  "end": 36.0,
+  "text": "Doch dann,",
+  "matched": "2/2"
+ },
+ {
+  "i": 11,
+  "start": 36.32,
+  "end": 37.96,
+  "text": "so lernt man es in der Schule,",
+  "matched": "7/7"
+ },
+ {
+  "i": 12,
+  "start": 38.3,
+  "end": 40.4,
+  "text": "gab Rom Germanien auf.",
+  "matched": "4/4"
+ },
+ {
+  "i": 13,
+  "start": 41.2,
+  "end": 44.02,
+  "text": "Die Grenze verlief nun an Rhein und Donau,",
+  "matched": "8/8"
+ },
+ {
+  "i": 14,
+  "start": 44.28,
+  "end": 47.36,
+  "text": "später gesichert durch einen langen befestigten Grenzwall,",
+  "matched": "7/7"
+ },
+ {
+  "i": 15,
+  "start": 47.92,
+  "end": 48.64,
+  "text": "den Limes.",
+  "matched": "2/2"
+ },
+ {
+  "i": 16,
+  "start": 49.66,
+  "end": 52.16,
+  "text": "Hinter dieser Linie blieb Germanien frei.",
+  "matched": "6/6"
+ },
+ {
+  "i": 17,
+  "start": 53.06,
+  "end": 56.8,
+  "text": "Bis tief in den Norden kam danach keine große römische Armee mehr.",
+  "matched": "12/12"
+ },
+ {
+  "i": 18,
+  "start": 57.52,
+  "end": 60.1,
+  "text": "So jedenfalls stand es lange in den Geschichtsbüchern.",
+  "matched": "8/8"
+ },
+ {
+  "i": 19,
+  "start": 60.34,
+  "end": 62.74,
+  "text": "Doch es gab einen alten Text,",
+  "matched": "6/6"
+ },
+ {
+  "i": 20,
+  "start": 62.84,
+  "end": 64.56,
+  "text": "der etwas ganz anderes behauptete.",
+  "matched": "5/5"
+ },
+ {
+  "i": 21,
+  "start": 64.9,
+  "end": 69.48,
+  "text": "In einer spätantiken Sammlung von Kaiserbiografien hieß es,",
+  "matched": "8/8"
+ },
+ {
+  "i": 22,
+  "start": 69.5,
+  "end": 76.98,
+  "text": "ein römischer Kaiser sei mit seinem Heer dreihundert bis vierhundert Meilen tief nach Germanien marschiert.",
+  "matched": "13/15"
+ },
+ {
+  "i": 23,
+  "start": 76.98,
+  "end": 81.32,
+  "text": "Die meisten Historiker hielten das für unmöglich.",
+  "matched": "7/7"
+ },
+ {
+  "i": 24,
+  "start": 81.84,
+  "end": 83.16,
+  "text": "Viele gingen davon aus,",
+  "matched": "4/4"
+ },
+ {
+  "i": 25,
+  "start": 83.26,
+  "end": 84.68,
+  "text": "ein Schreiber habe sich vertan.",
+  "matched": "5/5"
+ },
+ {
+  "i": 26,
+  "start": 85.56,
+  "end": 90.32,
+  "text": "In vielen Ausgaben des Textes wurde die Zahl einfach auf dreißig bis vierzig Meilen geändert.",
+  "matched": "13/15"
+ },
+ {
+  "i": 27,
+  "start": 91.18,
+  "end": 91.98,
+  "text": "Sie sollten sich irren.",
+  "matched": "4/4"
+ }
+]

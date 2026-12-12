@@ -14,9 +14,11 @@ are vectors drawn per frame, so their width stays the same at every zoom.
 """
 import json, math, os, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
-from shapely.geometry import Point, box as sbox, shape
-from shapely.ops import linemerge, substring, unary_union
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from shapely.geometry import LineString, Point, Polygon, box as sbox, shape
+import warnings
+from shapely.ops import linemerge, substring, transform, unary_union
+warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -112,6 +114,21 @@ def roman_ring():
     return ring + [(18.5, 48.0), (18.5, 44.0), (0.5, 44.0), (0.5, 52.6), (4.2, 52.6)]
 
 
+DANUBE_UP = [(9.0, 47.75), (9.0, 48.0), (9.22, 48.09), (9.6, 48.25), (9.99, 48.40), (10.4, 48.55), (10.78, 48.72),
+             (11.1, 48.74), (11.42, 48.76)]
+
+
+def ring_9ad():
+    """Roman land about AD 9: west of the Rhine, south of the Danube (no Limes yet)"""
+    _, nederrijn, _, danube = frontier()
+    rhine = river_part({"Rhine", "Rhein", "Rhin"}, (6.06, 51.86), (8.86, 47.66))
+    ring = LOWER_RHINE_NL[::-1] + nederrijn + rhine + DANUBE_UP + danube
+    return ring + [(18.5, 48.0), (18.5, 44.0), (0.5, 44.0), (0.5, 52.6), (4.2, 52.6)]
+
+
+RINGS = {"235": roman_ring, "9": ring_9ad}
+
+
 # ---------------------------------------------------------------- relief layers
 class Layer:
     """a raster layer: relief + parchment colours (+ optional Roman colouring) at one zoom level"""
@@ -124,12 +141,17 @@ class Layer:
         h, w = d["dem"].shape
         self.w, self.h = w, h
         p = os.path.join(BUILD, f"relief_{name}.jpg")
-        pr = os.path.join(BUILD, f"relief_{name}_roman.jpg")
-        if "--rebuild" in sys.argv or not os.path.exists(p) or (roman and not os.path.exists(pr)):
+        if "--rebuild" in sys.argv or not os.path.exists(p):
             print(f"building relief {name} ...", flush=True)
-            self.build(d["dem"].astype(np.float32), p, pr if roman else None)
+            self.build(d["dem"].astype(np.float32), p)
         self.img = Image.open(p).convert("RGB")
-        self.rom = Image.open(pr).convert("RGB") if roman else None
+        self.rom = {}
+        for key, ring in (RINGS.items() if roman else []):
+            pr = os.path.join(BUILD, f"relief_{name}_roman{'' if key == '235' else key}.jpg")
+            if "--rebuild" in sys.argv or not os.path.exists(pr):
+                print(f"building Roman colouring {key} for {name} ...", flush=True)
+                self.build_roman(ring(), pr)
+            self.rom[key] = Image.open(pr).convert("RGB")
 
     def lp(self, lon, lat):
         x, y = world(lon, lat)
@@ -150,11 +172,15 @@ class Layer:
                         d.polygon([self.lp(*c) for c in i.coords], fill=0)
         return np.asarray(m, np.float32) / 255
 
-    def build(self, dem, out, out_roman):
+    def landf(self):
+        from scipy.ndimage import gaussian_filter
+        landf = self.raster(feats("country") + feats("state")) * (1 - self.raster(feats("lake")))
+        return gaussian_filter(landf, 0.6 * self.s)
+
+    def build(self, dem, out):
         from scipy.ndimage import gaussian_filter
         cell = 190.0 / self.s
-        landf = self.raster(feats("country") + feats("state")) * (1 - self.raster(feats("lake")))
-        landf = gaussian_filter(landf, 0.6 * self.s)
+        landf = self.landf()
         z = gaussian_filter(np.maximum(dem, 0), 1.0 * self.s) * 3.0
         gy, gx = np.gradient(z, cell)
         slope = np.arctan(np.hypot(gx, gy))
@@ -171,21 +197,27 @@ class Layer:
         sea = np.array(SEA, np.float32)[None, None, :] * (1 + 0.10 * np.clip(near * 3, 0, 1))[..., None]
         img = col * landf[..., None] + sea * (1 - landf[..., None])
         Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(out, quality=94)
-        if out_roman:
-            rm = Image.new("L", (self.w, self.h), 0)
-            ImageDraw.Draw(rm).polygon([self.lp(*c) for c in roman_ring()], fill=255)
-            rmf = np.asarray(rm, np.float32) / 255
-            band = np.clip((rmf - gaussian_filter(rmf, 16 * self.s)) * 2.4, 0, 1)
-            a = (0.16 * gaussian_filter(rmf, 1.5) + 0.42 * band) * landf
-            rom = img * (1 - a[..., None]) + np.array(ROMAN, np.float32) * a[..., None]
-            Image.fromarray(np.clip(rom, 0, 255).astype(np.uint8)).save(out_roman, quality=94)
 
-    def view(self, wb, roman_k):
-        """render the world-pixel box wb at W x H"""
+    def build_roman(self, ring, out):
+        """the relief with Roman land tinted and a darker band along its frontier"""
+        from scipy.ndimage import gaussian_filter
+        img = np.asarray(self.img if hasattr(self, "img") else Image.open(out.replace("_roman", "")), np.float32)
+        landf = self.landf()
+        rm = Image.new("L", (self.w, self.h), 0)
+        ImageDraw.Draw(rm).polygon([self.lp(*c) for c in ring], fill=255)
+        rmf = np.asarray(rm, np.float32) / 255
+        band = np.clip((rmf - gaussian_filter(rmf, 16 * self.s)) * 2.4, 0, 1)
+        a = (0.16 * gaussian_filter(rmf, 1.5) + 0.42 * band) * landf
+        rom = img * (1 - a[..., None]) + np.array(ROMAN, np.float32) * a[..., None]
+        Image.fromarray(np.clip(rom, 0, 255).astype(np.uint8)).save(out, quality=94)
+
+    def view(self, wb, roman_ks):
+        """render the world-pixel box wb at W x H; roman_ks: {ring key: blend amount}"""
         b = tuple(v * self.s - o for v, o in zip(wb, (self.ox, self.oy, self.ox, self.oy)))
         im = self.img.resize((W, H), Image.LANCZOS, box=b)
-        if roman_k > 0 and self.rom is not None:
-            im = Image.blend(im, self.rom.resize((W, H), Image.LANCZOS, box=b), roman_k)
+        for key, k in roman_ks.items():
+            if k > 0 and key in self.rom:
+                im = Image.blend(im, self.rom[key].resize((W, H), Image.LANCZOS, box=b), k)
         return im
 
 
@@ -201,6 +233,7 @@ class Vec:
         from shapely.geometry import Polygon
         land = unary_union([Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area > 0.05])
                             for p in polys(land) if p.area > 0.002])
+        self.land = land
         self.coast = [ln for ln in lines(land.simplify(0.002))]
         self.lakes = [ln for g in feats("lake") if g.area > 0.01 for ln in lines(g.intersection(EXTENT))]
         self.rivers = [(ln, 2.8 if g_major else 1.9)
@@ -359,6 +392,96 @@ def dot(d, x, y, alpha, r=6):
                   width=int(1.5 * SS))
 
 
+
+def dashed(d, pts, color, width, dash=14, gap=10):
+    """dashed polyline in screen points (dash lengths in output pixels)"""
+    dash, gap = dash * SS, gap * SS
+    on, left = True, dash
+    for a, b in zip(pts, pts[1:]):
+        seg = math.dist(a, b)
+        pos = 0.0
+        while pos < seg:
+            step = min(left, seg - pos)
+            if on:
+                k0, k1 = pos / seg, (pos + step) / seg
+                d.line([(a[0] + (b[0] - a[0]) * k0, a[1] + (b[1] - a[1]) * k0),
+                        (a[0] + (b[0] - a[0]) * k1, a[1] + (b[1] - a[1]) * k1)], fill=color, width=width)
+            pos += step
+            left -= step
+            if left <= 1e-6:
+                on = not on
+                left = dash if on else gap
+
+
+def fill_geom(lay, P, geom, color, alpha, hatch=0):
+    """translucent fill of a lon/lat geometry (optionally with diagonal hatching), composited onto lay"""
+    if alpha <= 0.01 or geom.is_empty:
+        return
+    m = Image.new("L", lay.size, 0)
+    dm = ImageDraw.Draw(m)
+    for p in polys(geom):
+        dm.polygon([P(*c) for c in p.exterior.coords], fill=255)
+        for i in p.interiors:
+            dm.polygon([P(*c) for c in i.coords], fill=0)
+    f = Image.new("RGBA", lay.size, color + (0,))
+    a = m.point(lambda v: int(v * alpha))
+    if hatch:
+        hm = Image.new("L", lay.size, 0)
+        dh = ImageDraw.Draw(hm)
+        step = int(hatch * SS)
+        for x0 in range(-lay.size[1], lay.size[0], step):
+            dh.line([(x0, lay.size[1]), (x0 + lay.size[1], 0)], fill=int(255 * min(1, alpha * 3)), width=int(1.6 * SS))
+        a = ImageChops.lighter(a, ImageChops.multiply(hm, m))
+    f.putalpha(a)
+    lay.alpha_composite(f)
+
+
+def outline_geom(d, P, geom, color, width, dash=False):
+    for p in polys(geom):
+        pts = [P(*c) for c in p.exterior.coords]
+        if dash:
+            dashed(d, pts, color, width)
+        else:
+            d.line(pts, fill=color, width=width, joint="curve")
+
+
+def cartouche(lay, text, alpha):
+    """the year, top left in screen space"""
+    put(lay, label(text, 40, INK, F_ITAL, 0.04), 80 * SS, 64 * SS, alpha, "lt")
+
+
+# reach zones beyond the frontier, measured in Roman miles (1 mile = 1.4786 km)
+_COS = math.cos(math.radians(51))
+MILE = 1.4786
+
+
+def _proj(x, y, z=None):
+    return (x - 10) * 111.32 * _COS, (y - 51) * 111.2
+
+
+def _unproj(x, y, z=None):
+    return x / (111.32 * _COS) + 10, y / 111.2 + 51
+
+
+_ZONE = {}
+
+
+def zone(V, miles):
+    """land beyond the AD 235 frontier within `miles` of it (lon/lat geometry, cached per mile)"""
+    key = int(round(miles))
+    if key <= 0:
+        return Polygon()
+    if "germania" not in _ZONE:
+        rhine, nederrijn, limes, danube = frontier()
+        line = LineString(LOWER_RHINE_NL[::-1] + nederrijn + rhine + limes[1:] + danube[1:])
+        germ = V.land.difference(Polygon(roman_ring())).simplify(0.01)
+        _ZONE["line"] = transform(_proj, line).simplify(1.0)
+        _ZONE["germania"] = transform(_proj, germ).buffer(0)
+    if key not in _ZONE:
+        z = _ZONE["line"].buffer(key * MILE, resolution=24).intersection(_ZONE["germania"])
+        _ZONE[key] = transform(_unproj, z)
+    return _ZONE[key]
+
 # ---------------------------------------------------------------- camera
 class Cam:
     def __init__(self, keys):
@@ -464,6 +587,142 @@ def scene(mid, V):
         return dict(dur=5.7, roman=lambda t: 1.0, draw=draw,
                     cam=Cam([(0.0, 9.25, 50.58, 12.0), (5.7, 9.2, 50.9, 11.4)]))
 
+
+    if mid == "M2_01":  # AD 9: Rome wants the land between Rhine and Elbe
+        _, nederrijn, _, _ = frontier()
+        rhine = river_part({"Rhine", "Rhein", "Rhin"}, (8.27, 49.99), (6.06, 51.86))
+        elbe = river_part({"Elbe"}, (10.0, 53.5), (11.88, 51.97))
+        saale = [(11.88, 51.96), (11.74, 51.79), (11.93, 51.55), (11.97, 51.48), (11.97, 51.2), (11.81, 51.15),
+                 (11.59, 50.93)]  # not in the river data: by hand
+        main = river_part({"Main"}, (10.25, 50.05), (8.27, 50.0))
+        area = Polygon(rhine + [(6.12, 52.15), (6.1, 52.5), (5.9, 52.6), (5.4, 53.2), (5.0, 53.8), (8.9, 54.25),
+                                (9.9, 53.75)] + elbe + saale + [(11.25, 50.62), (10.7, 50.3)] + main)
+        area = area.buffer(0).intersection(V.land).difference(Polygon(ring_9ad())).simplify(0.003)
+
+        def draw(t, lay, d, P):
+            k = ramp(t, 3.2, 0.8)
+            fill_geom(lay, P, area, GOLD, 0.20 * k, hatch=16)
+            outline_geom(d, P, area, GOLD + (int(220 * k),), int(2.6 * SS), dash=True)
+            x, y = P(5.0, 49.9)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, ramp(t, 0.4, 0.6))
+            for pts, t0, name, lx, ly in ((rhine, 1.75, "RHEIN", 7.95, 50.82), (elbe, 2.4, "ELBE", 12.3, 52.75)):
+                kk = ramp(t, t0, 0.5)
+                if kk > 0:
+                    sp = [P(*c) for c in pts]
+                    d.line(sp, fill=(150, 205, 225, int(110 * kk)), width=int(11 * SS), joint="curve")
+                    d.line(sp, fill=(40, 92, 118, int(255 * kk)), width=int(4.2 * SS), joint="curve")
+                x, y = P(lx, ly)
+                put(lay, label(name, 34, RIVER_TXT, F_CAPS, 0.3), x, y, kk)
+            x, y = P(9.35, 52.25)
+            put(lay, label("GERMANIA", 46, (120, 84, 20), F_CAPS, 0.3), x, y, ramp(t, 3.55, 0.6))
+            put(lay, label("geplante Provinz", 30, (110, 76, 24), F_ITAL, 0.03), x, y + 44 * SS, ramp(t, 3.8, 0.6))
+        return dict(dur=5.6, roman=lambda t: 0.0, roman9=lambda t: 1.0, draw=draw,
+                    cam=Cam([(0.0, 9.05, 51.45, 13.4), (5.6, 9.1, 51.5, 12.7)]))
+
+    if mid == "M2_02":  # AD 14-16: Germanicus' campaigns across the Rhine
+        routes = [
+            [(6.45, 51.66), (7.2, 51.68), (7.9, 51.73), (8.55, 51.85), (8.95, 52.05)],
+            [(8.27, 50.0), (8.55, 50.35), (8.85, 50.72), (9.2, 51.08)],
+            [(6.02, 51.93), (6.1, 52.45), (6.55, 53.18), (7.12, 53.3), (7.32, 52.92), (7.95, 52.55), (8.8, 52.33)],
+        ]
+
+        def draw(t, lay, d, P):
+            cartouche(lay, "14–16 n. Chr.", ramp(t, 0.9, 0.5))
+            kx, ky = P(*KALKRIESE)
+            swords(d, kx, ky, 24 * SS, 0.55)
+            for i, r in enumerate(routes):
+                arrow(d, [P(*c) for c in r], ramp(t, 1.0 + 0.45 * i, 1.6), ROMAN, 15 * SS)
+            x, y = P(5.0, 49.9)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
+            for name, lon, lat in [("Rhein", 7.25, 50.95), ("Elbe", 12.4, 52.75), ("Weser", 9.55, 52.75)]:
+                x, y = P(lon, lat)
+                put(lay, label(name, 24, RIVER_TXT, F_ITAL, 0.08), x, y, 0.95)
+            x, y = P(10.35, 51.45)
+            put(lay, label("Feldzüge des Germanicus", 32, (118, 22, 16), F_ITAL, 0.03), x, y, ramp(t, 2.6, 0.6), "lm")
+        return dict(dur=5.7, roman=lambda t: 0.0, roman9=lambda t: 1.0, draw=draw,
+                    cam=Cam([(0.0, 8.6, 51.85, 11.8), (5.7, 8.65, 51.85, 11.2)]))
+
+    if mid == "M2_03":  # the frontier on Rhine and Danube, later the Limes
+        rhine, nederrijn, limes, danube = frontier()
+        rhine_s = river_part({"Rhine", "Rhein", "Rhin"}, RHEINBROHL, (8.86, 47.66))
+
+        def draw(t, lay, d, P):
+            for parts, t0, keep in (((LOWER_RHINE_NL, nederrijn, rhine), 1.8, 0.7), ((rhine_s,), 1.8, 0.0),
+                                    ((danube,), 2.5, 0.7), ((DANUBE_UP[2:] + danube[:1],), 2.5, 0.0)):
+                kk = ramp(t, t0, 0.6) * (1 - (1 - keep) * ramp(t, 3.6, 1.4))
+                for part in parts:
+                    sp = [P(*c) for c in part]
+                    d.line(sp, fill=ROMAN + (int(80 * kk),), width=int(12 * SS), joint="curve")
+                    d.line(sp, fill=ROMAN + (int(235 * kk),), width=int(4 * SS), joint="curve")
+            lp = ramp(t, 3.4, 2.3)
+            if lp > 0:
+                pts = path_upto([P(*c) for c in limes], lp)
+                d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+                d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            x, y = P(5.5, 49.6)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
+            for name, lon, lat, t0 in [("Rhein", 7.2, 51.3, 1.8), ("Donau", 12.9, 49.2, 2.5)]:
+                x, y = P(lon, lat)
+                put(lay, label(name, 30, ROMAN, F_ITAL, 0.08), x, y, ramp(t, t0, 0.5))
+            x, y = P(10.45, 49.4)
+            put(lay, label("LIMES", 36, ROMAN, F_ITAL, 0.3), x, y, ramp(t, 6.9, 0.5))
+            cartouche(lay, "9 n. Chr.", 1 - ramp(t, 3.3, 0.5))
+            cartouche(lay, "2. Jh. n. Chr.", ramp(t, 3.6, 0.5))
+        return dict(dur=8.6, roman=lambda t: ramp(t, 3.4, 2.0), roman9=lambda t: 1 - ramp(t, 3.4, 2.0), draw=draw,
+                    cam=Cam([(0.0, 9.5, 50.35, 13.0), (8.6, 9.45, 50.35, 12.3)]))
+
+    if mid in ("M2_04", "M2_05"):  # "300 to 400 miles deep" ... "30 to 40 miles"
+        rhine, nederrijn, limes, danube = frontier()
+        first = mid == "M2_04"
+
+        def radii(t):
+            if first:
+                r_in = 300 * ramp(t, 0.12, 0.75)
+                r_out = r_in + 100 * ramp(t, 1.05, 0.55)
+            else:
+                k = ramp(t, 2.9, 1.0)
+                r_in, r_out = 300 - 270 * k, 400 - 360 * k
+            return r_in, r_out
+
+        def draw(t, lay, d, P):
+            r_in, r_out = radii(t)
+            zo, zi = zone(V, r_out), zone(V, r_in)
+            fill_geom(lay, P, zo, ROMAN, 0.16)
+            fill_geom(lay, P, zi, ROMAN, 0.18)
+            outline_geom(d, P, zo, ROMAN + (200,), int(2.4 * SS), dash=True)
+            outline_geom(d, P, zi, ROMAN + (230,), int(2.6 * SS))
+            for part in (rhine, nederrijn, LOWER_RHINE_NL, danube):
+                d.line([P(*c) for c in part], fill=ROMAN + (170,), width=int(3.4 * SS), joint="curve")
+            pts = [P(*c) for c in limes]
+            d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+            d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            kz = 0.0 if first else ramp(t, 3.2, 1.0)
+            for (lon, lat), al in (((5.4, 49.75), 1 - kz), ((6.95, 50.02), kz)):
+                x, y = P(lon, lat)
+                put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, al)
+            if first:
+                a_big = ramp(t, 1.85, 0.5)
+            else:
+                a_big = 1 - ramp(t, 3.0, 0.4)
+            x, y = P(11.9, 52.9)
+            put(lay, label("300–400 Meilen", 50, (118, 22, 16), F_ITAL, 0.02), x, y, a_big)
+            put(lay, label("etwa 450–600 km", 30, (118, 22, 16), F_ITAL, 0.02), x, y + 50 * SS, a_big * ramp(t, 2.2, 0.5))
+            if not first:
+                a_small = ramp(t, 3.5, 0.5)
+                x, y = P(7.35, 51.35)
+                put(lay, label("30–40 Meilen", 44, (118, 22, 16), F_ITAL, 0.02), x, y, a_small)
+                put(lay, label("etwa 45–60 km", 28, (118, 22, 16), F_ITAL, 0.02), x, y + 44 * SS, a_small)
+                hx, hy = P(*HARZHORN)
+                pin(d, hx, hy, t, 5.72)
+                pulse(d, hx, hy, t, 7.0)
+                pulse(d, hx, hy, t, 8.3)
+                put(lay, label("HARZHORN", 40), hx + 24 * SS, hy - 18 * SS, ramp(t, 5.95, 0.4), "lb")
+        if first:
+            cam = Cam([(0.0, 9.6, 51.7, 14.4), (5.4, 9.6, 51.75, 13.8)])
+        else:
+            cam = Cam([(0.0, 9.6, 51.75, 13.8), (2.9, 9.6, 51.72, 13.5), (4.6, 9.45, 50.95, 7.8), (10.4, 9.5, 51.0, 7.3)])
+        return dict(dur=5.4 if first else 10.4, roman=lambda t: 1.0, draw=draw, cam=cam)
+
     raise SystemExit(f"unknown map {mid}")
 
 
@@ -494,14 +753,14 @@ class Renderer:
         cx, cy, cw = sc_["cam"].at(t)
         ch = cw * H / W
         wb = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
-        rk = sc_["roman"](t)
-        img = self.z9.view(wb, rk)
+        rks = {"9": sc_.get("roman9", lambda t: 0.0)(t), "235": sc_["roman"](t)}
+        img = self.z9.view(wb, rks)
         # sharper relief when close in and inside the z10 layer
         b10 = self.z10.wbox()
         inside = wb[0] >= b10[0] and wb[1] >= b10[1] and wb[2] <= b10[2] and wb[3] <= b10[3]
         k10 = ease((2300 - cw) / 700) if inside else 0
         if k10 > 0:
-            img = Image.blend(img, self.z10.view(wb, 0), k10)
+            img = Image.blend(img, self.z10.view(wb, {}), k10)
         a = np.asarray(img, np.float32) * self.tex
         img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
         s = W * SS / cw
