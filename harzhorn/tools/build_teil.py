@@ -12,7 +12,7 @@ Everything is handed to montage.py (Ken Burns, crossfades, grade, overlays, soun
 """
 import json, os, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageOps, ImageEnhance
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageOps, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -95,20 +95,40 @@ def colour_frame(photo, out):
     bg.save(out, quality=95)
 
 
+def blur_shape(draw, b):
+    """Draw one blur shape into a mask; return its blur radius."""
+    if isinstance(b, dict):
+        if "poly" in b:
+            draw.polygon([tuple(p) for p in b["poly"]], fill=255)
+        elif "ring" in b:  # [cx, cy, outer, inner] or [cx, cy, outer_x, outer_y, inner_x, inner_y]
+            r = b["ring"]
+            cx, cy = r[0], r[1]
+            ox, oy, ix, iy = (r[2], r[2], r[3], r[3]) if len(r) == 4 else r[2:6]
+            draw.ellipse((cx - ox, cy - oy, cx + ox, cy + oy), fill=255)
+            draw.ellipse((cx - ix, cy - iy, cx + ix, cy + iy), fill=0)
+        return b.get("r", 10)
+    x0, y0, x1, y1 = b[:4]
+    draw.rounded_rectangle((x0, y0, x1, y1), radius=min(8, (y1 - y0) // 3), fill=255)
+    return b[4] if len(b) > 4 else 10
+
+
 def cleaned_leonardo(src, boxes, out):
+    """Hide stray lettering. Each entry, in source pixels, is [x0, y0, x1, y1(, radius)],
+    {"poly": [[x, y], ...], "r": radius} or {"ring": [...], "r": radius}; {"keep": [[x, y], ...]}
+    marks an area that stays sharp. All edges are soft, so no hard shape shows."""
     im = Image.open(src).convert("RGB")
-    # boxes in source pixels: [x0, y0, x1, y1] or [x0, y0, x1, y1, radius];
-    # soft-edged so no hard rectangle shows
-    by_radius = {}
+    keep = Image.new("L", im.size, 0)
+    masks = {}
     for b in boxes:
-        by_radius.setdefault(b[4] if len(b) > 4 else 10, []).append(b[:4])
-    for radius, rects in by_radius.items():
-        soft = im.filter(ImageFilter.GaussianBlur(radius))
-        mask = Image.new("L", im.size, 0)
-        draw = ImageDraw.Draw(mask)
-        for x0, y0, x1, y1 in rects:
-            draw.rounded_rectangle((x0, y0, x1, y1), radius=min(8, (y1 - y0) // 3), fill=255)
-        im = Image.composite(soft, im, mask.filter(ImageFilter.GaussianBlur(3)))
+        if isinstance(b, dict) and "keep" in b:
+            ImageDraw.Draw(keep).polygon([tuple(p) for p in b["keep"]], fill=255)
+            continue
+        shape = Image.new("L", im.size, 0)
+        radius = blur_shape(ImageDraw.Draw(shape), b)
+        masks[radius] = ImageChops.lighter(masks[radius], shape) if radius in masks else shape
+    for radius, mask in masks.items():
+        mask = ImageChops.subtract(mask, keep).filter(ImageFilter.GaussianBlur(3))
+        im = Image.composite(im.filter(ImageFilter.GaussianBlur(radius)), im, mask)
     hsv = np.asarray(im.convert("HSV"), np.float32)
     if hsv[..., 1].mean() < 18:  # a black-and-white Leonardo image: give it the cold night toning
         im = ImageOps.colorize(im.convert("L"), black=(8, 12, 16), mid=(104, 112, 116), white=(236, 230, 214))
