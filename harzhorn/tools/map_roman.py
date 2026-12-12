@@ -181,7 +181,8 @@ class Layer:
         from scipy.ndimage import gaussian_filter
         cell = 190.0 / self.s
         landf = self.landf()
-        z = gaussian_filter(np.maximum(dem, 0), 1.0 * self.s) * 3.0
+        sig, ex = (1.0 * self.s, 3.0) if self.z <= 10 else (1.2, 2.4)  # local layers keep small hills
+        z = gaussian_filter(np.maximum(dem, 0), sig) * ex
         gy, gx = np.gradient(z, cell)
         slope = np.arctan(np.hypot(gx, gy))
         aspect = np.arctan2(-gx, gy)
@@ -508,7 +509,13 @@ class Cam:
 
 
 # ---------------------------------------------------------------- scenes
-HARZHORN = (10.08, 51.80)
+HARZHORN = (10.10, 51.832)   # the find area on the ridge between Vogelberg and Harzhorn summit
+# hills and find areas georeferenced from "Harzhorn Lage der Fundbereiche.jpg" (Hartmann Linge, CC0) + relief
+VOGELBERG, HARZHORN_TOP, KAHLBERG = (10.0846, 51.8310), (10.1073, 51.8327), (10.0569, 51.8117)
+FIND_AREAS = [((10.0894, 51.8329), 1.75, 0.42), ((10.0816, 51.8145), 0.78, 0.45)]  # centre, half axes in km
+# Teil 3 map timings (seconds from the start of the shot); re-timed when the narration changes
+M3_01_T = dict(zoom=1.7, areas=1.0, km=1.3, hundreds=2.4, thousand=4.2, dur=8.3)
+M3_02_T = dict(years=1.3, varus=3.4, heer=4.1, mitten=6.8, limes=9.3, dur=12.2)
 KALKRIESE = (8.13, 52.41)
 
 
@@ -727,6 +734,156 @@ def scene(mid, V):
             cam = Cam([(0.0, 9.6, 51.75, 13.8), (2.9, 9.6, 51.72, 13.5), (4.6, 9.45, 50.95, 7.8), (10.4, 9.5, 51.0, 7.3)])
         return dict(dur=5.4 if first else 10.4, roman=lambda t: 1.0, draw=draw, cam=cam)
 
+    if mid == "M3_02":  # "more than 200 years after the Varus battle ... far behind the Limes"
+        rhine, nederrijn, limes, danube = frontier()
+        T = M3_02_T
+        LB = (8.89, 50.46)  # nearest point of the Limes to the Harzhorn (about 170 km)
+
+        def draw(t, lay, d, P):
+            for part in (rhine, nederrijn, LOWER_RHINE_NL, danube):
+                d.line([P(*c) for c in part], fill=ROMAN + (150,), width=int(3.2 * SS), joint="curve")
+            pts = [P(*c) for c in limes]
+            g = ramp(t, T["limes"], 0.5) * (0.75 + 0.25 * math.sin((t - T["limes"]) * 5.0))
+            if g > 0:
+                d.line(pts, fill=(235, 120, 90, int(90 * g)), width=int(20 * SS), joint="curve")
+            d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+            d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            x, y = P(6.35, 49.95)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
+            # timeline, top centre: 9 ... 235
+            k = ramp(t, T["years"], 1.3)
+            ta = ramp(t, T["years"] - 0.4, 0.4) * (1 - 0.55 * ramp(t, T["mitten"], 0.8))
+            if ta > 0:
+                x0, x1, yy = 1180 * SS, 1700 * SS, 962 * SS
+                band = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+                ImageDraw.Draw(band).rounded_rectangle([x0 - 150 * SS, yy - 62 * SS, x1 + 150 * SS, yy + 52 * SS],
+                                                       radius=18 * SS, fill=PAPER + (int(150 * ta),))
+                lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(10 * SS)))
+                a = int(255 * ta)
+                d.line([(x0, yy), (x0 + (x1 - x0) * k, yy)], fill=ROMAN + (a,), width=int(4 * SS))
+                for xx, on in ((x0, 1.0), (x1, ramp(t, T["years"] + 1.1, 0.3))):
+                    r = 7 * SS
+                    if on > 0:
+                        d.ellipse([xx - r, yy - r, xx + r, yy + r], fill=ROMAN + (int(a * on),), outline=PAPER + (a,),
+                                  width=int(2 * SS))
+                put(lay, label("9 n. Chr.", 30, INK, F_ITAL, 0.03), x0, yy + 16 * SS, ta, "mt")
+                put(lay, label("235 n. Chr.", 30, INK, F_ITAL, 0.03), x1, yy + 16 * SS,
+                    ta * ramp(t, T["years"] + 1.1, 0.4), "mt")
+                put(lay, label("mehr als 200 Jahre", 32, (118, 22, 16), F_ITAL, 0.02), (x0 + x1) / 2, yy - 14 * SS,
+                    ta * ramp(t, T["years"] + 0.6, 0.5), "mb")
+            # AD 9
+            kx, ky = P(*KALKRIESE)
+            sa = ramp(t, T["varus"], 0.4)
+            swords(d, kx, ky, 26 * SS, sa)
+            put(lay, label("VARUSSCHLACHT", 28), kx, ky - 34 * SS, sa, "mb")
+            put(lay, label("9 n. Chr.", 28, RED, F_ITAL, 0.04), kx + 34 * SS, ky, ramp(t, T["varus"] + 0.25, 0.4), "lm")
+            # AD 235
+            hx, hy = P(*HARZHORN)
+            pin(d, hx, hy, t, T["heer"])
+            pulse(d, hx, hy, t, T["mitten"] + 0.3)
+            put(lay, label("HARZHORN", 36), hx + 24 * SS, hy - 16 * SS, ramp(t, T["heer"] + 0.2, 0.4), "lb")
+            put(lay, label("235 n. Chr.", 30, RED, F_ITAL, 0.04), hx + 26 * SS, hy + 10 * SS,
+                ramp(t, T["heer"] + 0.45, 0.4), "lt")
+            put(lay, label("ein großes römisches Heer", 28, (118, 22, 16), F_ITAL, 0.02), hx + 26 * SS, hy + 50 * SS,
+                ramp(t, T["heer"] + 1.0, 0.5), "lt")
+            x, y = P(12.2, 52.45)
+            put(lay, label("GERMANIEN", 50, INK, F_CAPS, 0.3), x, y, ramp(t, T["mitten"], 0.7))
+            # far behind the Limes
+            kd = ramp(t, T["limes"] + 0.2, 0.9)
+            if kd > 0:
+                a0, a1 = P(*LB), P(*HARZHORN)
+                end = (a0[0] + (a1[0] - a0[0]) * kd, a0[1] + (a1[1] - a0[1]) * kd)
+                dashed(d, [a0, end], INK + (230,), int(3 * SS), dash=12, gap=8)
+                r = 6 * SS
+                d.ellipse([a0[0] - r, a0[1] - r, a0[0] + r, a0[1] + r], fill=INK + (230,))
+            mx, my = P((LB[0] + HARZHORN[0]) / 2, (LB[1] + HARZHORN[1]) / 2)
+            put(lay, label("rund 170 km", 32, INK, F_ITAL, 0.02), mx - 18 * SS, my, ramp(t, T["limes"] + 0.8, 0.5), "rm")
+            x, y = P(8.0, 50.05)
+            put(lay, label("LIMES", 34, ROMAN, F_ITAL, 0.3), x, y, ramp(t, T["limes"], 0.5))
+        return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw,
+                    cam=Cam([(0.0, 9.3, 51.4, 10.4), (T["mitten"], 9.3, 51.35, 9.7), (T["dur"], 9.2, 51.2, 8.7)]))
+
+    if mid == "M3_01":  # "over several kilometres hundreds, later well over a thousand finds"
+        T = M3_01_T
+        rng = np.random.default_rng(7)
+        kx = 1 / (111.32 * math.cos(math.radians(51.83)))
+        ky = 1 / 111.2
+        finds = []
+        for (c, ax, ay), n in zip(FIND_AREAS, (820, 300)):
+            while n > 0:
+                u, v = rng.normal(0, 0.45, 2)
+                if u * u + v * v > 1:
+                    continue
+                finds.append((c[0] + u * ax * kx, c[1] + v * ay * ky))
+                n -= 1
+        for _ in range(60):  # a thin scatter between the two areas
+            f = rng.random()
+            finds.append((10.078 + f * 0.012 + rng.normal(0, 0.003), 51.818 + f * 0.012 + rng.normal(0, 0.0012)))
+        order = rng.permutation(len(finds))
+        finds = [finds[i] for i in order]
+        N = len(finds)
+
+        def shown(t):  # number of finds on the map at time t
+            return int(350 * ramp(t, T["hundreds"] - 0.5, 1.2) + (N - 350) * ramp(t, T["thousand"] - 0.9, 1.5))
+
+        def ellipse_pts(c, ax, ay):
+            return [(c[0] + ax * kx * math.cos(a), c[1] + ay * ky * math.sin(a))
+                    for a in np.linspace(0, 2 * math.pi, 90)]
+
+        def draw(t, lay, d, P):
+            zk = ramp(t, 0.7, 0.8)
+            hx, hy = P(*HARZHORN)
+            put(lay, label("HARZHORN", 40), hx, hy - 30 * SS, 1 - zk, "mb")
+            pin(d, hx, hy, t + 5, 0) if zk < 0.5 else None
+            ka = ramp(t, T["areas"], 0.8)
+            for c, ax, ay in FIND_AREAS:
+                pts = [P(*q) for q in ellipse_pts(c, ax, ay)]
+                if ka > 0:
+                    dashed(d, path_upto(pts, ka), (118, 22, 16, 210), int(2.4 * SS), dash=10, gap=7)
+            n = shown(t)
+            for i in range(n):
+                fx, fy = P(*finds[i])
+                r = 2.6 * SS
+                d.ellipse([fx - r, fy - r, fx + r, fy + r], fill=(130, 28, 20, 225))
+            top = FIND_AREAS[0][0][1] + FIND_AREAS[0][2] * ky
+            for name, (lon, lat), lab in (("Vogelberg", VOGELBERG, (VOGELBERG[0] - 0.004, top + 0.0012)),
+                                          ("Harzhorn", HARZHORN_TOP, (HARZHORN_TOP[0] + 0.003, top + 0.0012)),
+                                          ("Kahlberg", KAHLBERG, (KAHLBERG[0], KAHLBERG[1] - 0.0016))):
+                x, y = P(*lab)
+                put(lay, label(name, 32, INK, F_ITAL, 0.03), x, y, ramp(t, T["areas"] + 0.3, 0.5),
+                    "mb" if name != "Kahlberg" else "mt")
+                x, y = P(lon, lat)
+                tri = 7 * SS
+                a = int(220 * ramp(t, T["areas"] + 0.3, 0.5))
+                d.polygon([(x, y - tri), (x - tri, y + tri * 0.7), (x + tri, y + tri * 0.7)], fill=INK + (a,))
+            # scale bar, bottom left
+            sa = ramp(t, T["km"], 0.5)
+            if sa > 0:
+                a0, a1 = P(10.0, 51.8), P(10.0 + kx, 51.8)
+                L = a1[0] - a0[0]
+                bx, by = 110 * SS, 990 * SS
+                a = int(240 * sa)
+                d.line([(bx, by), (bx + L, by)], fill=INK + (a,), width=int(4 * SS))
+                for xx in (bx, bx + L):
+                    d.line([(xx, by - 9 * SS), (xx, by + 9 * SS)], fill=INK + (a,), width=int(3 * SS))
+                put(lay, label("1 km", 28, INK, F_ITAL, 0.03), bx + L / 2, by - 12 * SS, sa, "mb")
+            put(lay, label("Fundbereiche (vereinfacht)", 24, (118, 22, 16), F_ITAL, 0.02), 110 * SS, 1030 * SS,
+                ramp(t, T["areas"] + 0.5, 0.5), "lm")
+            # counter, top right
+            ca = ramp(t, T["hundreds"] - 0.6, 0.4)
+            if ca > 0:
+                cnt = int(round(1000 * min(1.0, n / (N - 30)), -1)) if n else 0
+                txt = "über 1000" if t >= T["thousand"] + 0.6 else f"{cnt}"
+                band = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+                ImageDraw.Draw(band).rounded_rectangle([1420 * SS, 60 * SS, 1840 * SS, 220 * SS], radius=18 * SS,
+                                                       fill=PAPER + (int(160 * ca),))
+                lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(10 * SS)))
+                put(lay, label(txt, 64, (118, 22, 16), F_BOLD, 0.02), 1630 * SS, 132 * SS, ca)
+                put(lay, label("Fundstücke", 32, INK, F_ITAL, 0.03), 1630 * SS, 190 * SS, ca)
+        return dict(dur=T["dur"], roman=lambda t: 0.0, draw=draw,
+                    cam=Cam([(0.0, 10.07, 51.818, 0.24), (T["zoom"], 10.085, 51.824, 0.135),
+                             (T["dur"], 10.086, 51.824, 0.126)]))
+
     raise SystemExit(f"unknown map {mid}")
 
 
@@ -750,6 +907,10 @@ class Renderer:
         os.makedirs(BUILD, exist_ok=True)
         self.z9 = Layer("z9", roman=True)
         self.z10 = Layer("z10", roman=False)
+        # optional close-up layers around the battlefield, used when the camera is narrower than the given
+        # width in world pixels (fetch_dem.py ... 13 9.90 10.25 51.70 51.90 / 15 10.00 10.17 51.785 51.865)
+        self.local = [(Layer(n, roman=False), full, soft) for n, full, soft in (("z13_harz", 140, 50), ("z15_harz", 55, 20))
+                      if os.path.exists(os.path.join(ROOT, "geo", f"dem_{n}.npz"))]
         self.vec = Vec()
         self.tex = paper_texture()
 
@@ -765,6 +926,12 @@ class Renderer:
         k10 = ease((2300 - cw) / 700) if inside else 0
         if k10 > 0:
             img = Image.blend(img, self.z10.view(wb, {}), k10)
+        for lyr, full, soft in self.local:
+            b = lyr.wbox()
+            inside = wb[0] >= b[0] and wb[1] >= b[1] and wb[2] <= b[2] and wb[3] <= b[3]
+            k = ease((full + soft - cw) / soft) if inside else 0
+            if k > 0:
+                img = Image.blend(img, lyr.view(wb, {}), k)
         a = np.asarray(img, np.float32) * self.tex
         img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
         s = W * SS / cw
@@ -775,12 +942,14 @@ class Renderer:
 
         lay = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        for ln in self.vec.coast:
-            d.line([P(*c) for c in ln], fill=(88, 70, 50, 200), width=int(1.8 * SS), joint="curve")
-        for ln in self.vec.lakes:
-            d.line([P(*c) for c in ln], fill=(88, 90, 82, 160), width=int(1.2 * SS))
-        for ln, wd in self.vec.rivers:
-            d.line([P(*c) for c in ln], fill=RIVER + (235,), width=int(wd * SS), joint="curve")
+        rk = ease((cw - 80) / 100)  # Natural Earth lines are too coarse for close-ups: fade them out
+        if rk > 0:
+            for ln in self.vec.coast:
+                d.line([P(*c) for c in ln], fill=(88, 70, 50, int(200 * rk)), width=int(1.8 * SS), joint="curve")
+            for ln in self.vec.lakes:
+                d.line([P(*c) for c in ln], fill=(88, 90, 82, int(160 * rk)), width=int(1.2 * SS))
+            for ln, wd in self.vec.rivers:
+                d.line([P(*c) for c in ln], fill=RIVER + (int(235 * rk),), width=int(wd * SS), joint="curve")
         sc_["draw"](t, lay, d, P)
         lay = lay.resize((W, H), Image.LANCZOS)
         return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")

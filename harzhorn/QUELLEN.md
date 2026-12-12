@@ -7,11 +7,20 @@
 | A2_01 | [Otto Albert Koch Varusschlacht 1909.jpg](https://commons.wikimedia.org/wiki/File:Otto_Albert_Koch_Varusschlacht_1909.jpg) | Otto Albert Koch (Gemälde, 1909) | gemeinfrei |
 | A2_02 | [Statue-Augustus.jpg](https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg) | Till Niermann (Foto) | gemeinfrei |
 | A2_03 | [Historia Augusta, Vaticanus Palatinus lat. 899.jpg](https://commons.wikimedia.org/wiki/File:Historia_Augusta,_Vaticanus_Palatinus_lat._899.jpg) | Handschrift, 9. Jh. | gemeinfrei |
+| A3_01 | [Harzhorn-Ereignis Hipposandale (NLD).jpg](https://commons.wikimedia.org/wiki/File:Harzhorn-Ereignis_Hipposandale_(NLD).jpg) | Thorsten Schwarz, NLD | CC BY-SA 3.0 de |
+| A3_02 | [Harzhorn-Ereignis Sondenprospektion 2008 (NLD).jpg](https://commons.wikimedia.org/wiki/File:Harzhorn-Ereignis_Sondenprospektion_2008_(NLD).jpg) | Christa Fuchs, NLD | CC BY-SA 3.0 de |
+| A3_03 | [Harzhorn Fund Lanze Speerspitze.jpg](https://commons.wikimedia.org/wiki/File:Harzhorn_Fund_Lanze_Speerspitze.jpg) | Axel Hindemith | CC BY 3.0 |
+| A3_04 | [Harzhorn Fund Wagenteil.jpg](https://commons.wikimedia.org/wiki/File:Harzhorn_Fund_Wagenteil.jpg) | Axel Hindemith | CC BY 3.0 |
+| A3_05 | = A2_01 (Koch, Varusschlacht, 1909) | Otto Albert Koch | gemeinfrei |
+| A3_06 | [Silver Denarius of Severus Alexander.jpg](https://commons.wikimedia.org/wiki/File:Silver_Denarius_of_Severus_Alexander.jpg) | American Numismatic Society | CC0 |
+| A3_07 | [Alexander Severus Musei Capitolini MC471.jpg](https://commons.wikimedia.org/wiki/File:Alexander_Severus_Musei_Capitolini_MC471.jpg) | Büste, 222–235 n. Chr. | gemeinfrei |
 
 ## Karten
 - Grenzen, Flüsse, Seen: Natural Earth 10m (Public Domain)
 - Höhendaten: Terrain Tiles (Mapzen / AWS Open Data), u. a. EU-DEM (Copernicus, EU) und SRTM (NASA/USGS)
 - Limes-Verlauf: Kastelle und Wendepunkte des Obergermanisch-Raetischen Limes, von Hand gesetzt (vereinfacht)
+- Teil 3 (M3_01): Nahkarte mit Terrain Tiles z13/z15; Fundbereiche Harzhorn und Kahlberg nach [Harzhorn Lage der Fundbereiche.jpg](https://commons.wikimedia.org/wiki/File:Harzhorn_Lage_der_Fundbereiche.jpg) (Hartmann Linge, CC0), Punkte schematisch
+- Teil 3 (M3_02): Abstand Harzhorn – nächster Limes-Punkt (Wetterau) rund 170 km Luftlinie, aus der Kartengeometrie berechnet
 - Teil 2: Saale und obere Donau von Hand gesetzt; Germanicus-Routen schematisch; Zonen „30–40“ / „300–400 Meilen“ = Abstand von der Reichsgrenze um 235 (1 röm. Meile = 1,48 km)
 
 ## Kandidaten für spätere Teile (Wikimedia Commons, geprüft)

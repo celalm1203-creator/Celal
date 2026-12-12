@@ -1,0 +1,226 @@
+{
+ "teil": 3,
+ "audio": "assets/Teil3.mp3",
+ "insert_pauses": [],
+ "tail": 2.8,
+ "overlays": [
+  {
+   "type": "number",
+   "start": 0.45,
+   "end": 3.45,
+   "title": "2008",
+   "sub": "LANDKREIS NORTHEIM"
+  },
+  {
+   "type": "lower",
+   "start": 54.5,
+   "end": 56.95,
+   "title": "SEVERUS ALEXANDER",
+   "sub": "römischer Kaiser 222–235"
+  },
+  {
+   "type": "number",
+   "start": 63.3,
+   "end": 66.25,
+   "title": "235 n. Chr.",
+   "sub": "DIE SCHLACHT AM HARZHORN"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 43.3,
+   "vol": 0.3
+  },
+  {
+   "kind": "sound/detector_beep.wav",
+   "at": 17.3,
+   "vol": 0.22
+  }
+ ],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil3.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L3_01",
+   "start": 0.0,
+   "end": 3.6,
+   "move": "in:0.5:0.55"
+  },
+  {
+   "id": "L3_02",
+   "start": 3.6,
+   "end": 7.05,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L3_03",
+   "start": 7.05,
+   "end": 9.25,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "A3_01",
+   "start": 9.25,
+   "end": 12.0,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Hipposandale vom Harzhorn · Foto: Thorsten Schwarz, NLD / Wikimedia Commons / CC BY-SA 3.0 de"
+  },
+  {
+   "id": "L3_04",
+   "start": 12.0,
+   "end": 16.7,
+   "move": "in:0.5:0.65"
+  },
+  {
+   "id": "A3_02",
+   "start": 16.7,
+   "end": 19.15,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Prospektion mit Metallsonden am Harzhorn, 2008 · Foto: Christa Fuchs, NLD / Wikimedia Commons / CC BY-SA 3.0 de"
+  },
+  {
+   "id": "L3_05",
+   "start": 19.15,
+   "end": 21.85,
+   "move": "right"
+  },
+  {
+   "id": "M3_01",
+   "start": 21.85,
+   "end": 29.55
+  },
+  {
+   "id": "L3_06",
+   "start": 29.55,
+   "end": 31.25,
+   "move": "in:0.5:0.6",
+   "xf": 0.3
+  },
+  {
+   "id": "A3_03",
+   "start": 31.25,
+   "end": 32.55,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Speerspitzen vom Harzhorn · Foto: Axel Hindemith / Wikimedia Commons / CC BY 3.0",
+   "xf": 0.3
+  },
+  {
+   "id": "L3_07",
+   "start": 32.55,
+   "end": 34.2,
+   "move": "in:0.5:0.55",
+   "xf": 0.3
+  },
+  {
+   "id": "L3_08",
+   "start": 34.2,
+   "end": 36.0,
+   "move": "left",
+   "xf": 0.3
+  },
+  {
+   "id": "A3_04",
+   "start": 36.0,
+   "end": 37.15,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Zügelführung eines römischen Wagens, Harzhorn · Foto: Axel Hindemith / Wikimedia Commons / CC BY 3.0",
+   "xf": 0.3
+  },
+  {
+   "id": "L3_09",
+   "start": 37.15,
+   "end": 38.05,
+   "move": "in:0.5:0.5",
+   "xf": 0.3
+  },
+  {
+   "id": "L3_10",
+   "start": 38.05,
+   "end": 40.55,
+   "move": "in:0.5:0.5",
+   "xf": 0.3
+  },
+  {
+   "id": "L3_11",
+   "start": 40.55,
+   "end": 42.0,
+   "move": "soft"
+  },
+  {
+   "id": "L3_12",
+   "start": 42.0,
+   "end": 43.75,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L3_13",
+   "start": 43.75,
+   "end": 47.65,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "A3_05",
+   "start": 47.65,
+   "end": 50.0,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Gemälde: Otto Albert Koch, Varusschlacht (1909) / gemeinfrei",
+   "src": "assets/teil2/A2_01.jpg"
+  },
+  {
+   "id": "L3_14",
+   "start": 50.0,
+   "end": 51.65,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "A3_06",
+   "start": 51.65,
+   "end": 54.3,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Denar des Severus Alexander · American Numismatic Society / Wikimedia Commons / CC0"
+  },
+  {
+   "id": "A3_07",
+   "start": 54.3,
+   "end": 57.0,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Severus Alexander, Kapitolinische Museen, Rom / Wikimedia Commons / gemeinfrei"
+  },
+  {
+   "id": "L3_15",
+   "start": 57.0,
+   "end": 62.3,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L3_16",
+   "start": 62.3,
+   "end": 66.3,
+   "move": "soft"
+  },
+  {
+   "id": "M3_02",
+   "start": 66.3,
+   "end": 77.7
+  },
+  {
+   "id": "L3_17",
+   "start": 77.7,
+   "end": 82.36,
+   "move": "softout"
+  }
+ ]
+}

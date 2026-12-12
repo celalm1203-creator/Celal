@@ -16,6 +16,13 @@
 - Teil 2 (92 s): səs yoxlanıb, xəta yoxdur. 23 kadr: 15 Leonardo (BILDER_TEIL2.md), 5 xəritə, 3 arxiv
   (Koch 1909, Augustus Prima Porta, Historia Augusta Vat. Pal. lat. 899). Xəritələrdə 9-cu il üçün ayrıca
   Roma rəngi var (`RINGS["9"]`), M2_04/M2_05: Limesdən 300–400 / 30–40 mil zonası (`zone()`).
+- **Limes tələffüzü (12.12.2026):** ElevenLabs „Limes“ sözünü ingiliscə „Laims“ kimi oxuyur (Teil 2 və Teil 3, formantlarla
+  yoxlanıb: sait /aɪ/, „weit/Zeit“ ilə eyni). `script_tts/` faylında artıq „Liemes“ yazılıb (Teil 2, 3, 4).
+  Teil 2: bir cümlə, Teil 3: son abzas yenidən səsləndirilməlidir; yeni klip gələndə həmin yerə yapışdırılır.
+- Teil 3 (83 s): 26 kadr: 17 Leonardo (BILDER_TEIL3.md), 7 arxiv (A3_05 = A2_01, plan faylında `src`), 2 xəritə.
+  M3_01: Harzhorn yaxın xəritəsi (z13/z15 relyef, `geo/dem_z13_harz.npz`, `geo/dem_z15_harz.npz`), tapıntı sahələri
+  CC0 xəritədən. M3_02: Kalkriese → Harzhorn, Limesdən rund 170 km. Xəritə vaxtları `M3_01_T` / `M3_02_T`.
+  Sürətli tapıntı montajında `xf: 0.3` (qısa keçid).
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
 ## Əmrlər
@@ -26,4 +33,8 @@ python3 tools/map_roman.py M1_01 M1_02 M1_03
 python3 tools/build_teil.py plan/teil1_shots.json out/teil1.mp4
 python3 tools/map_roman.py M2_01 M2_02 M2_03 M2_04 M2_05
 python3 tools/build_teil.py plan/teil2_shots.json out/teil2.mp4
+python3 tools/fetch_dem.py <cache> geo/dem_z13_harz.npz 13 9.90 10.25 51.70 51.90
+python3 tools/fetch_dem.py <cache> geo/dem_z15_harz.npz 15 10.00 10.17 51.785 51.865
+python3 tools/map_roman.py M3_01 M3_02
+python3 tools/build_teil.py plan/teil3_shots.json out/teil3.mp4
 ```
