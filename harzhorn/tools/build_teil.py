@@ -97,9 +97,18 @@ def colour_frame(photo, out):
 
 def cleaned_leonardo(src, boxes, out):
     im = Image.open(src).convert("RGB")
-    for x0, y0, x1, y1 in boxes:  # boxes in source pixels
-        region = im.crop((x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(9))
-        im.paste(region, (x0, y0))
+    # boxes in source pixels: [x0, y0, x1, y1] or [x0, y0, x1, y1, radius];
+    # soft-edged so no hard rectangle shows
+    by_radius = {}
+    for b in boxes:
+        by_radius.setdefault(b[4] if len(b) > 4 else 10, []).append(b[:4])
+    for radius, rects in by_radius.items():
+        soft = im.filter(ImageFilter.GaussianBlur(radius))
+        mask = Image.new("L", im.size, 0)
+        draw = ImageDraw.Draw(mask)
+        for x0, y0, x1, y1 in rects:
+            draw.rounded_rectangle((x0, y0, x1, y1), radius=min(8, (y1 - y0) // 3), fill=255)
+        im = Image.composite(soft, im, mask.filter(ImageFilter.GaussianBlur(3)))
     hsv = np.asarray(im.convert("HSV"), np.float32)
     if hsv[..., 1].mean() < 18:  # a black-and-white Leonardo image: give it the cold night toning
         im = ImageOps.colorize(im.convert("L"), black=(8, 12, 16), mid=(104, 112, 116), white=(236, 230, 214))
