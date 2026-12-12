@@ -12,6 +12,11 @@
   ilk tapıntı 2000-ci ildə (2008 yox), forumdakı foto 2008-də; Varusdan sonra Germanicusun yürüşləri (Teil 1, 2, 5);
   Limes sonradan tikilib (Teil 2); Maximinus imperator kimi Romaya heç getməyib (Teil 4); „fast achtzehnhundert Jahre“.
   Teil1.mp3 yeni mətnlə yenidən səsləndirilib (81 s), transkripsiya mətnlə tam üst-üstə düşür.
+- Teil 1 hazırdır (out/teil1.mp4, 84.5 s), bütün 21 Leonardo şəkli gəlib.
+- Teil 2 (92 s): səs yoxlanıb, xəta yoxdur. 23 kadr: 15 Leonardo (BILDER_TEIL2.md), 5 xəritə, 3 arxiv
+  (Koch 1909, Augustus Prima Porta, Historia Augusta Vat. Pal. lat. 899). Xəritələrdə 9-cu il üçün ayrıca
+  Roma rəngi var (`RINGS["9"]`), M2_04/M2_05: Limesdən 300–400 / 30–40 mil zonası (`zone()`).
+- Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
 ## Əmrlər
 ```
@@ -19,4 +24,6 @@ HF_HUB_DISABLE_XET=1 python3 tools/whisper_words.py assets/Teil1.mp3 plan/teil1_
 python3 tools/phrase_times.py script_tts/teil1.txt plan/teil1_whisper.json plan/teil1_phrases.json
 python3 tools/map_roman.py M1_01 M1_02 M1_03
 python3 tools/build_teil.py plan/teil1_shots.json out/teil1.mp4
+python3 tools/map_roman.py M2_01 M2_02 M2_03 M2_04 M2_05
+python3 tools/build_teil.py plan/teil2_shots.json out/teil2.mp4
 ```

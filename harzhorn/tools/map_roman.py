@@ -437,8 +437,12 @@ def fill_geom(lay, P, geom, color, alpha, hatch=0):
 
 
 def outline_geom(d, P, geom, color, width, dash=False):
+    if geom.is_empty:
+        return
     for p in polys(geom):
         pts = [P(*c) for c in p.exterior.coords]
+        if len(pts) < 2:
+            continue
         if dash:
             dashed(d, pts, color, width)
         else:
@@ -632,7 +636,7 @@ def scene(mid, V):
             swords(d, kx, ky, 24 * SS, 0.55)
             for i, r in enumerate(routes):
                 arrow(d, [P(*c) for c in r], ramp(t, 1.0 + 0.45 * i, 1.6), ROMAN, 15 * SS)
-            x, y = P(5.0, 49.9)
+            x, y = P(5.25, 50.4)
             put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
             for name, lon, lat in [("Rhein", 7.25, 50.95), ("Elbe", 12.4, 52.75), ("Weser", 9.55, 52.75)]:
                 x, y = P(lon, lat)
