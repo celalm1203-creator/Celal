@@ -187,7 +187,7 @@ def main():
             end = shift(s["end"]) + plan.get("tail", 0.4)
         if until is not None and start >= until:
             break
-        src = find_src(teil, sid)
+        src = os.path.join(ROOT, s["src"]) if s.get("src") else find_src(teil, sid)
         if kind == "M" and os.path.exists(os.path.join(ROOT, "maps", f"{sid}.mp4")):
             img, move = os.path.join(ROOT, "maps", f"{sid}.mp4"), "in"
         elif src is None:
@@ -200,6 +200,8 @@ def main():
             img, move = os.path.join(build, f"{sid}.jpg"), s["move"]
             cleaned_leonardo(src, s.get("blur", []), img)
         shots.append({"img": img, "start": round(start, 3), "end": round(end, 3), "move": move})
+        if "xf" in s:
+            shots[-1]["xf"] = s["xf"]
     if until is not None:
         shots[-1]["end"] = min(shots[-1]["end"], until)
     total_end = shots[-1]["end"]

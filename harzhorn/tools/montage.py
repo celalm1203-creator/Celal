@@ -5,7 +5,8 @@ Usage: python3 montage.py <plan.json> <output.mp4>
 
 plan.json keys:
   audio, audio_start, audio_end
-  shots:    [{img, start, end, move}]   moves: in | out | left | right | in:<fx>:<fy>
+  shots:    [{img, start, end, move, xf}]   xf: crossfade into this shot (default 0.6)
+            moves: in | out | left | right | in:<fx>:<fy>
   overlays: [{type: lower|number|title|chapter, start, end, title, sub, top}]
   ambience: [{type: wind|fire, start, end}]
   sfx:      [{kind: boom|whoosh, at, vol}]
@@ -196,10 +197,11 @@ def main(plan_path, out):
     shots = plan["shots"]
     tmp = tempfile.mkdtemp(prefix="montage_")
 
+    xfs = [s.get("xf", XF) for s in shots]  # xf of shot i = transition into shot i
     clips = []
     for i, s in enumerate(shots):
         last = i == len(shots) - 1
-        dur = (s["end"] - s["start"]) + (0 if last else XF)
+        dur = (s["end"] - s["start"]) + (0 if last else xfs[i + 1])
         n = round(dur * FPS)
         src = os.path.join(base, s["img"])
         clip = os.path.join(tmp, f"c{i:03d}.mp4")
@@ -226,8 +228,8 @@ def main(plan_path, out):
         inputs += ["-i", c]
     prev, offset = "0:v", 0.0
     for i in range(1, len(clips)):
-        offset += clips[i - 1][1] - XF
-        fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={XF}:offset={offset:.3f}[x{i}]")
+        offset += clips[i - 1][1] - xfs[i]
+        fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={xfs[i]}:offset={offset:.3f}[x{i}]")
         prev = f"x{i}"
 
     # grade: contrast, slight warmth, subtle projector flicker, vignette, grain
