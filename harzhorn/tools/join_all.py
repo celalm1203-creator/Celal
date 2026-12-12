@@ -30,7 +30,7 @@ def main():
     graph = ";".join(fc)
     # pass 1: measure loudness of the joined audio
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats"] + inputs + [
-        "-filter_complex", graph + ";[a]loudnorm=I=-14:TP=-1:LRA=11:print_format=json[an]",
+        "-filter_complex", graph + ";[v]nullsink;[a]loudnorm=I=-14:TP=-1:LRA=11:print_format=json[an]",
         "-map", "[an]", "-f", "null", "-"], capture_output=True, text=True, check=True)
     m = json.loads(re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr)[-1])
     ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
