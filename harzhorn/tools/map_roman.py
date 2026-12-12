@@ -538,6 +538,8 @@ SPERRE = [(10.0635, 51.8232), (10.0785, 51.8245)]
 GUNS = [(10.084, 51.8418), (10.094, 51.8422), (10.104, 51.8415)]
 ARCHERS = [(10.079, 51.8432), (10.089, 51.8438), (10.099, 51.8436)]
 RIDGE_T = [(10.077, 51.8318), (10.084, 51.8326), (10.089, 51.8332), (10.095, 51.8334), (10.101, 51.8333), (10.106, 51.8328)]
+# Teil 7: what the bolts in the ground show (find spots simplified; directions after Geschwinde's trajectory plan)
+M7_01_T = dict(spuren=1.3, flug=2.8, germ=5.6, dur=6.5)
 ROUTE_S_ON = [(10.055, 51.785), (9.85, 51.55), (9.6, 51.1), (9.1, 50.6), (8.5, 50.1)]
 
 
@@ -1221,6 +1223,88 @@ def scene(mid, V):
                 "M6_02": [(0.0, 10.09, 51.835, 0.105), (T["dur"], 10.091, 51.836, 0.095)],
                 "M6_03": [(0.0, 10.082, 51.826, 0.13), (T["dur"], 10.080, 51.822, 0.135)]}[mid]
         return dict(dur=T["dur"], roman=lambda t: 0.0, draw=draw, cam=Cam(cams))
+
+    if mid == "M7_02":  # the Harzhorn far behind the frontier again (M5_02, longer)
+        sc = scene("M5_02", V)
+        sc["dur"] = 7.1
+        return sc
+
+    if mid == "M7_01":  # bolt finds stuck in the ground -> where they came from and where they went
+        kx = 1 / (111.32 * math.cos(math.radians(51.83)))
+        ky = 1 / 111.2
+        T = M7_01_T
+        GERM = (70, 52, 30)
+        rng = np.random.default_rng(11)
+        c, ax, ay = FIND_AREAS[0]
+        bolts = []
+        while len(bolts) < 70:
+            u, v = rng.normal(0, 0.5, 2)
+            if u * u + v * v > 1:
+                continue
+            q = (c[0] + u * ax * kx, c[1] + v * ay * ky * 0.9)
+            g = GUNS[int(np.argmin([abs(q[0] - gg[0]) for gg in GUNS]))]
+            bolts.append((q, g, rng.random()))
+
+        def draw(t, lay, d, P):
+            for name, (lon, lat), anc, dy in (("Vogelberg", VOGELBERG, "mt", 12), ("Harzhorn", HARZHORN_TOP, "mt", 12)):
+                x, y = P(lon, lat)
+                tri = 8 * SS
+                d.polygon([(x, y - tri), (x - tri, y + tri * 0.7), (x + tri, y + tri * 0.7)], fill=INK + (220,))
+                put(lay, label(name, 32, INK, F_ITAL, 0.03), x, y + dy * SS, 1.0, anc)
+            ga = 0.55 + 0.45 * ramp(t, T["germ"], 0.5)
+            band = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+            bd = ImageDraw.Draw(band)
+            pts = [P(c[0] + ax * 0.95 * kx * math.cos(q), c[1] + ay * 1.1 * ky * math.sin(q)) for q in np.linspace(0, 2 * math.pi, 80)]
+            bd.polygon(pts, fill=GERM + (int(110 * ga),))
+            lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(6 * SS)))
+            x, y = P(10.0915, 51.8282)
+            put(lay, label("Stellungen der Germanen", 34, GERM, F_ITAL, 0.03), x, y, 1.0, "mm")
+            if t >= T["germ"]:
+                pulse(d, *P(*c), t, T["germ"], 40, GERM)
+            # bolts as found: short marks pointing in their flight direction
+            for i, (q, g, ph) in enumerate(bolts):
+                a = ramp(t, 0.05 + ph * 0.9, 0.3)
+                if a <= 0:
+                    continue
+                x1, y1 = P(*q)
+                x0, y0 = P(*g)
+                ln = math.hypot(x1 - x0, y1 - y0) or 1
+                ux, uy = (x1 - x0) / ln, (y1 - y0) / ln
+                L = 16 * SS
+                d.line([(x1 - ux * L, y1 - uy * L), (x1, y1)], fill=INK + (int(240 * a),), width=int(3 * SS))
+                d.polygon([(x1 + ux * 5 * SS, y1 + uy * 5 * SS), (x1 - uy * 4 * SS, y1 + ux * 4 * SS), (x1 + uy * 4 * SS, y1 - ux * 4 * SS)],
+                          fill=INK + (int(240 * a),))
+                # read back along the line to where it was shot from
+                k = ramp(t, T["spuren"] + ph * 0.6, 0.9)
+                if k > 0 and i % 3 == 0:
+                    ex, ey = x1 - (x1 - x0) * k, y1 - (y1 - y0) * k
+                    dashed(d, [(x1, y1), (ex, ey)], (118, 22, 16, 150), int(1.6 * SS), dash=7, gap=6)
+            ka = ramp(t, T["spuren"] + 1.0, 0.5)
+            for g in GUNS:
+                x, y = P(*g)
+                r = 10 * SS
+                d.rectangle([x - r, y - r * 0.7, x + r, y + r * 0.7], fill=ROMAN + (int(240 * ka),), outline=PAPER + (int(230 * ka),), width=int(2 * SS))
+            x, y = P(*GUNS[2])
+            put(lay, label("römische Geschütze", 32, (118, 22, 16), F_ITAL, 0.03), x + 22 * SS, y, ka, "lm")
+            fa = ramp(t, T["flug"], 0.4)
+            if fa > 0:
+                for j, (q, g, ph) in enumerate(bolts[::5]):
+                    sp = ((t - T["flug"]) * 0.8 + ph) % 1.0
+                    a0, a1 = P(*g), P(*q)
+                    pts = []
+                    for k in range(6):
+                        s_ = max(0.0, sp - 0.1) + k * 0.02
+                        if s_ > sp:
+                            break
+                        mx, my = (a0[0] + a1[0]) / 2, (a0[1] + a1[1]) / 2 - 60 * SS
+                        u = 1 - s_
+                        pts.append((u * u * a0[0] + 2 * u * s_ * mx + s_ * s_ * a1[0], u * u * a0[1] + 2 * u * s_ * my + s_ * s_ * a1[1]))
+                    if len(pts) > 1:
+                        d.line(pts, fill=(118, 22, 16, int(230 * fa)), width=int(3 * SS))
+                x, y = P(10.112, 51.8375)
+                put(lay, label("von unten den Hang hinauf", 36, (118, 22, 16), F_ITAL, 0.03), x, y, fa, "lm")
+        return dict(dur=T["dur"], roman=lambda t: 0.0, draw=draw,
+                    cam=Cam([(0.0, 10.093, 51.8355, 0.10), (T["dur"], 10.094, 51.836, 0.092)]))
 
     raise SystemExit(f"unknown map {mid}")
 

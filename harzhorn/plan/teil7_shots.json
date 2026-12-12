@@ -1,0 +1,141 @@
+{
+ "teil": 7,
+ "audio": "assets/Teil7.mp3",
+ "insert_pauses": [],
+ "tail": 3.0,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 46.3,
+   "end": 50.4,
+   "title": "„300 BIS 400 MEILEN“",
+   "sub": "Historia Augusta, Maximinus"
+  }
+ ],
+ "sfx": [],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil7.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L7_01",
+   "start": 0,
+   "end": 1.95,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "A7_03",
+   "start": 1.95,
+   "end": 5.5,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Grabungsschnitt am Harzhorn · Foto: Axel Hindemith / Wikimedia Commons / CC BY 3.0"
+  },
+  {
+   "id": "L7_02",
+   "start": 5.5,
+   "end": 9.5,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L7_03",
+   "start": 9.5,
+   "end": 14.6,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "A7_01",
+   "start": 14.6,
+   "end": 19.4,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Schussversuche mit nachgebauten Geschützen am Harzhorn · Foto: Michael Geschwinde, NLD / Wikimedia Commons / CC BY-SA 3.0 de"
+  },
+  {
+   "id": "M7_01",
+   "start": 19.4,
+   "end": 25.3
+  },
+  {
+   "id": "A7_04",
+   "start": 25.3,
+   "end": 27.85,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Schussbahnen nach den Funden · Grafik: Michael Geschwinde, NLD / Wikimedia Commons / CC BY-SA 3.0 de"
+  },
+  {
+   "id": "A7_02",
+   "start": 27.85,
+   "end": 31.4,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Römische Katapultgeschosse vom Harzhorn, Braunschweigisches Landesmuseum · Foto: Ingeborg Simon / Wikimedia Commons / CC BY 3.0 de"
+  },
+  {
+   "id": "L7_04",
+   "start": 31.4,
+   "end": 33.85,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L7_08",
+   "start": 33.85,
+   "end": 37.0,
+   "move": "in:0.5:0.4",
+   "src": "assets/teil5/L5_05.jpg"
+  },
+  {
+   "id": "A7_05",
+   "start": 37.0,
+   "end": 39.9,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Herodian, Geschichte des Kaisertums, Ausgabe Oxford 1699 / Wikimedia Commons / gemeinfrei",
+   "src": "assets/teil5/A5_01.jpg"
+  },
+  {
+   "id": "L7_05",
+   "start": 39.9,
+   "end": 45.9,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "A7_06",
+   "start": 45.9,
+   "end": 50.6,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Historia Augusta, Ausgabe Zweibrücken 1787 / Wikimedia Commons / gemeinfrei",
+   "src": "assets/teil4/A4_02.jpg"
+  },
+  {
+   "id": "L7_06",
+   "start": 50.6,
+   "end": 54.85,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "M7_02",
+   "start": 54.85,
+   "end": 61.3
+  },
+  {
+   "id": "L7_09",
+   "start": 61.3,
+   "end": 67.85,
+   "move": "out",
+   "src": "assets/teil5/L5_13.jpg"
+  },
+  {
+   "id": "L7_07",
+   "start": 67.85,
+   "end": 71.0,
+   "move": "in:0.5:0.5"
+  }
+ ]
+}

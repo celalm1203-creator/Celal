@@ -1,0 +1,889 @@
+[
+{
+"start": 0.0,
+"end": 1.62,
+"text": " Woher wissen wir das alles so genau?",
+"words": [
+[
+0.0,
+0.44,
+" Woher"
+],
+[
+0.44,
+0.64,
+" wissen"
+],
+[
+0.64,
+0.8,
+" wir"
+],
+[
+0.8,
+1.02,
+" das"
+],
+[
+1.02,
+1.12,
+" alles"
+],
+[
+1.12,
+1.38,
+" so"
+],
+[
+1.38,
+1.62,
+" genau?"
+]
+]
+},
+{
+"start": 2.02,
+"end": 4.98,
+"text": " Die Archäologen lesen das Schlachtfeld wie ein Tatort.",
+"words": [
+[
+2.02,
+2.2,
+" Die"
+],
+[
+2.2,
+2.84,
+" Archäologen"
+],
+[
+2.84,
+3.14,
+" lesen"
+],
+[
+3.14,
+3.34,
+" das"
+],
+[
+3.34,
+3.8,
+" Schlachtfeld"
+],
+[
+3.8,
+3.98,
+" wie"
+],
+[
+3.98,
+4.3,
+" ein"
+],
+[
+4.3,
+4.98,
+" Tatort."
+]
+]
+},
+{
+"start": 5.56,
+"end": 9.0,
+"text": " Jede Pfeilspitze, jedes Geschoss wurde genau eingemessen.",
+"words": [
+[
+5.56,
+5.74,
+" Jede"
+],
+[
+5.74,
+6.64,
+" Pfeilspitze,"
+],
+[
+6.86,
+7.02,
+" jedes"
+],
+[
+7.02,
+7.48,
+" Geschoss"
+],
+[
+7.48,
+7.72,
+" wurde"
+],
+[
+7.72,
+8.3,
+" genau"
+],
+[
+8.3,
+9.0,
+" eingemessen."
+]
+]
+},
+{
+"start": 9.58,
+"end": 14.08,
+"text": " Viele Katapultbolzen stecken noch so im Boden, wie sie damals eingeschlagen sind.",
+"words": [
+[
+9.58,
+9.98,
+" Viele"
+],
+[
+9.98,
+11.14,
+" Katapultbolzen"
+],
+[
+11.14,
+11.48,
+" stecken"
+],
+[
+11.48,
+11.74,
+" noch"
+],
+[
+11.74,
+11.9,
+" so"
+],
+[
+11.9,
+12.14,
+" im"
+],
+[
+12.14,
+12.42,
+" Boden,"
+],
+[
+12.66,
+12.72,
+" wie"
+],
+[
+12.72,
+12.9,
+" sie"
+],
+[
+12.9,
+13.22,
+" damals"
+],
+[
+13.22,
+13.78,
+" eingeschlagen"
+],
+[
+13.78,
+14.08,
+" sind."
+]
+]
+},
+{
+"start": 14.76,
+"end": 19.9,
+"text": " So lässt sich bis heute erkennen, von wo die Römer geschossen haben und wohin.",
+"words": [
+[
+14.76,
+15.34,
+" So"
+],
+[
+15.34,
+15.74,
+" lässt"
+],
+[
+15.74,
+15.9,
+" sich"
+],
+[
+15.9,
+16.02,
+" bis"
+],
+[
+16.02,
+16.3,
+" heute"
+],
+[
+16.3,
+16.7,
+" erkennen,"
+],
+[
+17.06,
+17.16,
+" von"
+],
+[
+17.16,
+17.3,
+" wo"
+],
+[
+17.3,
+17.46,
+" die"
+],
+[
+17.46,
+17.68,
+" Römer"
+],
+[
+17.68,
+18.1,
+" geschossen"
+],
+[
+18.1,
+18.44,
+" haben"
+],
+[
+18.44,
+19.46,
+" und"
+],
+[
+19.46,
+19.9,
+" wohin."
+]
+]
+},
+{
+"start": 20.8,
+"end": 25.22,
+"text": " Die Spuren zeigen, die Geschosse flogen von unten den Hang hinauf,",
+"words": [
+[
+20.8,
+21.04,
+" Die"
+],
+[
+21.04,
+21.4,
+" Spuren"
+],
+[
+21.4,
+21.8,
+" zeigen,"
+],
+[
+21.98,
+22.16,
+" die"
+],
+[
+22.16,
+22.5,
+" Geschosse"
+],
+[
+22.5,
+22.92,
+" flogen"
+],
+[
+22.92,
+23.2,
+" von"
+],
+[
+23.2,
+23.66,
+" unten"
+],
+[
+23.66,
+23.96,
+" den"
+],
+[
+23.96,
+24.12,
+" Hang"
+],
+[
+24.12,
+25.22,
+" hinauf,"
+]
+]
+},
+{
+"start": 25.46,
+"end": 27.88,
+"text": " genau auf die Stellungen der Germanen.",
+"words": [
+[
+25.46,
+25.64,
+" genau"
+],
+[
+25.64,
+25.88,
+" auf"
+],
+[
+25.88,
+26.12,
+" die"
+],
+[
+26.12,
+26.42,
+" Stellungen"
+],
+[
+26.42,
+26.64,
+" der"
+],
+[
+26.64,
+27.88,
+" Germanen."
+]
+]
+},
+{
+"start": 27.88,
+"end": 30.72,
+"text": " Die Funde verraten auch, wer hier kämpfte.",
+"words": [
+[
+27.88,
+28.16,
+" Die"
+],
+[
+28.16,
+28.4,
+" Funde"
+],
+[
+28.4,
+28.88,
+" verraten"
+],
+[
+28.88,
+29.24,
+" auch,"
+],
+[
+29.46,
+29.9,
+" wer"
+],
+[
+29.9,
+30.24,
+" hier"
+],
+[
+30.24,
+30.72,
+" kämpfte."
+]
+]
+},
+{
+"start": 31.48,
+"end": 36.94,
+"text": " Die drei flügeligen Pfeilspitzen passen zu Bogenschützen aus dem Osten des Reiches,",
+"words": [
+[
+31.48,
+31.6,
+" Die"
+],
+[
+31.6,
+31.9,
+" drei"
+],
+[
+31.9,
+32.42,
+" flügeligen"
+],
+[
+32.42,
+33.32,
+" Pfeilspitzen"
+],
+[
+33.32,
+33.72,
+" passen"
+],
+[
+33.72,
+33.94,
+" zu"
+],
+[
+33.94,
+34.68,
+" Bogenschützen"
+],
+[
+34.68,
+35.06,
+" aus"
+],
+[
+35.06,
+35.26,
+" dem"
+],
+[
+35.26,
+35.6,
+" Osten"
+],
+[
+35.6,
+35.8,
+" des"
+],
+[
+35.8,
+36.94,
+" Reiches,"
+]
+]
+},
+{
+"start": 37.12,
+"end": 38.92,
+"text": " so wie Herodian es beschrieben hatte.",
+"words": [
+[
+37.12,
+37.32,
+" so"
+],
+[
+37.32,
+37.48,
+" wie"
+],
+[
+37.48,
+38.02,
+" Herodian"
+],
+[
+38.02,
+38.26,
+" es"
+],
+[
+38.26,
+38.62,
+" beschrieben"
+],
+[
+38.62,
+38.92,
+" hatte."
+]
+]
+},
+{
+"start": 39.96,
+"end": 45.02,
+"text": " Plötzlich bekam der alte Bericht über den Feldzug des Maximinus ein reales Gesicht.",
+"words": [
+[
+39.96,
+40.32,
+" Plötzlich"
+],
+[
+40.32,
+40.68,
+" bekam"
+],
+[
+40.68,
+40.84,
+" der"
+],
+[
+40.84,
+41.18,
+" alte"
+],
+[
+41.18,
+41.58,
+" Bericht"
+],
+[
+41.58,
+41.76,
+" über"
+],
+[
+41.76,
+42.02,
+" den"
+],
+[
+42.02,
+42.42,
+" Feldzug"
+],
+[
+42.42,
+42.66,
+" des"
+],
+[
+42.66,
+43.48,
+" Maximinus"
+],
+[
+43.48,
+44.18,
+" ein"
+],
+[
+44.18,
+44.66,
+" reales"
+],
+[
+44.66,
+45.02,
+" Gesicht."
+]
+]
+},
+{
+"start": 46.02,
+"end": 50.28,
+"text": " Und der alte Text mit den 300 bis 400 Meilen,",
+"words": [
+[
+46.02,
+46.2,
+" Und"
+],
+[
+46.2,
+46.36,
+" der"
+],
+[
+46.36,
+46.56,
+" alte"
+],
+[
+46.56,
+46.98,
+" Text"
+],
+[
+46.98,
+47.8,
+" mit"
+],
+[
+47.8,
+48.44,
+" den"
+],
+[
+48.44,
+48.9,
+" 300"
+],
+[
+48.9,
+49.1,
+" bis"
+],
+[
+49.1,
+49.52,
+" 400"
+],
+[
+49.52,
+50.28,
+" Meilen,"
+]
+]
+},
+{
+"start": 50.64,
+"end": 54.92,
+"text": " die Zahl, die Historiker so lange für einen Schreibfehler hielten,",
+"words": [
+[
+50.64,
+50.84,
+" die"
+],
+[
+50.84,
+51.16,
+" Zahl,"
+],
+[
+51.34,
+51.46,
+" die"
+],
+[
+51.46,
+52.28,
+" Historiker"
+],
+[
+52.28,
+52.78,
+" so"
+],
+[
+52.78,
+53.0,
+" lange"
+],
+[
+53.0,
+53.16,
+" für"
+],
+[
+53.16,
+53.44,
+" einen"
+],
+[
+53.44,
+53.92,
+" Schreibfehler"
+],
+[
+53.92,
+54.92,
+" hielten,"
+]
+]
+},
+{
+"start": 54.92,
+"end": 60.8,
+"text": " auch wenn die genaue Strecke umstritten bleibt, zeigt das Harzhorn eines klar.",
+"words": [
+[
+54.92,
+55.38,
+" auch"
+],
+[
+55.38,
+55.6,
+" wenn"
+],
+[
+55.6,
+55.76,
+" die"
+],
+[
+55.76,
+56.12,
+" genaue"
+],
+[
+56.12,
+57.08,
+" Strecke"
+],
+[
+57.08,
+57.66,
+" umstritten"
+],
+[
+57.66,
+58.12,
+" bleibt,"
+],
+[
+59.0,
+59.14,
+" zeigt"
+],
+[
+59.14,
+59.38,
+" das"
+],
+[
+59.38,
+59.94,
+" Harzhorn"
+],
+[
+59.94,
+60.26,
+" eines"
+],
+[
+60.26,
+60.8,
+" klar."
+]
+]
+},
+{
+"start": 61.46,
+"end": 67.08,
+"text": " Ein römisches Heer konnte noch im dritten Jahrhundert tief nach Germanien vorstoßen.",
+"words": [
+[
+61.46,
+61.64,
+" Ein"
+],
+[
+61.64,
+62.08,
+" römisches"
+],
+[
+62.08,
+62.6,
+" Heer"
+],
+[
+62.6,
+62.92,
+" konnte"
+],
+[
+62.92,
+63.32,
+" noch"
+],
+[
+63.32,
+63.6,
+" im"
+],
+[
+63.6,
+64.02,
+" dritten"
+],
+[
+64.02,
+64.72,
+" Jahrhundert"
+],
+[
+64.72,
+65.22,
+" tief"
+],
+[
+65.22,
+65.54,
+" nach"
+],
+[
+65.54,
+66.3,
+" Germanien"
+],
+[
+66.3,
+67.08,
+" vorstoßen."
+]
+]
+},
+{
+"start": 67.96,
+"end": 70.68,
+"text": " Die Historiker hatten der Quelle zu wenig zugetraut.",
+"words": [
+[
+67.96,
+68.18,
+" Die"
+],
+[
+68.18,
+68.56,
+" Historiker"
+],
+[
+68.56,
+68.82,
+" hatten"
+],
+[
+68.82,
+69.1,
+" der"
+],
+[
+69.1,
+69.56,
+" Quelle"
+],
+[
+69.56,
+69.84,
+" zu"
+],
+[
+69.84,
+70.06,
+" wenig"
+],
+[
+70.06,
+70.68,
+" zugetraut."
+]
+]
+}
+]
