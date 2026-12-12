@@ -517,6 +517,31 @@ FIND_AREAS = [((10.0894, 51.8329), 1.75, 0.42), ((10.0816, 51.8145), 0.78, 0.45)
 M3_01_T = dict(zoom=1.7, areas=1.0, km=1.3, hundreds=2.4, thousand=4.2, dur=8.3)
 M3_02_T = dict(years=1.3, varus=3.4, heer=4.1, mitten=6.8, limes=9.3, dur=12.2)
 KALKRIESE = (8.13, 52.41)
+MAINZ = (8.27, 50.0)  # Mogontiacum, legion camp and seat of the governor of Upper Germany
+# Teil 4 map timings (seconds from the start of the shot)
+M4_01_T = dict(limes=0.25, raids=0.9, fires=3.6, dur=7.5)
+M4_02_T = dict(name=0.6, march=1.8, rhein=4.3, dur=6.1)
+
+
+def flame(lay, x, y, s, alpha, t, seed=0):
+    """small burning-village sign: a flickering flame with a warm glow (x, y = base, supersampled px)"""
+    if alpha <= 0.01:
+        return
+    fl = 1 + 0.12 * math.sin(t * 13 + seed * 1.7) + 0.06 * math.sin(t * 29 + seed)
+    g = Image.new("RGBA", (int(s * 6), int(s * 6)), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(g)
+    c = s * 3
+    gd.ellipse([c - s * 2.2, c - s * 2.6, c + s * 2.2, c + s * 1.4], fill=(240, 120, 40, int(120 * alpha)))
+    g = g.filter(ImageFilter.GaussianBlur(s * 0.7))
+    lay.alpha_composite(g, (int(x - c), int(y - c - s * 0.6)))
+    d = ImageDraw.Draw(lay)
+    h = s * 2.1 * fl
+    for col, k in (((150, 30, 20), 1.0), ((232, 108, 32), 0.72), ((250, 200, 90), 0.42)):
+        w = s * 0.85 * k
+        hh = h * k
+        pts = [(x - w, y), (x - w * 0.9, y - hh * 0.45), (x - w * 0.2, y - hh * 0.8), (x + w * 0.1 * math.sin(t * 7 + seed), y - hh),
+               (x + w * 0.5, y - hh * 0.62), (x + w, y - hh * 0.3), (x + w * 0.8, y)]
+        d.polygon(pts, fill=col + (int(255 * alpha),))
 
 
 def scene(mid, V):
@@ -883,6 +908,87 @@ def scene(mid, V):
         return dict(dur=T["dur"], roman=lambda t: 0.0, draw=draw,
                     cam=Cam([(0.0, 10.07, 51.818, 0.24), (T["zoom"], 10.085, 51.824, 0.135),
                              (T["dur"], 10.086, 51.824, 0.126)]))
+
+    if mid == "M4_01":  # "Germanic warriors crossed the Limes again and again, plundered villages and farms"
+        rhine, nederrijn, limes, danube = frontier()
+        T = M4_01_T
+        raids = [[(8.7, 50.95), (8.5, 50.55), (8.25, 50.2), (8.1, 49.9)],
+                 [(10.05, 50.35), (9.7, 49.95), (9.4, 49.5), (9.15, 49.2)],
+                 [(11.05, 49.7), (10.65, 49.3), (10.35, 48.95), (10.05, 48.62)],
+                 [(7.9, 51.2), (7.45, 50.85), (7.05, 50.55), (6.8, 50.2)],
+                 [(12.3, 49.4), (12.0, 49.0), (11.7, 48.62), (11.45, 48.38)]]
+        fires = [(8.05, 49.62), (8.62, 49.45), (9.05, 48.95), (9.55, 48.62), (10.15, 48.38), (6.75, 49.85),
+                 (8.25, 49.2), (10.9, 48.55), (11.5, 48.15), (7.55, 49.55)]
+
+        def draw(t, lay, d, P):
+            for part in (rhine, nederrijn, LOWER_RHINE_NL, danube):
+                d.line([P(*c) for c in part], fill=ROMAN + (170,), width=int(3.4 * SS), joint="curve")
+            pts = [P(*c) for c in limes]
+            g = ramp(t, T["limes"], 0.5)
+            if g > 0:
+                d.line(pts, fill=(235, 120, 90, int(80 * g)), width=int(20 * SS), joint="curve")
+            d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+            d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            x, y = P(6.95, 48.7)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
+            x, y = P(10.6, 51.0)
+            put(lay, label("GERMANEN", 46, INK, F_CAPS, 0.3), x, y, ramp(t, T["limes"] + 0.2, 0.6))
+            x, y = P(8.62, 50.62)
+            put(lay, label("LIMES", 32, ROMAN, F_ITAL, 0.3), x, y, ramp(t, T["limes"] + 0.3, 0.5), "lm")
+            for name, lon, lat in [("Rhein", 7.55, 50.25), ("Donau", 12.75, 48.62), ("Main", 10.45, 49.98)]:
+                x, y = P(lon, lat)
+                put(lay, label(name, 24, RIVER_TXT, F_ITAL, 0.08), x, y, 0.95)
+            for i, r in enumerate(raids):
+                arrow(d, [P(*c) for c in r], ramp(t, T["raids"] + 0.42 * i, 1.5), (96, 62, 30), 14 * SS)
+            for i, (lon, lat) in enumerate(fires):
+                x, y = P(lon, lat)
+                flame(lay, x, y, 15 * SS, ramp(t, T["fires"] + 0.2 * i, 0.35), t, i)
+        return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw,
+                    cam=Cam([(0.0, 9.35, 50.0, 8.6), (T["dur"], 9.3, 49.9, 7.9)]))
+
+    if mid == "M4_02":  # "Emperor Severus Alexander marched with his army to the Rhine"
+        rhine, nederrijn, limes, danube = frontier()
+        T = M4_02_T
+        route = [(10.45, 45.75), (10.25, 46.15), (9.75, 46.7), (9.55, 47.45), (9.0, 47.75), (8.5, 48.35),
+                 (8.3, 49.0), (8.33, 49.6), (MAINZ[0] + 0.03, MAINZ[1] - 0.07)]
+        rhine_s = river_part({"Rhine", "Rhein", "Rhin"}, MAINZ, (8.86, 47.66))
+
+        def draw(t, lay, d, P):
+            kr = ramp(t, T["rhein"], 0.6)
+            for part in (rhine, nederrijn, danube):
+                d.line([P(*c) for c in part], fill=ROMAN + (150,), width=int(3.2 * SS), joint="curve")
+            if kr > 0:
+                for part in (rhine_s, rhine):
+                    sp = [P(*c) for c in part]
+                    d.line(sp, fill=(150, 205, 225, int(110 * kr)), width=int(11 * SS), joint="curve")
+                    d.line(sp, fill=(40, 92, 118, int(255 * kr)), width=int(4.2 * SS), joint="curve")
+            pts = [P(*c) for c in limes]
+            d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+            d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            x, y = P(6.0, 47.2)
+            put(lay, label("RÖMISCHES REICH", 40, (118, 22, 16)), x, y, 1.0)
+            x, y = P(10.05, 49.5)
+            put(lay, label("LIMES", 30, ROMAN, F_ITAL, 0.3), x, y, 1.0, "lm")
+            x, y = P(11.6, 49.95)
+            put(lay, label("GERMANEN", 42, INK, F_CAPS, 0.3), x, y, 1.0)
+            x, y = P(8.0, 49.0)
+            put(lay, label("RHEIN", 32, RIVER_TXT, F_CAPS, 0.3), x, y, kr, "rm")
+            x, y = P(12.2, 48.35)
+            put(lay, label("Donau", 24, RIVER_TXT, F_ITAL, 0.08), x, y, 0.95)
+            sx, sy = P(*route[0])
+            put(lay, label("aus Italien", 28, (118, 22, 16), F_ITAL, 0.02), sx + 22 * SS, sy - 20 * SS,
+                ramp(t, T["march"] - 0.2, 0.5), "lb")
+            arrow(d, [P(*c) for c in route], ramp(t, T["march"], 2.4), ROMAN, 17 * SS)
+            x, y = P(9.15, 47.25)
+            put(lay, label("Severus Alexander", 36, (118, 22, 16), F_ITAL, 0.02), x, y, ramp(t, T["name"], 0.6) * (1 - ramp(t, T["rhein"], 0.6)), "rm")
+            put(lay, label("mit seinem Heer", 28, (118, 22, 16), F_ITAL, 0.02), x, y + 40 * SS, ramp(t, T["name"] + 0.4, 0.6) * (1 - ramp(t, T["rhein"], 0.6)), "rm")
+            mx, my = P(*MAINZ)
+            pin(d, mx, my, t, T["rhein"] - 0.2)
+            put(lay, label("MOGONTIACUM", 32), mx + 24 * SS, my - 4 * SS, ramp(t, T["rhein"], 0.4), "lb")
+            put(lay, label("heute Mainz", 26, (90, 60, 40), F_ITAL, 0.02), mx + 24 * SS, my + 2 * SS,
+                ramp(t, T["rhein"] + 0.2, 0.4), "lt")
+        return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw,
+                    cam=Cam([(0.0, 9.4, 47.45, 10.6), (T["dur"], 8.95, 48.7, 9.2)]))
 
     raise SystemExit(f"unknown map {mid}")
 

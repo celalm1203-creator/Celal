@@ -26,6 +26,11 @@
   Leonardo şəkilləri L3_01–L3_16 gəlib. L3_03: qadının çənəsi görünür, `zin:1.30:0.5:1.0` ilə kadr aşağıdan
   kəsilir (yalnız əllər). L3_01: etiketdə „2024-06“ tarixi bulanıqdır. L3_17 sonradan gəlib.
   L3_08 (top kimi görünür) və L3_10 (böyük zəncir) üçün yeni prompt təklif olunub.
+- Teil 4 (77 s): 21 kadr: 17 Leonardo (BILDER_TEIL4.md), 2 arxiv (Maximinus büstü, Historia Augusta 1787), 2 xəritə.
+  Whisper bu hissədə skript promptu ilə ilk 28 s-ni uydurdu: `teil4_whisper.json` promptsuz çıxarılıb (doğru).
+  „Limes“ yenə „Laims“ oxunub (11,6 s, formantlar /aɪ/): bir cümlə yenidən səsləndirilməlidir.
+  M4_01: Limes üzərindən basqın oxları + yanan kəndlər; M4_02: İtaliyadan Mogontiacum-a (Mainz) ox. Vaxtlar `M4_01_T` / `M4_02_T`.
+- Hamısını birləşdirmək: `python3 tools/join_all.py out/harzhorn_gesamt.mp4 out/teil1.mp4 out/teil2.mp4 …` (-14 LUFS).
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
 ## Əmrlər
@@ -35,6 +40,9 @@ python3 tools/phrase_times.py script_tts/teil1.txt plan/teil1_whisper.json plan/
 python3 tools/map_roman.py M1_01 M1_02 M1_03
 python3 tools/build_teil.py plan/teil1_shots.json out/teil1.mp4
 python3 tools/map_roman.py M2_01 M2_02 M2_03 M2_04 M2_05
+HF_HUB_DISABLE_XET=1 python3 tools/whisper_words.py assets/Teil4.mp3 plan/teil4_whisper.json   # promptsuz
+python3 tools/map_roman.py M4_01 M4_02
+python3 tools/build_teil.py plan/teil4_shots.json out/teil4.mp4
 python3 tools/build_teil.py plan/teil2_shots.json out/teil2.mp4
 python3 tools/fetch_dem.py <cache> geo/dem_z13_harz.npz 13 9.90 10.25 51.70 51.90
 python3 tools/fetch_dem.py <cache> geo/dem_z15_harz.npz 15 10.00 10.17 51.785 51.865

@@ -14,6 +14,8 @@
 | A3_05 | = A2_01 (Koch, Varusschlacht, 1909) | Otto Albert Koch | gemeinfrei |
 | A3_06 | [Silver Denarius of Severus Alexander.jpg](https://commons.wikimedia.org/wiki/File:Silver_Denarius_of_Severus_Alexander.jpg) | American Numismatic Society | CC0 |
 | A3_07 | [Alexander Severus Musei Capitolini MC471.jpg](https://commons.wikimedia.org/wiki/File:Alexander_Severus_Musei_Capitolini_MC471.jpg) | Büste, 222–235 n. Chr. | gemeinfrei |
+| A4_01 | [Maximinus Thrax Musei Capitolini MC473.jpg](https://commons.wikimedia.org/wiki/File:Maximinus_Thrax_Musei_Capitolini_MC473.jpg) | Büste, 235–238 n. Chr. | gemeinfrei |
+| A4_02 | [Historiae Augustae scriptores sex … (IA dlibra.bibliotekaelblaska pl.93716 300.291699615).pdf](https://commons.wikimedia.org/wiki/File:Historiae_Augustae_scriptores_sex_Aelius_Spartianus,_Iulius_Capitolinus,_Aelius_Lampridius,_Vulcatius_Gallicanus,_Trebellius_Pollio,_Flavius_Vopisc_(IA_dlibra.bibliotekaelblaska_pl.93716_300.291699615).pdf), Seite 5 | Editio Bipontina, Zweibrücken 1787 | gemeinfrei |
 
 ## Karten
 - Grenzen, Flüsse, Seen: Natural Earth 10m (Public Domain)

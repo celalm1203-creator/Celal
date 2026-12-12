@@ -1,0 +1,915 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": " Was war im Jahr 235 los im Römischen Reich?",
+"words": [
+[
+0.0,
+0.3,
+" Was"
+],
+[
+0.3,
+0.52,
+" war"
+],
+[
+0.52,
+0.62,
+" im"
+],
+[
+0.62,
+0.98,
+" Jahr"
+],
+[
+0.98,
+2.12,
+" 235"
+],
+[
+2.12,
+2.8,
+" los"
+],
+[
+2.8,
+3.18,
+" im"
+],
+[
+3.18,
+3.62,
+" Römischen"
+],
+[
+3.62,
+4.0,
+" Reich?"
+]
+]
+},
+{
+"start": 4.92,
+"end": 8.46,
+"text": " Rom steckte in einer tiefen Krise.",
+"words": [
+[
+4.92,
+5.34,
+" Rom"
+],
+[
+5.34,
+6.18,
+" steckte"
+],
+[
+6.18,
+6.36,
+" in"
+],
+[
+6.36,
+6.62,
+" einer"
+],
+[
+6.62,
+7.42,
+" tiefen"
+],
+[
+7.42,
+8.46,
+" Krise."
+]
+]
+},
+{
+"start": 8.7,
+"end": 14.76,
+"text": " Germanische Krieger überquerten immer wieder den Leims, plünderten Dörfer und Gutshöfe.",
+"words": [
+[
+8.7,
+9.34,
+" Germanische"
+],
+[
+9.34,
+9.9,
+" Krieger"
+],
+[
+9.9,
+10.66,
+" überquerten"
+],
+[
+10.66,
+11.24,
+" immer"
+],
+[
+11.24,
+11.42,
+" wieder"
+],
+[
+11.42,
+11.62,
+" den"
+],
+[
+11.62,
+12.06,
+" Leims,"
+],
+[
+12.2,
+12.86,
+" plünderten"
+],
+[
+12.86,
+13.5,
+" Dörfer"
+],
+[
+13.5,
+14.0,
+" und"
+],
+[
+14.0,
+14.76,
+" Gutshöfe."
+]
+]
+},
+{
+"start": 15.5,
+"end": 17.6,
+"text": " Die Grenze brannte.",
+"words": [
+[
+15.5,
+15.64,
+" Die"
+],
+[
+15.64,
+16.74,
+" Grenze"
+],
+[
+16.74,
+17.6,
+" brannte."
+]
+]
+},
+{
+"start": 18.14,
+"end": 22.7,
+"text": " Kaiser Severus Alexander zog mit seinem Heer an den Rhein.",
+"words": [
+[
+18.14,
+18.5,
+" Kaiser"
+],
+[
+18.5,
+19.08,
+" Severus"
+],
+[
+19.08,
+19.82,
+" Alexander"
+],
+[
+19.82,
+20.28,
+" zog"
+],
+[
+20.28,
+20.54,
+" mit"
+],
+[
+20.54,
+20.84,
+" seinem"
+],
+[
+20.84,
+21.48,
+" Heer"
+],
+[
+21.48,
+22.0,
+" an"
+],
+[
+22.0,
+22.3,
+" den"
+],
+[
+22.3,
+22.7,
+" Rhein."
+]
+]
+},
+{
+"start": 23.5,
+"end": 27.3,
+"text": " Doch statt zu kämpfen, versuchte er, mit den Germanen zu verhandeln.",
+"words": [
+[
+23.5,
+23.68,
+" Doch"
+],
+[
+23.68,
+23.88,
+" statt"
+],
+[
+23.88,
+24.14,
+" zu"
+],
+[
+24.14,
+24.58,
+" kämpfen,"
+],
+[
+24.74,
+25.08,
+" versuchte"
+],
+[
+25.08,
+25.48,
+" er,"
+],
+[
+25.58,
+25.8,
+" mit"
+],
+[
+25.8,
+26.02,
+" den"
+],
+[
+26.02,
+26.44,
+" Germanen"
+],
+[
+26.44,
+26.74,
+" zu"
+],
+[
+26.74,
+27.3,
+" verhandeln."
+]
+]
+},
+{
+"start": 27.94,
+"end": 30.44,
+"text": " Er wollte sich den Frieden erkaufen.",
+"words": [
+[
+27.8,
+28.18,
+" Er"
+],
+[
+28.18,
+28.4,
+" wollte"
+],
+[
+28.4,
+28.58,
+" sich"
+],
+[
+28.58,
+28.9,
+" den"
+],
+[
+28.9,
+29.7,
+" Frieden"
+],
+[
+29.7,
+30.44,
+" erkaufen."
+]
+]
+},
+{
+"start": 31.38,
+"end": 32.66,
+"text": " Seine Soldaten waren empört.",
+"words": [
+[
+31.38,
+31.48,
+" Seine"
+],
+[
+31.48,
+31.92,
+" Soldaten"
+],
+[
+31.92,
+32.16,
+" waren"
+],
+[
+32.16,
+32.66,
+" empört."
+]
+]
+},
+{
+"start": 33.38,
+"end": 36.68,
+"text": " In ihrem Lager bei Mainz ermordeten sie ihren eigenen Kaiser.",
+"words": [
+[
+33.38,
+33.46,
+" In"
+],
+[
+33.46,
+33.66,
+" ihrem"
+],
+[
+33.66,
+34.06,
+" Lager"
+],
+[
+34.06,
+34.28,
+" bei"
+],
+[
+34.28,
+34.82,
+" Mainz"
+],
+[
+34.82,
+35.42,
+" ermordeten"
+],
+[
+35.42,
+35.66,
+" sie"
+],
+[
+35.66,
+35.9,
+" ihren"
+],
+[
+35.9,
+36.32,
+" eigenen"
+],
+[
+36.32,
+36.68,
+" Kaiser."
+]
+]
+},
+{
+"start": 37.58,
+"end": 40.56,
+"text": " Zum neuen Herrscher riefen sie einen der ihren aus.",
+"words": [
+[
+37.58,
+37.74,
+" Zum"
+],
+[
+37.74,
+37.98,
+" neuen"
+],
+[
+37.98,
+38.42,
+" Herrscher"
+],
+[
+38.42,
+38.9,
+" riefen"
+],
+[
+38.9,
+39.28,
+" sie"
+],
+[
+39.28,
+39.7,
+" einen"
+],
+[
+39.7,
+39.88,
+" der"
+],
+[
+39.88,
+40.08,
+" ihren"
+],
+[
+40.08,
+40.56,
+" aus."
+]
+]
+},
+{
+"start": 41.58,
+"end": 45.08,
+"text": " Maximinus genannt Trax, der Traker.",
+"words": [
+[
+41.58,
+42.34,
+" Maximinus"
+],
+[
+42.34,
+43.1,
+" genannt"
+],
+[
+43.1,
+43.74,
+" Trax,"
+],
+[
+44.3,
+44.62,
+" der"
+],
+[
+44.62,
+45.08,
+" Traker."
+]
+]
+},
+{
+"start": 45.96,
+"end": 49.8,
+"text": " Ein Mann, wie es ihn auf dem Kaisertron noch nie gegeben hatte.",
+"words": [
+[
+45.96,
+46.2,
+" Ein"
+],
+[
+46.2,
+46.58,
+" Mann,"
+],
+[
+46.62,
+46.88,
+" wie"
+],
+[
+46.88,
+47.04,
+" es"
+],
+[
+47.04,
+47.18,
+" ihn"
+],
+[
+47.18,
+47.36,
+" auf"
+],
+[
+47.36,
+47.54,
+" dem"
+],
+[
+47.54,
+48.26,
+" Kaisertron"
+],
+[
+48.26,
+48.88,
+" noch"
+],
+[
+48.88,
+49.1,
+" nie"
+],
+[
+49.1,
+49.42,
+" gegeben"
+],
+[
+49.42,
+49.8,
+" hatte."
+]
+]
+},
+{
+"start": 50.22,
+"end": 54.9,
+"text": " Er stammte aus einfachen Verhältnissen und soll in seiner Jugend Hirte gewesen sein.",
+"words": [
+[
+50.22,
+50.46,
+" Er"
+],
+[
+50.46,
+50.74,
+" stammte"
+],
+[
+50.74,
+50.92,
+" aus"
+],
+[
+50.92,
+51.44,
+" einfachen"
+],
+[
+51.44,
+52.04,
+" Verhältnissen"
+],
+[
+52.04,
+52.5,
+" und"
+],
+[
+52.5,
+52.76,
+" soll"
+],
+[
+52.76,
+52.98,
+" in"
+],
+[
+52.98,
+53.18,
+" seiner"
+],
+[
+53.18,
+53.76,
+" Jugend"
+],
+[
+53.76,
+54.24,
+" Hirte"
+],
+[
+54.24,
+54.54,
+" gewesen"
+],
+[
+54.54,
+54.9,
+" sein."
+]
+]
+},
+{
+"start": 54.9,
+"end": 59.88,
+"text": " Die antiken Quellen beschreiben ihn als Riesen von ungeheurer Kraft.",
+"words": [
+[
+54.9,
+55.6,
+" Die"
+],
+[
+55.6,
+56.12,
+" antiken"
+],
+[
+56.12,
+56.78,
+" Quellen"
+],
+[
+56.78,
+57.28,
+" beschreiben"
+],
+[
+57.28,
+57.48,
+" ihn"
+],
+[
+57.48,
+58.1,
+" als"
+],
+[
+58.1,
+58.64,
+" Riesen"
+],
+[
+58.64,
+59.02,
+" von"
+],
+[
+59.02,
+59.48,
+" ungeheurer"
+],
+[
+59.48,
+59.88,
+" Kraft."
+]
+]
+},
+{
+"start": 60.94,
+"end": 63.52,
+"text": " In der Armee war er Schritt für Schritt aufgestiegen.",
+"words": [
+[
+60.94,
+61.02,
+" In"
+],
+[
+61.02,
+61.24,
+" der"
+],
+[
+61.24,
+61.6,
+" Armee"
+],
+[
+61.6,
+61.8,
+" war"
+],
+[
+61.8,
+62.06,
+" er"
+],
+[
+62.06,
+62.28,
+" Schritt"
+],
+[
+62.28,
+62.54,
+" für"
+],
+[
+62.54,
+62.78,
+" Schritt"
+],
+[
+62.78,
+63.52,
+" aufgestiegen."
+]
+]
+},
+{
+"start": 64.46,
+"end": 69.48,
+"text": " Er hatte nie im Senat gesessen und als Kaiser betrat er Rom kein einziges Mal.",
+"words": [
+[
+64.46,
+64.5,
+" Er"
+],
+[
+64.5,
+64.78,
+" hatte"
+],
+[
+64.78,
+65.24,
+" nie"
+],
+[
+65.24,
+65.5,
+" im"
+],
+[
+65.5,
+65.84,
+" Senat"
+],
+[
+65.84,
+66.3,
+" gesessen"
+],
+[
+66.3,
+66.56,
+" und"
+],
+[
+66.56,
+66.8,
+" als"
+],
+[
+66.8,
+67.3,
+" Kaiser"
+],
+[
+67.3,
+67.78,
+" betrat"
+],
+[
+67.78,
+68.04,
+" er"
+],
+[
+68.04,
+68.34,
+" Rom"
+],
+[
+68.34,
+68.7,
+" kein"
+],
+[
+68.7,
+69.14,
+" einziges"
+],
+[
+69.14,
+69.48,
+" Mal."
+]
+]
+},
+{
+"start": 70.76,
+"end": 72.68,
+"text": " Maximinus war ein Soldat.",
+"words": [
+[
+70.76,
+71.44,
+" Maximinus"
+],
+[
+71.44,
+71.82,
+" war"
+],
+[
+71.82,
+71.98,
+" ein"
+],
+[
+71.98,
+72.68,
+" Soldat."
+]
+]
+},
+{
+"start": 73.46,
+"end": 74.9,
+"text": " Und er wollte keinen Frieden kaufen.",
+"words": [
+[
+73.46,
+73.66,
+" Und"
+],
+[
+73.66,
+73.8,
+" er"
+],
+[
+73.8,
+74.0,
+" wollte"
+],
+[
+74.0,
+74.22,
+" keinen"
+],
+[
+74.22,
+74.58,
+" Frieden"
+],
+[
+74.58,
+74.9,
+" kaufen."
+]
+]
+},
+{
+"start": 75.86,
+"end": 76.54,
+"text": " Er wollte Rache.",
+"words": [
+[
+75.86,
+76.0,
+" Er"
+],
+[
+76.0,
+76.22,
+" wollte"
+],
+[
+76.22,
+76.54,
+" Rache."
+]
+]
+}
+]

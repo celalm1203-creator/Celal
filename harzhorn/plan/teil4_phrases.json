@@ -1,0 +1,184 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.0,
+  "text": "Was war im Jahr zweihundertfünfunddreißig los im Römischen Reich?",
+  "matched": "8/9"
+ },
+ {
+  "i": 1,
+  "start": 4.92,
+  "end": 8.46,
+  "text": "Rom steckte in einer tiefen Krise.",
+  "matched": "6/6"
+ },
+ {
+  "i": 2,
+  "start": 8.7,
+  "end": 12.06,
+  "text": "Germanische Krieger überquerten immer wieder den Liemes,",
+  "matched": "6/7"
+ },
+ {
+  "i": 3,
+  "start": 12.2,
+  "end": 14.76,
+  "text": "plünderten Dörfer und Gutshöfe.",
+  "matched": "4/4"
+ },
+ {
+  "i": 4,
+  "start": 15.5,
+  "end": 17.6,
+  "text": "Die Grenze brannte.",
+  "matched": "3/3"
+ },
+ {
+  "i": 5,
+  "start": 18.14,
+  "end": 22.7,
+  "text": "Kaiser Severus Alexander zog mit seinem Heer an den Rhein.",
+  "matched": "10/10"
+ },
+ {
+  "i": 6,
+  "start": 23.5,
+  "end": 24.58,
+  "text": "Doch statt zu kämpfen,",
+  "matched": "4/4"
+ },
+ {
+  "i": 7,
+  "start": 24.74,
+  "end": 25.48,
+  "text": "versuchte er,",
+  "matched": "2/2"
+ },
+ {
+  "i": 8,
+  "start": 25.58,
+  "end": 27.3,
+  "text": "mit den Germanen zu verhandeln.",
+  "matched": "5/5"
+ },
+ {
+  "i": 9,
+  "start": 27.8,
+  "end": 30.44,
+  "text": "Er wollte sich den Frieden erkaufen.",
+  "matched": "6/6"
+ },
+ {
+  "i": 10,
+  "start": 31.38,
+  "end": 32.66,
+  "text": "Seine Soldaten waren empört.",
+  "matched": "4/4"
+ },
+ {
+  "i": 11,
+  "start": 33.38,
+  "end": 36.68,
+  "text": "In ihrem Lager bei Mainz ermordeten sie ihren eigenen Kaiser.",
+  "matched": "10/10"
+ },
+ {
+  "i": 12,
+  "start": 37.58,
+  "end": 40.56,
+  "text": "Zum neuen Herrscher riefen sie einen der Ihren aus:",
+  "matched": "9/9"
+ },
+ {
+  "i": 13,
+  "start": 41.58,
+  "end": 42.34,
+  "text": "Maximinus,",
+  "matched": "1/1"
+ },
+ {
+  "i": 14,
+  "start": 42.34,
+  "end": 43.74,
+  "text": "genannt Thrax,",
+  "matched": "1/2"
+ },
+ {
+  "i": 15,
+  "start": 44.3,
+  "end": 45.08,
+  "text": "der Thraker.",
+  "matched": "1/2"
+ },
+ {
+  "i": 16,
+  "start": 45.96,
+  "end": 46.58,
+  "text": "Ein Mann,",
+  "matched": "2/2"
+ },
+ {
+  "i": 17,
+  "start": 46.62,
+  "end": 49.8,
+  "text": "wie es ihn auf dem Kaiserthron noch nie gegeben hatte.",
+  "matched": "9/10"
+ },
+ {
+  "i": 18,
+  "start": 50.22,
+  "end": 54.9,
+  "text": "Er stammte aus einfachen Verhältnissen und soll in seiner Jugend Hirte gewesen sein.",
+  "matched": "13/13"
+ },
+ {
+  "i": 19,
+  "start": 54.9,
+  "end": 59.88,
+  "text": "Die antiken Quellen beschreiben ihn als Riesen von ungeheurer Kraft.",
+  "matched": "10/10"
+ },
+ {
+  "i": 20,
+  "start": 60.94,
+  "end": 63.52,
+  "text": "In der Armee war er Schritt für Schritt aufgestiegen.",
+  "matched": "9/9"
+ },
+ {
+  "i": 21,
+  "start": 64.46,
+  "end": 66.3,
+  "text": "Er hatte nie im Senat gesessen,",
+  "matched": "6/6"
+ },
+ {
+  "i": 22,
+  "start": 66.3,
+  "end": 69.48,
+  "text": "und als Kaiser betrat er Rom kein einziges Mal.",
+  "matched": "9/9"
+ },
+ {
+  "i": 23,
+  "start": 70.76,
+  "end": 72.68,
+  "text": "Maximinus war ein Soldat.",
+  "matched": "4/4"
+ },
+ {
+  "i": 24,
+  "start": 73.46,
+  "end": 74.9,
+  "text": "Und er wollte keinen Frieden kaufen.",
+  "matched": "6/6"
+ },
+ {
+  "i": 25,
+  "start": 75.86,
+  "end": 76.54,
+  "text": "Er wollte Rache.",
+  "matched": "3/3"
+ }
+]
