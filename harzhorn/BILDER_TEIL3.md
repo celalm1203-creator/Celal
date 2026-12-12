@@ -114,3 +114,19 @@ A large Roman army of the 3rd century AD marching through a dark German forest, 
 ```
 Seen from a forested hilltop: an endless column of Roman soldiers, wagons and riders winding through a narrow valley between wooded hills deep in Germania, no road, no towns, only forest to the horizon, dramatic stormy evening sky, ominous atmosphere, epic wide view, realistic oil painting, cinematic composition, muted earthy colors, dramatic natural light, fine brushwork, highly detailed
 ```
+
+---
+
+## Yenidən düzəltmək üçün (12.12.2026)
+
+**L3_08** (0:34–0:36): „… von römischen Katapulten.“ Birinci variant top kimi görünür (metal lülə, yaylar). Negative prompta bunu da əlavə edin: `cannon, gun barrel, metal tube, coil spring, gunpowder`
+```
+Roman soldiers of the 3rd century AD operating a large wooden ballista on a forested hillside: a heavy wooden crossbow-like frame on a tripod stand, two thick bundles of twisted rope standing upright at the front, two short wooden arms pulled back by a thick bowstring, an iron-tipped bolt lying in the long wooden slide, one soldier turning the winch, others with oval shields watching, mist between the pine trees, realistic oil painting, cinematic composition, muted earthy colors, dramatic natural light, fine brushwork, highly detailed
+```
+
+**L3_10** (0:38–0:41): „… sogar Reste eines Kettenhemds.“ İstəyə görə: birinci variant böyük zəncirə oxşayır. Negative prompta: `large chain, anchor chain, big chain links`
+```
+Extreme macro close-up of a corroded fragment of Roman chain mail armor, hundreds of tiny iron rings, each smaller than a fingernail, interlinked in a dense woven pattern like fabric, rusted together into a stiff brown lump, lying on dark forest soil, a small archaeologist's brush beside it for scale, soft light, realistic oil painting, cinematic composition, muted earthy colors, dramatic natural light, fine brushwork, highly detailed
+```
+
+**L3_17** (1:18–1:23): hələ gəlməyib, prompt yuxarıdadır (26-cı kadr). Müvəqqəti olaraq Teil 1-in L1_15 şəkli qoyulub.

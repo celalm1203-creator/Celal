@@ -23,6 +23,9 @@
   M3_01: Harzhorn yaxın xəritəsi (z13/z15 relyef, `geo/dem_z13_harz.npz`, `geo/dem_z15_harz.npz`), tapıntı sahələri
   CC0 xəritədən. M3_02: Kalkriese → Harzhorn, Limesdən rund 170 km. Xəritə vaxtları `M3_01_T` / `M3_02_T`.
   Sürətli tapıntı montajında `xf: 0.3` (qısa keçid).
+  Leonardo şəkilləri L3_01–L3_16 gəlib. L3_03: qadının çənəsi görünür, `zin:1.30:0.5:1.0` ilə kadr aşağıdan
+  kəsilir (yalnız əllər). L3_01: etiketdə „2024-06“ tarixi bulanıqdır. L3_17 hələ gəlməyib: müvəqqəti
+  `src: assets/teil1/L1_15.jpg`. L3_08 (top kimi görünür) və L3_10 (böyük zəncir) üçün yeni prompt təklif olunub.
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
 ## Əmrlər
