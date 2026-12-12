@@ -1,0 +1,184 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 6.42,
+  "text": "Im Jahr zweihundertfünfunddreißig brach Maximinus mit einem gewaltigen Heer von Mainz aus auf.",
+  "matched": "12/13"
+ },
+ {
+  "i": 1,
+  "start": 7.18,
+  "end": 7.96,
+  "text": "Legionäre,",
+  "matched": "1/1"
+ },
+ {
+  "i": 2,
+  "start": 8.34,
+  "end": 8.82,
+  "text": "Reiter,",
+  "matched": "1/1"
+ },
+ {
+  "i": 3,
+  "start": 9.26,
+  "end": 12.44,
+  "text": "dazu Spezialeinheiten aus allen Ecken des Reiches:",
+  "matched": "7/7"
+ },
+ {
+  "i": 4,
+  "start": 12.78,
+  "end": 17.6,
+  "text": "Bogenschützen aus dem Orient und Speerwerfer aus Nordafrika.",
+  "matched": "7/8"
+ },
+ {
+  "i": 5,
+  "start": 18.12,
+  "end": 20.76,
+  "text": "Hinter ihnen ein langer Tross mit Wagen,",
+  "matched": "7/7"
+ },
+ {
+  "i": 6,
+  "start": 21.12,
+  "end": 23.44,
+  "text": "Zugtieren und Katapulten.",
+  "matched": "3/3"
+ },
+ {
+  "i": 7,
+  "start": 24.26,
+  "end": 26.2,
+  "text": "Der Zeitgenosse Herodian berichtet,",
+  "matched": "4/4"
+ },
+ {
+  "i": 8,
+  "start": 26.38,
+  "end": 28.7,
+  "text": "wie das Heer durch Germanien zog.",
+  "matched": "6/6"
+ },
+ {
+  "i": 9,
+  "start": 29.09,
+  "end": 31.04,
+  "text": "Die Römer brannten Dörfer nieder,",
+  "matched": "5/5"
+ },
+ {
+  "i": 10,
+  "start": 31.26,
+  "end": 32.38,
+  "text": "trieben das Vieh weg,",
+  "matched": "4/4"
+ },
+ {
+  "i": 11,
+  "start": 32.92,
+  "end": 34.62,
+  "text": "verwüsteten die Felder.",
+  "matched": "3/3"
+ },
+ {
+  "i": 12,
+  "start": 35.12,
+  "end": 38.26,
+  "text": "Die Germanen wichen zurück in die Wälder und Sümpfe.",
+  "matched": "9/9"
+ },
+ {
+  "i": 13,
+  "start": 39.18,
+  "end": 41.95,
+  "text": "Und Maximinus marschierte weiter nach Norden.",
+  "matched": "6/6"
+ },
+ {
+  "i": 14,
+  "start": 42.84,
+  "end": 43.6,
+  "text": "Immer weiter.",
+  "matched": "2/2"
+ },
+ {
+  "i": 15,
+  "start": 43.6,
+  "end": 44.88,
+  "text": "Durch das Land,",
+  "matched": "3/3"
+ },
+ {
+  "i": 16,
+  "start": 44.9,
+  "end": 51.52,
+  "text": "in das sich seit über zweihundert Jahren keine römische Armee dieser Größe mehr gewagt hatte.",
+  "matched": "14/15"
+ },
+ {
+  "i": 17,
+  "start": 52.56,
+  "end": 57.54,
+  "text": "Das Harzhorn liegt weit über hundert Kilometer hinter der römischen Grenze.",
+  "matched": "10/11"
+ },
+ {
+  "i": 18,
+  "start": 58.12,
+  "end": 61.12,
+  "text": "Doch irgendwann musste das Heer umkehren.",
+  "matched": "6/6"
+ },
+ {
+  "i": 19,
+  "start": 61.38,
+  "end": 62.74,
+  "text": "Der Winter rückte näher,",
+  "matched": "4/4"
+ },
+ {
+  "i": 20,
+  "start": 62.74,
+  "end": 65.68,
+  "text": "und der Weg zurück zum Rhein war lang.",
+  "matched": "8/8"
+ },
+ {
+  "i": 21,
+  "start": 66.66,
+  "end": 69.22,
+  "text": "Auf dem Rückmarsch nach Süden führte die Route,",
+  "matched": "8/8"
+ },
+ {
+  "i": 22,
+  "start": 69.5,
+  "end": 70.62,
+  "text": "so vermuten die Forscher,",
+  "matched": "4/4"
+ },
+ {
+  "i": 23,
+  "start": 71.5,
+  "end": 74.46,
+  "text": "durch einen schmalen Engpass zwischen den Hügeln.",
+  "matched": "7/7"
+ },
+ {
+  "i": 24,
+  "start": 74.46,
+  "end": 76.44,
+  "text": "Genau am Harzhorn.",
+  "matched": "3/3"
+ },
+ {
+  "i": 25,
+  "start": 77.16,
+  "end": 79.72,
+  "text": "Und dort warteten die Germanen.",
+  "matched": "5/5"
+ }
+]

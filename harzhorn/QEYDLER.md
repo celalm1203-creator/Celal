@@ -32,6 +32,11 @@
   Leonardo L4_01–L4_16 gəlib. L4_01 (St. Peter günbəzi) və L4_16 (masa lampası) `zin` ilə kəsilib, L4_14 (müasir Roma)
   də aşağıdan kəsilib, yeni prompt verilib. L4_17 sonradan gəlib.
   M4_01: Limes üzərindən basqın oxları + yanan kəndlər; M4_02: İtaliyadan Mogontiacum-a (Mainz) ox. Vaxtlar `M4_01_T` / `M4_02_T`.
+- Teil 5 (80 s): 20 kadr: 16 Leonardo (BILDER_TEIL5.md), 1 arxiv (Herodian, Oksford 1699, titul), 3 xəritə.
+  TTS düzgündür; Whisper „Sperrwerfer“ yazır, amma formantlar /eː/ göstərir („Speerwerfer“ doğrudur).
+  M5_01: Maynsdan şimala „vermutete Route“; M5_02: Harzhorn Limesdən rund 170 km; M5_03: geri yürüş, sonra
+  z15 relyefdə Vogelberg ilə Kahlberg arasından keçən ox, „Engpass“. Vaxtlar `M5_01_T` / `M5_02_T` / `M5_03_T`.
+  Musiqi `sound/bed_teil5.wav` (88 s, seed 7).
 - Hamısını birləşdirmək: `python3 tools/join_all.py out/harzhorn_gesamt.mp4 out/teil1.mp4 out/teil2.mp4 …` (-14 LUFS).
 - Leonardo şəkillərindəki yazılar: plan faylında `blur` (düzbucaqlı, `poly`, `ring`, `keep`), bax build_teil.py.
 
@@ -50,4 +55,6 @@ python3 tools/fetch_dem.py <cache> geo/dem_z13_harz.npz 13 9.90 10.25 51.70 51.9
 python3 tools/fetch_dem.py <cache> geo/dem_z15_harz.npz 15 10.00 10.17 51.785 51.865
 python3 tools/map_roman.py M3_01 M3_02
 python3 tools/build_teil.py plan/teil3_shots.json out/teil3.mp4
+python3 tools/map_roman.py M5_01 M5_02 M5_03
+python3 tools/build_teil.py plan/teil5_shots.json out/teil5.mp4
 ```

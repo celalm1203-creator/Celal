@@ -521,6 +521,14 @@ MAINZ = (8.27, 50.0)  # Mogontiacum, legion camp and seat of the governor of Upp
 # Teil 4 map timings (seconds from the start of the shot)
 M4_01_T = dict(limes=0.25, raids=0.9, fires=3.6, dur=7.5)
 M4_02_T = dict(name=0.6, march=1.8, rhein=4.3, dur=6.1)
+# Teil 5: the campaign of 235 (route north from Mainz is a reconstruction, drawn as "vermutet")
+M5_01_T = dict(name=0.3, march=0.6, weiter=3.9, dur=6.5)
+M5_02_T = dict(pin=0.4, dist=1.3, grenze=4.3, dur=6.3)
+M5_03_T = dict(back=0.3, forscher=3.0, zoom=3.7, pass_=5.3, harzhorn=8.0, dur=11.0)
+ROUTE_N = [MAINZ, (8.55, 50.45), (8.95, 50.85), (9.35, 51.3), (9.62, 51.75), (9.82, 52.15), (9.98, 52.45)]
+ROUTE_S = [(9.98, 52.45), (10.13, 52.25), (10.15, 52.05), (10.1, 51.92), (10.078, 51.858), (10.072, 51.836),
+           (10.0705, 51.821), (10.074, 51.806), (10.079, 51.796)]  # through the gap between Vogelberg and Kahlberg
+ROUTE_S_ON = [(10.055, 51.785), (9.85, 51.55), (9.6, 51.1), (9.1, 50.6), (8.5, 50.1)]
 
 
 def flame(lay, x, y, s, alpha, t, seed=0):
@@ -989,6 +997,107 @@ def scene(mid, V):
                 ramp(t, T["rhein"] + 0.2, 0.4), "lt")
         return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw,
                     cam=Cam([(0.0, 9.35, 47.85, 10.4), (T["dur"], 8.95, 48.7, 9.2)]))
+
+    if mid in ("M5_01", "M5_02"):  # the march north, then "the Harzhorn lies far behind the frontier"
+        rhine, nederrijn, limes, danube = frontier()
+        first = mid == "M5_01"
+        T = M5_01_T if first else M5_02_T
+        LB = (8.89, 50.46)
+
+        def draw(t, lay, d, P):
+            for part in (rhine, nederrijn, LOWER_RHINE_NL, danube):
+                d.line([P(*c) for c in part], fill=ROMAN + (150,), width=int(3.2 * SS), joint="curve")
+            pts = [P(*c) for c in limes]
+            if not first:
+                g = ramp(t, T["grenze"], 0.5) * (0.75 + 0.25 * math.sin((t - T["grenze"]) * 5.0))
+                if g > 0:
+                    d.line(pts, fill=(235, 120, 90, int(90 * g)), width=int(20 * SS), joint="curve")
+            d.line(pts, fill=PAPER + (210,), width=int(8 * SS), joint="curve")
+            d.line(pts, fill=ROMAN + (255,), width=int(4.4 * SS), joint="curve")
+            x, y = P(6.4, 50.5)
+            put(lay, label("RÖMISCHES REICH", 38, (118, 22, 16)), x, y, 1.0)
+            x, y = P(8.0, 50.55)
+            put(lay, label("LIMES", 30, ROMAN, F_ITAL, 0.3), x, y, 1.0)
+            x, y = P(11.4, 51.25)
+            put(lay, label("GERMANIEN", 48, INK, F_CAPS, 0.3), x, y, 1.0)
+            for name, lon, lat in [("Rhein", 7.25, 51.05), ("Weser", 9.32, 52.62), ("Elbe", 12.0, 52.62), ("Main", 9.6, 50.15)]:
+                x, y = P(lon, lat)
+                put(lay, label(name, 24, RIVER_TXT, F_ITAL, 0.08), x, y, 0.9)
+            mx, my = P(*MAINZ)
+            dot(d, mx, my, 1.0, 7)
+            put(lay, label("Mainz", 28, INK, F_ITAL, 0.03), mx - 14 * SS, my + 4 * SS, 1.0, "rt")
+            if first:
+                prog = 0.62 * ramp(t, T["march"], 2.4) + 0.38 * ramp(t, T["weiter"], 2.2)
+                arrow(d, [P(*c) for c in ROUTE_N], prog, ROMAN, 18 * SS)
+                put(lay, label("Maximinus", 36, (118, 22, 16), F_ITAL, 0.02), mx + 26 * SS, my - 30 * SS,
+                    ramp(t, T["name"], 0.5), "lb")
+                put(lay, label("235 n. Chr.", 28, (118, 22, 16), F_ITAL, 0.02), mx + 26 * SS, my - 26 * SS,
+                    ramp(t, T["name"] + 0.3, 0.5), "lt")
+                x, y = P(9.5, 51.55)
+                put(lay, label("vermutete Route", 32, (118, 22, 16), F_ITAL, 0.02), x, y, ramp(t, T["march"] + 1.6, 0.6), "rm")
+            else:
+                arrow(d, [P(*c) for c in ROUTE_N], 1.0, ROMAN, 18 * SS)
+                hx, hy = P(*HARZHORN)
+                pin(d, hx, hy, t, T["pin"])
+                put(lay, label("HARZHORN", 36), hx + 24 * SS, hy - 16 * SS, ramp(t, T["pin"] + 0.2, 0.4), "lb")
+                kd = ramp(t, T["dist"], 0.9)
+                if kd > 0:
+                    a0, a1 = P(*LB), P(*HARZHORN)
+                    end = (a0[0] + (a1[0] - a0[0]) * kd, a0[1] + (a1[1] - a0[1]) * kd)
+                    dashed(d, [a0, end], INK + (230,), int(3 * SS), dash=12, gap=8)
+                    r = 6 * SS
+                    d.ellipse([a0[0] - r, a0[1] - r, a0[0] + r, a0[1] + r], fill=INK + (230,))
+                mx2, my2 = P((LB[0] + HARZHORN[0]) / 2 + 0.42, (LB[1] + HARZHORN[1]) / 2 - 0.05)
+                put(lay, label("rund 170 km", 34, INK, F_ITAL, 0.02), mx2, my2, ramp(t, T["dist"] + 0.8, 0.5), "lm")
+        cam = (Cam([(0.0, 8.95, 50.75, 7.0), (T["dur"], 9.2, 51.05, 7.9)]) if first else
+               Cam([(0.0, 9.3, 51.2, 7.9), (T["dur"], 9.4, 51.2, 7.3)]))
+        return dict(dur=T["dur"], roman=lambda t: 1.0, draw=draw, cam=cam)
+
+    if mid == "M5_03":  # the way back south, through a narrow pass between the hills, at the Harzhorn
+        rhine, nederrijn, limes, danube = frontier()
+        T = M5_03_T
+
+        def draw(t, lay, d, P):
+            zk = ramp(t, T["zoom"], 2.2)  # 0 wide, 1 close
+            wa = 1 - zk
+            if wa > 0.02:
+                for part in (rhine, nederrijn, LOWER_RHINE_NL, danube):
+                    d.line([P(*c) for c in part], fill=ROMAN + (int(150 * wa),), width=int(3.2 * SS), joint="curve")
+                pts = [P(*c) for c in limes]
+                d.line(pts, fill=PAPER + (int(210 * wa),), width=int(8 * SS), joint="curve")
+                d.line(pts, fill=ROMAN + (int(255 * wa),), width=int(4.4 * SS), joint="curve")
+                arrow(d, [P(*c) for c in ROUTE_N], 1.0, (150, 110, 90), 14 * SS) if wa > 0.5 else None
+                x, y = P(11.4, 51.25)
+                put(lay, label("GERMANIEN", 48, INK, F_CAPS, 0.3), x, y, wa)
+                x, y = P(10.25, 52.2)
+                put(lay, label("Rückmarsch", 38, (118, 22, 16), F_ITAL, 0.02), x + 20 * SS, y, wa * ramp(t, T["back"] + 0.6, 0.5), "lm")
+                put(lay, label("(vermutet)", 30, (118, 22, 16), F_ITAL, 0.02), x + 20 * SS, y + 42 * SS,
+                    wa * ramp(t, T["forscher"], 0.5), "lm")
+                dashed(d, [P(*c) for c in ROUTE_S_ON], ROMAN + (int(150 * wa * ramp(t, T["forscher"], 0.6)),),
+                       int(3 * SS), dash=12, gap=9)
+            prog = 0.72 * ramp(t, T["back"], 3.0) + 0.28 * ramp(t, T["pass_"] - 1.4, 2.0)
+            arrow(d, [P(*c) for c in ROUTE_S], prog, ROMAN, (17 + 6 * zk) * SS)
+            hx, hy = P(*HARZHORN)
+            if wa > 0.02:
+                pin(d, hx, hy, t, T["back"] + 1.8)
+                put(lay, label("HARZHORN", 36), hx + 24 * SS, hy - 16 * SS, wa * ramp(t, T["back"] + 2.0, 0.4), "lb")
+            if zk > 0.02:
+                for name, (lon, lat), anc, dy in (("Vogelberg", VOGELBERG, "mb", -14), ("Harzhorn", HARZHORN_TOP, "mb", -14),
+                                                  ("Kahlberg", KAHLBERG, "mt", 14)):
+                    x, y = P(lon, lat)
+                    a = zk * ramp(t, T["zoom"] + 1.6, 0.5)
+                    tri = 8 * SS
+                    d.polygon([(x, y - tri), (x - tri, y + tri * 0.7), (x + tri, y + tri * 0.7)], fill=INK + (int(220 * a),))
+                    big = name == "Harzhorn"
+                    put(lay, label(name, 40 if big else 32, INK, F_CAPS if big else F_ITAL, 0.08 if big else 0.03),
+                        x, y + dy * SS, a * (ramp(t, T["harzhorn"], 0.4) if big else 1.0), anc)
+                if t >= T["harzhorn"]:
+                    pulse(d, *P(*HARZHORN_TOP), t, T["harzhorn"], 16)
+                x, y = P(10.0745, 51.8205)
+                put(lay, label("Engpass", 40, (118, 22, 16), F_ITAL, 0.03), x, y, zk * ramp(t, T["pass_"], 0.5), "lm")
+        return dict(dur=T["dur"], roman=lambda t: 1.0 - ramp(t, T["zoom"], 1.2), draw=draw,
+                    cam=Cam([(0.0, 9.55, 51.6, 6.6), (T["zoom"], 9.95, 51.95, 4.2), (T["zoom"] + 3.0, 10.084, 51.824, 0.15),
+                             (T["dur"], 10.084, 51.823, 0.14)]))
 
     raise SystemExit(f"unknown map {mid}")
 

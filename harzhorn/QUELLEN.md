@@ -16,6 +16,7 @@
 | A3_07 | [Alexander Severus Musei Capitolini MC471.jpg](https://commons.wikimedia.org/wiki/File:Alexander_Severus_Musei_Capitolini_MC471.jpg) | Büste, 222–235 n. Chr. | gemeinfrei |
 | A4_01 | [Maximinus Thrax Musei Capitolini MC473.jpg](https://commons.wikimedia.org/wiki/File:Maximinus_Thrax_Musei_Capitolini_MC473.jpg) | Büste, 235–238 n. Chr. | gemeinfrei |
 | A4_02 | [Historiae Augustae scriptores sex … (IA dlibra.bibliotekaelblaska pl.93716 300.291699615).pdf](https://commons.wikimedia.org/wiki/File:Historiae_Augustae_scriptores_sex_Aelius_Spartianus,_Iulius_Capitolinus,_Aelius_Lampridius,_Vulcatius_Gallicanus,_Trebellius_Pollio,_Flavius_Vopisc_(IA_dlibra.bibliotekaelblaska_pl.93716_300.291699615).pdf), Seite 5 | Editio Bipontina, Zweibrücken 1787 | gemeinfrei |
+| A5_01 | [Ήρωδιανου ιστοριων βιβλιαη. Herodiani historiarum... 1699 (IA bim early-english-books-1641-1700 - herodian 1699).pdf](https://commons.wikimedia.org/wiki/File:%CE%89%CF%81%CF%89%CE%B4%CE%B9%CE%B1%CE%BD%CE%BF%CF%85_%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%B9%CF%89%CE%BD_%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%B1%CE%B7._Herodiani_historiarum..._1699_(IA_bim_early-english-books-1641-1700_-_herodian_1699).pdf), Seite 1, Titel beschnitten | Oxford, Theatrum Sheldonianum 1699 | gemeinfrei |
 
 ## Karten
 - Grenzen, Flüsse, Seen: Natural Earth 10m (Public Domain)
@@ -36,3 +37,4 @@
 ## Fakten
 - wissenschaft.de, „Die Revanche der Römer“: https://wissenschaft.de/artikel/die-revanche-der-roemer
 - Germania (Universität Heidelberg): https://journals.ub.uni-heidelberg.de/index.php/germania/article/download/87674/82045
+

@@ -1,0 +1,159 @@
+{
+ "teil": 5,
+ "audio": "assets/Teil5.mp3",
+ "insert_pauses": [],
+ "tail": 3.0,
+ "overlays": [
+  {
+   "type": "number",
+   "start": 0.5,
+   "end": 4.6,
+   "title": "235 n. Chr.",
+   "sub": "DER FELDZUG"
+  },
+  {
+   "type": "lower",
+   "start": 24.3,
+   "end": 28.6,
+   "title": "HERODIAN",
+   "sub": "Geschichtsschreiber, Zeitgenosse"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 77.3,
+   "vol": 0.32
+  }
+ ],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil5.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L5_01",
+   "start": 0.0,
+   "end": 7.0,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L5_02",
+   "start": 7.0,
+   "end": 8.2,
+   "move": "in:0.5:0.4",
+   "xf": 0.3
+  },
+  {
+   "id": "L5_03",
+   "start": 8.2,
+   "end": 9.15,
+   "move": "in:0.5:0.45",
+   "xf": 0.3
+  },
+  {
+   "id": "L5_04",
+   "start": 9.15,
+   "end": 12.7,
+   "move": "right"
+  },
+  {
+   "id": "L5_05",
+   "start": 12.7,
+   "end": 14.55,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L5_06",
+   "start": 14.55,
+   "end": 17.95,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L5_07",
+   "start": 17.95,
+   "end": 24.0,
+   "move": "left"
+  },
+  {
+   "id": "A5_01",
+   "start": 24.0,
+   "end": 26.3,
+   "move_a": "soft",
+   "bw": false,
+   "credit": "Herodian, Geschichte des Kaisertums, Ausgabe Oxford 1699 / Wikimedia Commons / gemeinfrei"
+  },
+  {
+   "id": "L5_08",
+   "start": 26.3,
+   "end": 28.95,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L5_09",
+   "start": 28.95,
+   "end": 31.15,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L5_10",
+   "start": 31.15,
+   "end": 32.8,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L5_11",
+   "start": 32.8,
+   "end": 34.95,
+   "move": "soft"
+  },
+  {
+   "id": "L5_12",
+   "start": 34.95,
+   "end": 38.9,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "M5_01",
+   "start": 38.9,
+   "end": 44.8
+  },
+  {
+   "id": "L5_13",
+   "start": 44.8,
+   "end": 52.3,
+   "move": "out"
+  },
+  {
+   "id": "M5_02",
+   "start": 52.3,
+   "end": 58.0
+  },
+  {
+   "id": "L5_14",
+   "start": 58.0,
+   "end": 61.25,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L5_15",
+   "start": 61.25,
+   "end": 66.5,
+   "move": "right"
+  },
+  {
+   "id": "M5_03",
+   "start": 66.5,
+   "end": 76.9
+  },
+  {
+   "id": "L5_16",
+   "start": 76.9,
+   "end": 80.01,
+   "move": "in:0.5:0.4"
+  }
+ ]
+}

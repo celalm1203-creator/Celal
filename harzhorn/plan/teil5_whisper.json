@@ -1,0 +1,879 @@
+[
+{
+"start": 0.0,
+"end": 6.42,
+"text": " Im Jahr 235 brach Maximinus mit einem gewaltigen Heer von Mainz aus auf.",
+"words": [
+[
+0.0,
+0.24,
+" Im"
+],
+[
+0.24,
+0.66,
+" Jahr"
+],
+[
+0.66,
+1.98,
+" 235"
+],
+[
+1.98,
+2.34,
+" brach"
+],
+[
+2.34,
+3.2,
+" Maximinus"
+],
+[
+3.2,
+3.4,
+" mit"
+],
+[
+3.4,
+3.64,
+" einem"
+],
+[
+3.64,
+4.52,
+" gewaltigen"
+],
+[
+4.52,
+4.88,
+" Heer"
+],
+[
+4.88,
+5.22,
+" von"
+],
+[
+5.22,
+5.64,
+" Mainz"
+],
+[
+5.64,
+5.84,
+" aus"
+],
+[
+5.84,
+6.42,
+" auf."
+]
+]
+},
+{
+"start": 7.18,
+"end": 12.44,
+"text": " Legionäre, Reiter, dazu Spezialeinheiten aus allen Ecken des Reiches.",
+"words": [
+[
+7.18,
+7.96,
+" Legionäre,"
+],
+[
+8.34,
+8.82,
+" Reiter,"
+],
+[
+9.26,
+9.54,
+" dazu"
+],
+[
+9.54,
+10.5,
+" Spezialeinheiten"
+],
+[
+10.5,
+10.8,
+" aus"
+],
+[
+10.8,
+11.08,
+" allen"
+],
+[
+11.08,
+11.34,
+" Ecken"
+],
+[
+11.34,
+11.6,
+" des"
+],
+[
+11.6,
+12.44,
+" Reiches."
+]
+]
+},
+{
+"start": 12.78,
+"end": 17.6,
+"text": " Bogenschützen aus dem Orient und Sperrwerfer aus Nordafrika.",
+"words": [
+[
+12.78,
+13.58,
+" Bogenschützen"
+],
+[
+13.58,
+13.88,
+" aus"
+],
+[
+13.88,
+14.14,
+" dem"
+],
+[
+14.14,
+14.6,
+" Orient"
+],
+[
+14.6,
+15.54,
+" und"
+],
+[
+15.54,
+16.22,
+" Sperrwerfer"
+],
+[
+16.22,
+16.44,
+" aus"
+],
+[
+16.44,
+17.6,
+" Nordafrika."
+]
+]
+},
+{
+"start": 18.12,
+"end": 23.44,
+"text": " Hinter ihnen ein langer Tross mit Wagen, Zugtieren und Katapulten.",
+"words": [
+[
+18.12,
+18.4,
+" Hinter"
+],
+[
+18.4,
+18.84,
+" ihnen"
+],
+[
+18.84,
+19.26,
+" ein"
+],
+[
+19.26,
+19.68,
+" langer"
+],
+[
+19.68,
+19.96,
+" Tross"
+],
+[
+19.96,
+20.22,
+" mit"
+],
+[
+20.22,
+20.76,
+" Wagen,"
+],
+[
+21.12,
+21.86,
+" Zugtieren"
+],
+[
+21.86,
+22.6,
+" und"
+],
+[
+22.6,
+23.44,
+" Katapulten."
+]
+]
+},
+{
+"start": 24.26,
+"end": 28.7,
+"text": " Der Zeitgenosse Herodian berichtet, wie das Heer durch Germanien zog.",
+"words": [
+[
+24.26,
+24.44,
+" Der"
+],
+[
+24.44,
+24.94,
+" Zeitgenosse"
+],
+[
+24.94,
+25.54,
+" Herodian"
+],
+[
+25.54,
+26.2,
+" berichtet,"
+],
+[
+26.38,
+26.86,
+" wie"
+],
+[
+26.86,
+27.1,
+" das"
+],
+[
+27.1,
+27.32,
+" Heer"
+],
+[
+27.32,
+27.52,
+" durch"
+],
+[
+27.52,
+28.16,
+" Germanien"
+],
+[
+28.16,
+28.7,
+" zog."
+]
+]
+},
+{
+"start": 29.26,
+"end": 34.62,
+"text": " Die Römer brannten Dörfer nieder, trieben das Vieh weg, verwüsteten die Felder.",
+"words": [
+[
+29.09,
+29.46,
+" Die"
+],
+[
+29.46,
+29.84,
+" Römer"
+],
+[
+29.84,
+30.2,
+" brannten"
+],
+[
+30.2,
+30.54,
+" Dörfer"
+],
+[
+30.54,
+31.04,
+" nieder,"
+],
+[
+31.26,
+31.5,
+" trieben"
+],
+[
+31.5,
+31.78,
+" das"
+],
+[
+31.78,
+31.96,
+" Vieh"
+],
+[
+31.96,
+32.38,
+" weg,"
+],
+[
+32.92,
+33.66,
+" verwüsteten"
+],
+[
+33.66,
+33.94,
+" die"
+],
+[
+33.94,
+34.62,
+" Felder."
+]
+]
+},
+{
+"start": 35.12,
+"end": 38.26,
+"text": " Die Germanen wichen zurück in die Wälder und Sümpfe.",
+"words": [
+[
+35.12,
+35.28,
+" Die"
+],
+[
+35.28,
+35.96,
+" Germanen"
+],
+[
+35.96,
+36.22,
+" wichen"
+],
+[
+36.22,
+36.56,
+" zurück"
+],
+[
+36.56,
+36.72,
+" in"
+],
+[
+36.72,
+36.9,
+" die"
+],
+[
+36.9,
+37.5,
+" Wälder"
+],
+[
+37.5,
+37.82,
+" und"
+],
+[
+37.82,
+38.26,
+" Sümpfe."
+]
+]
+},
+{
+"start": 39.18,
+"end": 41.9,
+"text": " Und Maximinus marschierte weiter nach Norden.",
+"words": [
+[
+39.18,
+39.34,
+" Und"
+],
+[
+39.34,
+40.1,
+" Maximinus"
+],
+[
+40.1,
+40.62,
+" marschierte"
+],
+[
+40.62,
+41.28,
+" weiter"
+],
+[
+41.28,
+41.58,
+" nach"
+],
+[
+41.58,
+41.95,
+" Norden."
+]
+]
+},
+{
+"start": 42.84,
+"end": 47.4,
+"text": " Immer weiter durch das Land, in das sich seit über 200 Jahren",
+"words": [
+[
+42.84,
+43.04,
+" Immer"
+],
+[
+43.04,
+43.6,
+" weiter"
+],
+[
+43.6,
+44.4,
+" durch"
+],
+[
+44.4,
+44.62,
+" das"
+],
+[
+44.62,
+44.88,
+" Land,"
+],
+[
+44.9,
+45.12,
+" in"
+],
+[
+45.12,
+45.22,
+" das"
+],
+[
+45.22,
+45.38,
+" sich"
+],
+[
+45.38,
+45.58,
+" seit"
+],
+[
+45.58,
+46.26,
+" über"
+],
+[
+46.26,
+46.64,
+" 200"
+],
+[
+46.64,
+47.4,
+" Jahren"
+]
+]
+},
+{
+"start": 47.4,
+"end": 51.52,
+"text": " keine römische Armee dieser Größe mehr gewagt hatte.",
+"words": [
+[
+47.4,
+48.02,
+" keine"
+],
+[
+48.02,
+48.5,
+" römische"
+],
+[
+48.5,
+49.1,
+" Armee"
+],
+[
+49.1,
+49.62,
+" dieser"
+],
+[
+49.62,
+50.66,
+" Größe"
+],
+[
+50.66,
+50.9,
+" mehr"
+],
+[
+50.9,
+51.24,
+" gewagt"
+],
+[
+51.24,
+51.52,
+" hatte."
+]
+]
+},
+{
+"start": 52.56,
+"end": 57.54,
+"text": " Das Harzhorn liegt weit über 100 Kilometer hinter der römischen Grenze.",
+"words": [
+[
+52.56,
+52.76,
+" Das"
+],
+[
+52.76,
+53.28,
+" Harzhorn"
+],
+[
+53.28,
+53.62,
+" liegt"
+],
+[
+53.62,
+54.1,
+" weit"
+],
+[
+54.1,
+54.6,
+" über"
+],
+[
+54.6,
+54.9,
+" 100"
+],
+[
+54.9,
+55.64,
+" Kilometer"
+],
+[
+55.64,
+56.28,
+" hinter"
+],
+[
+56.28,
+56.48,
+" der"
+],
+[
+56.48,
+56.82,
+" römischen"
+],
+[
+56.82,
+57.54,
+" Grenze."
+]
+]
+},
+{
+"start": 58.22,
+"end": 61.12,
+"text": " Doch irgendwann musste das Heer umkehren.",
+"words": [
+[
+58.12,
+58.48,
+" Doch"
+],
+[
+58.48,
+59.48,
+" irgendwann"
+],
+[
+59.48,
+60.0,
+" musste"
+],
+[
+60.0,
+60.24,
+" das"
+],
+[
+60.24,
+60.38,
+" Heer"
+],
+[
+60.38,
+61.12,
+" umkehren."
+]
+]
+},
+{
+"start": 61.38,
+"end": 65.68,
+"text": " Der Winter rückte näher und der Weg zurück zum Rhein war lang.",
+"words": [
+[
+61.38,
+61.46,
+" Der"
+],
+[
+61.46,
+61.92,
+" Winter"
+],
+[
+61.92,
+62.48,
+" rückte"
+],
+[
+62.48,
+62.74,
+" näher"
+],
+[
+62.74,
+62.92,
+" und"
+],
+[
+62.92,
+63.04,
+" der"
+],
+[
+63.04,
+63.28,
+" Weg"
+],
+[
+63.28,
+63.64,
+" zurück"
+],
+[
+63.64,
+64.22,
+" zum"
+],
+[
+64.22,
+64.74,
+" Rhein"
+],
+[
+64.74,
+65.36,
+" war"
+],
+[
+65.36,
+65.68,
+" lang."
+]
+]
+},
+{
+"start": 66.66,
+"end": 70.62,
+"text": " Auf dem Rückmarsch nach Süden führte die Route, so vermuten die Forscher,",
+"words": [
+[
+66.66,
+66.74,
+" Auf"
+],
+[
+66.74,
+66.88,
+" dem"
+],
+[
+66.88,
+67.4,
+" Rückmarsch"
+],
+[
+67.4,
+67.54,
+" nach"
+],
+[
+67.54,
+68.28,
+" Süden"
+],
+[
+68.28,
+68.66,
+" führte"
+],
+[
+68.66,
+68.82,
+" die"
+],
+[
+68.82,
+69.22,
+" Route,"
+],
+[
+69.5,
+69.76,
+" so"
+],
+[
+69.76,
+70.06,
+" vermuten"
+],
+[
+70.06,
+70.26,
+" die"
+],
+[
+70.26,
+70.62,
+" Forscher,"
+]
+]
+},
+{
+"start": 71.5,
+"end": 76.44,
+"text": " durch einen schmalen Engpass zwischen den Hügeln genau am Harzhorn.",
+"words": [
+[
+71.5,
+71.62,
+" durch"
+],
+[
+71.62,
+71.9,
+" einen"
+],
+[
+71.9,
+72.32,
+" schmalen"
+],
+[
+72.32,
+72.82,
+" Engpass"
+],
+[
+72.82,
+73.18,
+" zwischen"
+],
+[
+73.18,
+73.4,
+" den"
+],
+[
+73.4,
+74.46,
+" Hügeln"
+],
+[
+74.46,
+75.2,
+" genau"
+],
+[
+75.2,
+75.9,
+" am"
+],
+[
+75.9,
+76.44,
+" Harzhorn."
+]
+]
+},
+{
+"start": 77.16,
+"end": 79.72,
+"text": " Und dort warteten die Germanen.",
+"words": [
+[
+77.16,
+77.32,
+" Und"
+],
+[
+77.32,
+78.28,
+" dort"
+],
+[
+78.28,
+79.06,
+" warteten"
+],
+[
+79.06,
+79.28,
+" die"
+],
+[
+79.28,
+79.72,
+" Germanen."
+]
+]
+}
+]
