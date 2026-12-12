@@ -37,7 +37,7 @@ def main():
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-y", "-v", "error"] + inputs + [
         "-filter_complex", graph + f";[a]{ln},aresample=48000[an]", "-map", "[v]", "-map", "[an]",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-r", "30",
         "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out], check=True)
     print("measured", m["input_i"], "LUFS ->", out)
 

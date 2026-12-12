@@ -39,7 +39,16 @@
    "id": "L7_02",
    "start": 5.5,
    "end": 9.5,
-   "move": "in:0.5:0.45"
+   "move": "in:0.5:0.45",
+   "blur": [
+    [
+     1215,
+     700,
+     1344,
+     752,
+     5
+    ]
+   ]
   },
   {
    "id": "L7_03",
@@ -58,15 +67,7 @@
   {
    "id": "M7_01",
    "start": 19.4,
-   "end": 25.3
-  },
-  {
-   "id": "A7_04",
-   "start": 25.3,
-   "end": 27.85,
-   "move_a": "soft",
-   "bw": false,
-   "credit": "Schussbahnen nach den Funden · Grafik: Michael Geschwinde, NLD / Wikimedia Commons / CC BY-SA 3.0 de"
+   "end": 27.85
   },
   {
    "id": "A7_02",
@@ -102,7 +103,23 @@
    "id": "L7_05",
    "start": 39.9,
    "end": 45.9,
-   "move": "in:0.5:0.45"
+   "move": "in:0.5:0.45",
+   "blur": [
+    [
+     730,
+     55,
+     895,
+     170,
+     6
+    ],
+    [
+     50,
+     560,
+     215,
+     610,
+     5
+    ]
+   ]
   },
   {
    "id": "A7_06",

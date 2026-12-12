@@ -539,7 +539,7 @@ GUNS = [(10.084, 51.8418), (10.094, 51.8422), (10.104, 51.8415)]
 ARCHERS = [(10.079, 51.8432), (10.089, 51.8438), (10.099, 51.8436)]
 RIDGE_T = [(10.077, 51.8318), (10.084, 51.8326), (10.089, 51.8332), (10.095, 51.8334), (10.101, 51.8333), (10.106, 51.8328)]
 # Teil 7: what the bolts in the ground show (find spots simplified; directions after Geschwinde's trajectory plan)
-M7_01_T = dict(spuren=1.3, flug=2.8, germ=5.6, dur=6.5)
+M7_01_T = dict(spuren=1.3, flug=2.8, germ=6.0, dur=9.05)
 ROUTE_S_ON = [(10.055, 51.785), (9.85, 51.55), (9.6, 51.1), (9.1, 50.6), (8.5, 50.1)]
 
 

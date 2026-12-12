@@ -19,6 +19,9 @@
 | A5_01 | [Ήρωδιανου ιστοριων βιβλιαη. Herodiani historiarum... 1699 (IA bim early-english-books-1641-1700 - herodian 1699).pdf](https://commons.wikimedia.org/wiki/File:%CE%89%CF%81%CF%89%CE%B4%CE%B9%CE%B1%CE%BD%CE%BF%CF%85_%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%B9%CF%89%CE%BD_%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%B1%CE%B7._Herodiani_historiarum..._1699_(IA_bim_early-english-books-1641-1700_-_herodian_1699).pdf), Seite 1, Titel beschnitten | Oxford, Theatrum Sheldonianum 1699 | gemeinfrei |
 | A6_02 | [031 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XXXI (Ausschnitt 01).jpg](https://commons.wikimedia.org/wiki/File:031_Conrad_Cichorius,_Die_Reliefs_der_Traians%C3%A4ule,_Tafel_XXXI_(Ausschnitt_01).jpg), Tafelnummern unscharf | Conrad Cichorius 1896–1900 | gemeinfrei |
 | A6_03 | [Scorpion à roues ou carrobaliste.JPG](https://commons.wikimedia.org/wiki/File:Scorpion_%C3%A0_roues_ou_carrobaliste.JPG) | Rekonstruktion | gemeinfrei |
+| A7_01 | [Harzhorn-Ereignis-Schussversuche (NLD).JPG](https://commons.wikimedia.org/wiki/File:Harzhorn-Ereignis-Schussversuche_(NLD).JPG) | Michael Geschwinde, NLD | CC BY-SA 3.0 de |
+| A7_02 | [Harzhorn-Ereignis roemische Katapultgeschosse (Braunschweigisches Landesmuseum).jpg](https://commons.wikimedia.org/wiki/File:Harzhorn-Ereignis_roemische_Katapultgeschosse_(Braunschweigisches_Landesmuseum).jpg) | Ingeborg Simon | CC BY 3.0 de |
+| A7_03 | [Harzhorn Grabungsschnitt von unten 1.jpg](https://commons.wikimedia.org/wiki/File:Harzhorn_Grabungsschnitt_von_unten_1.jpg) | Axel Hindemith (AxelHH) | CC BY 3.0 |
 
 ## Karten
 - Grenzen, Flüsse, Seen: Natural Earth 10m (Public Domain)
