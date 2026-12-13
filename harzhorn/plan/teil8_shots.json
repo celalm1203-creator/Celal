@@ -51,25 +51,50 @@
    "id": "L8_02",
    "start": 5.1,
    "end": 8.2,
-   "move": "in:0.5:0.4"
+   "move": "zin:1.5:1.0:0.5"
   },
   {
    "id": "L8_03",
    "start": 8.2,
    "end": 11.3,
-   "move": "right"
+   "move": "right",
+   "blur": [
+    [
+     700,
+     315,
+     780,
+     365,
+     7
+    ],
+    [
+     1285,
+     585,
+     1335,
+     625,
+     4
+    ]
+   ]
   },
   {
    "id": "L8_04",
    "start": 11.3,
    "end": 15.2,
-   "move": "in:0.5:0.5"
+   "move": "zin:1.6:0.5:1.0",
+   "blur": [
+    [
+     1235,
+     735,
+     1344,
+     768,
+     5
+    ]
+   ]
   },
   {
    "id": "L8_05",
    "start": 15.2,
    "end": 20.8,
-   "move": "in:0.5:0.45"
+   "move": "zin:1.4:0.5:1.0"
   },
   {
    "id": "L8_11",
@@ -88,7 +113,7 @@
    "id": "L8_07",
    "start": 27.1,
    "end": 31.7,
-   "move": "left"
+   "move": "zin:1.5:0.0:1.0"
   },
   {
    "id": "L8_08",
@@ -97,12 +122,11 @@
    "move": "in:0.5:0.45"
   },
   {
-   "id": "A8_01",
+   "id": "L8_14",
    "start": 35.85,
    "end": 39.6,
-   "move_a": "soft",
-   "bw": false,
-   "credit": ""
+   "move": "in:0.5:0.5",
+   "src": "assets/teil6/L6_13.jpg"
   },
   {
    "id": "A8_02",
@@ -110,15 +134,15 @@
    "end": 42.95,
    "move_a": "soft",
    "bw": false,
-   "credit": ""
+   "src": "assets/teil7/A7_03.jpg",
+   "credit": "Grabungsschnitt am Harzhorn · Foto: Axel Hindemith / Wikimedia Commons / CC BY 3.0"
   },
   {
-   "id": "A8_03",
+   "id": "L8_15",
    "start": 42.95,
    "end": 48.7,
-   "move_a": "soft",
-   "bw": false,
-   "credit": ""
+   "move": "in:0.5:0.45",
+   "src": "assets/teil7/L7_01.jpg"
   },
   {
    "id": "L8_12",
