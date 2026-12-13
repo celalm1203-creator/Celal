@@ -2,19 +2,41 @@
 
 > Başlıqlar (## …) oxunmur, yalnız bölmələri göstərir. Mətn səsləndiriləcək hissədir.
 
-## Giriş
+## Giriş (ilk 2 dəqiqə)
 
-Təsəvvür et: Fransa, Versal sarayı. Fransız krallarının ən dəbdəbəli zalı, Güzgülər zalı. 1871-ci il, 18 yanvar. Amma zal fransızlarla yox, alman zabitləri ilə doludur. Çöldə hələ müharibə gedir. Alman knyazları burada, düşmənin sarayında, öz imperatorlarını elan edir. Avropanın xəritəsində ilk dəfə vahid bir Almaniya yaranır. Yəni Almaniya, əslində, Fransada quruldu.
+18 yanvar 1871. Fransa. Versal sarayı.
 
-Amma qəribə bir detal var. Yeni imperator Vilhelm mərasimdən əvvəl ağlayıb. Özü də sevincdən yox. Bir gün əvvəl o deyib: "Sabah biz köhnə Prussiyanı dəfn edirik." Niyə? Bunu sonda görəcəyik.
+Fransız krallarının ən gözəl zalında bu gün bir nəfər də fransız yoxdur. Zal alman zabitləri ilə doludur. Uzaqda Parisin üstündə tüstü qalxır. Şəhər dörd aydır mühasirədədir. İnsanlar aclıqdan siçovul yeyir.
 
-Vilhelm doğulanda belə bir ölkə ümumiyyətlə yox idi. Onun yerində təxminən 300 ayrı torpaq vardı. Knyazlıqlar, hersoqluqlar, yepiskopların torpaqları, azad şəhərlər. Hər birinin öz hökmdarı, öz qanunu, öz pulu, öz gömrüyü. Bəziləri cəmi bir neçə kənddən ibarət idi.
+Və burada, düşmənin öz sarayında, yeni bir dövlət doğulur. Almaniya.
 
-Bəs bir insan ömrü ərzində 300 torpaq necə bir ölkəyə çevrildi? Niyə məhz Fransanın sarayında? Və Avstriya niyə bu ölkəyə daxil olmadı? Bunun dörd əsas səbəbi var. Birincisi Vilhelm doğulmamışdan çox əvvəl başlayır. Atasından qaçmaq istəyən bir şahzadə ilə.
+Bəli, düz eşitdin. Avropanın ən güclü ölkələrindən biri Almaniyada yox, Fransada quruldu.
+
+Amma bu gün ən çox sevinməli olan adam ağlayır. Yeni imperator Vilhelm. Bir gün əvvəl o deyib: "Sabah həyatımın ən bədbəxt günüdür." Taxt qazanan adam niyə ağlayır? Bunun cavabı 150 illik bir hekayədədir. Və bu hekayə inanılmaz şeylərlə doludur.
+
+Dostunun edamına pəncərədən baxmağa məcbur edilən bir şahzadə.
+
+Hündür kişiləri bütün Avropada oğurlatdıran bir kral.
+
+Almaniyanı, özü də istəmədən, quran bir fransız.
+
+Gizlicə dəyişdirilmiş bir teleqram, ki bütöv bir müharibəyə səbəb oldu.
+
+Və pulla alınmış bir məktub, ki onsuz bu imperator heç olmayacaqdı.
+
+Bir şeyi də bil. Vilhelm doğulanda Almaniya adlı ölkə ümumiyyətlə yox idi. Xəritədə onun yerində 300-ə yaxın ayrı torpaq vardı. Bəzisi bir şəhər boyda, bəzisi cəmi bir neçə kənd. Hər birinin öz hökmdarı, öz qanunu, öz pulu, öz gömrüyü.
+
+Və bu 300 parçadan cəmi bir insan ömründə Avropanın ən güclü dövlətlərindən biri yarandı.
+
+Bəs necə? Niyə məhz Prussiya? Və o vaxt ən böyük alman dövləti olan Avstriya niyə kənarda qaldı?
+
+Cavab dörd səbəbdədir. Sonuncusu ən hiyləgəridir.
+
+Və hər şey 1730-cu ildə, bir gecə, atasından qaçmaq istəyən 18 yaşlı bir şahzadə ilə başlayır.
 
 ## 1. Əsgər kral və Böyük Fridrix
 
-1730-cu il. Prussiya şahzadəsi Fridrixin 18 yaşı var. Bir gecə o, dostu Katte ilə xaricə qaçmağa çalışır. Plan üzə çıxır. Atası oğlunu qalaya saldırır. Dostunu isə edam etdirir. Özü də kral istəyir ki, oğlu bu edamı pəncərədən öz gözü ilə görsün.
+Şahzadənin adı Fridrixdir. O, Prussiya taxtının varisidir. Dostu Katte ilə birlikdə gizlicə xaricə qaçmaq istəyir. Plan üzə çıxır. Atası oğlunu qalaya saldırır. Dostunu isə edam etdirir. Özü də kral istəyir ki, oğlu bu edamı pəncərədən öz gözü ilə görsün.
 
 Bu ata kimdir? Kral Fridrix Vilhelm. O, Prussiyanı idarə edir, alman dövlətlərindən birini. Kral orduya aşiqdir. Oğlu isə fleytaya, fransız kitablarına və fəlsəfəyə. Atasına "əsgər kral" ləqəbi veriblər. Onun hətta nəhənglər alayı var, "Uzun oğlanlar". Bu alay üçün bütün Avropada ən hündür kişiləri axtarırlar. Bəzən pulla alırlar, bəzən isə sadəcə qaçırırlar.
 
@@ -130,7 +152,7 @@ Alman qərargahı yaxında, Versalda yerləşir. Burada Bismark cənub dövlətl
 
 İndi knyazlardan biri Vilhelmə tacı təklif etməlidir. Ən yaxşısı Bavariya kralı II Lüdviq olardı. Bavariya ən böyük cənub dövlətidir. Lüdviq qəribə adamdır. Nağıl qalaları tikdirir, Vaqnerin operalarına böyük pullar xərcləyir. Və pulu heç vaxt çatmır. Bismark onun üçün məktubun qaralamasını özü yazır. Lüdviq onu sadəcə köçürüb imzalayır. Sonralar Lüdviq Bismarkdan gizli yolla milyonlarla marka alacaq. Yəni Alman imperiyasının tacını təklif edən məktubun, əslində, qiyməti var idi.
 
-Qalır Vilhelmin özünü razı salmaq. O qorxur ki, yeni tac köhnə Prussiya tacının üstünə kölgə salacaq. O, prussiyalı idi və prussiyalı qalmaq istəyirdi. Vilhelm "Almaniyanın imperatoru" titulunu tələb edir. Bismark əleyhinədir. Knyazlar düşünəcək ki, Vilhelm onların torpaqlarının sahibi olub. Bismark başqa titul təklif edir: "Alman imperatoru". Fərq cəmi bir sözdədir. Amma son günə qədər mübahisə edirlər. Bu mübahisədən yorulan Vilhelm mərasimdən əvvəl ağlayır. "Sabah biz köhnə Prussiyanı dəfn edirik", deyir.
+Qalır Vilhelmin özünü razı salmaq. O qorxur ki, yeni tac köhnə Prussiya tacının üstünə kölgə salacaq. O, prussiyalı idi və prussiyalı qalmaq istəyirdi. Vilhelm "Almaniyanın imperatoru" titulunu tələb edir. Bismark əleyhinədir. Knyazlar düşünəcək ki, Vilhelm onların torpaqlarının sahibi olub. Bismark başqa titul təklif edir: "Alman imperatoru". Fərq cəmi bir sözdədir. Amma son günə qədər mübahisə edirlər. Bu mübahisədən yorulan Vilhelm mərasimdən əvvəl ağlayır. Budur onun göz yaşlarının səbəbi. "Sabah həyatımın ən bədbəxt günüdür", deyir. "Biz Prussiya krallığını dəfn edirik."
 
 18 yanvar 1871. Tarix təsadüfən seçilməyib. Düz 170 il əvvəl, bu gün ilk Prussiya kralı tac qoymuşdu. Güzgülər zalında yüzlərlə zabit dayanıb. Keşiş xütbə oxuyur. Sonra Bismark imperiyanın yaranmasını elan edən mətni oxuyur. Və gərgin an gəlir. Kimsə "Yaşasın imperator!" deməlidir. Amma hansı titulla?
 
