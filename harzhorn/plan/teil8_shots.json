@@ -1,0 +1,150 @@
+{
+ "teil": 8,
+ "audio": "assets/Teil8.mp3",
+ "insert_pauses": [],
+ "tail": 4.0,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 0.4,
+   "end": 4.8,
+   "title": "MAXIMINUS THRAX",
+   "sub": "Kaiser 235–238"
+  },
+  {
+   "type": "number",
+   "start": 15.4,
+   "end": 20.4,
+   "title": "238 n. Chr.",
+   "sub": "DAS ENDE DES MAXIMINUS"
+  },
+  {
+   "type": "number",
+   "start": 32.2,
+   "end": 35.7,
+   "title": "476 n. Chr.",
+   "sub": "ENDE WESTROMS"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 17.0,
+   "vol": 0.28
+  }
+ ],
+ "ambience": [],
+ "music": {
+  "file": "sound/bed_teil8.wav",
+  "vol": 0.08,
+  "fade_in": 2,
+  "fade_out": 4
+ },
+ "shots": [
+  {
+   "id": "L8_01",
+   "start": 0,
+   "end": 5.1,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L8_02",
+   "start": 5.1,
+   "end": 8.2,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L8_03",
+   "start": 8.2,
+   "end": 11.3,
+   "move": "right"
+  },
+  {
+   "id": "L8_04",
+   "start": 11.3,
+   "end": 15.2,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L8_05",
+   "start": 15.2,
+   "end": 20.8,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "L8_11",
+   "start": 20.8,
+   "end": 23.0,
+   "move": "soft",
+   "src": "assets/teil4/L4_07.jpg"
+  },
+  {
+   "id": "L8_06",
+   "start": 23.0,
+   "end": 27.1,
+   "move": "out"
+  },
+  {
+   "id": "L8_07",
+   "start": 27.1,
+   "end": 31.7,
+   "move": "left"
+  },
+  {
+   "id": "L8_08",
+   "start": 31.7,
+   "end": 35.85,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "A8_01",
+   "start": 35.85,
+   "end": 39.6,
+   "move_a": "soft",
+   "bw": false,
+   "credit": ""
+  },
+  {
+   "id": "A8_02",
+   "start": 39.6,
+   "end": 42.95,
+   "move_a": "soft",
+   "bw": false,
+   "credit": ""
+  },
+  {
+   "id": "A8_03",
+   "start": 42.95,
+   "end": 48.7,
+   "move_a": "soft",
+   "bw": false,
+   "credit": ""
+  },
+  {
+   "id": "L8_12",
+   "start": 48.7,
+   "end": 53.3,
+   "move": "in:0.5:0.5",
+   "src": "assets/teil1/L1_02.jpg"
+  },
+  {
+   "id": "L8_13",
+   "start": 53.3,
+   "end": 56.4,
+   "move": "in:0.5:0.5",
+   "src": "assets/teil1/L1_11.jpg"
+  },
+  {
+   "id": "L8_09",
+   "start": 56.4,
+   "end": 60.7,
+   "move": "out"
+  },
+  {
+   "id": "L8_10",
+   "start": 60.7,
+   "end": 65.99,
+   "move": "in:0.5:0.45"
+  }
+ ]
+}
