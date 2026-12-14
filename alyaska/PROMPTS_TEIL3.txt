@@ -1,0 +1,114 @@
+NEGATIVE PROMPT (hamısı üçün):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, modern weapons, motorboats, yachts, peaked cap, epaulettes, 20th century uniform
+
+L3_01  — „Juni 1741.“
+Two 18th century wooden two-masted sailing ships, the St. Peter and the St. Paul, leaving a wide calm bay in Kamchatka in early summer, snow-capped volcanoes behind, a small wooden fort with log houses on the shore, morning light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_02  — „Schon bald verlieren sie sich im Nebel aus den Augen.“
+Two small wooden two-masted sailing ships on a grey northern Pacific sea drifting apart in thick fog, the second ship only a faint ghostly silhouette, eerie mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_03  — „Der Kapitän der Sankt Paul, Alexei Tschirikow“
+Portrait of Alexei Chirikov, a slim Russian naval captain of about 38 with an oval clean-shaven face and a short white powdered wig, dark green 1740s navy coat with gold buttons, calm intelligent serious eyes, standing on the deck of a wooden sailing ship, grey sea behind, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_04  — „Er schickt elf Seeleute mit einem Boot an Land.“
+A wooden longboat with eleven 18th century Russian sailors in simple linen shirts and knitted caps rowing from a sailing ship toward a wild coast of dense dark rainforest and steep mountains, Alaska 1741, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_05  — „Sie sollen Wasser holen.“
+18th century sailors in a wooden longboat with empty water barrels rowing into a narrow misty inlet between dark spruce forests, looking ahead nervously, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_06  — „Sie kommen nicht zurück.“
+An empty silent rocky shoreline at the edge of a dense dark rainforest in fog, no people, only mist between the tall trees, ominous mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_07  — „Tschirikow wartet ein paar Tage.“
+Alexei Chirikov, a slim Russian naval captain of about 38 with an oval clean-shaven face and a short white powdered wig, dark green 1740s navy coat, standing at the rail of a wooden sailing ship, looking worried through a handheld brass telescope toward a foggy forested coast, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_08  — „Dann schickt er das zweite Boot. Diesmal mit vier Männern.“
+A very small wooden boat with four 18th century sailors rowing away from a sailing ship into thick fog toward a dark forested coast, seen from the ship's deck, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_09  — „Auch sie kommen nicht zurück.“
+A thick wall of fog over a dark forested coast and calm grey water, the faint wake of a small boat disappearing into the fog, nobody visible, lonely and eerie, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_10  — „Am Ufer steigt Rauch auf.“
+A thin column of smoke rising from the dark rainforest on a rocky shore of Alaska, seen from the sea, grey sky, mysterious mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_11  — „Dann nähern sich Boote der Einheimischen und drehen wieder ab.“
+Two long dugout cedar canoes with carved prows, paddled by Tlingit men in woven spruce-root hats, approaching across calm water and then turning away, a sailing ship in the background, foggy forested coast, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_12  — „Tschirikow hat jetzt kein Boot mehr.“
+Alexei Chirikov, a slim Russian naval captain of about 38 with an oval clean-shaven face and a short white powdered wig, dark green 1740s navy coat, standing on the deck of a wooden sailing ship next to the empty wooden cradle where the ship's boat used to be, looking down in despair, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_13  — „Er kann niemanden mehr an Land schicken und muss umkehren.“
+A small wooden two-masted sailing ship sailing away from a dark misty forested coast of Alaska toward the open sea, low evening light, sad mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_14  — „Was mit den 15 Männern passiert ist, weiß bis heute niemand.“
+A single broken wooden oar lying on an empty pebble beach at the edge of a dark misty rainforest, gentle waves, no people, mysterious silent mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_15  — „Ganz vorne an Deck schreien die Seeleute vor Freude.“
+18th century Russian sailors in linen shirts and knitted caps cheering and pointing at the bow of a wooden sailing ship, some climbing the rigging, excited faces, grey sea and sky, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_16  — „Am Horizont taucht ein riesiger schneebedeckter Berg auf.“
+A gigantic snow-covered mountain peak rising high above the clouds on the horizon over a calm grey sea, seen from the deck of a wooden sailing ship, Mount Saint Elias, Alaska, majestic, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_17  — „Das ist Amerika.“
+Majestic wide view of the wild coast of Alaska in 1741, enormous snow-covered mountains, glaciers reaching the sea, dark forests, a tiny wooden sailing ship far away on the sea, golden light breaking through clouds, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_18  — „Alle jubeln.“
+A crowd of 18th century sailors on the deck of a wooden sailing ship jubilating, throwing their knitted caps into the air, embracing each other, joyful faces, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_19  — „Nur Bering nicht.“
+Vitus Bering, a stout man of about 60 with a round full clean-shaven face and a short white powdered wig, dark green 1740s coat, standing alone apart from the cheering crew at the stern of a wooden sailing ship, pale, grim and silent, looking down, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_20  — „Er ist schon 60 Jahre alt, er ist krank und er hat Angst.“
+Vitus Bering, a stout man of about 60 with a round full clean-shaven face and a short white powdered wig, dark green 1740s coat, sitting in a cramped dark wooden ship cabin by a single candle, pale, ill and exhausted, worried eyes, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_21  — „Das Wasser an Bord wird knapp.“
+An almost empty wooden water barrel in the dark hold of an 18th century ship, a sailor's hand holding a wooden ladle with only a few drops of water, candlelight, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_22  — „Der Herbst kommt, und der Rückweg ist sehr weit.“
+A small wooden two-masted sailing ship alone on a vast stormy grey ocean, dark autumn clouds, high waves, endless horizon, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_23  — „Das Schiff ankert vor einer kleinen Insel.“
+A wooden two-masted sailing ship anchored in calm water off a small narrow forested island with a rocky beach, Kayak Island in Alaska, high snowy mountains on the mainland behind, summer 1741, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_24  — „Steller darf an Land. Aber nur für ein paar Stunden.“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, jumping from a small wooden boat onto a pebble beach in Alaska with a leather bag over his shoulder, eager face, sailors at the oars, dense forest ahead, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_25  — „Steller rennt los. Er sammelt Pflanzen,“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, running excitedly into a lush green Alaskan rainforest, collecting wild plants and flowers into a leather bag, ferns and moss, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_26  — „er notiert Vögel.“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, kneeling in a mossy forest clearing writing quickly in a small leather notebook with a quill, looking up at birds in the trees, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_27  — „Er findet eine Feuerstelle, die die Einheimischen gerade erst verlassen haben.“
+An abandoned native campfire place in a dark Alaskan forest, a ring of stones with smoldering embers and thin smoke, dried fish on a wooden rack, a woven basket left behind, no people, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_28  — „Die Kohlen sind noch warm.“
+Close-up of a man's hand held over glowing red embers in a stone fire pit on the forest floor, thin smoke rising, warm light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_29  — „Dann sieht er einen blauen Vogel.“
+A Steller's jay, a striking bird with deep blue body and wings, a black head and a tall black crest, sitting on a spruce branch in a dark Alaskan forest, soft light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_30  — „So einen Vogel kennt er aus einem Buch, als Bild eines Vogels aus Amerika.“
+An open 18th century natural history book on a wooden table, a large hand-colored engraving of a blue jay bird filling one page, the other page blank, candlelight, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_31  — „Jetzt ist er sicher: Das hier ist wirklich Amerika.“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, standing in a sunlit Alaskan forest looking up at a blue bird on a branch, amazed and overjoyed expression, light rays through the trees, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_32  — „Der Vogel trägt bis heute seinen Namen.“
+Close-up portrait of a Steller's jay with deep blue feathers, black head and tall black crest, perched on a mossy branch, dark green blurred background, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_33  — „Am Abend feuert das Schiff einen Kanonenschuss ab.“
+An 18th century wooden two-masted sailing ship at anchor at dusk firing a single cannon, a burst of white smoke and orange flash from its side, dark forested island and mountains behind, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_34  — „Das Zeichen zur Rückkehr.“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, standing on a pebble beach at dusk with a bag full of plants, looking back over his shoulder at the dark forest, reluctantly walking toward a waiting rowing boat, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_35  — „Später schreibt Steller bitter:“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, sitting in a dark cramped ship cabin writing angrily in a leather journal with a quill by candlelight, bitter frustrated face, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_36  — „10 Jahre hat die Vorbereitung gedauert.“
+A long expedition caravan of horses and sleds crossing the endless snowy Siberian taiga in the 1730s, faded sepia tones like an old memory, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L3_37  — „Und für die eigentliche Forschung gab es 10 Stunden.“
+An antique brass and glass hourglass standing on a pebble beach in Alaska with the sand almost run out, a wooden sailing ship blurred in the background at dusk, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+

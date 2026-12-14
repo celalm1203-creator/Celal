@@ -832,7 +832,136 @@ def m2_07(dur):
 MAPS2 = {"M2_01": (m2_01, 8.3), "M2_02": (m2_02, 4.4), "M2_03": (m2_03, 5.6), "M2_04": (m2_04, 4.6),
          "M2_05": (m2_05, 5.8), "M2_06": (m2_06, 6.4), "M2_07": (m2_07, 5.4)}
 
-MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2}
+
+# ---------------------------------------------------------------- Teil 3: 1741
+PETRO = (158.65, 53.0)
+SEP = (-178.5, 48.6)
+PETER_A = [PETRO, (163.5, 50.0), (170.0, 47.6), (176.5, 47.0), SEP]
+PETER_B = [SEP, (-168.0, 51.0), (-158.5, 53.8), (-151.0, 56.8), (-146.5, 59.0), (-144.4, 59.8)]
+PAUL_B = [SEP, (-166.0, 50.2), (-153.0, 52.6), (-142.0, 54.4), (-135.0, 55.3), (-135.4, 56.6), (-136.4, 57.8)]
+BLUE = (34, 62, 112)
+
+
+def chaikin(pts, it=3):
+    for _ in range(it):
+        out = [pts[0]]
+        for a, c in zip(pts, pts[1:]):
+            out += [(0.75 * a[0] + 0.25 * c[0], 0.75 * a[1] + 0.25 * c[1]), (0.25 * a[0] + 0.75 * c[0], 0.25 * a[1] + 0.75 * c[1])]
+        pts = out + [pts[-1]]
+    return pts
+
+
+def _px3(B, b, pts):
+    return chaikin([fpt(B, b, *p) for p in geoline(pts, 6)])
+
+
+def _route(d, B, b, pts, col, k, w=6, head=True):
+    pl = partial(_px3(B, b, pts), k)
+    if len(pl) > 1:
+        dashed(d, pl, col + (255,), w)
+        if head:
+            hx, hy = pl[-1]
+            d.ellipse([hx - 11, hy - 11, hx + 11, hy + 11], fill=col + (255,), outline=(250, 240, 220, 255), width=3)
+    return pl[-1] if pl else None
+
+
+def _v3(B, t, dur, z0, z1):
+    X0, Y0 = B.fwd.transform(-160.0, 55.0)
+    return view_m(B, X0, Y0, lerp(z0, z1, ease(t / dur)))
+
+
+def m3_01(dur):
+    """June 1741: St Peter and St Paul leave Kamchatka together -- and lose each other in fog"""
+    B = base("pacific")
+    L_K = label("KAMTSCHATKA", 52)
+    L_P = label("Petropawlowsk", 40, INK, F_BOLD, 0.04)
+    L_Y = label("1741", 64, INK, F_BOLD, 0.06)
+    L_SP, L_SA = label("ST. PETER", 40, RED, F_CAPS, 0.14), label("ST. PAUL", 40, BLUE, F_CAPS, 0.14)
+    L_N = label("Nebel", 50, (104, 98, 90), F_ITAL, 0.06, None)
+
+    def frame(t):
+        X0, Y0 = B.fwd.transform(175.0, 52.5)
+        im, b = view_m(B, X0, Y0, lerp(0.40, 0.45, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_K, *fpt(B, b, 160.5, 57.3), ramp(t, 0.1, 0.5))
+        x, y = fpt(B, b, *PETRO)
+        pin(d, x, y, t, 0.1, 12)
+        put(lay, L_P, x - 24, y + 34, ramp(t, 0.3, 0.4), "rm")
+        put(lay, L_Y, *fpt(B, b, 165.0, 55.2), ramp(t, 0.4, 0.5))
+        k = ease((t - 0.7) / 2.9)
+        pts = _px3(B, b, PETER_A)
+        pa, pb = partial(pts, k), partial([(x_ + 0, y_ + 26) for x_, y_ in pts], k)
+        for pl, col, L, dy in ((pa, RED, L_SP, -40), (pb, BLUE, L_SA, 44)):
+            if len(pl) > 1:
+                dashed(d, pl, col + (255,), 6)
+                hx, hy = pl[-1]
+                d.ellipse([hx - 10, hy - 10, hx + 10, hy + 10], fill=col + (255,), outline=(250, 240, 220, 255), width=3)
+                put(lay, L, hx, hy + dy, ramp(t, 1.0, 0.4) * (1 - ramp(t, 3.4, 0.4)), "mm")
+        sx, sy = fpt(B, b, *SEP)
+        a = ramp(t, 3.0, 0.9)
+        fog(lay, [(sx + 300 * math.cos(q) * (1 + 0.25 * math.sin(3 * q)), sy + 170 * math.sin(q) * (1 + 0.2 * math.cos(2 * q)))
+                  for q in np.linspace(0, 2 * math.pi, 40)], 0.92 * a, 60)
+        put(lay, L_N, sx, sy - 10, ramp(t, 3.5, 0.5))
+        return lay
+    return frame
+
+
+def m3_02(dur):
+    """15 July 1741: Chirikov's St Paul reaches the American coast first"""
+    B = base("pacific")
+    L_AM = label("AMERIKA", 60, INK, F_CAPS, 0.2)
+    L_SA = label("ST. PAUL", 42, BLUE, F_CAPS, 0.14)
+    L_D = label("15. JULI", 50, BLUE, F_BOLD, 0.06)
+
+    def frame(t):
+        im, b = _v3(B, t, dur, 0.74, 0.70)
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        _route(d, B, b, PETER_A, RED, 1, head=False)
+        put(lay, L_AM, *fpt(B, b, -153, 65.0), ramp(t, 0.0, 0.4))
+        h = _route(d, B, b, PAUL_B, BLUE, ease((t - 0.1) / 2.0))
+        if h:
+            put(lay, L_SA, h[0] - 30, h[1] + 44, ramp(t, 0.2, 0.3), "rm")
+        x, y = fpt(B, b, -136.4, 57.8)
+        put(lay, L_D, x + 26, y - 40, ramp(t, 2.0, 0.35), "lm")
+        return lay
+    return frame
+
+
+def m3_03(dur):
+    """16 July 1741: Bering's St Peter sights Mount St Elias"""
+    B = base("pacific")
+    L_AM = label("AMERIKA", 60, INK, F_CAPS, 0.2)
+    L_SP = label("ST. PETER", 42, RED, F_CAPS, 0.14)
+    L_D = label("16. JULI", 50, RED, F_BOLD, 0.06)
+    L_E = label("Mount Saint Elias", 38, INK, F_ITAL, 0.03)
+
+    def frame(t):
+        im, b = _v3(B, t, dur, 0.70, 0.66)
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        _route(d, B, b, PETER_A, RED, 1, head=False)
+        pl = _px3(B, b, PAUL_B)
+        dashed(d, pl, BLUE + (150,), 5)
+        put(lay, L_AM, *fpt(B, b, -153, 65.0), 1)
+        h = _route(d, B, b, PETER_B, RED, ease((t - 0.1) / 2.2))
+        if h:
+            put(lay, L_SP, h[0] - 30, h[1] + 44, ramp(t, 0.2, 0.3), "rm")
+        x, y = fpt(B, b, -140.93, 60.29)
+        a = ramp(t, 2.1, 0.35)
+        if a > 0:
+            d.polygon([(x, y - 26), (x - 22, y + 14), (x + 22, y + 14)], fill=INK + (int(255 * a),),
+                      outline=(250, 240, 220, int(255 * a)))
+        put(lay, L_E, x + 30, y - 4, a, "lm")
+        put(lay, L_D, x - 30, y - 50, ramp(t, 2.3, 0.35), "rm")
+        return lay
+    return frame
+
+
+MAPS3 = {"M3_01": (m3_01, 5.2), "M3_02": (m3_02, 3.35), "M3_03": (m3_03, 3.8)}
+
+MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2, **MAPS3}
 
 if __name__ == "__main__":
     ids = [a for a in sys.argv[1:] if a.startswith("M")]

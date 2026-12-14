@@ -1,0 +1,350 @@
+{
+ "teil": 3,
+ "audio": "assets/Teil3.mp3",
+ "insert_pauses": [],
+ "tail": 2.2,
+ "shots": [
+  {
+   "id": "L3_01",
+   "start": 0.0,
+   "move": "in",
+   "end": 2.66
+  },
+  {
+   "id": "M3_01",
+   "start": 2.66,
+   "end": 7.72
+  },
+  {
+   "id": "L3_02",
+   "start": 7.72,
+   "move": "soft",
+   "end": 11.14
+  },
+  {
+   "id": "L3_03",
+   "start": 11.14,
+   "move": "in:0.5:0.4",
+   "end": 14.3
+  },
+  {
+   "id": "M3_02",
+   "start": 14.3,
+   "end": 17.52
+  },
+  {
+   "id": "L3_04",
+   "start": 17.52,
+   "move": "right",
+   "end": 20.56
+  },
+  {
+   "id": "L3_05",
+   "start": 20.56,
+   "move": "in",
+   "end": 22.38
+  },
+  {
+   "id": "L3_06",
+   "start": 22.38,
+   "move": "soft",
+   "end": 24.28
+  },
+  {
+   "id": "L3_07",
+   "start": 24.28,
+   "move": "in:0.5:0.4",
+   "end": 26.5
+  },
+  {
+   "id": "L3_08",
+   "start": 26.5,
+   "move": "left",
+   "end": 30.52
+  },
+  {
+   "id": "L3_09",
+   "start": 30.52,
+   "move": "soft",
+   "end": 32.62
+  },
+  {
+   "id": "L3_10",
+   "start": 32.62,
+   "move": "in",
+   "end": 34.96
+  },
+  {
+   "id": "L3_11",
+   "start": 34.96,
+   "move": "right",
+   "end": 39.26
+  },
+  {
+   "id": "L3_12",
+   "start": 39.26,
+   "move": "in",
+   "end": 41.68
+  },
+  {
+   "id": "L3_13",
+   "start": 41.68,
+   "move": "left",
+   "end": 45.34
+  },
+  {
+   "id": "L3_14",
+   "start": 45.34,
+   "move": "soft",
+   "end": 50.08
+  },
+  {
+   "id": "M3_03",
+   "start": 50.08,
+   "end": 53.72
+  },
+  {
+   "id": "L3_15",
+   "start": 53.72,
+   "move": "in",
+   "end": 57.2
+  },
+  {
+   "id": "L3_16",
+   "start": 57.2,
+   "move": "in:0.5:0.35",
+   "end": 61.08
+  },
+  {
+   "id": "L3_17",
+   "start": 61.08,
+   "move": "soft",
+   "end": 63.06
+  },
+  {
+   "id": "L3_18",
+   "start": 63.06,
+   "move": "in",
+   "end": 64.6
+  },
+  {
+   "id": "L3_19",
+   "start": 64.6,
+   "move": "in:0.5:0.4",
+   "end": 66.32
+  },
+  {
+   "id": "L3_20",
+   "start": 66.32,
+   "move": "in:0.5:0.4",
+   "end": 71.2
+  },
+  {
+   "id": "L3_21",
+   "start": 71.2,
+   "move": "in",
+   "end": 73.08
+  },
+  {
+   "id": "L3_22",
+   "start": 73.08,
+   "move": "left",
+   "end": 77.02
+  },
+  {
+   "id": "L3_23",
+   "start": 77.02,
+   "move": "right",
+   "end": 79.52
+  },
+  {
+   "id": "L3_24",
+   "start": 79.52,
+   "move": "in",
+   "end": 83.28
+  },
+  {
+   "id": "L3_25",
+   "start": 83.28,
+   "move": "right",
+   "end": 85.97
+  },
+  {
+   "id": "L3_26",
+   "start": 85.97,
+   "move": "in",
+   "end": 87.36
+  },
+  {
+   "id": "L3_27",
+   "start": 87.36,
+   "move": "in",
+   "end": 91.7
+  },
+  {
+   "id": "L3_28",
+   "start": 91.7,
+   "move": "in",
+   "end": 94.0
+  },
+  {
+   "id": "L3_29",
+   "start": 94.0,
+   "move": "in:0.5:0.4",
+   "end": 96.56
+  },
+  {
+   "id": "L3_30",
+   "start": 96.56,
+   "move": "in",
+   "end": 102.02
+  },
+  {
+   "id": "L3_31",
+   "start": 102.02,
+   "move": "in:0.5:0.4",
+   "end": 106.44
+  },
+  {
+   "id": "L3_32",
+   "start": 106.44,
+   "move": "in:0.5:0.4",
+   "end": 109.6
+  },
+  {
+   "id": "L3_33",
+   "start": 109.6,
+   "move": "right",
+   "end": 112.72
+  },
+  {
+   "id": "L3_34",
+   "start": 112.72,
+   "move": "left",
+   "end": 114.8
+  },
+  {
+   "id": "L3_35",
+   "start": 114.8,
+   "move": "in",
+   "end": 117.02
+  },
+  {
+   "id": "L3_36",
+   "start": 117.02,
+   "move": "soft",
+   "end": 119.8
+  },
+  {
+   "id": "L3_37",
+   "start": 119.8,
+   "move": "in",
+   "end": 123.32
+  }
+ ],
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 11.6,
+   "end": 14.4,
+   "title": "ALEXEI TSCHIRIKOW",
+   "sub": "Kapitän der Sankt Paul, 1703–1748"
+  },
+  {
+   "type": "tag",
+   "start": 18.0,
+   "end": 20.5,
+   "title": "11 MANN",
+   "sub": "EIN BOOT"
+  },
+  {
+   "type": "tag",
+   "start": 46.0,
+   "end": 49.6,
+   "title": "15 MÄNNER",
+   "sub": "SPURLOS VERSCHWUNDEN"
+  },
+  {
+   "type": "lower",
+   "start": 77.6,
+   "end": 80.6,
+   "title": "KAYAK ISLAND",
+   "sub": "20. Juli 1741"
+  },
+  {
+   "type": "lower",
+   "start": 106.9,
+   "end": 109.5,
+   "title": "STELLERS HÄHER",
+   "sub": "Cyanocitta stelleri"
+  },
+  {
+   "type": "tag",
+   "start": 117.4,
+   "end": 119.8,
+   "title": "10 JAHRE",
+   "sub": "VORBEREITUNG"
+  },
+  {
+   "type": "tag",
+   "start": 122.2,
+   "end": 125.3,
+   "title": "10 STUNDEN",
+   "sub": "FORSCHUNG"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 2.7,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 14.4,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 50.2,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 111.45,
+   "vol": 0.4
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 7.8,
+   "end": 11.2,
+   "vol": 0.07
+  },
+  {
+   "type": "wind",
+   "start": 22.4,
+   "end": 34.0,
+   "vol": 0.06
+  },
+  {
+   "type": "wind",
+   "start": 45.4,
+   "end": 50.3,
+   "vol": 0.07
+  },
+  {
+   "type": "fire",
+   "start": 87.4,
+   "end": 94.0,
+   "vol": 0.06
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil3.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
