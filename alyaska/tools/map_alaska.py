@@ -245,12 +245,14 @@ def ramp(t, t0, d=0.5):
 
 
 _lab = {}
+LABEL_SCALE = 1.22   # larger, crisper labels (readable on phones)
 
 
 def label(text, size, color=INK, font=F_CAPS, tracking=0.14, halo=PAPER):
     key = (text, size, color, font, tracking, halo)
     if key in _lab:
         return _lab[key]
+    size = int(round(size * LABEL_SCALE))
     f = ImageFont.truetype(font, size)
     probe = ImageDraw.Draw(Image.new("L", (8, 8)))
     widths = [probe.textlength(c, font=f) for c in text]
@@ -264,7 +266,7 @@ def label(text, size, color=INK, font=F_CAPS, tracking=0.14, halo=PAPER):
         x += w + tracking * size
     if halo:
         hm = m.filter(ImageFilter.MaxFilter(max(3, size // 8 * 2 + 1))).filter(ImageFilter.GaussianBlur(size / 10))
-        im.paste(Image.new("RGBA", im.size, halo + (200,)), (0, 0), hm)
+        im.paste(Image.new("RGBA", im.size, halo + (235,)), (0, 0), hm)
     im.paste(Image.new("RGBA", im.size, color + (255,)), (0, 0), m)
     _lab[key] = im
     return im
@@ -327,7 +329,7 @@ def write(frames_fn, dur, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     n = int(round(dur * FPS))
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "10",
                           "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for i in range(n):
         p.stdin.write(frames_fn(i / FPS).convert("RGB").tobytes())
@@ -513,7 +515,8 @@ def m1_04(dur):
         lay = im.convert("RGBA")
         d = ImageDraw.Draw(lay)
         put(lay, L_RU, *fpt(B, b, -172.4, 66.45), ramp(t, 0.2, 0.5))
-        put(lay, L_US, *fpt(B, b, -166.3, 65.05), ramp(t, 0.5, 0.5))
+        x_, y_ = fpt(B, b, -166.3, 65.05)
+        put(lay, L_US, min(x_, W - 40 - L_US.width / 2), y_, ramp(t, 0.5, 0.5))
         put(lay, L_STR, *fpt(B, b, -169.9, 65.25), ramp(t, 0.8, 0.5))
         p, q = fpt(B, b, *a_pt), fpt(B, b, *b_pt)
         k = ramp(t, 1.4, 1.0)
@@ -947,14 +950,14 @@ def m3_03(dur):
         put(lay, L_AM, *fpt(B, b, -153, 65.0), 1)
         h = _route(d, B, b, PETER_B, RED, ease((t - 0.1) / 2.2))
         if h:
-            put(lay, L_SP, h[0] - 30, h[1] + 44, ramp(t, 0.2, 0.3), "rm")
+            put(lay, L_SP, h[0] - 40, h[1] + 60, ramp(t, 0.2, 0.3), "rm")
         x, y = fpt(B, b, -140.93, 60.29)
         a = ramp(t, 2.1, 0.35)
         if a > 0:
             d.polygon([(x, y - 26), (x - 22, y + 14), (x + 22, y + 14)], fill=INK + (int(255 * a),),
                       outline=(250, 240, 220, int(255 * a)))
         put(lay, L_E, x + 30, y - 4, a, "lm")
-        put(lay, L_D, x - 30, y - 50, ramp(t, 2.3, 0.35), "rm")
+        put(lay, L_D, x + 30, y + 46, ramp(t, 2.3, 0.35), "lm")
         return lay
     return frame
 

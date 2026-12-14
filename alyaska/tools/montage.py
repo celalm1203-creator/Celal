@@ -234,7 +234,7 @@ def main(plan_path, out):
             vf = (f"setpts=PTS/{speed},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,"
                   f"crop={W}:{H},tpad=stop_mode=clone:stop_duration={dur},trim=duration={dur},setsar=1")
             run(["ffmpeg", "-y", "-i", src, "-an", "-vf", vf, "-c:v", "libx264", "-preset", "medium",
-                 "-crf", "18", "-pix_fmt", "yuv420p", clip])
+                 "-crf", "12", "-tune", "stillimage", "-pix_fmt", "yuv420p", clip])
         else:
             vf = (f"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
                   f"{zoompan(s.get('move', 'in'), n)},setsar=1")
@@ -249,6 +249,13 @@ def main(plan_path, out):
     for c, _ in clips:
         inputs += ["-i", c]
     prev, offset = "0:v", 0.0
+    starts = [0.0]
+    for i in range(1, len(clips)):
+        starts.append(starts[-1] + clips[i - 1][1] - xfs[i])
+    # map clips stay crisp: no grain / vignette while a map is on screen
+    maps_on = [(starts[i], starts[i] + clips[i][1]) for i, s_ in enumerate(shots) if s_["img"].endswith(".mp4")]
+    clean = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in maps_on)
+    en = f":enable='not({clean})'" if clean else ""
     for i in range(1, len(clips)):
         offset += clips[i - 1][1] - xfs[i]
         fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={xfs[i]}:offset={offset:.3f}[x{i}]")
@@ -257,7 +264,7 @@ def main(plan_path, out):
     # grade: contrast, slight warmth, subtle projector flicker, vignette, grain
     fc.append(f"[{prev}]eq=contrast=1.07:saturation=1.08:eval=frame:"
               f"brightness='0.010*sin(2*PI*t*1.3)+0.006*sin(2*PI*t*7.7)',"
-              f"vignette=PI/4.5,noise=alls=5:allf=t,format=yuva420p[g0]")
+              f"vignette=PI/4.5{en},noise=alls=5:allf=t{en},format=yuva420p[g0]")
     prev = "g0"
 
     # text overlays
@@ -345,7 +352,7 @@ def main(plan_path, out):
               f"afade=t=out:st={total-0.5:.3f}:d=0.5,alimiter=limit=0.95[aout]")
 
     cmd = ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "192k",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
            "-t", f"{total}", "-movflags", "+faststart", out]
     run(cmd)
     print("done", out)
