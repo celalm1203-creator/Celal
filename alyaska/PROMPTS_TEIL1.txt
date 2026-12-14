@@ -1,0 +1,122 @@
+Negative prompt (hamısı üçün eyni):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime
+
+L1_01
+Wide view of the small Russian colonial town of Sitka, Alaska in 1867 seen from the bay on a misty October morning, wooden log houses along the shore, a wooden Russian Orthodox cathedral with a green onion dome and bell tower, a large two-story wooden governor's house on a rocky hill above the harbor, dense dark spruce forest behind, a snow-capped volcanic mountain in the distance, two 19th century steam warships with tall masts anchored in the calm water, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_02
+A line of Russian imperial soldiers in 1867 standing at attention on a grassy rocky hilltop in Sitka, dark green double-breasted tunics, dark peaked kepi caps, rifles with fixed bayonets on their shoulders, serious faces, grey overcast sky, spruce trees and the bay behind them, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_03
+A line of United States Army soldiers in 1867 standing at attention on a hilltop facing the viewer, dark blue sack coats, light blue trousers, dark blue kepi caps, rifles with fixed bayonets, an officer with a sword in front, grey overcast sky, wooden houses of a small Alaskan town behind them, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_04
+A 19th century steam warship anchored in a misty bay firing a cannon salute, bright flash and thick white smoke bursting from the gun ports, reflections on the dark water, spruce-covered shore in the background, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_05
+Low angle view of a very tall wooden flagpole on a hill, a large white-blue-red Russian tricolor flag being slowly lowered on a rope, Russian soldiers in dark green uniforms below watching in silence, grey cloudy sky, solemn mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_06
+Close view of the top half of a tall wooden flagpole against a stormy grey sky, a white-blue-red tricolor flag stuck halfway, tightly tangled and wrapped around the flagpole rope by strong wind, tension, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_07
+Russian soldiers in dark green uniforms at the foot of a tall flagpole pulling hard on the rope, looking up in frustration, the tricolor flag above them twisted and stuck around the rope, wind blowing their coats, American officers in dark blue watching nearby, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_08
+A young Russian sailor in a 19th century navy uniform and flat cap climbing up a very tall wooden flagpole with his bare hands and a rope around his waist, seen from below, grey windy sky, the tangled flag above him, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_09
+High up on a tall flagpole, a sailor holding on with one arm frees a white-blue-red tricolor flag and lets it fall, the flag fluttering down through the air, the town of Sitka and the bay far below, dramatic wind, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_10
+A white-blue-red tricolor flag falling onto the raised fixed bayonets of a line of Russian soldiers in dark green uniforms, the cloth caught and pierced on the steel blades, shocked faces of the soldiers, dramatic moment, overcast light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_11
+An elegant Russian noblewoman in a dark 1860s dress with a crinoline and a dark coat fainting, being caught by a Russian officer in a dark green uniform with epaulettes, other ladies and officers turning around in shock, a hilltop ceremony in Sitka, grey sky, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_12
+Russian officers in dark green uniforms standing silently with sad faces while the American Stars and Stripes flag of the 1860s is raised on a tall flagpole above them, American soldiers in dark blue saluting in the background, cold grey light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_13
+A quiet 19th century cannon on a wooden carriage standing silent on a rocky hill overlooking a calm misty bay, no smoke, no people, still and peaceful, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_14
+A heavy wooden desk in a 19th century office, on it stacks of gold coins, a bundle of old green paper banknotes and a sealed document with a red wax seal, warm lamp light, no readable writing, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_15
+Close-up of a 19th century treasury table covered with neat stacks of gold dollar coins and a leather ledger, an oil lamp, a dark wood-panelled room, rich warm light on the gold, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_16
+A vast empty Alaskan wilderness seen from a high mountain, endless valleys, rivers, dark forests and snowy mountain ranges up to the horizon, no people, no buildings, huge scale, cold light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_17
+A tiny tropical Caribbean island in the 1860s with a small colonial harbor town with red roofs and white walls, palm trees, turquoise water, a few sailing ships anchored, bright sunny day, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_18
+Close-up of a gold miner's metal pan in an icy Alaskan river, shiny gold nuggets and gold flakes in the wet sand, cold clear water, rough hands holding the pan, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_19
+A fishing boat on a cold grey Alaskan sea, a large net full of silver salmon being hauled on board, snowy mountains on the coast, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_20
+A long silver oil pipeline zigzagging across the flat Alaskan tundra on support legs, snowy mountains of the Brooks Range in the distance, low golden sun, vast and empty land, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_21
+A Russian tsar of the 1860s with large side whiskers and a mustache, in a dark military uniform with epaulettes, standing alone in a grand palace study at night, looking down at a large old map spread on a table, candlelight, thoughtful and serious, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_22
+A golden Russian imperial crown with a cross and jewels on a dark red velvet cushion in a dark room, a single beam of light, dramatic and mysterious, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_23
+A hand in a dark sleeve moving a chess piece on an antique chessboard that stands on top of an old map of the North Pacific with Alaska, candlelight, close-up, mysterious and clever mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_24
+An old leather-bound book lying open on a wooden table, an antique hand-drawn map of Siberia and Alaska on the pages, a brass compass, a feather quill and a burning candle, dust in the light, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_25
+An old wooden sea chest being opened, inside rolled-up maps, a brass telescope, a sea otter fur, a small bag of gold and old letters with wax seals, warm mysterious light coming from inside, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_26
+Close-up of the trembling hand of a sick old Russian tsar in a white nightshirt sleeve signing a document with a feather quill in bed, candlelight, dark bedchamber of 1725, a ring on his finger, the paper without readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_27
+A young German naturalist of 1741, about 30 years old, own hair tied back, no wig, in a plain brown coat with a leather bag over his shoulder, running along a rocky wild beach of a forested Alaskan island, holding freshly picked plants, a wooden sailing ship of the 18th century anchored offshore, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_28
+A huge Steller's sea cow, a giant grey-brown sea mammal over eight meters long with a small head and a wide forked tail, floating calmly in shallow water among kelp near a rocky shore, a small wooden rowing boat with 18th century sailors beside it looks tiny next to the animal, cold northern light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_29
+The Spanish fort of San Francisco in 1806, low white adobe walls with red tile roofs on green hills above a wide blue bay, a Russian sailing ship anchored in the bay, a Spanish flag on a pole, golden evening light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_30
+A Russian nobleman of about 40 in a dark green court uniform with gold embroidery bowing politely to a young Spanish Californian girl in a simple early 19th century dress and a lace mantilla, in a garden with roses and an adobe wall, warm sunset light, respectful distance between them, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_31
+A man in his late thirties with a mustache in an 1840s frock coat and top hat shaking hands with a Russian naval officer in front of a wooden stockade fort with a corner blockhouse and a small wooden chapel on a coastal cliff above the Pacific, California 1841, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_32
+Close-up of a worker's hand picking a shiny gold flake out of clear running water in a wooden mill channel, a wooden sawmill and pine trees in the background, California 1848, sunlight sparkling on the gold, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_33
+Late at night in a 19th century government office in Washington, two older men in black frock coats sitting at a large desk under an oil lamp, one signing a long document with a pen, a tall wall clock in the dark background, tired officials standing nearby, warm lamp light, deep shadows, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_34
+An antique silver pocket watch lying open on a wooden windowsill, old paper calendar pages flying in the air around it, morning light through a small window of a log house, a misty bay and spruce trees outside, mysterious mood, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_35
+An old map of Alaska and the North Pacific spread on a dark wooden table, five small brass pins stuck into the map, a candle and a feather quill beside it, dark warm mood, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_36
+A single old letter folded and sealed with a large red wax seal lying on a dark wooden table, a narrow beam of light falling on it, everything else in shadow, mysterious, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_37
+A dramatic wide Alaskan coastline at dusk, dark snowy mountains, a lonely wooden flagpole without a flag on a rocky hill above the sea, heavy clouds with a thin band of golden light on the horizon, epic and lonely, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_38
+Saint Petersburg in winter 1725, the frozen Neva river, a fortress with a tall thin golden church spire, low baroque buildings, snow, people in fur coats walking on the ice, grey winter light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_39
+A baroque palace in Saint Petersburg on a dark winter evening in 1725, snow falling, one window on the upper floor glowing with warm candlelight, guards in green coats at the entrance, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_40
+Peter the Great, a very tall Russian tsar of 52 years with short dark hair and a small mustache, no wig, lying gravely ill in a large canopy bed, pale, in a white nightshirt, a doctor and a priest standing in the shadows, a single candle, dark baroque bedchamber of 1725, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
