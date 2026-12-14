@@ -1,0 +1,16 @@
+TEIL 1 - YENIDEN YARADILACAQ SEKILLER (L1_06, L1_07, L1_09, L1_10)
+
+NEGATIVE PROMPT (bu 4 sekil ucun):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, machine guns, submachine guns, modern weapons, motorboats, yachts, cross on flag, triangle on flag, Czech flag, Norwegian flag
+
+L1_06
+Close view of the top of a tall old wooden flagpole against a stormy grey sky, a Russian flag with three equal horizontal stripes, white on top, blue in the middle, red at the bottom, tightly tangled and twisted around the flagpole rope halfway down, the cloth wrapped in knots, strong wind, tension, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_07
+Three Russian imperial soldiers of 1867 in dark green double-breasted tunics and dark peaked kepi caps, long 19th century muskets slung on their backs, pulling hard on a flag rope at the foot of a tall old wooden flagpole, looking up in frustration, above them a flag with horizontal white, blue and red stripes twisted and stuck around the rope, wind blowing their coats, American officers of the 1860s in dark blue frock coats watching nearby on a grassy hill, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_09
+High up on a tall old wooden flagpole, a sailor in a dark 19th century navy jacket holding on with one arm frees a flag with three horizontal stripes white, blue and red and lets it fall, the flag fluttering down through the air, far below a tiny 1867 village of dark wooden log houses with a small wooden church on a misty bay, spruce forest, one old wooden sailing ship in the bay, no modern buildings, dramatic wind, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L1_10
+Close-up of a white, blue and red horizontally striped flag falling onto the raised long bayonets of 1860s muskets, the cloth caught and torn on the steel tips, below them the shocked faces of a few Russian soldiers of 1867 in dark green tunics and soft dark peaked kepi caps, no helmets, grey overcast sky, dramatic moment, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
