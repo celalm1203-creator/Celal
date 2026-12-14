@@ -1,0 +1,11 @@
+NEGATIVE PROMPT (hamısı üçün):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, modern weapons, motorboats, yachts, beard, peaked cap, naval cap, epaulettes, 20th century uniform
+
+L2_04
+Peter the Great, a tall man of about 52 with short dark curly hair, a small dark mustache and no beard, pale and ill, wearing a white nightshirt and a dark green robe, sitting at a desk by candlelight at night, staring intensely at a large old hand-drawn map of Siberia whose right edge fades into empty blank parchment, the map has no writing at all, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_08
+Vitus Bering, a stout naval officer of about 44 with a round full clean-shaven face and a white powdered wig, in a long dark green coat of the 1720s, standing on the wooden deck of an 18th century sailing warship on the Baltic sea, sailors in simple linen shirts and knitted caps hauling ropes, a white naval flag with a blue diagonal cross, wind and waves, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_15
+Vitus Bering, a stout naval officer of about 47 with a round full clean-shaven face, no mustache, short white powdered wig, dark green coat of the 1720s, standing on the deck of a small wooden sailing ship holding a handheld brass telescope to his eye, looking over a cold grey northern sea, a rocky coastline receding into the distance, summer 1728, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
