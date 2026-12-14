@@ -1,0 +1,340 @@
+{
+ "teil": 2,
+ "audio": "assets/Teil2.mp3",
+ "insert_pauses": [],
+ "tail": 2.0,
+ "shots": [
+  {
+   "id": "L2_01",
+   "start": 0.0,
+   "move": "in:0.5:0.4",
+   "end": 2.32
+  },
+  {
+   "id": "L2_02",
+   "start": 2.32,
+   "move": "right",
+   "end": 7.46
+  },
+  {
+   "id": "L2_03",
+   "start": 7.46,
+   "move": "in",
+   "end": 9.1
+  },
+  {
+   "id": "L2_04",
+   "start": 9.1,
+   "move": "in:0.55:0.45",
+   "end": 12.16
+  },
+  {
+   "id": "M2_01",
+   "start": 12.16,
+   "end": 20.48
+  },
+  {
+   "id": "L2_05",
+   "start": 20.48,
+   "move": "in",
+   "end": 24.48
+  },
+  {
+   "id": "L2_06",
+   "start": 24.48,
+   "move": "left",
+   "end": 30.64
+  },
+  {
+   "id": "L2_07",
+   "start": 30.64,
+   "move": "in:0.5:0.35",
+   "end": 33.98
+  },
+  {
+   "id": "L2_08",
+   "start": 33.98,
+   "move": "right",
+   "end": 38.46
+  },
+  {
+   "id": "L2_09",
+   "start": 38.46,
+   "move": "in",
+   "end": 39.8
+  },
+  {
+   "id": "L2_10",
+   "start": 39.8,
+   "move": "in",
+   "end": 41.98
+  },
+  {
+   "id": "M2_02",
+   "start": 41.98,
+   "end": 45.98
+  },
+  {
+   "id": "L2_11",
+   "start": 45.98,
+   "move": "left",
+   "end": 48.75
+  },
+  {
+   "id": "L2_12",
+   "start": 48.75,
+   "move": "in",
+   "end": 52.22
+  },
+  {
+   "id": "L2_13",
+   "start": 52.22,
+   "move": "in",
+   "end": 55.46
+  },
+  {
+   "id": "L2_14",
+   "start": 55.46,
+   "move": "right",
+   "end": 58.02
+  },
+  {
+   "id": "M2_03",
+   "start": 58.02,
+   "end": 63.62
+  },
+  {
+   "id": "L2_15",
+   "start": 63.62,
+   "move": "in:0.5:0.4",
+   "end": 67.0
+  },
+  {
+   "id": "L2_16",
+   "start": 67.0,
+   "move": "left",
+   "end": 70.52
+  },
+  {
+   "id": "L2_17",
+   "start": 70.52,
+   "move": "soft",
+   "end": 72.48
+  },
+  {
+   "id": "M2_04",
+   "start": 72.48,
+   "end": 76.8
+  },
+  {
+   "id": "L2_18",
+   "start": 76.8,
+   "move": "in",
+   "end": 79.54
+  },
+  {
+   "id": "M2_05",
+   "start": 79.54,
+   "end": 84.48
+  },
+  {
+   "id": "L2_19",
+   "start": 84.48,
+   "move": "in",
+   "end": 86.98
+  },
+  {
+   "id": "L2_20",
+   "start": 86.98,
+   "move": "in:0.5:0.45",
+   "end": 90.52
+  },
+  {
+   "id": "L2_21",
+   "start": 90.52,
+   "move": "in",
+   "end": 94.38
+  },
+  {
+   "id": "L2_22",
+   "start": 94.38,
+   "move": "right",
+   "end": 98.22
+  },
+  {
+   "id": "L2_23",
+   "start": 98.22,
+   "move": "soft",
+   "end": 101.22
+  },
+  {
+   "id": "L2_24",
+   "start": 101.22,
+   "move": "in",
+   "end": 103.1
+  },
+  {
+   "id": "L2_25",
+   "start": 103.1,
+   "move": "left",
+   "end": 105.17
+  },
+  {
+   "id": "L2_26",
+   "start": 105.17,
+   "move": "right",
+   "end": 107.84
+  },
+  {
+   "id": "M2_06",
+   "start": 107.84,
+   "end": 113.68
+  },
+  {
+   "id": "L2_27",
+   "start": 113.68,
+   "move": "in",
+   "end": 116.46
+  },
+  {
+   "id": "L2_28",
+   "start": 116.46,
+   "move": "in",
+   "end": 119.36
+  },
+  {
+   "id": "L2_29",
+   "start": 119.36,
+   "move": "in:0.5:0.4",
+   "end": 123.1
+  },
+  {
+   "id": "L2_30",
+   "start": 123.1,
+   "move": "right",
+   "end": 125.71
+  },
+  {
+   "id": "L2_31",
+   "start": 125.71,
+   "move": "in",
+   "end": 128.68
+  },
+  {
+   "id": "M2_07",
+   "start": 128.68,
+   "end": 133.84
+  },
+  {
+   "id": "L2_32",
+   "start": 133.84,
+   "move": "in",
+   "end": 134.9
+  },
+  {
+   "id": "L2_33",
+   "start": 134.9,
+   "move": "in:0.5:0.4",
+   "end": 136.59
+  }
+ ],
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 0.3,
+   "end": 4.2,
+   "title": "PETER DER GROSSE",
+   "sub": "Zar von Russland, 1682–1725"
+  },
+  {
+   "type": "lower",
+   "start": 31.0,
+   "end": 34.6,
+   "title": "VITUS BERING",
+   "sub": "Marineoffizier, 1681–1741"
+  },
+  {
+   "type": "tag",
+   "start": 52.9,
+   "end": 55.4,
+   "title": "3 JAHRE",
+   "sub": "NUR DIE ANREISE"
+  },
+  {
+   "type": "lower",
+   "start": 55.8,
+   "end": 58.2,
+   "title": "SOMMER 1728",
+   "sub": "Kamtschatka"
+  },
+  {
+   "type": "chapter",
+   "start": 98.5,
+   "end": 101.3,
+   "top": "1733 – 1743",
+   "title": "DIE GROSSE NORDISCHE EXPEDITION"
+  },
+  {
+   "type": "lower",
+   "start": 123.4,
+   "end": 127.6,
+   "title": "AKADEMIE DER WISSENSCHAFTEN",
+   "sub": "Sankt Petersburg"
+  },
+  {
+   "type": "lower",
+   "start": 135.4,
+   "end": 138.4,
+   "title": "GEORG WILHELM STELLER",
+   "sub": "Arzt und Naturforscher, 1709–1746"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 38.6,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 12.0,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 41.9,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 107.3,
+   "vol": 0.2
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 24.5,
+   "end": 30.6,
+   "vol": 0.06
+  },
+  {
+   "type": "wind",
+   "start": 46.0,
+   "end": 58.2,
+   "vol": 0.08
+  },
+  {
+   "type": "wind",
+   "start": 63.5,
+   "end": 72.6,
+   "vol": 0.07
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil2.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}

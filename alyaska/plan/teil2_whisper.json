@@ -1,0 +1,1723 @@
+[
+{
+"start": 0.0,
+"end": 1.92,
+"text": " Das ist Peter der Große.",
+"words": [
+[
+0.0,
+0.42,
+" Das"
+],
+[
+0.42,
+0.82,
+" ist"
+],
+[
+0.82,
+1.12,
+" Peter"
+],
+[
+1.12,
+1.4,
+" der"
+],
+[
+1.4,
+1.92,
+" Große."
+]
+]
+},
+{
+"start": 2.4,
+"end": 6.92,
+"text": " Der Zar, der Russland nach Europa geöffnet und eine Flotte aufgebaut hat.",
+"words": [
+[
+2.4,
+2.6,
+" Der"
+],
+[
+2.6,
+3.02,
+" Zar,"
+],
+[
+3.16,
+3.34,
+" der"
+],
+[
+3.34,
+3.76,
+" Russland"
+],
+[
+3.76,
+3.96,
+" nach"
+],
+[
+3.96,
+4.42,
+" Europa"
+],
+[
+4.42,
+5.0,
+" geöffnet"
+],
+[
+5.0,
+5.44,
+" und"
+],
+[
+5.44,
+5.74,
+" eine"
+],
+[
+5.74,
+6.04,
+" Flotte"
+],
+[
+6.04,
+6.64,
+" aufgebaut"
+],
+[
+6.64,
+6.92,
+" hat."
+]
+]
+},
+{
+"start": 7.52,
+"end": 8.76,
+"text": " Er ist schwer krank.",
+"words": [
+[
+7.52,
+7.66,
+" Er"
+],
+[
+7.66,
+7.92,
+" ist"
+],
+[
+7.92,
+8.28,
+" schwer"
+],
+[
+8.28,
+8.76,
+" krank."
+]
+]
+},
+{
+"start": 9.22,
+"end": 11.66,
+"text": " Aber eine Frage lässt ihn nicht los.",
+"words": [
+[
+9.22,
+9.52,
+" Aber"
+],
+[
+9.52,
+9.9,
+" eine"
+],
+[
+9.9,
+10.44,
+" Frage"
+],
+[
+10.44,
+10.72,
+" lässt"
+],
+[
+10.72,
+10.94,
+" ihn"
+],
+[
+10.94,
+11.22,
+" nicht"
+],
+[
+11.22,
+11.66,
+" los."
+]
+]
+},
+{
+"start": 12.24,
+"end": 14.84,
+"text": " Ganz im Osten, am Ende von Sibirien.",
+"words": [
+[
+12.24,
+12.52,
+" Ganz"
+],
+[
+12.52,
+12.82,
+" im"
+],
+[
+12.82,
+13.3,
+" Osten,"
+],
+[
+13.48,
+13.62,
+" am"
+],
+[
+13.62,
+13.86,
+" Ende"
+],
+[
+13.86,
+14.12,
+" von"
+],
+[
+14.12,
+14.84,
+" Sibirien."
+]
+]
+},
+{
+"start": 15.34,
+"end": 17.78,
+"text": " Hängen Asien und Amerika dort zusammen?",
+"words": [
+[
+15.34,
+15.68,
+" Hängen"
+],
+[
+15.68,
+16.28,
+" Asien"
+],
+[
+16.28,
+16.54,
+" und"
+],
+[
+16.54,
+17.02,
+" Amerika"
+],
+[
+17.02,
+17.34,
+" dort"
+],
+[
+17.34,
+17.78,
+" zusammen?"
+]
+]
+},
+{
+"start": 18.24,
+"end": 19.64,
+"text": " Oder liegt mehr dazwischen?",
+"words": [
+[
+18.24,
+18.46,
+" Oder"
+],
+[
+18.46,
+18.74,
+" liegt"
+],
+[
+18.74,
+18.98,
+" mehr"
+],
+[
+18.98,
+19.64,
+" dazwischen?"
+]
+]
+},
+{
+"start": 20.6,
+"end": 24.04,
+"text": " Wenige Wochen vor seinem Tod unterschreibt Peter einen Befehl.",
+"words": [
+[
+20.6,
+21.02,
+" Wenige"
+],
+[
+21.02,
+21.26,
+" Wochen"
+],
+[
+21.26,
+21.54,
+" vor"
+],
+[
+21.54,
+21.8,
+" seinem"
+],
+[
+21.8,
+22.26,
+" Tod"
+],
+[
+22.26,
+22.82,
+" unterschreibt"
+],
+[
+22.82,
+23.2,
+" Peter"
+],
+[
+23.2,
+23.48,
+" einen"
+],
+[
+23.48,
+24.04,
+" Befehl."
+]
+]
+},
+{
+"start": 24.54,
+"end": 28.0,
+"text": " Eine Expedition soll ans andere Ende Sibiriens reisen",
+"words": [
+[
+24.54,
+24.8,
+" Eine"
+],
+[
+24.8,
+25.66,
+" Expedition"
+],
+[
+25.66,
+25.88,
+" soll"
+],
+[
+25.88,
+26.14,
+" ans"
+],
+[
+26.14,
+26.54,
+" andere"
+],
+[
+26.54,
+26.82,
+" Ende"
+],
+[
+26.82,
+27.5,
+" Sibiriens"
+],
+[
+27.5,
+28.0,
+" reisen"
+]
+]
+},
+{
+"start": 28.0,
+"end": 29.92,
+"text": " und genau das herausfinden.",
+"words": [
+[
+28.0,
+28.44,
+" und"
+],
+[
+28.44,
+28.84,
+" genau"
+],
+[
+28.84,
+29.22,
+" das"
+],
+[
+29.22,
+29.92,
+" herausfinden."
+]
+]
+},
+{
+"start": 30.74,
+"end": 33.64,
+"text": " Ihr Leiter ist der Marineoffizier Vitus Behring.",
+"words": [
+[
+30.74,
+30.92,
+" Ihr"
+],
+[
+30.92,
+31.28,
+" Leiter"
+],
+[
+31.28,
+31.48,
+" ist"
+],
+[
+31.48,
+31.72,
+" der"
+],
+[
+31.72,
+32.66,
+" Marineoffizier"
+],
+[
+32.66,
+33.16,
+" Vitus"
+],
+[
+33.16,
+33.64,
+" Behring."
+]
+]
+},
+{
+"start": 34.06,
+"end": 37.88,
+"text": " Er ist Däne, aber er dient schon seit vielen Jahren Russland.",
+"words": [
+[
+34.06,
+34.2,
+" Er"
+],
+[
+34.2,
+34.48,
+" ist"
+],
+[
+34.48,
+34.9,
+" Däne,"
+],
+[
+35.18,
+35.58,
+" aber"
+],
+[
+35.58,
+35.88,
+" er"
+],
+[
+35.88,
+36.06,
+" dient"
+],
+[
+36.06,
+36.24,
+" schon"
+],
+[
+36.24,
+36.5,
+" seit"
+],
+[
+36.5,
+36.84,
+" vielen"
+],
+[
+36.84,
+37.16,
+" Jahren"
+],
+[
+37.16,
+37.88,
+" Russland."
+]
+]
+},
+{
+"start": 38.6,
+"end": 39.66,
+"text": " Peter stirbt.",
+"words": [
+[
+38.6,
+38.88,
+" Peter"
+],
+[
+38.88,
+39.66,
+" stirbt."
+]
+]
+},
+{
+"start": 39.88,
+"end": 41.24,
+"text": " Doch sein Befehl bleibt.",
+"words": [
+[
+39.88,
+40.02,
+" Doch"
+],
+[
+40.02,
+40.28,
+" sein"
+],
+[
+40.28,
+40.86,
+" Befehl"
+],
+[
+40.86,
+41.24,
+" bleibt."
+]
+]
+},
+{
+"start": 42.08,
+"end": 44.2,
+"text": " Behring durchquert ganz Sibirien.",
+"words": [
+[
+42.08,
+42.48,
+" Behring"
+],
+[
+42.48,
+43.08,
+" durchquert"
+],
+[
+43.08,
+43.38,
+" ganz"
+],
+[
+43.38,
+44.2,
+" Sibirien."
+]
+]
+},
+{
+"start": 44.44,
+"end": 45.64,
+"text": " Tausende Kilometer.",
+"words": [
+[
+44.44,
+44.9,
+" Tausende"
+],
+[
+44.9,
+45.64,
+" Kilometer."
+]
+]
+},
+{
+"start": 46.18,
+"end": 52.14,
+"text": " Nägel, Anker und Seile für die Schiffe werden mit Pferden und Schlitten bis nach Kamchatka geschleppt.",
+"words": [
+[
+46.18,
+46.58,
+" Nägel,"
+],
+[
+46.84,
+47.08,
+" Anker"
+],
+[
+47.08,
+47.32,
+" und"
+],
+[
+47.32,
+47.64,
+" Seile"
+],
+[
+47.64,
+47.84,
+" für"
+],
+[
+47.84,
+48.04,
+" die"
+],
+[
+48.04,
+48.42,
+" Schiffe"
+],
+[
+48.42,
+48.8,
+" werden"
+],
+[
+48.8,
+49.08,
+" mit"
+],
+[
+49.08,
+49.54,
+" Pferden"
+],
+[
+49.54,
+49.76,
+" und"
+],
+[
+49.76,
+50.14,
+" Schlitten"
+],
+[
+50.14,
+50.46,
+" bis"
+],
+[
+50.46,
+50.74,
+" nach"
+],
+[
+50.74,
+51.28,
+" Kamchatka"
+],
+[
+51.28,
+52.14,
+" geschleppt."
+]
+]
+},
+{
+"start": 52.44,
+"end": 54.54,
+"text": " Allein die Reise dauert drei Jahre.",
+"words": [
+[
+52.44,
+52.66,
+" Allein"
+],
+[
+52.66,
+52.84,
+" die"
+],
+[
+52.84,
+53.32,
+" Reise"
+],
+[
+53.32,
+53.74,
+" dauert"
+],
+[
+53.74,
+54.1,
+" drei"
+],
+[
+54.1,
+54.54,
+" Jahre."
+]
+]
+},
+{
+"start": 55.54,
+"end": 57.6,
+"text": " Sommer 1728.",
+"words": [
+[
+55.54,
+55.96,
+" Sommer"
+],
+[
+55.96,
+57.6,
+" 1728."
+]
+]
+},
+{
+"start": 58.26,
+"end": 61.24,
+"text": " Behrings Schiff fährt um die östlichste Spitze Asiens.",
+"words": [
+[
+58.26,
+58.52,
+" Behrings"
+],
+[
+58.52,
+58.94,
+" Schiff"
+],
+[
+58.94,
+59.2,
+" fährt"
+],
+[
+59.2,
+59.44,
+" um"
+],
+[
+59.44,
+59.6,
+" die"
+],
+[
+59.6,
+60.26,
+" östlichste"
+],
+[
+60.26,
+60.72,
+" Spitze"
+],
+[
+60.72,
+61.24,
+" Asiens."
+]
+]
+},
+{
+"start": 61.8,
+"end": 63.1,
+"text": " Er sieht offenes Meer.",
+"words": [
+[
+61.8,
+61.98,
+" Er"
+],
+[
+61.98,
+62.28,
+" sieht"
+],
+[
+62.28,
+62.8,
+" offenes"
+],
+[
+62.8,
+63.1,
+" Meer."
+]
+]
+},
+{
+"start": 63.68,
+"end": 66.54,
+"text": " Er sieht, wie die Küste nach Westen zurückweicht.",
+"words": [
+[
+63.68,
+63.86,
+" Er"
+],
+[
+63.86,
+64.18,
+" sieht,"
+],
+[
+64.36,
+64.52,
+" wie"
+],
+[
+64.52,
+64.72,
+" die"
+],
+[
+64.72,
+65.06,
+" Küste"
+],
+[
+65.06,
+65.32,
+" nach"
+],
+[
+65.32,
+65.82,
+" Westen"
+],
+[
+65.82,
+66.54,
+" zurückweicht."
+]
+]
+},
+{
+"start": 67.26,
+"end": 69.98,
+"text": " Asien und Amerika hängen also nicht zusammen.",
+"words": [
+[
+67.26,
+67.66,
+" Asien"
+],
+[
+67.66,
+67.94,
+" und"
+],
+[
+67.94,
+68.5,
+" Amerika"
+],
+[
+68.5,
+68.94,
+" hängen"
+],
+[
+68.94,
+69.22,
+" also"
+],
+[
+69.22,
+69.54,
+" nicht"
+],
+[
+69.54,
+69.98,
+" zusammen."
+]
+]
+},
+{
+"start": 70.56,
+"end": 72.1,
+"text": " Aber es ist neblig.",
+"words": [
+[
+70.56,
+71.0,
+" Aber"
+],
+[
+71.0,
+71.32,
+" es"
+],
+[
+71.32,
+71.58,
+" ist"
+],
+[
+71.58,
+72.1,
+" neblig."
+]
+]
+},
+{
+"start": 72.54,
+"end": 76.54,
+"text": " Die Küste Amerikas liegt nur ein paar Dutzend Kilometer entfernt.",
+"words": [
+[
+72.54,
+72.74,
+" Die"
+],
+[
+72.74,
+73.14,
+" Küste"
+],
+[
+73.14,
+73.88,
+" Amerikas"
+],
+[
+73.88,
+74.22,
+" liegt"
+],
+[
+74.22,
+74.4,
+" nur"
+],
+[
+74.4,
+74.62,
+" ein"
+],
+[
+74.62,
+74.86,
+" paar"
+],
+[
+74.86,
+75.32,
+" Dutzend"
+],
+[
+75.32,
+75.76,
+" Kilometer"
+],
+[
+75.76,
+76.54,
+" entfernt."
+]
+]
+},
+{
+"start": 76.94,
+"end": 78.94,
+"text": " Behring sieht sie nicht und kehrt um.",
+"words": [
+[
+76.94,
+77.26,
+" Behring"
+],
+[
+77.26,
+77.48,
+" sieht"
+],
+[
+77.48,
+77.68,
+" sie"
+],
+[
+77.68,
+78.06,
+" nicht"
+],
+[
+78.06,
+78.32,
+" und"
+],
+[
+78.32,
+78.68,
+" kehrt"
+],
+[
+78.68,
+78.94,
+" um."
+]
+]
+},
+{
+"start": 78.94,
+"end": 82.14,
+"text": " Diese Meerenge trägt heute seinen Namen.",
+"words": [
+[
+78.94,
+79.94,
+" Diese"
+],
+[
+79.94,
+80.5,
+" Meerenge"
+],
+[
+80.5,
+80.96,
+" trägt"
+],
+[
+80.96,
+81.36,
+" heute"
+],
+[
+81.36,
+81.64,
+" seinen"
+],
+[
+81.64,
+82.14,
+" Namen."
+]
+]
+},
+{
+"start": 82.46,
+"end": 84.46,
+"text": " Die Behringstraße.",
+"words": [
+[
+82.46,
+82.62,
+" Die"
+],
+[
+82.62,
+84.46,
+" Behringstraße."
+]
+]
+},
+{
+"start": 84.66,
+"end": 86.66,
+"text": " In Sankt Petersburg glaubt man ihn nicht.",
+"words": [
+[
+84.66,
+84.72,
+" In"
+],
+[
+84.72,
+85.1,
+" Sankt"
+],
+[
+85.1,
+85.58,
+" Petersburg"
+],
+[
+85.58,
+86.04,
+" glaubt"
+],
+[
+86.04,
+86.18,
+" man"
+],
+[
+86.18,
+86.3,
+" ihn"
+],
+[
+86.3,
+86.66,
+" nicht."
+]
+]
+},
+{
+"start": 87.08,
+"end": 88.04,
+"text": " Wo ist der Beweis?",
+"words": [
+[
+87.08,
+87.2,
+" Wo"
+],
+[
+87.2,
+87.38,
+" ist"
+],
+[
+87.38,
+87.58,
+" der"
+],
+[
+87.58,
+88.04,
+" Beweis?"
+]
+]
+},
+{
+"start": 88.4,
+"end": 89.6,
+"text": " Wo ist Amerika?",
+"words": [
+[
+88.4,
+88.66,
+" Wo"
+],
+[
+88.66,
+89.04,
+" ist"
+],
+[
+89.04,
+89.6,
+" Amerika?"
+]
+]
+},
+{
+"start": 90.58,
+"end": 93.94,
+"text": " Behring bekommt eine neue, viel größere Expedition.",
+"words": [
+[
+90.58,
+91.02,
+" Behring"
+],
+[
+91.02,
+91.36,
+" bekommt"
+],
+[
+91.36,
+91.68,
+" eine"
+],
+[
+91.68,
+92.06,
+" neue,"
+],
+[
+92.18,
+92.6,
+" viel"
+],
+[
+92.6,
+93.1,
+" größere"
+],
+[
+93.1,
+93.94,
+" Expedition."
+]
+]
+},
+{
+"start": 94.52,
+"end": 97.76,
+"text": " Eine der größten wissenschaftlichen Expeditionen der Geschichte.",
+"words": [
+[
+94.52,
+94.68,
+" Eine"
+],
+[
+94.68,
+94.98,
+" der"
+],
+[
+94.98,
+95.48,
+" größten"
+],
+[
+95.48,
+96.32,
+" wissenschaftlichen"
+],
+[
+96.32,
+97.18,
+" Expeditionen"
+],
+[
+97.18,
+97.32,
+" der"
+],
+[
+97.32,
+97.76,
+" Geschichte."
+]
+]
+},
+{
+"start": 98.38,
+"end": 100.62,
+"text": " Die große nordische Expedition.",
+"words": [
+[
+98.38,
+98.56,
+" Die"
+],
+[
+98.56,
+99.14,
+" große"
+],
+[
+99.14,
+99.72,
+" nordische"
+],
+[
+99.72,
+100.62,
+" Expedition."
+]
+]
+},
+{
+"start": 101.36,
+"end": 102.88,
+"text": " Tausende Menschen machen mit.",
+"words": [
+[
+101.36,
+101.84,
+" Tausende"
+],
+[
+101.84,
+102.16,
+" Menschen"
+],
+[
+102.16,
+102.42,
+" machen"
+],
+[
+102.42,
+102.88,
+" mit."
+]
+]
+},
+{
+"start": 103.3,
+"end": 107.38,
+"text": " Seeleute, Soldaten, Arbeiter, Zeichner, Übersetzer.",
+"words": [
+[
+103.3,
+103.94,
+" Seeleute,"
+],
+[
+104.24,
+104.86,
+" Soldaten,"
+],
+[
+105.22,
+105.6,
+" Arbeiter,"
+],
+[
+106.0,
+106.54,
+" Zeichner,"
+],
+[
+106.76,
+107.38,
+" Übersetzer."
+]
+]
+},
+{
+"start": 107.38,
+"end": 109.94,
+"text": " Sie sollen ganz Sibirien kartieren",
+"words": [
+[
+107.38,
+108.08,
+" Sie"
+],
+[
+108.08,
+108.38,
+" sollen"
+],
+[
+108.38,
+108.74,
+" ganz"
+],
+[
+108.74,
+109.34,
+" Sibirien"
+],
+[
+109.34,
+109.94,
+" kartieren"
+]
+]
+},
+{
+"start": 109.94,
+"end": 113.08,
+"text": " und den Weg nach Japan und nach Amerika finden.",
+"words": [
+[
+109.94,
+110.38,
+" und"
+],
+[
+110.38,
+110.54,
+" den"
+],
+[
+110.54,
+110.8,
+" Weg"
+],
+[
+110.8,
+111.0,
+" nach"
+],
+[
+111.0,
+111.56,
+" Japan"
+],
+[
+111.56,
+111.98,
+" und"
+],
+[
+111.98,
+112.2,
+" nach"
+],
+[
+112.2,
+112.66,
+" Amerika"
+],
+[
+112.66,
+113.08,
+" finden."
+]
+]
+},
+{
+"start": 113.78,
+"end": 115.58,
+"text": " Die Vorbereitung dauert Jahre.",
+"words": [
+[
+113.78,
+113.96,
+" Die"
+],
+[
+113.96,
+114.76,
+" Vorbereitung"
+],
+[
+114.76,
+115.22,
+" dauert"
+],
+[
+115.22,
+115.58,
+" Jahre."
+]
+]
+},
+{
+"start": 116.56,
+"end": 119.06,
+"text": " Und diesmal reisen auch Wissenschaftler mit.",
+"words": [
+[
+116.56,
+116.84,
+" Und"
+],
+[
+116.84,
+117.42,
+" diesmal"
+],
+[
+117.42,
+117.78,
+" reisen"
+],
+[
+117.78,
+118.04,
+" auch"
+],
+[
+118.04,
+118.68,
+" Wissenschaftler"
+],
+[
+118.68,
+119.06,
+" mit."
+]
+]
+},
+{
+"start": 119.56,
+"end": 120.06,
+"text": " Spannend.",
+"words": [
+[
+119.56,
+120.06,
+" Spannend."
+]
+]
+},
+{
+"start": 120.38,
+"end": 122.12,
+"text": " Einige von ihnen sind Deutsche.",
+"words": [
+[
+120.38,
+120.76,
+" Einige"
+],
+[
+120.76,
+120.98,
+" von"
+],
+[
+120.98,
+121.32,
+" ihnen"
+],
+[
+121.32,
+121.72,
+" sind"
+],
+[
+121.72,
+122.12,
+" Deutsche."
+]
+]
+},
+{
+"start": 123.14,
+"end": 125.76,
+"text": " An der Akademie der Wissenschaften in Sankt Petersburg",
+"words": [
+[
+123.14,
+123.3,
+" An"
+],
+[
+123.3,
+123.5,
+" der"
+],
+[
+123.5,
+123.94,
+" Akademie"
+],
+[
+123.94,
+124.22,
+" der"
+],
+[
+124.22,
+124.84,
+" Wissenschaften"
+],
+[
+124.84,
+124.94,
+" in"
+],
+[
+124.94,
+125.34,
+" Sankt"
+],
+[
+125.34,
+125.76,
+" Petersburg"
+]
+]
+},
+{
+"start": 125.76,
+"end": 128.34,
+"text": " arbeiten damals viele Deutsche Gelehrte.",
+"words": [
+[
+125.76,
+126.38,
+" arbeiten"
+],
+[
+126.38,
+126.88,
+" damals"
+],
+[
+126.88,
+127.28,
+" viele"
+],
+[
+127.28,
+127.62,
+" Deutsche"
+],
+[
+127.62,
+128.34,
+" Gelehrte."
+]
+]
+},
+{
+"start": 128.8,
+"end": 132.24,
+"text": " Unter ihnen ist ein junger Arzt und Naturforscher aus Franken.",
+"words": [
+[
+128.8,
+129.06,
+" Unter"
+],
+[
+129.06,
+129.48,
+" ihnen"
+],
+[
+129.48,
+129.74,
+" ist"
+],
+[
+129.74,
+129.92,
+" ein"
+],
+[
+129.92,
+130.28,
+" junger"
+],
+[
+130.28,
+130.64,
+" Arzt"
+],
+[
+130.64,
+130.86,
+" und"
+],
+[
+130.86,
+131.58,
+" Naturforscher"
+],
+[
+131.58,
+131.8,
+" aus"
+],
+[
+131.8,
+132.24,
+" Franken."
+]
+]
+},
+{
+"start": 132.88,
+"end": 133.76,
+"text": " Aus Windsheim.",
+"words": [
+[
+132.88,
+132.88,
+" Aus"
+],
+[
+132.88,
+133.76,
+" Windsheim."
+]
+]
+},
+{
+"start": 134.0,
+"end": 134.62,
+"text": " Sein Name?",
+"words": [
+[
+134.0,
+134.22,
+" Sein"
+],
+[
+134.22,
+134.62,
+" Name?"
+]
+]
+},
+{
+"start": 135.16,
+"end": 136.36,
+"text": " Georg Wilhelm Steller.",
+"words": [
+[
+135.16,
+135.44,
+" Georg"
+],
+[
+135.44,
+136.0,
+" Wilhelm"
+],
+[
+136.0,
+136.36,
+" Steller."
+]
+]
+}
+]

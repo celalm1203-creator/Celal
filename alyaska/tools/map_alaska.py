@@ -184,6 +184,7 @@ class Base:
         step = 512
         for r in range(0, self.h, step):  # in strips, so memory stays small
             dem[r:r + step] = dem_sample(lon[r:r + step], lat[r:r + step], self.z)
+        dem[lat > 84.5] = np.minimum(dem[lat > 84.5], -3000)  # no tile data at the pole: plain deep sea
         landf = gaussian_filter(self.raster(self.land_polys(), 2), 0.7)
         cell = self.mpp
         sig = max(0.8, 1.6 * 2000 / cell) if cell < 2000 else 1.0
@@ -360,6 +361,14 @@ def base(key):
         b = Base("sitka", -136, 57.5, -3.2e5, 3.2e5, -1.9e5, 1.7e5, 3840, 8, res="10m")
     elif key == "bering":  # Bering Strait
         b = Base("bering", -169.5, 65.8, -2.3e5, 2.3e5, -1.4e5, 1.2e5, 3840, 8, res="10m")
+    elif key == "eurasia":  # St Petersburg .. Siberia .. Bering Strait (Teil 2)
+        b = Base("eurasia", 120, 66, -4.0e6, 3.9e6, -3.0e6, 3.3e6, 5600, 5)
+    elif key == "kambering":  # Kamchatka .. Bering Strait .. western Alaska
+        b = Base("kambering", -178, 61, -1.9e6, 1.9e6, -1.0e6, 1.3e6, 4800, 6)
+    elif key == "strait":  # Bering Strait, close (Bering's turn in 1728)
+        b = Base("strait", -169, 66.4, -3.4e5, 3.4e5, -2.3e5, 2.1e5, 3840, 8, res="10m")
+    elif key == "germany":
+        b = Base("germany", 10.4, 51.1, -7.0e5, 7.0e5, -4.6e5, 4.6e5, 3840, 7, res="10m")
     else:
         raise KeyError(key)
     _B[key] = b
@@ -520,7 +529,310 @@ def m1_04(dur):
     return frame
 
 
-MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0)}
+# ---------------------------------------------------------------- Teil 2 helpers
+from pyproj import Geod
+_G = Geod(ellps="WGS84")
+
+
+def geoline(pts, n=40):
+    """lon/lat polyline densified along great circles"""
+    out = [pts[0]]
+    for a, b in zip(pts, pts[1:]):
+        mid = _G.npts(a[0], a[1], b[0], b[1], n)
+        out += [((x + 540) % 360 - 180, y) for x, y in mid] + [b]
+    return out
+
+
+def partial(line, k):
+    """first fraction k (0..1) of a pixel polyline, by length"""
+    if k <= 0:
+        return []
+    seg = [math.dist(a, b) for a, b in zip(line, line[1:])]
+    tot, goal, acc, out = sum(seg), sum(seg) * min(1, k), 0.0, [line[0]]
+    for (a, b), l in zip(zip(line, line[1:]), seg):
+        if acc + l >= goal:
+            f = (goal - acc) / l if l else 0
+            out.append((lerp(a[0], b[0], f), lerp(a[1], b[1], f)))
+            return out
+        out.append(b)
+        acc += l
+    return out
+
+
+def dashed(d, line, col, width, dash=22, gap=14):
+    pos, on = 0.0, True
+    for a, b in zip(line, line[1:]):
+        l = math.dist(a, b)
+        t = 0.0
+        while t < l:
+            step = min((dash if on else gap) - pos, l - t)
+            if on:
+                p = (lerp(a[0], b[0], t / l), lerp(a[1], b[1], t / l))
+                q = (lerp(a[0], b[0], (t + step) / l), lerp(a[1], b[1], (t + step) / l))
+                d.line([p, q], fill=col, width=width)
+            t += step
+            pos += step
+            if pos >= (dash if on else gap) - 1e-6:
+                pos, on = 0.0, not on
+
+
+def fog(lay, pts_px, alpha, blur=40, col=(226, 222, 212)):
+    """soft fog/unknown-land wash over a pixel polygon"""
+    if alpha <= 0:
+        return
+    m = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(m).polygon(pts_px, fill=int(255 * alpha))
+    m = m.filter(ImageFilter.GaussianBlur(blur))
+    ov = Image.new("RGBA", (W, H), col + (0,))
+    ov.putalpha(m)
+    lay.alpha_composite(ov)
+
+
+def arrowhead(d, a, b, col, size=26):
+    ang = math.atan2(b[1] - a[1], b[0] - a[0])
+    pts = [b, (b[0] - size * math.cos(ang - 0.45), b[1] - size * math.sin(ang - 0.45)),
+           (b[0] - size * math.cos(ang + 0.45), b[1] - size * math.sin(ang + 0.45))]
+    d.polygon(pts, fill=col)
+
+
+AMERICA_FOG = [(-169.6, 65.3), (-168.0, 68.6), (-166, 71.5), (-150, 72.5), (-125, 72), (-125, 48), (-160, 52),
+               (-166, 53.5), (-168.5, 60), (-170.5, 63.8)]
+
+
+def view_lonlat(B, lon, lat, frac):
+    return B.view(*B.px(lon, lat), B.w * frac)
+
+
+def view_m(B, X, Y, frac):
+    """view centred on projected metres (X, Y)"""
+    return B.view((X - B.x0) / B.mpp, (B.y1 - Y) / B.mpp, B.w * frac)
+
+
+def m2_01(dur):
+    """1725: Siberia to its eastern end -- are Asia and America joined? (America still unknown)"""
+    E = base("eurasia")
+    L_SPB, L_SIB = label("Sankt Petersburg", 46, INK, F_BOLD, 0.04), label("SIBIRIEN", 78, INK, F_CAPS, 0.3)
+    L_AM, L_AS = label("AMERIKA ?", 60, (120, 110, 96), F_CAPS, 0.16, None), label("ASIEN", 60)
+    Q = label("?", 150, RED, F_BOLD, 0, PAPER)
+    bridge = [(-173.5, 64.6), (-171.5, 66.8), (-168, 66.4), (-164.5, 66.8), (-163.6, 64.9), (-167.5, 64.2)]
+
+    def frame(t):
+        k = ease((t - 0.6) / 2.6)
+        X0, Y0 = E.fwd.transform(62, 60)
+        X1, Y1 = E.fwd.transform(-170.5, 65.6)
+        im, b = view_m(E, lerp(X0, X1, k), lerp(Y0, Y1, k), math.exp(lerp(math.log(0.62), math.log(0.16), k)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        fog(lay, [fpt(E, b, *p) for p in geoline(AMERICA_FOG, 6)], 0.82, 60)
+        x, y = fpt(E, b, 30.3, 59.9)
+        pin(d, x, y, t, 0.1, 12)
+        put(lay, L_SPB, x + 22, y - 30, ramp(t, 0.3, 0.4) * (1 - ramp(t, 1.4, 0.5)), "lm")
+        put(lay, L_SIB, *fpt(E, b, 105, 63), ramp(t, 0.6, 0.5) * (1 - ramp(t, 2.2, 0.6)))
+        put(lay, L_AS, *fpt(E, b, 172, 66.5), ramp(t, 2.6, 0.5))
+        put(lay, L_AM, *fpt(E, b, -156, 65.5), ramp(t, 2.9, 0.5))
+        kb = ramp(t, 3.2, 0.6) * (1 - ramp(t, 5.9, 0.6))   # "Hängen sie zusammen?"
+        if kb > 0:  # a hypothetical land bridge, drawn as a thick hatched band
+            br = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            db = ImageDraw.Draw(br)
+            pts = [fpt(E, b, *p) for p in geoline([(-169.9, 66.05), (-168.1, 65.62)], 6)]
+            db.line(pts, fill=(196, 168, 120, int(235 * kb)), width=70, joint="curve")
+            for p_ in (pts[0], pts[-1]):
+                db.ellipse([p_[0] - 35, p_[1] - 35, p_[0] + 35, p_[1] + 35], fill=(196, 168, 120, int(235 * kb)))
+            lay.alpha_composite(br)
+            dashed(d, pts, (110, 80, 50, int(255 * kb)), 4)
+        put(lay, Q, *fpt(E, b, -168.8, 65.6), ramp(t, 6.2, 0.4))   # "Oder liegt Meer dazwischen?"
+        return lay
+    return frame
+
+
+ROUTE1 = [(30.3, 59.9), (49.7, 58.6), (68.25, 58.2), (92.1, 58.4), (103.7, 56.8), (129.7, 62.0), (143.2, 59.4),
+          (156.1, 52.9), (162.4, 56.3)]
+
+
+def m2_02(dur):
+    """Bering's journey across Siberia: St Petersburg -> Yakutsk -> Okhotsk -> Kamchatka"""
+    E = base("eurasia")
+    line = geoline(ROUTE1, 30)
+    labs = [(30.3, 59.9, "Sankt Petersburg", "lm", (20, -32)), (129.7, 62.0, "Jakutsk", "lm", (18, -30)),
+            (143.2, 59.4, "Ochotsk", "lm", (16, -26)), (159, 54.5, "Kamtschatka", "rm", (-60, 80))]
+    L = [label(t, 40, INK, F_BOLD, 0.04) for *_, t, _, _ in labs]
+    stops = [0.0, 0.62, 0.74, 0.9]
+
+    def frame(t):
+        im, b = view_m(E, -0.35e6, 1.0e6, lerp(0.99, 0.95, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        k = ease((t - 0.3) / (dur - 0.9))
+        px = [fpt(E, b, *p) for p in line]
+        pl = partial(px, k)
+        if len(pl) > 1:
+            dashed(d, pl, RED + (255,), 6)
+            hx, hy = pl[-1]
+            d.ellipse([hx - 9, hy - 9, hx + 9, hy + 9], fill=RED + (255,))
+        for (lon, lat, txt, anc, off), im_l, s0 in zip(labs, L, stops):
+            if k >= s0 - 1e-3:
+                x, y = fpt(E, b, lon, lat)
+                d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=INK + (255,))
+                put(lay, im_l, x + off[0], y + off[1], ramp(k, s0, 0.08) if s0 else ramp(t, 0.1, 0.4), anc)
+        return lay
+    return frame
+
+
+VOYAGE = [(162.4, 56.3), (164.5, 57.8), (168.5, 59.9), (173.5, 61.3), (179.0, 62.0), (-176.5, 62.9),
+          (-172.8, 63.7), (-171.8, 64.9), (-170.2, 65.7), (-169.2, 66.4), (-168.2, 67.3)]
+
+
+def m2_03(dur):
+    """summer 1728: Bering sails north round the eastern tip of Asia; America hidden in fog"""
+    K = base("kambering")
+    line = geoline(VOYAGE, 12)
+    L_K, L_T = label("KAMTSCHATKA", 50), label("TSCHUKOTKA", 50)
+    L_AM = label("AMERIKA ?", 56, (120, 110, 96), F_CAPS, 0.16, None)
+    L_SH = label("1728", 56, INK, F_BOLD, 0.06)
+
+    def frame(t):
+        k = ease(t / dur)
+        im, b = view_lonlat(K, lerp(-176, -172, k), lerp(61.5, 63.5, k), lerp(0.9, 0.62, k))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        fog(lay, [fpt(K, b, *p) for p in geoline(AMERICA_FOG, 6)], 0.86, 28)
+        put(lay, L_K, *fpt(K, b, 160.5, 57.5), ramp(t, 0.1, 0.5))
+        put(lay, L_T, *fpt(K, b, 174, 66.2), ramp(t, 0.6, 0.5))
+        put(lay, L_AM, *fpt(K, b, -159, 64.5), ramp(t, 1.0, 0.6))
+        px = [fpt(K, b, *p) for p in line]
+        pl = partial(px, ease((t - 0.2) / (dur * 0.88)))
+        if len(pl) > 1:
+            dashed(d, pl, RED + (255,), 6)
+            hx, hy = pl[-1]
+            d.ellipse([hx - 10, hy - 10, hx + 10, hy + 10], fill=RED + (255,), outline=(250, 240, 220, 255), width=3)
+            put(lay, L_SH, hx - 30, hy + 50, ramp(t, 0.4, 0.5), "rm")
+        return lay
+    return frame
+
+
+def m2_04(dur):
+    """the turn: Bering heads back south in fog -- America only a few dozen km away"""
+    S = base("strait")
+    up = geoline([(-171.8, 64.9), (-170.2, 65.7), (-169.2, 66.4), (-168.2, 67.3)], 10)
+    back = geoline([(-168.2, 67.3), (-169.6, 66.5), (-170.6, 65.6)], 10)
+    L_AM = label("AMERIKA", 60, (110, 100, 86), F_CAPS, 0.2, None)
+    L_KM = label("≈ 40 km", 54, RED, F_BOLD, 0.04)
+    L_NEB = label("Nebel", 48, (110, 104, 96), F_ITAL, 0.06, None)
+
+    def frame(t):
+        im, b = view_lonlat(S, -168.6, 66.2, lerp(0.97, 0.88, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        drift = 30 * math.sin(t * 0.8)
+        fog(lay, [(x + drift, y) for x, y in (fpt(S, b, *p) for p in geoline(AMERICA_FOG, 8))], 0.88, 45)
+        put(lay, L_AM, *fpt(S, b, -165.6, 66.0), 0.9)
+        put(lay, L_NEB, *fpt(S, b, -166.3, 65.3), 0.9)
+        u = [fpt(S, b, *p) for p in up]
+        dashed(d, u, RED + (230,), 6)
+        bk = partial([fpt(S, b, *p) for p in back], ease((t - 0.6) / 2.6))
+        if len(bk) > 1:
+            dashed(d, bk, RED + (255,), 6)
+        hx, hy = (bk or u)[-1]
+        d.ellipse([hx - 10, hy - 10, hx + 10, hy + 10], fill=RED + (255,), outline=(250, 240, 220, 255), width=3)
+        kk = ramp(t, 2.2, 0.7)   # distance to the hidden coast
+        if kk > 0:
+            p, q = fpt(S, b, -169.25, 66.0), fpt(S, b, -168.1, 65.7)
+            e = (lerp(p[0], q[0], kk), lerp(p[1], q[1], kk))
+            d.line([p, e], fill=RED + (255,), width=4)
+            put(lay, L_KM, (p[0] + q[0]) / 2, (p[1] + q[1]) / 2 + 52, ramp(t, 2.8, 0.4))
+        return lay
+    return frame
+
+
+def m2_05(dur):
+    """the strait named after him"""
+    S = base("strait")
+    L_ST = label("BERINGSTRASSE", 80, SEA_TXT, F_CAPS, 0.22, PAPER)
+    L_RU, L_US = label("ASIEN", 58), label("AMERIKA", 58)
+
+    def frame(t):
+        im, b = view_lonlat(S, -168.9, 66.1, lerp(0.9, 0.8, ease(t / dur)))
+        lay = im.convert("RGBA")
+        put(lay, L_RU, *fpt(S, b, -172.3, 66.9), ramp(t, 0.1, 0.5))
+        put(lay, L_US, *fpt(S, b, -165.2, 65.4), ramp(t, 0.3, 0.5))
+        x, y = fpt(S, b, -168.95, 65.95)
+        put(lay, L_ST, x, y - 14 * (1 - ramp(t, 0.9, 0.8)), ramp(t, 0.9, 0.8))
+        return lay
+    return frame
+
+
+def m2_06(dur):
+    """Great Northern Expedition: map all of Siberia's coast, find the way to Japan and America"""
+    E = base("eurasia")
+    ru = max(polys(countries("50m")["RUS"]), key=lambda g: g.area)
+    ring = list(ru.exterior.coords)
+    best, cur = [], []
+    for lon_, lat_ in ring + ring:   # longest run of the ring along the Arctic coast
+        if lat_ >= 66.0 and 40 <= lon_ <= 180:
+            cur.append((lon_, lat_))
+            if len(cur) > len(best):
+                best = list(cur)
+        else:
+            cur = []
+    coast = best[: len(ring)]
+    if coast and coast[0][0] > coast[-1][0]:
+        coast = coast[::-1]
+    to_jp = geoline([(143.2, 59.4), (147, 52), (143, 44.5)], 15)
+    to_am = geoline([(158.7, 53.0), (164, 55.0), (169, 58.2)], 15)
+    L_JP, L_AM = label("JAPAN", 54, INK, F_CAPS, 0.2), label("AMERIKA", 54, INK, F_CAPS, 0.2)
+
+    def frame(t):
+        im, b = view_m(E, 0.0, -0.55e6, lerp(1.0, 0.96, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        pc = partial([fpt(E, b, *p) for p in coast], ease((t - 0.1) / 2.5))
+        if len(pc) > 1:
+            d.line(pc, fill=GOLD + (255,), width=7, joint="curve")
+        pl = partial([fpt(E, b, *p) for p in to_jp], ease((t - 2.9) / 1.0))
+        if len(pl) > 2:
+            dashed(d, pl, RED + (255,), 7)
+            arrowhead(d, pl[-3], pl[-1], RED + (255,), 30)
+        put(lay, L_JP, *fpt(E, b, 141, 42.5), ramp(t, 3.6, 0.4))
+        # America lies beyond the right edge (east): arrow from Kamchatka towards it
+        P = fpt(E, b, 159.6, 54.0)
+        Q = (W - 70, P[1] - 240)
+        k = ease((t - 4.1) / 1.0)
+        if k > 0.05:
+            pts = [(lerp(P[0], Q[0], u * k), lerp(P[1], Q[1], u * k) - 90 * math.sin(math.pi * u * k)) for u in
+                   np.linspace(0, 1, 30)]
+            dashed(d, pts, RED + (255,), 7)
+            arrowhead(d, pts[-3], pts[-1], RED + (255,), 30)
+        put(lay, L_AM, W - 60, Q[1] - 75, ramp(t, 4.8, 0.4), "rm")
+        return lay
+    return frame
+
+
+def m2_07(dur):
+    """Steller comes from Windsheim in Franconia"""
+    G = base("germany")
+    de = G.geom_px(countries("10m")["DEU"])
+    L_FR = label("FRANKEN", 64, INK, F_CAPS, 0.24)
+    L_WI = label("Windsheim", 60, INK, F_BOLD, 0.04)
+    L_SPB = label("1709", 46, RED, F_BOLD, 0.06)
+
+    def frame(t):
+        k = ease(t / dur)
+        im, b = view_lonlat(G, lerp(10.4, 10.3, k), lerp(51.1, 50.0, k), lerp(0.95, 0.5, k))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        fill_geom(lay, to_frame(de, b), (190, 150, 90), 0.16, (110, 80, 50), 4)
+        put(lay, L_FR, *fpt(G, b, 10.6, 49.95), ramp(t, 2.3, 0.6) * (1 - ramp(t, 4.0, 0.5)))
+        x, y = fpt(G, b, 10.42, 49.50)
+        pin(d, x, y, t, 3.7, 15)
+        put(lay, L_WI, x + 30, y, ramp(t, 3.9, 0.5), "lm")
+        return lay
+    return frame
+
+
+MAPS2 = {"M2_01": (m2_01, 8.3), "M2_02": (m2_02, 4.4), "M2_03": (m2_03, 5.6), "M2_04": (m2_04, 4.6),
+         "M2_05": (m2_05, 5.8), "M2_06": (m2_06, 6.4), "M2_07": (m2_07, 5.4)}
+
+MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2}
 
 if __name__ == "__main__":
     ids = [a for a in sys.argv[1:] if a.startswith("M")]

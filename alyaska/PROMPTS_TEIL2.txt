@@ -1,0 +1,103 @@
+TEIL 2 - LEONARDO PROMPTLARI (sonluq artiq elave olunub)
+
+NEGATIVE PROMPT:
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, modern weapons, motorboats, yachts
+
+L2_01
+Majestic portrait of Peter the Great, Tsar of Russia, a very tall man of about 50 with short dark curly hair without a wig and a small dark mustache, wearing a dark green military coat with red cuffs, gold buttons and a blue sash, standing in a dark palace hall, sailing ships visible through a tall window behind him, serious determined gaze, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_02
+Peter the Great, a very tall man with short dark hair and a small mustache in a dark green coat, standing on a wooden quay in Saint Petersburg in the 1720s, pointing at a row of new Russian sailing warships with tall masts in the harbor, shipbuilders, timber and ropes around him, grey Baltic light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_03
+Peter the Great, about 52, short dark hair, small mustache, gravely ill, pale and sweating, half sitting in a large canopy bed in a dark baroque bedchamber, white nightshirt, a single candle, winter 1725, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_04
+Peter the Great, pale and ill in a white nightshirt and a dark robe, sitting at a desk by candlelight at night, staring intensely at a large old hand-drawn map of Siberia whose eastern edge fades into empty blank parchment, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_05
+Wide view of a dark baroque bedchamber in 1725, the gravely ill Peter the Great in his canopy bed signing a large document held by a kneeling officer in a dark green coat, courtiers and a priest standing in the candlelit shadows, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_06
+A long column of horse-drawn sleds and men in fur coats and tricorn hats leaving Saint Petersburg in deep winter 1725, heading east on a snowy road, a baroque city with a thin golden church spire behind them, grey winter light, breath steaming, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_07
+Portrait of Vitus Bering, a stout Danish naval officer of about 44, round full clean-shaven face, short white powdered wig, dark green Russian navy coat of the 1720s with gold buttons and red cuffs, a black tricorn hat under his arm, calm serious eyes, standing by a window with sailing ships behind him, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_08
+Vitus Bering, a stout naval officer with a round clean-shaven face and a white powdered wig, in a dark green Russian navy coat, standing on the deck of an 18th century Russian sailing warship on the Baltic sea, sailors working the ropes, a white naval flag with a blue diagonal cross, wind, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_09
+A single candle just blown out in a dark bedchamber, a thin wisp of smoke rising from the wick, in the blurred background a hand lying still on a white bed sheet, silent and sad mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_10
+A large rolled imperial document with a heavy red wax seal and a black and gold ribbon lying on a dark wooden table in a palace, a single beam of morning light falling on it, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_11
+Teams of horses dragging heavy wooden sleds loaded with ship anchors, coiled ropes and barrels through deep snow in the endless Siberian taiga, men in fur coats pushing, snowstorm, 1720s, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_12
+A group of exhausted men in fur coats hauling a huge iron ship anchor on a wooden sled with ropes through deep snow across a frozen river in Siberia, breath steaming, dark forest, grey sky, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_13
+A small expedition camp at night in the snowy Siberian wilderness, men in furs huddled around a campfire, horses and loaded sleds, simple tents, stars above, exhausted faces, warm firelight against blue snow, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_14
+A small wooden two-masted 18th century sailing ship being launched from a primitive wooden shipyard on the wild coast of Kamchatka in summer, volcanic mountains in the background, sailors and workers pushing the hull into the water, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_15
+Vitus Bering, a stout naval officer with a white powdered wig and a dark green coat, standing on the deck of a small wooden sailing ship looking through a brass telescope over a cold grey northern sea, a rocky coastline receding into the distance, summer 1728, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_16
+A small wooden two-masted sailing ship alone on a wide open cold grey Arctic sea, no land in sight, low clouds, waves, a feeling of vast emptiness, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_17
+A small wooden two-masted sailing ship disappearing into thick white fog on a calm grey northern sea, only the dark outline of its sails still visible, eerie silence, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_18
+A small wooden sailing ship turning back in thick fog on a grey sea, while far behind the fog, hidden from the ship, the faint ghostly outline of a rocky coast with mountains can just be seen, cold light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_19
+Skeptical officials and admirals in 1730s court dress with white wigs and dark green and dark blue coats standing in a grand baroque hall in Saint Petersburg, arms crossed, doubtful and dismissive faces, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_20
+An elderly Russian admiral in a white wig and a dark coat pointing angrily at a large old map on a table whose eastern edge is empty blank parchment, another official shaking his head, candlelit baroque office, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_21
+Vitus Bering, about 50, stout with a round clean-shaven face and a white powdered wig, in a dark green navy coat, bowing and receiving a large sealed document from a high official in a grand baroque palace hall in Saint Petersburg, courtiers watching, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_22
+A huge expedition caravan of hundreds of people, horses, sleds and wagons stretching to the horizon across the vast Siberian taiga in the 1730s, a river and forests, early morning mist, epic scale, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_23
+Many flat-bottomed wooden river boats with square sails carrying an 18th century expedition down a wide Siberian river between endless dark forests, golden evening light, epic panorama, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_24
+A busy expedition camp on a riverbank in Siberia in the 1730s, crowds of sailors, soldiers and workers, horses, tents, piles of supplies and barrels, smoke from campfires, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_25
+Russian sailors of the 1730s and soldiers in dark green coats with long muskets loading crates and barrels onto wooden boats at a Siberian river landing, busy and determined, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_26
+An 18th century expedition draughtsman sitting on a wooden box sketching a landscape in a notebook, next to him an interpreter in a fur hat talking with indigenous Siberian Evenk people in reindeer fur clothing, tents and reindeer, taiga forest, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_27
+A primitive wooden shipyard on the shore of the Sea of Okhotsk in the 1730s, two large wooden two-masted sailing ships under construction on slipways, carpenters with axes, piles of timber, grey sea, a small wooden fort, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_28
+18th century scientists in plain coats unpacking scientific instruments, brass telescopes, a quadrant, a globe, glass jars and plant presses, from wooden crates in a log house, candlelight, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_29
+A group of four German scholars of the 1730s in plain dark coats talking over books, maps and plant specimens around a table in a wood-panelled study, three wear white powdered wigs, one young man has his own blond hair tied back and no wig, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_30
+The Kunstkamera of the Academy of Sciences in Saint Petersburg in the 1730s, a baroque pale green and white building with a tall tower on the bank of the wide Neva river, wooden sailing boats on the river, soft daylight, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_31
+Inside the library of the Academy of Sciences in Saint Petersburg in the 1730s, tall wooden bookshelves, scholars in white wigs reading at long tables, an animal skeleton and specimen jars in glass cabinets, warm window light, no readable text, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_32
+A young man of about 28 seen from behind, own blond hair tied back with a ribbon, plain brown coat, standing at a tall window looking out at a grey harbor with sailing ships, mysterious mood, light from the window, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L2_33
+Portrait of Georg Wilhelm Steller, a young German physician and naturalist of about 28, own blond hair tied back, no wig, clean-shaven, intelligent restless eyes, plain brown coat and white shirt, holding a small leather book and a sprig of a wild plant, dark background, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
