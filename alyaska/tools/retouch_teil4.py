@@ -26,3 +26,12 @@ for k,(n,x) in enumerate([("L4_04",0),("L4_04",1084),("L4_08",0),("L4_09",0),("L
     a=Image.open(f"assets/teil4/{n}.jpg").crop((x,648,x+260,768)).resize((347,120))
     c.paste(a,((k%3)*347,(k//3)*120))
 c.save(S+'sigfix.png')
+
+jobs2 = {
+ "L4_16":[((22,636,58,668),0,-40),((1225,634,1310,672),-130,0),((455,716,880,766),0,-60),((455,748,880,762),-420,0)],
+ "L4_24":[((1128,658,1212,708),0,55)],
+}
+for n,ps in jobs2.items():
+    im = Image.open(f"assets/teil4/orig/{n}.jpg").convert("RGB")
+    for b,dx,dy in ps: patch(im,b,dx,dy,feather=6)
+    im.save(f"assets/teil4/{n}.jpg",quality=95)
