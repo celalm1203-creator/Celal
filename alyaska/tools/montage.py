@@ -142,6 +142,19 @@ def make_overlay(o, path):
             if sub:
                 spaced(d, (W / 2, y0 + 105 + big + 30), sub, fs, col or GOLD, 20, "m")
         img = Image.alpha_composite(bg, with_shadow(layer, 14, 230))
+    elif typ == "tag":  # compact lower-centre keyword card (teasers)
+        bg = darken(lambda x, y: 190 * max(0, min(1, (y - 600) / 300)) *
+                    math.exp(-(((x - W / 2) / 1100) ** 2)))
+        fb, fs = ImageFont.truetype(F_BOLD, 118), ImageFont.truetype(F_TITLE, 46)
+
+        def layer(d, col):
+            spaced(d, (W / 2, 770), title, fb, col or GOLD, 6, "m")
+            if sub:
+                w = spaced(d, (W / 2, 925), sub, fs, col or CREAM, 16, "m")
+                for sx in (-1, 1):
+                    x0 = W / 2 + sx * (w / 2 + 30)
+                    d.rectangle([min(x0, x0 + sx * 110), 952, max(x0, x0 + sx * 110), 954], fill=col or GOLD)
+        img = Image.alpha_composite(bg, with_shadow(layer, 12, 230))
     elif typ == "credit":
         fc = ImageFont.truetype(F_SUB, 24)
         img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -180,7 +193,16 @@ def make_sfx(tmp):
     run(["ffmpeg", "-y", "-f", "lavfi", "-i",
          f"aevalsrc='(lt(t,0.012)+0.7*between(t,0.085,0.095))*(random(0)*2-1)':s={sr}:d=0.4",
          "-af", "highpass=f=1200,lowpass=f=9000,aecho=0.6:0.4:9:0.25,volume=3", "-ac", "2", shutter])
-    return {"boom": boom, "whoosh": whoosh, "wind": wind, "fire": fire, "shutter": shutter}
+    flap = os.path.join(tmp, "flap.wav")  # cloth flapping in gusts
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anoisesrc=c=pink:a=0.7:r={sr}:d=12",
+         "-af", "bandpass=f=420:w=500,tremolo=f=7:d=0.85,tremolo=f=0.6:d=0.7,volume=1.8", "-ac", "2", flap])
+    riser = os.path.join(tmp, "riser.wav")  # slow tension build into a title card
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i",
+         f"aevalsrc='(0.5*sin(2*PI*(55*t+9*t*t))+0.3*sin(2*PI*(110*t+18*t*t)))*pow(t/2.6,2)':s={sr}:d=2.6",
+         "-f", "lavfi", "-i", f"anoisesrc=c=pink:a=0.4:r={sr}:d=2.6",
+         "-filter_complex", "[1]highpass=f=1500,afade=t=in:d=2.5:curve=exp,volume=0.6[n];"
+         "[0][n]amix=inputs=2:normalize=0,afade=t=out:st=2.5:d=0.1,alimiter=limit=0.9", "-ac", "2", riser])
+    return {"flap": flap, "riser": riser, "boom": boom, "whoosh": whoosh, "wind": wind, "fire": fire, "shutter": shutter}
 
 
 def run(cmd):
@@ -242,10 +264,28 @@ def main(plan_path, out):
     idx = len(clips)
     for k, o in enumerate(plan.get("overlays", [])):
         png = os.path.join(tmp, f"ov{k}.png")
-        make_overlay(o, png)
         s, e = o["start"], o["end"]
         d = e - s
-        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", png]
+        if o.get("count"):  # number counting up from 0, then holding
+            c = o["count"]
+            fdir = os.path.join(tmp, f"ov{k}")
+            os.makedirs(fdir)
+            nf = int(round(d * FPS)) + 1
+            prev_txt, prev_png = None, None
+            for f in range(nf):
+                u = min(1.0, f / FPS / c.get("dur", 1.0))
+                v = c["to"] * (1 - (1 - u) ** 3)
+                txt = c["fmt"].format(f"{v:.{c.get('dec', 0)}f}".replace(".", ","))
+                fp = os.path.join(fdir, f"f{f:04d}.png")
+                if txt != prev_txt:
+                    make_overlay({**o, "title": txt}, fp)
+                    prev_txt, prev_png = txt, fp
+                else:
+                    os.link(prev_png, fp)
+            inputs += ["-framerate", str(FPS), "-i", os.path.join(fdir, "f%04d.png")]
+        else:
+            make_overlay(o, png)
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", png]
         fin, fout = (0.03, d - 0.05) if o["type"] == "flash" else (0.6, 0.6)
         fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d={fin}:alpha=1,"
                   f"fade=t=out:st={max(0, d-fout):.3f}:d={fout}:alpha=1,setpts=PTS+{s}/TB[o{k}]")
@@ -273,7 +313,7 @@ def main(plan_path, out):
     for k, o in enumerate(plan.get("overlays", [])):
         if o["type"] in ("credit", "flash") or o.get("silent"):
             continue
-        kind, vol = ("whoosh", 0.22) if o["type"] == "lower" else ("boom", 0.55)
+        kind, vol = {"lower": ("whoosh", 0.22), "tag": ("whoosh", 0.14)}.get(o["type"], ("boom", 0.55))
         inputs += ["-i", sfx[kind]]
         ms = int(o["start"] * 1000)
         fc.append(f"[{idx}:a]volume={vol},adelay={ms}|{ms}[s{k}]")

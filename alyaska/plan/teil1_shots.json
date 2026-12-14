@@ -21,7 +21,13 @@
    "start": 57.2,
    "end": 59.7,
    "title": "7,2 MIO. $",
-   "sub": "KAUFPREIS"
+   "sub": "KAUFPREIS",
+   "count": {
+    "to": 7.2,
+    "fmt": "{} MIO. $",
+    "dur": 1.1,
+    "dec": 1
+   }
   },
   {
    "type": "number",
@@ -29,6 +35,55 @@
    "end": 63.0,
    "title": "≈ 4 $",
    "sub": "PRO QUADRATKILOMETER"
+  },
+  {
+   "type": "tag",
+   "start": 101.5,
+   "end": 103.7,
+   "title": "1725",
+   "sub": "DER LETZTE BEFEHL"
+  },
+  {
+   "type": "tag",
+   "start": 107.2,
+   "end": 109.0,
+   "title": "10 STUNDEN",
+   "sub": "FÜR AMERIKA"
+  },
+  {
+   "type": "tag",
+   "start": 111.1,
+   "end": 113.5,
+   "title": "27 JAHRE",
+   "sub": "BIS ZUR AUSROTTUNG"
+  },
+  {
+   "type": "tag",
+   "start": 115.3,
+   "end": 117.4,
+   "title": "SAN FRANCISCO 1806",
+   "sub": "EINE LIEBESGESCHICHTE"
+  },
+  {
+   "type": "tag",
+   "start": 124.45,
+   "end": 127.8,
+   "title": "GOLD",
+   "sub": "SIEBEN JAHRE SPÄTER"
+  },
+  {
+   "type": "tag",
+   "start": 129.25,
+   "end": 131.6,
+   "title": "4 UHR",
+   "sub": "MORGENS"
+  },
+  {
+   "type": "tag",
+   "start": 133.85,
+   "end": 135.6,
+   "title": "2 × FREITAG",
+   "sub": ""
   },
   {
    "type": "number",
@@ -68,6 +123,16 @@
    "kind": "whoosh",
    "at": 49.9,
    "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 33.25,
+   "vol": 0.22
+  },
+  {
+   "kind": "riser",
+   "at": 141.3,
+   "vol": 0.16
   }
  ],
  "ambience": [
@@ -76,6 +141,12 @@
    "start": 0,
    "end": 42,
    "vol": 0.07
+  },
+  {
+   "type": "flap",
+   "start": 20.9,
+   "end": 30.4,
+   "vol": 0.08
   }
  ],
  "music": {
