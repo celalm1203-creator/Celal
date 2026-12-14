@@ -3,3 +3,7 @@ build/
 __pycache__/
 geo/dem_*.npz
 out/
+geo/tiles/
+geo/*.geojson
+sound/*.wav
+maps/

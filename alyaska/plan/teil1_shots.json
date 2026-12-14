@@ -1,0 +1,359 @@
+{
+ "teil": 1,
+ "audio": "assets/Teil1.mp3",
+ "insert_pauses": [
+  {
+   "at": 143.95,
+   "dur": 3.2
+  }
+ ],
+ "tail": 2.0,
+ "overlays": [
+  {
+   "type": "lower",
+   "start": 0.4,
+   "end": 3.8,
+   "title": "18. OKTOBER 1867",
+   "sub": "Sitka, Alaska"
+  },
+  {
+   "type": "number",
+   "start": 57.2,
+   "end": 59.7,
+   "title": "7,2 MIO. $",
+   "sub": "KAUFPREIS"
+  },
+  {
+   "type": "number",
+   "start": 60.4,
+   "end": 63.0,
+   "title": "≈ 4 $",
+   "sub": "PRO QUADRATKILOMETER"
+  },
+  {
+   "type": "number",
+   "start": 137.7,
+   "end": 140.9,
+   "title": "5",
+   "sub": "GRÜNDE"
+  },
+  {
+   "type": "title",
+   "start": 143.9,
+   "end": 143.95,
+   "top": "ALASKA 1867",
+   "title": "DER SCHLECHTESTE DEAL",
+   "sub": "DER GESCHICHTE?"
+  },
+  {
+   "type": "lower",
+   "start": 148.6,
+   "end": 151.9,
+   "title": "SANKT PETERSBURG",
+   "sub": "1725"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 16.05,
+   "vol": 0.35
+  },
+  {
+   "kind": "whoosh",
+   "at": 32.3,
+   "vol": 0.25
+  },
+  {
+   "kind": "whoosh",
+   "at": 49.9,
+   "vol": 0.2
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 0,
+   "end": 42,
+   "vol": 0.07
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil1.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ },
+ "shots": [
+  {
+   "id": "L1_01",
+   "start": 0.0,
+   "end": 3.9,
+   "move": "in:0.5:0.45"
+  },
+  {
+   "id": "M1_01",
+   "start": 3.9,
+   "end": 9.0
+  },
+  {
+   "id": "L1_02",
+   "start": 9.0,
+   "end": 12.7,
+   "move": "right"
+  },
+  {
+   "id": "L1_03",
+   "start": 12.7,
+   "end": 16.0,
+   "move": "left"
+  },
+  {
+   "id": "L1_04",
+   "start": 16.0,
+   "end": 17.9,
+   "move": "in"
+  },
+  {
+   "id": "L1_05",
+   "start": 17.9,
+   "end": 20.9,
+   "move": "in:0.5:0.2"
+  },
+  {
+   "id": "L1_06",
+   "start": 20.9,
+   "end": 23.2,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L1_07",
+   "start": 23.2,
+   "end": 28.0,
+   "move": "right"
+  },
+  {
+   "id": "L1_08",
+   "start": 28.0,
+   "end": 30.4,
+   "move": "in:0.5:0.2"
+  },
+  {
+   "id": "L1_09",
+   "start": 30.4,
+   "end": 33.1,
+   "move": "out"
+  },
+  {
+   "id": "L1_10",
+   "start": 33.1,
+   "end": 36.7,
+   "move": "in"
+  },
+  {
+   "id": "L1_11",
+   "start": 36.7,
+   "end": 42.0,
+   "move": "in:0.45:0.4"
+  },
+  {
+   "id": "L1_12",
+   "start": 42.0,
+   "end": 46.6,
+   "move": "in:0.5:0.25"
+  },
+  {
+   "id": "L1_13",
+   "start": 46.6,
+   "end": 48.1,
+   "move": "soft"
+  },
+  {
+   "id": "L1_14",
+   "start": 48.1,
+   "end": 49.9,
+   "move": "in"
+  },
+  {
+   "id": "M1_02",
+   "start": 49.9,
+   "end": 52.5
+  },
+  {
+   "id": "M1_03",
+   "start": 52.5,
+   "end": 55.6
+  },
+  {
+   "id": "L1_15",
+   "start": 55.6,
+   "end": 59.7,
+   "move": "in"
+  },
+  {
+   "id": "L1_16",
+   "start": 59.7,
+   "end": 63.1,
+   "move": "right"
+  },
+  {
+   "id": "L1_17",
+   "start": 63.1,
+   "end": 69.3,
+   "move": "in:0.5:0.5"
+  },
+  {
+   "id": "L1_18",
+   "start": 69.3,
+   "end": 71.7,
+   "move": "in"
+  },
+  {
+   "id": "L1_19",
+   "start": 71.7,
+   "end": 73.2,
+   "move": "right"
+  },
+  {
+   "id": "L1_20",
+   "start": 73.2,
+   "end": 75.9,
+   "move": "left"
+  },
+  {
+   "id": "M1_04",
+   "start": 75.9,
+   "end": 81.3
+  },
+  {
+   "id": "L1_21",
+   "start": 81.3,
+   "end": 84.0,
+   "move": "in:0.5:0.35"
+  },
+  {
+   "id": "L1_22",
+   "start": 84.0,
+   "end": 85.6,
+   "move": "in"
+  },
+  {
+   "id": "L1_23",
+   "start": 85.6,
+   "end": 89.9,
+   "move": "in:0.5:0.6"
+  },
+  {
+   "id": "L1_24",
+   "start": 89.9,
+   "end": 94.9,
+   "move": "in"
+  },
+  {
+   "id": "L1_25",
+   "start": 94.9,
+   "end": 98.5,
+   "move": "in:0.5:0.6"
+  },
+  {
+   "id": "L1_26",
+   "start": 98.5,
+   "end": 103.8,
+   "move": "in:0.5:0.5",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_27",
+   "start": 103.8,
+   "end": 109.1,
+   "move": "right",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_28",
+   "start": 109.1,
+   "end": 113.4,
+   "move": "left",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_29",
+   "start": 113.4,
+   "end": 117.5,
+   "move": "right",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_30",
+   "start": 117.5,
+   "end": 121.4,
+   "move": "in",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_31",
+   "start": 121.4,
+   "end": 124.4,
+   "move": "in",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_32",
+   "start": 124.4,
+   "end": 127.9,
+   "move": "in:0.5:0.5",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_33",
+   "start": 127.9,
+   "end": 131.7,
+   "move": "in:0.5:0.4",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_34",
+   "start": 131.7,
+   "end": 135.7,
+   "move": "in",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_35",
+   "start": 135.7,
+   "end": 140.9,
+   "move": "in",
+   "xf": 0.35
+  },
+  {
+   "id": "L1_36",
+   "start": 140.9,
+   "end": 143.9,
+   "move": "in"
+  },
+  {
+   "id": "L1_37",
+   "start": 143.9,
+   "end": 146.3,
+   "move": "soft"
+  },
+  {
+   "id": "L1_38",
+   "start": 146.3,
+   "end": 148.5,
+   "move": "right"
+  },
+  {
+   "id": "L1_39",
+   "start": 148.5,
+   "end": 150.0,
+   "move": "in:0.5:0.4"
+  },
+  {
+   "id": "L1_40",
+   "start": 150.0,
+   "end": 152.03,
+   "move": "in:0.5:0.45"
+  }
+ ]
+}
