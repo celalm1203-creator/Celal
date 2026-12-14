@@ -1,0 +1,81 @@
+NEGATIVE PROMPT (hamısı üçün):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, modern weapons, motorboats, yachts, peaked cap, epaulettes, 20th century uniform, metal railing, blood, gore
+
+L4_01  — „Der Rückweg wird zum Albtraum.“
+A small wooden two-masted 18th century sailing ship alone on a dark stormy northern ocean at night, torn sails, lightning in black clouds, cold and hopeless mood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_02  — „Ein Seemann nach dem anderen bekommt Skorbut.“
+The cramped dark lower deck of an 18th century wooden ship, many sick sailors lying in hammocks and on the floor under blankets, pale exhausted faces, a single swinging lantern, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_03  — „Die Zähne fallen aus, die Männer können nicht mehr aufstehen.“
+A pale emaciated 18th century sailor lying on the wet deck of a wooden ship, too weak to stand up, hollow cheeks, a comrade trying in vain to lift him, grey light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_04  — „Die Herbststürme werfen das Schiff herum wie ein Spielzeug.“
+A small wooden two-masted sailing ship tossed by gigantic storm waves like a toy, steeply tilted, white spray, dark autumn storm over the North Pacific, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_05  — „Bald ist das Schiff nur noch ein Wrack.“
+The broken wreck of a small wooden two-masted sailing ship stranded on the rocks of a bleak treeless island in winter, snow on the beach, grey surf, torn rigging, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_06  — „Die Überlebenden graben Löcher in den Sand und hausen darin.“
+18th century shipwrecked sailors living in pits dug into a sandy beach, covered with old sails and driftwood as roofs, snow, smoke from small fires, bleak treeless island, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_07  — „Im Dezember stirbt Vitus Bering.“
+Vitus Bering, a stout man of about 60 with a round full clean-shaven face and a short white powdered wig, dying, lying half buried in sand in a pit under a sailcloth roof, pale and peaceful, eyes closed, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat kneeling beside him, candlelight, winter, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_08  — „Er wird auf dieser Insel begraben.“
+A simple wooden cross on a lonely grave on a snowy windswept beach of a treeless island, grey sea behind, a few sailors standing with bowed heads in the distance, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_09  — „Doch auf der Insel finden die Seeleute zwei Dinge, die die Geschichte verändern werden.“
+A group of ragged 18th century shipwrecked sailors standing on a rocky shore at dawn, looking out at the calm sea full of kelp, golden light breaking through clouds, hope, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_10  — „Das erste ist ein riesiges Tier.“
+Shipwrecked 18th century sailors on a rocky shore staring in amazement at a huge dark back rising from the shallow kelp-filled water, a Steller's sea cow, an enormous dark grey-brown sirenian about eight meters long with thick wrinkled bark-like skin, a small head and a horizontal forked tail like a whale, partly visible, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_11  — „Über acht Meter lang, mehrere Tonnen schwer.“
+a Steller's sea cow, an enormous dark grey-brown sirenian about eight meters long with thick wrinkled bark-like skin, a small head and a horizontal forked tail like a whale, floating at the surface of shallow clear water near a rocky shore, a small wooden rowing boat with two men beside it for scale, the animal far longer than the boat, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_12  — „Eine ruhige, langsame Seekuh.“
+a Steller's sea cow, an enormous dark grey-brown sirenian about eight meters long with thick wrinkled bark-like skin, a small head and a horizontal forked tail like a whale, calmly grazing on kelp in shallow green water, seen half above and half below the water surface, peaceful gentle mood, soft light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_13  — „Sie flieht nicht, sie versteckt sich nicht.“
+A small herd of Steller's sea cows, enormous dark grey-brown animals with thick wrinkled skin, resting peacefully in shallow water right next to a rocky beach, an 18th century sailor wading close to them, they do not flee, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_14  — „Für die hungernden Männer ist sie die Rettung.“
+Starving ragged 18th century sailors gathered around a large campfire on a winter beach, cooking big pieces of meat on sticks, relief and joy on their gaunt faces, night, warm firelight, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_15  — „Steller ist der einzige Wissenschaftler, der dieses Tier jemals beschrieben hat.“
+Georg Wilhelm Steller, a young German naturalist of about 32 with his own blond hair tied back, no wig, clean-shaven, plain brown coat, measuring a huge stranded sea cow on the beach with a knotted rope, writing in a leather notebook, sailors helping him, grey winter light, no blood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_16  — „Heute heißt es Stellersche Seekuh.“
+An 18th century natural history engraving of a Steller's sea cow, hand-colored in sepia and grey, side view of the whole animal with its forked tail, on aged paper, no writing, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_17  — „Nach den Schiffbrüchigen kommen Jäger auf die Inseln,“
+Several small wooden boats full of 18th century Russian fur hunters in fur caps and coats rowing toward a bleak treeless island, a sailing ship anchored behind, grey sea, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_18  — „und sie töten die Tiere ohne Gnade.“
+Dark silhouettes of 18th century hunters with long harpoons standing in small boats around the huge back of a sea cow in shallow water at dusk, red sky, tragic mood, no blood, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_19  — „Nur 27 Jahre nach ihrer Entdeckung wird die letzte Stellersche Seekuh getötet.“
+The huge bleached skeleton of a Steller's sea cow lying alone on a deserted pebble beach of a treeless island, long rib cage and skull, grey sky, melancholic, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_20  — „Niemand wird dieses Tier je wieder lebend sehen.“
+An empty calm sea with floating kelp along a deserted rocky shore at sunset, no animals, no people, quiet and melancholic, soft golden light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_21  — „Der zweite Fund ist der Seeotter.“
+A sea otter floating on its back among kelp in calm water, holding a shell on its chest, dark thick wet fur, cute whiskered face, soft light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_22  — „Er hat das dichteste Fell der Welt.“
+Extreme close-up of a sea otter with extremely dense dark brown fur, water droplets on the fur, whiskers, dark eyes, sharp detail, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_23  — „Im Winter nähen sich die Seeleute daraus Kleidung.“
+18th century shipwrecked sailors sitting in a sand dugout by a small fire, sewing warm clothes and caps from dark sea otter pelts with needles and thread, winter, smoke, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_24  — „Im Frühling bauen sie aus den Resten des Wracks ein kleines Boot.“
+18th century sailors building a small single-masted wooden boat on a beach from the timbers of a broken shipwreck, axes and saws, piles of planks, spring, snow melting, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_25  — „Etwas mehr als die Hälfte der Mannschaft.“
+A small single-masted wooden boat crowded with exhausted ragged survivors in fur clothes arriving in a calm bay in Kamchatka, volcanoes behind, a small wooden fort, people on the shore running toward them, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+
+L4_26  — „Und sie haben Hunderte Seeotterfelle dabei.“
+Hundreds of dark glossy sea otter pelts piled high in a wooden boat and on a wooden jetty, 18th century traders in fur coats looking at them with greedy amazement, warm light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+

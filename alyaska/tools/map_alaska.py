@@ -369,6 +369,8 @@ def base(key):
         b = Base("kambering", -178, 61, -1.9e6, 1.9e6, -1.0e6, 1.3e6, 4800, 6)
     elif key == "strait":  # Bering Strait, close (Bering's turn in 1728)
         b = Base("strait", -169, 66.4, -3.4e5, 3.4e5, -2.3e5, 2.1e5, 3840, 8, res="10m")
+    elif key == "commander":  # Kamchatka east coast .. Commander Islands (Teil 4)
+        b = Base("commander", 163.5, 54.2, -4.4e5, 3.6e5, -2.5e5, 2.0e5, 3840, 8, res="10m")
     elif key == "germany":
         b = Base("germany", 10.4, 51.1, -7.0e5, 7.0e5, -4.6e5, 4.6e5, 3840, 7, res="10m")
     else:
@@ -964,7 +966,91 @@ def m3_03(dur):
 
 MAPS3 = {"M3_01": (m3_01, 5.2), "M3_02": (m3_02, 3.35), "M3_03": (m3_03, 3.8)}
 
-MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2, **MAPS3}
+# ---------------------------------------------------------------- Teil 4: shipwreck 1741/42
+BERING_I = (166.05, 55.15)
+RETURN = [(-144.4, 59.8), (-149.5, 57.2), (-156.0, 55.2), (-160.5, 54.6), (-166.0, 52.8), (-172.0, 51.6),
+          (-178.5, 51.2), (175.0, 52.2), (169.5, 53.6), (166.4, 55.1)]
+
+
+def _cross(d, x, y, col, s=22, w=7):
+    d.line([(x - s, y - s), (x + s, y + s)], fill=col, width=w)
+    d.line([(x - s, y + s), (x + s, y - s)], fill=col, width=w)
+
+
+def m4_01(dur):
+    """Nov 1741: the St Peter limps back along the Aleutians and runs aground on an unknown island"""
+    B = base("pacific")
+    L_N = label("NOVEMBER 1741", 50, RED, F_BOLD, 0.06)
+    L_I = label("unbekannte Insel", 44, INK, F_ITAL, 0.03)
+    L_K = label("KAMTSCHATKA", 50)
+
+    def frame(t):
+        X0, Y0 = B.fwd.transform(-176.0, 54.5)
+        im, b = view_m(B, X0, Y0, lerp(0.70, 0.64, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_K, *fpt(B, b, 159.5, 57.8), ramp(t, 0.0, 0.4))
+        h = _route(d, B, b, RETURN, RED, ease((t - 0.1) / 2.4))
+        x, y = fpt(B, b, *BERING_I)
+        a = ramp(t, 2.5, 0.3)
+        if a > 0:
+            _cross(d, x, y, RED + (int(255 * a),))
+        put(lay, L_I, x - 30, y + 50, ramp(t, 2.6, 0.35), "rm")
+        put(lay, L_N, x + 40, y - 56, ramp(t, 2.7, 0.35), "lm")
+        return lay
+    return frame
+
+
+def m4_02(dur):
+    """the island is named after him: Bering Island"""
+    C = base("commander")
+    L_B = label("BERINGINSEL", 72, INK, F_CAPS, 0.2)
+    L_K = label("KAMTSCHATKA", 50)
+    L_G = label("† Vitus Bering, Dezember 1741", 40, INK, F_ITAL, 0.03)
+
+    def frame(t):
+        X, Y = C.fwd.transform(165.2, 54.9)
+        im, b = view_m(C, X, Y, lerp(0.95, 0.72, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_K, 50, H * 0.42, ramp(t, 0.0, 0.4), "lm")
+        x, y = fpt(C, b, 166.25, 55.12)   # Commander Bay, wintering site
+        a = ramp(t, 0.5, 0.35)
+        if a > 0:
+            d.line([(x, y - 22), (x, y + 22)], fill=INK + (int(255 * a),), width=6)
+            d.line([(x - 14, y - 9), (x + 14, y - 9)], fill=INK + (int(255 * a),), width=6)
+        put(lay, L_G, x - 30, y + 48, ramp(t, 0.9, 0.4), "rm")
+        put(lay, L_B, *fpt(C, b, 166.4, 55.75), ramp(t, 1.4, 0.5))
+        return lay
+    return frame
+
+
+def m4_03(dur):
+    """Aug 1742: the survivors sail their small boat back to Petropavlovsk"""
+    C = base("commander")
+    L_B = label("BERINGINSEL", 54, INK, F_CAPS, 0.18)
+    L_P = label("Petropawlowsk", 46, INK, F_BOLD, 0.04)
+    L_D = label("AUGUST 1742", 56, RED, F_BOLD, 0.06)
+    route = [(166.2, 55.05), (164.6, 54.4), (162.6, 53.6), (160.3, 52.9), (158.9, 52.95)]
+
+    def frame(t):
+        X, Y = C.fwd.transform(162.0, 54.1)
+        im, b = view_m(C, X, Y, lerp(1.0, 0.92, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_B, *fpt(C, b, 166.4, 55.75), ramp(t, 0.0, 0.3))
+        x, y = fpt(C, b, 158.65, 53.02)
+        pin(d, x, y, t, 0.2, 13)
+        put(lay, L_P, x + 10, y - 52, ramp(t, 0.3, 0.4), "lm")
+        _route(d, C, b, route, RED, ease((t - 0.3) / (dur - 1.2)))
+        put(lay, L_D, *fpt(C, b, 162.6, 53.0), ramp(t, 0.6, 0.4))
+        return lay
+    return frame
+
+
+MAPS4 = {"M4_01": (m4_01, 3.85), "M4_02": (m4_02, 3.6), "M4_03": (m4_03, 4.95)}
+
+MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2, **MAPS3, **MAPS4}
 
 if __name__ == "__main__":
     ids = [a for a in sys.argv[1:] if a.startswith("M")]

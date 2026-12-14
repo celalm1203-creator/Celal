@@ -1,0 +1,1378 @@
+[
+{
+"start": 0.0,
+"end": 2.3,
+"text": " Der Rückweg wird zum Albtraum.",
+"words": [
+[
+0.0,
+0.28,
+" Der"
+],
+[
+0.28,
+0.98,
+" Rückweg"
+],
+[
+0.98,
+1.26,
+" wird"
+],
+[
+1.26,
+1.56,
+" zum"
+],
+[
+1.56,
+2.3,
+" Albtraum."
+]
+]
+},
+{
+"start": 2.84,
+"end": 5.22,
+"text": " Ein Seemann nach dem anderen bekommt Skorbut.",
+"words": [
+[
+2.84,
+3.1,
+" Ein"
+],
+[
+3.1,
+3.5,
+" Seemann"
+],
+[
+3.5,
+3.7,
+" nach"
+],
+[
+3.7,
+4.0,
+" dem"
+],
+[
+4.0,
+4.26,
+" anderen"
+],
+[
+4.26,
+4.64,
+" bekommt"
+],
+[
+4.64,
+5.22,
+" Skorbut."
+]
+]
+},
+{
+"start": 5.8,
+"end": 9.16,
+"text": " Die Zähne fallen aus, die Männer können nicht mehr aufstehen.",
+"words": [
+[
+5.8,
+5.98,
+" Die"
+],
+[
+5.98,
+6.34,
+" Zähne"
+],
+[
+6.34,
+6.58,
+" fallen"
+],
+[
+6.58,
+7.0,
+" aus,"
+],
+[
+7.32,
+7.48,
+" die"
+],
+[
+7.48,
+7.66,
+" Männer"
+],
+[
+7.66,
+7.9,
+" können"
+],
+[
+7.9,
+8.16,
+" nicht"
+],
+[
+8.16,
+8.34,
+" mehr"
+],
+[
+8.34,
+9.16,
+" aufstehen."
+]
+]
+},
+{
+"start": 9.46,
+"end": 12.72,
+"text": " Die Herbststürme werfen das Schiff herum wie ein Spielzeug.",
+"words": [
+[
+9.46,
+9.62,
+" Die"
+],
+[
+9.62,
+10.34,
+" Herbststürme"
+],
+[
+10.34,
+10.74,
+" werfen"
+],
+[
+10.74,
+10.96,
+" das"
+],
+[
+10.96,
+11.24,
+" Schiff"
+],
+[
+11.24,
+11.5,
+" herum"
+],
+[
+11.5,
+11.8,
+" wie"
+],
+[
+11.8,
+12.12,
+" ein"
+],
+[
+12.12,
+12.72,
+" Spielzeug."
+]
+]
+},
+{
+"start": 13.38,
+"end": 16.46,
+"text": " Im November läuft es vor einer unbekannten Insel auf Grund.",
+"words": [
+[
+13.38,
+13.54,
+" Im"
+],
+[
+13.54,
+13.96,
+" November"
+],
+[
+13.96,
+14.28,
+" läuft"
+],
+[
+14.28,
+14.48,
+" es"
+],
+[
+14.48,
+14.62,
+" vor"
+],
+[
+14.62,
+14.86,
+" einer"
+],
+[
+14.86,
+15.58,
+" unbekannten"
+],
+[
+15.58,
+15.92,
+" Insel"
+],
+[
+15.92,
+16.18,
+" auf"
+],
+[
+16.18,
+16.46,
+" Grund."
+]
+]
+},
+{
+"start": 17.06,
+"end": 19.4,
+"text": " Bald ist das Schiff nur noch ein Wrack.",
+"words": [
+[
+17.06,
+17.46,
+" Bald"
+],
+[
+17.46,
+17.82,
+" ist"
+],
+[
+17.82,
+18.0,
+" das"
+],
+[
+18.0,
+18.32,
+" Schiff"
+],
+[
+18.32,
+18.5,
+" nur"
+],
+[
+18.5,
+18.68,
+" noch"
+],
+[
+18.68,
+18.94,
+" ein"
+],
+[
+18.94,
+19.4,
+" Wrack."
+]
+]
+},
+{
+"start": 19.8,
+"end": 23.64,
+"text": " Die Überlebenden graben Löcher in den Sand und hausen darin.",
+"words": [
+[
+19.8,
+19.98,
+" Die"
+],
+[
+19.98,
+20.64,
+" Überlebenden"
+],
+[
+20.64,
+21.04,
+" graben"
+],
+[
+21.04,
+21.38,
+" Löcher"
+],
+[
+21.38,
+21.58,
+" in"
+],
+[
+21.58,
+21.78,
+" den"
+],
+[
+21.78,
+22.04,
+" Sand"
+],
+[
+22.04,
+22.46,
+" und"
+],
+[
+22.46,
+22.92,
+" hausen"
+],
+[
+22.92,
+23.64,
+" darin."
+]
+]
+},
+{
+"start": 23.8,
+"end": 26.02,
+"text": " Im Dezember stirbt Vitus Behring.",
+"words": [
+[
+23.8,
+23.96,
+" Im"
+],
+[
+23.96,
+24.54,
+" Dezember"
+],
+[
+24.54,
+25.1,
+" stirbt"
+],
+[
+25.1,
+25.62,
+" Vitus"
+],
+[
+25.62,
+26.02,
+" Behring."
+]
+]
+},
+{
+"start": 26.48,
+"end": 28.36,
+"text": " Er wird auf dieser Insel begraben.",
+"words": [
+[
+26.48,
+26.64,
+" Er"
+],
+[
+26.64,
+26.86,
+" wird"
+],
+[
+26.86,
+27.08,
+" auf"
+],
+[
+27.08,
+27.32,
+" dieser"
+],
+[
+27.32,
+27.68,
+" Insel"
+],
+[
+27.68,
+28.36,
+" begraben."
+]
+]
+},
+{
+"start": 28.36,
+"end": 31.6,
+"text": " Sie heißt bis heute nach ihm, die Behringinsel.",
+"words": [
+[
+28.36,
+28.84,
+" Sie"
+],
+[
+28.84,
+29.1,
+" heißt"
+],
+[
+29.1,
+29.3,
+" bis"
+],
+[
+29.3,
+29.6,
+" heute"
+],
+[
+29.6,
+29.8,
+" nach"
+],
+[
+29.8,
+30.16,
+" ihm,"
+],
+[
+30.58,
+30.7,
+" die"
+],
+[
+30.7,
+31.6,
+" Behringinsel."
+]
+]
+},
+{
+"start": 32.16,
+"end": 34.84,
+"text": " Doch auf der Insel finden die Seeleute zwei Dinge,",
+"words": [
+[
+32.16,
+32.3,
+" Doch"
+],
+[
+32.3,
+32.52,
+" auf"
+],
+[
+32.52,
+32.74,
+" der"
+],
+[
+32.74,
+33.06,
+" Insel"
+],
+[
+33.06,
+33.4,
+" finden"
+],
+[
+33.4,
+33.66,
+" die"
+],
+[
+33.66,
+34.16,
+" Seeleute"
+],
+[
+34.16,
+34.52,
+" zwei"
+],
+[
+34.52,
+34.84,
+" Dinge,"
+]
+]
+},
+{
+"start": 35.08,
+"end": 36.72,
+"text": " die die Geschichte verändern werden.",
+"words": [
+[
+35.08,
+35.26,
+" die"
+],
+[
+35.26,
+35.52,
+" die"
+],
+[
+35.52,
+35.86,
+" Geschichte"
+],
+[
+35.86,
+36.38,
+" verändern"
+],
+[
+36.38,
+36.72,
+" werden."
+]
+]
+},
+{
+"start": 37.42,
+"end": 39.8,
+"text": " Das erste ist ein riesiges Tier.",
+"words": [
+[
+37.42,
+37.62,
+" Das"
+],
+[
+37.62,
+38.06,
+" erste"
+],
+[
+38.06,
+38.48,
+" ist"
+],
+[
+38.48,
+38.76,
+" ein"
+],
+[
+38.76,
+39.4,
+" riesiges"
+],
+[
+39.4,
+39.8,
+" Tier."
+]
+]
+},
+{
+"start": 40.28,
+"end": 43.16,
+"text": " Über acht Meter lang, mehrere Tonnen schwer.",
+"words": [
+[
+40.28,
+40.62,
+" Über"
+],
+[
+40.62,
+40.98,
+" acht"
+],
+[
+40.98,
+41.3,
+" Meter"
+],
+[
+41.3,
+41.64,
+" lang,"
+],
+[
+42.08,
+42.3,
+" mehrere"
+],
+[
+42.3,
+42.78,
+" Tonnen"
+],
+[
+42.78,
+43.16,
+" schwer."
+]
+]
+},
+{
+"start": 43.78,
+"end": 45.6,
+"text": " Eine ruhige, langsame Seekuh.",
+"words": [
+[
+43.78,
+43.98,
+" Eine"
+],
+[
+43.98,
+44.74,
+" ruhige,"
+],
+[
+45.02,
+45.46,
+" langsame"
+],
+[
+45.46,
+45.8,
+" Seekuh."
+]
+]
+},
+{
+"start": 46.58,
+"end": 48.86,
+"text": " Sie flieht nicht, sie versteckt sich nicht.",
+"words": [
+[
+46.58,
+46.74,
+" Sie"
+],
+[
+46.74,
+47.06,
+" flieht"
+],
+[
+47.06,
+47.5,
+" nicht,"
+],
+[
+47.7,
+47.92,
+" sie"
+],
+[
+47.92,
+48.28,
+" versteckt"
+],
+[
+48.28,
+48.54,
+" sich"
+],
+[
+48.54,
+48.86,
+" nicht."
+]
+]
+},
+{
+"start": 49.36,
+"end": 51.6,
+"text": " Für die hungernden Männer ist sie die Rettung.",
+"words": [
+[
+49.36,
+49.54,
+" Für"
+],
+[
+49.54,
+49.74,
+" die"
+],
+[
+49.74,
+50.14,
+" hungernden"
+],
+[
+50.14,
+50.42,
+" Männer"
+],
+[
+50.42,
+50.84,
+" ist"
+],
+[
+50.84,
+51.08,
+" sie"
+],
+[
+51.08,
+51.32,
+" die"
+],
+[
+51.32,
+51.66,
+" Rettung."
+]
+]
+},
+{
+"start": 52.54,
+"end": 54.56,
+"text": " Stella ist der einzige Wissenschaftler,",
+"words": [
+[
+52.54,
+52.76,
+" Stella"
+],
+[
+52.76,
+53.04,
+" ist"
+],
+[
+53.04,
+53.3,
+" der"
+],
+[
+53.3,
+53.72,
+" einzige"
+],
+[
+53.72,
+54.56,
+" Wissenschaftler,"
+]
+]
+},
+{
+"start": 54.64,
+"end": 56.78,
+"text": " der dieses Tier jemals beschrieben hat.",
+"words": [
+[
+54.64,
+54.82,
+" der"
+],
+[
+54.82,
+55.1,
+" dieses"
+],
+[
+55.1,
+55.46,
+" Tier"
+],
+[
+55.46,
+56.04,
+" jemals"
+],
+[
+56.04,
+56.5,
+" beschrieben"
+],
+[
+56.5,
+56.78,
+" hat."
+]
+]
+},
+{
+"start": 56.78,
+"end": 60.16,
+"text": " Heute heißt es Stellasche Seekuh.",
+"words": [
+[
+56.78,
+57.66,
+" Heute"
+],
+[
+57.66,
+58.1,
+" heißt"
+],
+[
+58.1,
+58.56,
+" es"
+],
+[
+58.56,
+59.18,
+" Stellasche"
+],
+[
+59.18,
+60.16,
+" Seekuh."
+]
+]
+},
+{
+"start": 60.38,
+"end": 63.36,
+"text": " Nach den Schiffbrüchigen kommen Jäger auf die Inseln.",
+"words": [
+[
+60.38,
+60.54,
+" Nach"
+],
+[
+60.54,
+60.76,
+" den"
+],
+[
+60.76,
+61.52,
+" Schiffbrüchigen"
+],
+[
+61.52,
+61.84,
+" kommen"
+],
+[
+61.84,
+62.22,
+" Jäger"
+],
+[
+62.22,
+62.46,
+" auf"
+],
+[
+62.46,
+62.7,
+" die"
+],
+[
+62.7,
+63.36,
+" Inseln."
+]
+]
+},
+{
+"start": 63.38,
+"end": 65.58,
+"text": " Und sie töten die Tiere ohne Gnade.",
+"words": [
+[
+63.38,
+63.5,
+" Und"
+],
+[
+63.5,
+63.68,
+" sie"
+],
+[
+63.68,
+64.08,
+" töten"
+],
+[
+64.08,
+64.36,
+" die"
+],
+[
+64.36,
+64.58,
+" Tiere"
+],
+[
+64.58,
+65.08,
+" ohne"
+],
+[
+65.08,
+65.58,
+" Gnade."
+]
+]
+},
+{
+"start": 66.16,
+"end": 68.82,
+"text": " Nur 27 Jahre nach ihrer Entdeckung",
+"words": [
+[
+66.16,
+66.36,
+" Nur"
+],
+[
+66.36,
+67.16,
+" 27"
+],
+[
+67.16,
+67.58,
+" Jahre"
+],
+[
+67.58,
+67.86,
+" nach"
+],
+[
+67.86,
+68.12,
+" ihrer"
+],
+[
+68.12,
+68.82,
+" Entdeckung"
+]
+]
+},
+{
+"start": 68.82,
+"end": 71.62,
+"text": " wird die letzte Stellasche Seekuh getötet.",
+"words": [
+[
+68.82,
+68.98,
+" wird"
+],
+[
+68.98,
+69.22,
+" die"
+],
+[
+69.22,
+69.64,
+" letzte"
+],
+[
+69.64,
+70.26,
+" Stellasche"
+],
+[
+70.26,
+70.7,
+" Seekuh"
+],
+[
+70.7,
+71.62,
+" getötet."
+]
+]
+},
+{
+"start": 71.92,
+"end": 74.66,
+"text": " Niemand wird dieses Tier je wieder lebend sehen.",
+"words": [
+[
+71.92,
+72.44,
+" Niemand"
+],
+[
+72.44,
+72.72,
+" wird"
+],
+[
+72.72,
+73.06,
+" dieses"
+],
+[
+73.06,
+73.4,
+" Tier"
+],
+[
+73.4,
+73.7,
+" je"
+],
+[
+73.7,
+74.12,
+" wieder"
+],
+[
+74.12,
+74.48,
+" lebend"
+],
+[
+74.48,
+74.66,
+" sehen."
+]
+]
+},
+{
+"start": 75.38,
+"end": 77.48,
+"text": " Der zweite Fund ist der Seeotter.",
+"words": [
+[
+75.38,
+75.62,
+" Der"
+],
+[
+75.62,
+75.96,
+" zweite"
+],
+[
+75.96,
+76.28,
+" Fund"
+],
+[
+76.28,
+76.66,
+" ist"
+],
+[
+76.66,
+76.9,
+" der"
+],
+[
+76.9,
+77.48,
+" Seeotter."
+]
+]
+},
+{
+"start": 77.94,
+"end": 80.04,
+"text": " Er hat das dichteste Fell der Welt.",
+"words": [
+[
+77.94,
+78.16,
+" Er"
+],
+[
+78.16,
+78.34,
+" hat"
+],
+[
+78.34,
+78.64,
+" das"
+],
+[
+78.64,
+79.24,
+" dichteste"
+],
+[
+79.24,
+79.5,
+" Fell"
+],
+[
+79.5,
+79.78,
+" der"
+],
+[
+79.78,
+80.04,
+" Welt."
+]
+]
+},
+{
+"start": 80.56,
+"end": 83.22,
+"text": " Im Winter nähen sich die Seeleute daraus Kleidung.",
+"words": [
+[
+80.56,
+80.74,
+" Im"
+],
+[
+80.74,
+81.16,
+" Winter"
+],
+[
+81.16,
+81.52,
+" nähen"
+],
+[
+81.52,
+81.72,
+" sich"
+],
+[
+81.72,
+81.94,
+" die"
+],
+[
+81.94,
+82.36,
+" Seeleute"
+],
+[
+82.36,
+82.68,
+" daraus"
+],
+[
+82.68,
+83.22,
+" Kleidung."
+]
+]
+},
+{
+"start": 83.22,
+"end": 86.34,
+"text": " Im Frühling bauen sie aus den Resten des Wracks",
+"words": [
+[
+83.22,
+83.86,
+" Im"
+],
+[
+83.86,
+84.46,
+" Frühling"
+],
+[
+84.46,
+84.72,
+" bauen"
+],
+[
+84.72,
+84.92,
+" sie"
+],
+[
+84.92,
+85.12,
+" aus"
+],
+[
+85.12,
+85.36,
+" den"
+],
+[
+85.36,
+85.74,
+" Resten"
+],
+[
+85.74,
+85.92,
+" des"
+],
+[
+85.92,
+86.34,
+" Wracks"
+]
+]
+},
+{
+"start": 86.34,
+"end": 87.36,
+"text": " ein kleines Boot.",
+"words": [
+[
+86.34,
+86.68,
+" ein"
+],
+[
+86.68,
+87.04,
+" kleines"
+],
+[
+87.04,
+87.36,
+" Boot."
+]
+]
+},
+{
+"start": 88.14,
+"end": 92.72,
+"text": " Im August 1742 erreichen die Überlebenden Kamtschatka.",
+"words": [
+[
+88.14,
+88.26,
+" Im"
+],
+[
+88.26,
+88.68,
+" August"
+],
+[
+88.68,
+90.16,
+" 1742"
+],
+[
+90.16,
+90.82,
+" erreichen"
+],
+[
+90.82,
+91.1,
+" die"
+],
+[
+91.1,
+91.72,
+" Überlebenden"
+],
+[
+91.72,
+92.72,
+" Kamtschatka."
+]
+]
+},
+{
+"start": 92.94,
+"end": 95.08,
+"text": " Etwas mehr als die Hälfte der Mannschaft.",
+"words": [
+[
+92.94,
+93.34,
+" Etwas"
+],
+[
+93.34,
+93.58,
+" mehr"
+],
+[
+93.58,
+93.82,
+" als"
+],
+[
+93.82,
+94.02,
+" die"
+],
+[
+94.02,
+94.32,
+" Hälfte"
+],
+[
+94.32,
+94.48,
+" der"
+],
+[
+94.48,
+95.08,
+" Mannschaft."
+]
+]
+},
+{
+"start": 95.52,
+"end": 98.22,
+"text": " Und sie haben hunderte Seeotter-Fälle dabei.",
+"words": [
+[
+95.52,
+95.86,
+" Und"
+],
+[
+95.86,
+96.1,
+" sie"
+],
+[
+96.1,
+96.42,
+" haben"
+],
+[
+96.42,
+97.08,
+" hunderte"
+],
+[
+97.08,
+97.68,
+" Seeotter"
+],
+[
+97.68,
+97.88,
+"-Fälle"
+],
+[
+97.88,
+98.22,
+" dabei."
+]
+]
+}
+]

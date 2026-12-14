@@ -1,0 +1,295 @@
+{
+ "teil": 4,
+ "audio": "assets/Teil4.mp3",
+ "insert_pauses": [],
+ "tail": 2.6,
+ "shots": [
+  {
+   "id": "L4_01",
+   "start": 0.0,
+   "move": "in",
+   "end": 2.68
+  },
+  {
+   "id": "L4_02",
+   "start": 2.68,
+   "move": "left",
+   "end": 5.68
+  },
+  {
+   "id": "L4_03",
+   "start": 5.68,
+   "move": "in:0.5:0.45",
+   "end": 9.34
+  },
+  {
+   "id": "L4_04",
+   "start": 9.34,
+   "move": "right",
+   "end": 13.28
+  },
+  {
+   "id": "M4_01",
+   "start": 13.28,
+   "end": 17.0
+  },
+  {
+   "id": "L4_05",
+   "start": 17.0,
+   "move": "in",
+   "end": 19.74
+  },
+  {
+   "id": "L4_06",
+   "start": 19.74,
+   "move": "left",
+   "end": 23.72
+  },
+  {
+   "id": "L4_07",
+   "start": 23.72,
+   "move": "in:0.5:0.4",
+   "end": 26.48
+  },
+  {
+   "id": "L4_08",
+   "start": 26.48,
+   "move": "soft",
+   "end": 28.62
+  },
+  {
+   "id": "M4_02",
+   "start": 28.62,
+   "end": 32.08
+  },
+  {
+   "id": "L4_09",
+   "start": 32.08,
+   "move": "right",
+   "end": 37.28
+  },
+  {
+   "id": "L4_10",
+   "start": 37.28,
+   "move": "in",
+   "end": 40.2
+  },
+  {
+   "id": "L4_11",
+   "start": 40.2,
+   "move": "left",
+   "end": 43.62
+  },
+  {
+   "id": "L4_12",
+   "start": 43.62,
+   "move": "soft",
+   "end": 46.46
+  },
+  {
+   "id": "L4_13",
+   "start": 46.46,
+   "move": "right",
+   "end": 49.28
+  },
+  {
+   "id": "L4_14",
+   "start": 49.28,
+   "move": "in",
+   "end": 52.22
+  },
+  {
+   "id": "L4_15",
+   "start": 52.22,
+   "move": "in:0.5:0.4",
+   "end": 57.2
+  },
+  {
+   "id": "L4_16",
+   "start": 57.2,
+   "move": "in",
+   "end": 60.3
+  },
+  {
+   "id": "L4_17",
+   "start": 60.3,
+   "move": "left",
+   "end": 63.28
+  },
+  {
+   "id": "L4_18",
+   "start": 63.28,
+   "move": "in",
+   "end": 66.04
+  },
+  {
+   "id": "L4_19",
+   "start": 66.04,
+   "move": "soft",
+   "end": 71.76
+  },
+  {
+   "id": "L4_20",
+   "start": 71.76,
+   "move": "right",
+   "end": 75.32
+  },
+  {
+   "id": "L4_21",
+   "start": 75.32,
+   "move": "in",
+   "end": 77.92
+  },
+  {
+   "id": "L4_22",
+   "start": 77.92,
+   "move": "in:0.5:0.45",
+   "end": 80.48
+  },
+  {
+   "id": "L4_23",
+   "start": 80.48,
+   "move": "left",
+   "end": 83.62
+  },
+  {
+   "id": "L4_24",
+   "start": 83.62,
+   "move": "right",
+   "end": 88.0
+  },
+  {
+   "id": "M4_03",
+   "start": 88.0,
+   "end": 92.84
+  },
+  {
+   "id": "L4_25",
+   "start": 92.84,
+   "move": "in",
+   "end": 95.42
+  },
+  {
+   "id": "L4_26",
+   "start": 95.42,
+   "move": "in",
+   "end": 98.51
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 4.9,
+   "end": 7.4,
+   "title": "SKORBUT",
+   "sub": "VITAMINMANGEL"
+  },
+  {
+   "type": "tag",
+   "start": 24.1,
+   "end": 26.4,
+   "title": "† VITUS BERING",
+   "sub": "DEZEMBER 1741"
+  },
+  {
+   "type": "tag",
+   "start": 40.5,
+   "end": 43.6,
+   "title": "8 METER",
+   "sub": "MEHRERE TONNEN",
+   "count": {
+    "to": 8,
+    "fmt": "{} METER",
+    "dur": 1.0,
+    "dec": 0
+   }
+  },
+  {
+   "type": "lower",
+   "start": 57.9,
+   "end": 60.3,
+   "title": "STELLERSCHE SEEKUH",
+   "sub": "Hydrodamalis gigas"
+  },
+  {
+   "type": "tag",
+   "start": 66.5,
+   "end": 69.8,
+   "title": "27 JAHRE",
+   "sub": "DANN AUSGEROTTET"
+  },
+  {
+   "type": "lower",
+   "start": 76.9,
+   "end": 80.3,
+   "title": "SEEOTTER",
+   "sub": "Das dichteste Fell der Welt"
+  },
+  {
+   "type": "tag",
+   "start": 96.4,
+   "end": 100.9,
+   "title": "HUNDERTE FELLE",
+   "sub": "AN BORD"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 13.3,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 16.1,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 28.3,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 88.0,
+   "vol": 0.2
+  },
+  {
+   "kind": "riser",
+   "at": 94.0,
+   "vol": 0.14
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 13.4,
+   "vol": 0.09
+  },
+  {
+   "type": "wind",
+   "start": 17.0,
+   "end": 26.4,
+   "vol": 0.06
+  },
+  {
+   "type": "fire",
+   "start": 49.3,
+   "end": 52.5,
+   "vol": 0.05
+  },
+  {
+   "type": "fire",
+   "start": 80.5,
+   "end": 83.2,
+   "vol": 0.05
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil4.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
