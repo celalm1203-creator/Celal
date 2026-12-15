@@ -1,0 +1,335 @@
+{
+ "teil": 9,
+ "audio": "assets/Teil9.mp3",
+ "insert_pauses": [],
+ "tail": 3.2,
+ "shots": [
+  {
+   "id": "M9_01",
+   "start": 0.0,
+   "end": 6.94
+  },
+  {
+   "id": "M9_02",
+   "start": 6.94,
+   "end": 12.36
+  },
+  {
+   "id": "M9_03",
+   "start": 12.36,
+   "end": 19.46
+  },
+  {
+   "id": "L9_01",
+   "start": 19.46,
+   "move": "in:0.5:0.4",
+   "end": 23.46
+  },
+  {
+   "id": "M9_04",
+   "start": 23.46,
+   "end": 27.95
+  },
+  {
+   "id": "L9_02",
+   "start": 27.95,
+   "move": "in:0.5:0.45",
+   "end": 37.0
+  },
+  {
+   "id": "L9_03",
+   "start": 37.0,
+   "move": "in:0.5:0.35",
+   "end": 41.18
+  },
+  {
+   "id": "M9_06",
+   "start": 41.18,
+   "end": 49.08
+  },
+  {
+   "id": "M9_07",
+   "start": 49.08,
+   "end": 56.44
+  },
+  {
+   "id": "L9_04",
+   "start": 56.44,
+   "move": "in:0.5:0.35",
+   "end": 59.2
+  },
+  {
+   "id": "L9_05",
+   "start": 59.2,
+   "move": "left",
+   "end": 64.74
+  },
+  {
+   "id": "L9_06",
+   "start": 64.74,
+   "move": "in:0.5:0.4",
+   "end": 69.9
+  },
+  {
+   "id": "L9_07",
+   "start": 69.9,
+   "move": "right",
+   "end": 74.88
+  },
+  {
+   "id": "L9_08",
+   "start": 74.88,
+   "move": "in:0.5:0.4",
+   "end": 78.56
+  },
+  {
+   "id": "L9_09",
+   "start": 78.56,
+   "move": "soft",
+   "end": 87.08
+  },
+  {
+   "id": "L9_04b",
+   "start": 87.08,
+   "move": "in:0.6:0.3",
+   "src": "assets/teil9/L9_04.jpg",
+   "end": 89.66
+  },
+  {
+   "id": "M9_09",
+   "start": 89.66,
+   "end": 98.86
+  },
+  {
+   "id": "L9_10",
+   "start": 98.86,
+   "move": "in:0.5:0.4",
+   "end": 100.8
+  },
+  {
+   "id": "M9_10",
+   "start": 100.8,
+   "end": 110.16
+  },
+  {
+   "id": "L9_11",
+   "start": 110.16,
+   "move": "soft",
+   "end": 117.36
+  },
+  {
+   "id": "L9_12",
+   "start": 117.36,
+   "move": "left",
+   "end": 123.58
+  },
+  {
+   "id": "L9_11b",
+   "start": 123.58,
+   "move": "in:0.4:0.55",
+   "src": "assets/teil9/L9_11.jpg",
+   "end": 130.92
+  },
+  {
+   "id": "L9_13",
+   "start": 130.92,
+   "move": "soft",
+   "end": 134.56
+  },
+  {
+   "id": "L9_14",
+   "start": 134.56,
+   "move": "in:0.5:0.4",
+   "end": 139.64
+  },
+  {
+   "id": "L9_15",
+   "start": 139.64,
+   "move": "in:0.5:0.4",
+   "end": 144.9
+  },
+  {
+   "id": "M9_12",
+   "start": 144.9,
+   "end": 149.3
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 19.7,
+   "end": 23.3,
+   "title": "GESTE DER FREUNDSCHAFT",
+   "sub": "gegen Großbritannien"
+  },
+  {
+   "type": "tag",
+   "start": 28.6,
+   "end": 35.6,
+   "title": "GEHEIME RUNDE",
+   "sub": "Zar · Konstantin · Gortschakow · Reutern"
+  },
+  {
+   "type": "lower",
+   "start": 37.0,
+   "end": 41.0,
+   "title": "EDUARD VON STÖCKEL",
+   "sub": "russischer Gesandter in Washington"
+  },
+  {
+   "type": "lower",
+   "start": 56.5,
+   "end": 59.2,
+   "title": "WILLIAM SEWARD",
+   "sub": "US-Außenminister"
+  },
+  {
+   "type": "tag",
+   "start": 59.5,
+   "end": 64.5,
+   "title": "14. APRIL 1865",
+   "sub": "die Nacht des Lincoln-Attentats"
+  },
+  {
+   "type": "tag",
+   "start": 85.4,
+   "end": 87.0,
+   "title": "ER ÜBERLEBT",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 110.4,
+   "end": 116.9,
+   "title": "29. MÄRZ 1867",
+   "sub": "abends"
+  },
+  {
+   "type": "tag",
+   "start": 126.5,
+   "end": 130.4,
+   "title": "„WARUM BIS MORGEN WARTEN?“",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 140.1,
+   "end": 144.9,
+   "title": "30. MÄRZ 1867",
+   "sub": "4 Uhr morgens – unterschrieben"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 1.9,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 7.0,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 12.3,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 23.4,
+   "vol": 0.16
+  },
+  {
+   "kind": "riser",
+   "at": 40.0,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 43.0,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 49.1,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 59.4,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 75.7,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 89.7,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 101.0,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 107.5,
+   "vol": 0.26
+  },
+  {
+   "kind": "whoosh",
+   "at": 110.1,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 119.6,
+   "vol": 0.18
+  },
+  {
+   "kind": "riser",
+   "at": 141.8,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 143.8,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 145.0,
+   "vol": 0.16
+  }
+ ],
+ "ambience": [
+  {
+   "type": "fire",
+   "start": 27.9,
+   "end": 41.2,
+   "vol": 0.04
+  },
+  {
+   "type": "fire",
+   "start": 110.1,
+   "end": 130.9,
+   "vol": 0.04
+  },
+  {
+   "type": "wind",
+   "start": 59.2,
+   "end": 69.9,
+   "vol": 0.05
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil9.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}

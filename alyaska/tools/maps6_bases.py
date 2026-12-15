@@ -11,6 +11,8 @@ SPEC = {
     "northam": ("northam", -112, 50, -4.2e6, 4.0e6, -3.7e6, 3.3e6, 6000, 5, "50m"),  # Alaska .. Atlantic .. Mexico (Teil 7)
     "europe": ("europe", 30, 50, -2.9e6, 2.9e6, -1.65e6, 1.6e6, 5600, 5, "50m"),   # Crimean war (Teil 8)
     "petro": ("petro", 158.62, 52.97, -4.2e4, 4.2e4, -2.4e4, 2.3e4, 3840, 11, "10m"),  # Avacha bay, Petropavlovsk
+    "atlantic": ("atlantic", -25, 50, -5.0e6, 4.0e6, -2.0e6, 3.06e6, 6000, 5, "50m"),  # St Petersburg .. Washington (Teil 9)
+    "seward": ("seward", -95, 48, -6.75e6, 6.75e6, -4.2e6, 3.4e6, 6400, 5, "50m"),   # Alaska .. Greenland .. Caribbean
     "america": ("america", -100, 35, -3.6e6, 3.6e6, -3.05e6, 1.9e6, 5600, 5, "50m"),  # USA .. Panama
 }
 
