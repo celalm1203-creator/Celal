@@ -35,3 +35,11 @@ for n,ps in jobs2.items():
     im = Image.open(f"assets/teil4/orig/{n}.jpg").convert("RGB")
     for b,dx,dy in ps: patch(im,b,dx,dy,feather=6)
     im.save(f"assets/teil4/{n}.jpg",quality=95)
+
+# L4_18 v2: Hörner entfernen, Signatur
+im = Image.open("assets/teil4/orig/L4_18.jpg").convert("RGB")
+patch(im,(478,336,520,384),-45,0,feather=6)
+patch(im,(482,380,524,408),40,22,feather=6)
+patch(im,(636,338,728,430),100,0,feather=6)
+patch(im,(1280,740,1344,768),-120,0,feather=6)
+im.save("assets/teil4/L4_18.jpg",quality=95)
