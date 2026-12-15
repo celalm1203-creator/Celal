@@ -13,6 +13,7 @@ SPEC = {
     "petro": ("petro", 158.62, 52.97, -4.2e4, 4.2e4, -2.4e4, 2.3e4, 3840, 11, "10m"),  # Avacha bay, Petropavlovsk
     "atlantic": ("atlantic", -25, 50, -5.0e6, 4.0e6, -2.0e6, 3.06e6, 6000, 5, "50m"),  # St Petersburg .. Washington (Teil 9)
     "seward": ("seward", -95, 48, -6.75e6, 6.75e6, -4.2e6, 3.4e6, 6400, 5, "50m"),   # Alaska .. Greenland .. Caribbean
+    "diomede": ("diomede", -169.0, 65.77, -1.5e4, 1.5e4, -8.4e3, 8.5e3, 3840, 13, "10m"),  # Big / Little Diomede
     "america": ("america", -100, 35, -3.6e6, 3.6e6, -3.05e6, 1.9e6, 5600, 5, "50m"),  # USA .. Panama
 }
 
@@ -71,6 +72,9 @@ class DemBase(M.Base):
         g = unary_union(lands)
         if holes:
             g = g.difference(unary_union(holes))
+        op = getattr(self, "opening", 0)
+        if op:
+            g = g.buffer(-op).buffer(op)
         self._lp = [p for p in M.polys(g.buffer(0))]
         return self._lp
 
@@ -78,7 +82,9 @@ class DemBase(M.Base):
 def B(key):
     if key not in M._B:
         n, lo, la, x0, x1, y0, y1, w, z, res = SPEC[key]
-        cls = NorthBase if key == "world6" else DemBase if key == "petro" else M.Base
+        cls = NorthBase if key == "world6" else DemBase if key in ("petro", "diomede") else M.Base
+        if key == "diomede":
+            cls = type("DioBase", (DemBase,), {"opening": 110})
         M._B[key] = cls(n, lo, la, x0, x1, y0, y1, w, z, res=res)
     return M._B[key]
 

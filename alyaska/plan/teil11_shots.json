@@ -1,0 +1,342 @@
+{
+ "teil": 11,
+ "audio": "assets/Teil11.mp3",
+ "insert_pauses": [],
+ "tail": 3.2,
+ "shots": [
+  {
+   "id": "M11_01",
+   "start": 0.0,
+   "end": 8.32
+  },
+  {
+   "id": "R10_02",
+   "start": 8.32,
+   "move": "in:0.5:0.4",
+   "src": "assets/teil10/L10_02.jpg",
+   "end": 13.86
+  },
+  {
+   "id": "M11_02",
+   "start": 13.86,
+   "end": 22.96
+  },
+  {
+   "id": "M11_03",
+   "start": 22.96,
+   "end": 32.0
+  },
+  {
+   "id": "L11_01",
+   "start": 32.0,
+   "move": "in:0.5:0.4",
+   "end": 40.38
+  },
+  {
+   "id": "L11_02",
+   "start": 40.38,
+   "move": "in:0.5:0.6",
+   "end": 46.42
+  },
+  {
+   "id": "L11_03",
+   "start": 46.42,
+   "move": "soft",
+   "end": 50.96
+  },
+  {
+   "id": "M11_04",
+   "start": 50.96,
+   "end": 56.48
+  },
+  {
+   "id": "L11_04",
+   "start": 56.48,
+   "move": "right",
+   "end": 60.0
+  },
+  {
+   "id": "M11_05",
+   "start": 60.0,
+   "end": 70.27
+  },
+  {
+   "id": "M11_06",
+   "start": 70.27,
+   "end": 84.96
+  },
+  {
+   "id": "M11_07",
+   "start": 84.96,
+   "end": 90.76
+  },
+  {
+   "id": "L11_05",
+   "start": 90.76,
+   "move": "in:0.5:0.4",
+   "end": 95.56
+  },
+  {
+   "id": "M11_08",
+   "start": 95.56,
+   "end": 101.24
+  },
+  {
+   "id": "M11_09",
+   "start": 101.24,
+   "end": 115.58
+  },
+  {
+   "id": "M11_10",
+   "start": 115.58,
+   "end": 122.2
+  },
+  {
+   "id": "M11_11",
+   "start": 122.2,
+   "end": 133.72
+  },
+  {
+   "id": "M11_12",
+   "start": 133.72,
+   "end": 143.2
+  },
+  {
+   "id": "M11_13",
+   "start": 143.2,
+   "end": 155.44
+  },
+  {
+   "id": "L11_06",
+   "start": 155.44,
+   "move": "in:0.5:0.5",
+   "end": 162.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 9.0,
+   "end": 13.6,
+   "title": "„EISSCHRANK“",
+   "sub": "hatten die Zeitungen recht?"
+  },
+  {
+   "type": "lower",
+   "start": 32.4,
+   "end": 36.8,
+   "title": "KANADISCHE POLIZEI",
+   "sub": "Kontrolle an der Grenze"
+  },
+  {
+   "type": "tag",
+   "start": 37.9,
+   "end": 40.2,
+   "title": "1 TONNE GEPÄCK",
+   "sub": "Vorräte für ein ganzes Jahr"
+  },
+  {
+   "type": "tag",
+   "start": 41.0,
+   "end": 46.0,
+   "title": "CHILKOOT-PASS",
+   "sub": "immer wieder den Berg hinauf"
+  },
+  {
+   "type": "tag",
+   "start": 46.8,
+   "end": 50.6,
+   "title": "TAUSENDE GEBEN AUF",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 56.8,
+   "end": 59.8,
+   "title": "NOME",
+   "sub": "Gold aus dem Sand"
+  },
+  {
+   "type": "tag",
+   "start": 91.3,
+   "end": 95.3,
+   "title": "1943 · ATTU",
+   "sub": "die Inseln werden zurückerobert"
+  },
+  {
+   "type": "tag",
+   "start": 161.0,
+   "end": 165.5,
+   "title": "VERBOTEN",
+   "sub": "zu Fuß über das Eis"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 8.3,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 13.8,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 14.6,
+   "vol": 0.22
+  },
+  {
+   "kind": "riser",
+   "at": 19.5,
+   "vol": 0.12
+  },
+  {
+   "kind": "boom",
+   "at": 21.6,
+   "vol": 0.26
+  },
+  {
+   "kind": "whoosh",
+   "at": 22.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 31.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 50.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 53.0,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 59.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 66.6,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 70.3,
+   "vol": 0.28
+  },
+  {
+   "kind": "boom",
+   "at": 78.2,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 84.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 91.0,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 95.5,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 98.2,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 101.2,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 107.3,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 115.5,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 122.1,
+   "vol": 0.14
+  },
+  {
+   "kind": "riser",
+   "at": 126.5,
+   "vol": 0.12
+  },
+  {
+   "kind": "whoosh",
+   "at": 133.7,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 143.1,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 151.6,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 153.8,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 155.4,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 161.4,
+   "vol": 0.22
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 32.0,
+   "end": 51.0,
+   "vol": 0.05
+  },
+  {
+   "type": "wind",
+   "start": 90.8,
+   "end": 95.6,
+   "vol": 0.05
+  },
+  {
+   "type": "wind",
+   "start": 155.4,
+   "end": 165.5,
+   "vol": 0.05
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil11.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
