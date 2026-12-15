@@ -21,8 +21,8 @@ P = [
           f"Between them in the background {MAP}, glowing, slightly out of focus. Dark background, intense mood, "
           "strong contrast, both faces sharp and detailed"),
  ("K_03", f"A historic confrontation in 1867. On the left {TSAR}, standing, chest-up, looking towards the viewer with "
-          f"arms crossed. On the right {JOHN}, standing, chest-up, looking towards the viewer. Behind both men a huge "
-          f"{MAP} fills the whole background like a wall, worn edges, sea painted in faded blue. "
+          f"arms crossed. On the right {JOHN}, standing, chest-up, looking towards the viewer. Behind both men "
+          f"{MAP}, huge, filling the whole background like a wall, worn edges, sea painted in faded blue. "
           "Golden dramatic light, dark edges, high contrast, epic historical poster mood"),
 ]
 with open("PROMPTS_KAPAK.txt", "w") as f:
