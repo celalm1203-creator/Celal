@@ -1,0 +1,373 @@
+{
+ "teil": 10,
+ "audio": "assets/Teil10.mp3",
+ "insert_pauses": [],
+ "tail": 3.2,
+ "shots": [
+  {
+   "id": "L10_01",
+   "start": 0.0,
+   "move": "in:0.5:0.4",
+   "end": 4.36
+  },
+  {
+   "id": "M10_01",
+   "start": 4.36,
+   "end": 7.66
+  },
+  {
+   "id": "M10_02",
+   "start": 7.66,
+   "end": 15.82
+  },
+  {
+   "id": "L10_02",
+   "start": 15.82,
+   "move": "in:0.5:0.4",
+   "end": 20.5
+  },
+  {
+   "id": "L10_03",
+   "start": 20.5,
+   "move": "left",
+   "end": 28.06
+  },
+  {
+   "id": "M10_04",
+   "start": 28.06,
+   "end": 31.24
+  },
+  {
+   "id": "M10_05",
+   "start": 31.24,
+   "end": 41.74
+  },
+  {
+   "id": "M10_06",
+   "start": 41.74,
+   "end": 46.98
+  },
+  {
+   "id": "M10_07",
+   "start": 46.98,
+   "end": 56.96
+  },
+  {
+   "id": "L10_04",
+   "start": 56.96,
+   "move": "in:0.5:0.4",
+   "end": 62.7
+  },
+  {
+   "id": "L10_05",
+   "start": 62.7,
+   "move": "right",
+   "end": 71.14
+  },
+  {
+   "id": "M10_08",
+   "start": 71.14,
+   "end": 81.0
+  },
+  {
+   "id": "M10_09",
+   "start": 81.0,
+   "end": 87.62
+  },
+  {
+   "id": "M10_10",
+   "start": 87.62,
+   "end": 90.92
+  },
+  {
+   "id": "R1_01",
+   "start": 90.92,
+   "move": "in:0.5:0.45",
+   "src": "assets/teil1/L1_01.jpg",
+   "end": 94.8
+  },
+  {
+   "id": "R1_06",
+   "start": 94.8,
+   "move": "in:0.5:0.3",
+   "src": "assets/teil1/L1_06.jpg",
+   "end": 96.72
+  },
+  {
+   "id": "R1_08",
+   "start": 96.72,
+   "move": "in:0.5:0.35",
+   "src": "assets/teil1/L1_08.jpg",
+   "end": 98.28
+  },
+  {
+   "id": "R1_10",
+   "start": 98.28,
+   "move": "soft",
+   "src": "assets/teil1/L1_10.jpg",
+   "end": 100.16
+  },
+  {
+   "id": "R1_12",
+   "start": 100.16,
+   "move": "in:0.5:0.3",
+   "src": "assets/teil1/L1_12.jpg",
+   "end": 102.9
+  },
+  {
+   "id": "M10_11",
+   "start": 102.9,
+   "end": 106.26
+  },
+  {
+   "id": "M10_12",
+   "start": 106.26,
+   "end": 114.78
+  },
+  {
+   "id": "M10_13",
+   "start": 114.78,
+   "end": 119.06
+  },
+  {
+   "id": "M10_14",
+   "start": 119.06,
+   "end": 128.52
+  },
+  {
+   "id": "L10_06",
+   "start": 128.52,
+   "move": "in:0.5:0.4",
+   "end": 133.14
+  },
+  {
+   "id": "L10_07",
+   "start": 133.14,
+   "move": "left",
+   "end": 136.88
+  },
+  {
+   "id": "M10_15",
+   "start": 136.88,
+   "end": 148.38
+  },
+  {
+   "id": "L10_08",
+   "start": 148.38,
+   "move": "in:0.5:0.4",
+   "end": 154.58
+  },
+  {
+   "id": "M10_16",
+   "start": 154.58,
+   "end": 157.1
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 0.4,
+   "end": 4.1,
+   "title": "AMERIKA LACHT",
+   "sub": "die Zeitungen, März 1867"
+  },
+  {
+   "type": "lower",
+   "start": 24.0,
+   "end": 27.5,
+   "title": "CHARLES SUMNER",
+   "sub": "Senator · Rede über 3 Stunden"
+  },
+  {
+   "type": "tag",
+   "start": 57.4,
+   "end": 62.4,
+   "title": "GERÜCHTE",
+   "sub": "Bestechung?"
+  },
+  {
+   "type": "tag",
+   "start": 66.8,
+   "end": 70.9,
+   "title": "NIE BEWIESEN",
+   "sub": "aber der Verdacht bleibt"
+  },
+  {
+   "type": "tag",
+   "start": 91.2,
+   "end": 94.6,
+   "title": "WIEDER SITKA",
+   "sub": "18. Oktober 1867"
+  },
+  {
+   "type": "tag",
+   "start": 148.8,
+   "end": 154.3,
+   "title": "WAS BLEIBT",
+   "sub": "orthodoxe Kirchen in Alaska"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 4.3,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 6.8,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 7.6,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 10.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 12.5,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 14.0,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 28.0,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 31.2,
+   "vol": 0.14
+  },
+  {
+   "kind": "riser",
+   "at": 35.8,
+   "vol": 0.12
+  },
+  {
+   "kind": "boom",
+   "at": 37.4,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 41.7,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 45.7,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 46.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 55.8,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 71.1,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 79.85,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 80.9,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 83.4,
+   "vol": 0.12
+  },
+  {
+   "kind": "boom",
+   "at": 87.8,
+   "vol": 0.26
+  },
+  {
+   "kind": "boom",
+   "at": 98.35,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 103.2,
+   "vol": 0.26
+  },
+  {
+   "kind": "whoosh",
+   "at": 106.2,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 114.7,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 119.0,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 126.4,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 136.8,
+   "vol": 0.14
+  },
+  {
+   "kind": "whoosh",
+   "at": 154.5,
+   "vol": 0.14
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 90.9,
+   "end": 102.9,
+   "vol": 0.05
+  },
+  {
+   "type": "wind",
+   "start": 128.5,
+   "end": 136.9,
+   "vol": 0.04
+  },
+  {
+   "type": "wind",
+   "start": 148.4,
+   "end": 157.1,
+   "vol": 0.04
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil10.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
