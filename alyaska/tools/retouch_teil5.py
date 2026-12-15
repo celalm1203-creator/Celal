@@ -43,3 +43,21 @@ im.save("assets/teil5/L5_30.jpg", quality=95)
 for n, box in [("L5_23", (0, 329, 780, 768)), ("L5_26", (280, 0, 1062, 440))]:
     im = Image.open(f"assets/teil5/orig/{n}.jpg").convert("RGB")
     im.crop(box).resize((1344, 768), Image.LANCZOS).save(f"assets/teil5/{n}.jpg", quality=95)
+
+# Teil 5, third batch
+im = Image.open("assets/teil5/orig/L5_33.jpg").convert("RGB")
+smear(im, (68, 108, 175, 162))
+im.save("assets/teil5/L5_33.jpg", quality=95)
+
+im = Image.open("assets/teil5/orig/L5_41.jpg").convert("RGB")   # utility poles
+patch(im, (418, 160, 470, 312), -54, 0, feather=8)
+patch(im, (604, 205, 646, 348), 52, 0, feather=8)
+im.save("assets/teil5/L5_41.jpg", quality=95)
+
+im = Image.open("assets/teil5/orig/L5_46.jpg").convert("RGB")   # modern motor yacht
+patch(im, (1172, 396, 1252, 432), 0, 30, feather=6)
+im.save("assets/teil5/L5_46.jpg", quality=95)
+
+im = Image.open("assets/teil5/orig/L5_47.jpg").convert("RGB")   # signature
+patch(im, (0, 735, 130, 768), 150, 0, feather=6)
+im.save("assets/teil5/L5_47.jpg", quality=95)
