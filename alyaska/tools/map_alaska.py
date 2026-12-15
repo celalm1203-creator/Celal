@@ -1050,7 +1050,112 @@ def m4_03(dur):
 
 MAPS4 = {"M4_01": (m4_01, 3.85), "M4_02": (m4_02, 3.6), "M4_03": (m4_03, 4.95)}
 
-MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2, **MAPS3, **MAPS4}
+
+# ---------------------------------------------------------------- Teil 5
+HOPS = [(160.0, 56.2), (166.2, 55.1), (173.3, 52.9), (178.6, 51.9), (-176.6, 51.9), (-170.0, 52.8),
+        (-166.5, 53.9), (-162.0, 55.3), (-155.0, 57.4)]
+
+
+def m5_01(dur):
+    """fur hunters hop from island to island along the Aleutians towards America"""
+    B = base("pacific")
+    L_K, L_A = label("KAMTSCHATKA", 50), label("ALASKA", 64, INK, F_CAPS, 0.2)
+    L_AL = label("ALEUTEN", 56, SEA_TXT, F_CAPS, 0.3)
+    L_S = label("von Insel zu Insel", 44, INK, F_ITAL, 0.03)
+    n = len(HOPS) - 1
+
+    def frame(t):
+        X0, Y0 = B.fwd.transform(-174.0, 57.3)
+        im, b = view_m(B, X0, Y0, lerp(0.60, 0.56, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_K, *fpt(B, b, 159.5, 58.6), ramp(t, 0.0, 0.4))
+        put(lay, L_A, *fpt(B, b, -156.0, 62.6), ramp(t, 0.0, 0.4))
+        put(lay, L_AL, *fpt(B, b, -178.0, 49.6), ramp(t, 0.4, 0.5))
+        step = (dur - 1.0) / n
+        for i in range(n):
+            a_, c_ = HOPS[i], HOPS[i + 1]
+            lo = (a_[0] + c_[0] + (360 if a_[0] * c_[0] < 0 and a_[0] > 90 else 0)) / 2
+            lo = lo - 360 if lo > 180 else lo
+            mid = (lo, (a_[1] + c_[1]) / 2 + 1.6)
+            k = ease((t - 0.2 - i * step) / (step * 0.9))
+            if k > 0:
+                pl = partial(chaikin([fpt(B, b, *a_), fpt(B, b, *mid), fpt(B, b, *c_)], 4), k)
+                if len(pl) > 1:
+                    d.line(pl, fill=RED + (255,), width=6, joint="curve")
+                    if k >= 1:
+                        arrowhead(d, pl[-3], pl[-1], RED + (255,), 22)
+            if t > 0.2 + i * step:
+                x, y = fpt(B, b, *a_)
+                d.ellipse([x - 8, y - 8, x + 8, y + 8], fill=RED + (255,), outline=(250, 240, 220, 255), width=3)
+        put(lay, L_S, *fpt(B, b, -170.0, 57.6), ramp(t, 1.2, 0.5))
+        return lay
+    return frame
+
+
+def m5_02(dur):
+    """1784: Shelikhov founds the first permanent Russian settlement on Kodiak"""
+    A = base("alaska")
+    L_K = label("KODIAK", 60, INK, F_CAPS, 0.2)
+    L_Y = label("1784", 66, RED, F_BOLD, 0.06)
+    L_S = label("erste feste russische Siedlung", 42, INK, F_ITAL, 0.03)
+    L_A = label("ALASKA", 64, INK, F_CAPS, 0.2)
+
+    def frame(t):
+        X, Y = A.fwd.transform(-152.5, 59.0)
+        im, b = view_m(A, X, Y, lerp(0.62, 0.48, ease(t / dur)))
+        lay = im.convert("RGBA")
+        d = ImageDraw.Draw(lay)
+        put(lay, L_A, *fpt(A, b, -151.0, 62.6), ramp(t, 0.0, 0.4))
+        x, y = fpt(A, b, -153.5, 57.13)
+        put(lay, L_K, x + 40, y - 44, ramp(t, 0.2, 0.4), "lm")
+        pin(d, x, y, t, 0.4, 14)
+        put(lay, L_Y, x + 40, y + 34, ramp(t, 0.6, 0.4), "lm")
+        put(lay, L_S, x + 40, y + 98, ramp(t, 1.0, 0.4), "lm")
+        return lay
+    return frame
+
+
+TLINGIT = [(-140.5, 60.0), (-137.5, 59.6), (-135.2, 59.9), (-133.0, 58.6), (-131.2, 56.6), (-130.1, 55.0),
+           (-132.5, 54.6), (-134.4, 55.6), (-136.0, 57.0), (-137.2, 58.0), (-139.6, 59.3)]
+
+
+def m5_03(dur):
+    """Baranov builds a new fort in the south, in the land of the Tlingit"""
+    A = base("alaska")
+    L_T = label("LAND DER TLINGIT", 54, (120, 30, 22), F_CAPS, 0.16)
+    L_K = label("Kodiak", 44, INK, F_BOLD, 0.04)
+    L_F = label("neue Festung", 44, INK, F_BOLD, 0.04)
+    L_A = label("ALASKA", 64, INK, F_CAPS, 0.2)
+    route = [(-152.4, 57.6), (-148.0, 58.2), (-143.0, 58.6), (-139.0, 58.0), (-136.0, 57.2), (-135.4, 57.06)]
+
+    def frame(t):
+        X, Y = A.fwd.transform(-144.5, 59.2)
+        im, b = view_m(A, X, Y, lerp(0.56, 0.52, ease(t / dur)))
+        lay = im.convert("RGBA")
+        a = ramp(t, 1.6, 0.6)
+        if a > 0:
+            sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).polygon(chaikin([fpt(A, b, *p) for p in TLINGIT + TLINGIT[:1]], 3),
+                                       fill=(170, 50, 36, int(95 * a)))
+            lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+        d = ImageDraw.Draw(lay)
+        put(lay, L_A, *fpt(A, b, -150.0, 63.0), ramp(t, 0.0, 0.4))
+        xk, yk = fpt(A, b, -152.4, 57.6)
+        d.ellipse([xk - 10, yk - 10, xk + 10, yk + 10], fill=INK + (255,), outline=(250, 240, 220, 255), width=3)
+        put(lay, L_K, xk - 18, yk + 40, ramp(t, 0.0, 0.4), "rm")
+        _route(d, A, b, route, RED, ease((t - 0.2) / 1.6))
+        x, y = fpt(A, b, -135.34, 57.05)
+        pin(d, x, y, t, 1.8, 14)
+        put(lay, L_F, x - 24, y + 44, ramp(t, 2.0, 0.4), "rm")
+        put(lay, L_T, *fpt(A, b, -137.0, 61.2), ramp(t, 1.9, 0.5))
+        return lay
+    return frame
+
+
+MAPS5 = {"M5_01": (m5_01, 4.95), "M5_02": (m5_02, 3.2), "M5_03": (m5_03, 4.4)}
+
+MAPS = {"M1_01": (m1_01, 5.6), "M1_02": (m1_02, 3.3), "M1_03": (m1_03, 3.8), "M1_04": (m1_04, 6.0), **MAPS2, **MAPS3, **MAPS4, **MAPS5}
 
 if __name__ == "__main__":
     ids = [a for a in sys.argv[1:] if a.startswith("M")]
