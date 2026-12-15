@@ -1,0 +1,411 @@
+{
+ "teil": 6,
+ "audio": "assets/Teil6.mp3",
+ "insert_pauses": [],
+ "tail": 2.8,
+ "shots": [
+  {
+   "id": "L6_01",
+   "start": 0.0,
+   "move": "in",
+   "end": 2.24
+  },
+  {
+   "id": "M6_01",
+   "start": 2.24,
+   "end": 12.4
+  },
+  {
+   "id": "M6_02",
+   "start": 12.4,
+   "end": 19.66
+  },
+  {
+   "id": "L6_02",
+   "start": 19.66,
+   "move": "in:0.5:0.4",
+   "end": 22.52
+  },
+  {
+   "id": "L6_03",
+   "start": 22.52,
+   "move": "in:0.5:0.45",
+   "end": 25.16
+  },
+  {
+   "id": "M6_03",
+   "start": 25.16,
+   "end": 30.52
+  },
+  {
+   "id": "L6_04",
+   "start": 30.52,
+   "move": "in:0.5:0.35",
+   "end": 32.4
+  },
+  {
+   "id": "L6_05",
+   "start": 32.4,
+   "move": "left",
+   "end": 34.64
+  },
+  {
+   "id": "M6_04",
+   "start": 34.64,
+   "end": 45.68
+  },
+  {
+   "id": "L6_06",
+   "start": 45.68,
+   "move": "right",
+   "end": 50.46
+  },
+  {
+   "id": "L6_07",
+   "start": 50.46,
+   "move": "in:0.5:0.35",
+   "end": 53.58
+  },
+  {
+   "id": "L6_04b",
+   "start": 53.58,
+   "move": "in:0.5:0.3",
+   "src": "assets/teil6/L6_04.jpg",
+   "end": 56.22
+  },
+  {
+   "id": "L6_08",
+   "start": 56.22,
+   "move": "left",
+   "end": 59.33
+  },
+  {
+   "id": "L6_09",
+   "start": 59.33,
+   "move": "in:0.5:0.4",
+   "end": 60.55
+  },
+  {
+   "id": "L6_10",
+   "start": 60.55,
+   "move": "right",
+   "end": 62.14
+  },
+  {
+   "id": "L6_11",
+   "start": 62.14,
+   "move": "in:0.5:0.4",
+   "end": 66.0
+  },
+  {
+   "id": "M6_05",
+   "start": 66.0,
+   "end": 70.54
+  },
+  {
+   "id": "L6_12",
+   "start": 70.54,
+   "move": "soft",
+   "end": 73.5
+  },
+  {
+   "id": "M6_06",
+   "start": 73.5,
+   "end": 84.92
+  },
+  {
+   "id": "L6_13",
+   "start": 84.92,
+   "move": "in:0.5:0.4",
+   "end": 90.34
+  },
+  {
+   "id": "L6_14",
+   "start": 90.34,
+   "move": "in:0.5:0.35",
+   "end": 93.56
+  },
+  {
+   "id": "L6_15",
+   "start": 93.56,
+   "move": "soft",
+   "end": 98.46
+  },
+  {
+   "id": "M6_07",
+   "start": 98.46,
+   "end": 104.38
+  },
+  {
+   "id": "M6_08",
+   "start": 104.38,
+   "end": 110.26
+  },
+  {
+   "id": "L6_16",
+   "start": 110.26,
+   "move": "in:0.5:0.45",
+   "end": 114.64
+  },
+  {
+   "id": "L6_17",
+   "start": 114.64,
+   "move": "left",
+   "end": 118.8
+  },
+  {
+   "id": "L6_18",
+   "start": 118.8,
+   "move": "right",
+   "end": 122.54
+  },
+  {
+   "id": "M6_09",
+   "start": 122.54,
+   "end": 125.4
+  },
+  {
+   "id": "M6_10",
+   "start": 125.4,
+   "end": 127.74
+  },
+  {
+   "id": "L6_19",
+   "start": 127.74,
+   "move": "in:0.5:0.35",
+   "end": 130.27
+  },
+  {
+   "id": "M6_11",
+   "start": 130.27,
+   "end": 138.14
+  },
+  {
+   "id": "L6_20",
+   "start": 138.14,
+   "move": "soft",
+   "end": 140.0
+  },
+  {
+   "id": "M6_12",
+   "start": 140.0,
+   "end": 147.02
+  },
+  {
+   "id": "L6_21",
+   "start": 147.02,
+   "move": "in:0.5:0.5",
+   "end": 149.2
+  },
+  {
+   "id": "L6_22",
+   "start": 149.2,
+   "move": "in",
+   "end": 150.24
+  },
+  {
+   "id": "M6_13",
+   "start": 150.24,
+   "end": 156.08
+  },
+  {
+   "id": "M6_14",
+   "start": 156.08,
+   "end": 161.22
+  },
+  {
+   "id": "M6_15",
+   "start": 161.22,
+   "end": 165.45
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 22.9,
+   "end": 25.6,
+   "title": "SKORBUT",
+   "sub": "KRANKHEIT DES HUNGERS"
+  },
+  {
+   "type": "lower",
+   "start": 30.9,
+   "end": 33.9,
+   "title": "NIKOLAI RESANOW",
+   "sub": "Kammerherr des Zaren"
+  },
+  {
+   "type": "lower",
+   "start": 50.4,
+   "end": 52.4,
+   "title": "CONCEPCIÓN ARGÜELLO",
+   "sub": "Tochter des Kommandanten"
+  },
+  {
+   "type": "tag",
+   "start": 52.55,
+   "end": 53.7,
+   "title": "15",
+   "sub": "JAHRE",
+   "count": {
+    "to": 15,
+    "fmt": "{}",
+    "dur": 0.6,
+    "dec": 0
+   }
+  },
+  {
+   "type": "tag",
+   "start": 54.55,
+   "end": 56.3,
+   "title": "42",
+   "sub": "JAHRE",
+   "count": {
+    "to": 42,
+    "fmt": "{}",
+    "dur": 0.7,
+    "dec": 0
+   }
+  },
+  {
+   "type": "tag",
+   "start": 59.4,
+   "end": 60.55,
+   "title": "LIEBE?",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 60.65,
+   "end": 62.1,
+   "title": "BERECHNUNG?",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 95.0,
+   "end": 98.4,
+   "title": "JUNO UND AWOS",
+   "sub": "ROCKOPER · 1981"
+  },
+  {
+   "type": "lower",
+   "start": 110.8,
+   "end": 114.5,
+   "title": "FORT ROSS",
+   "sub": "Russische Festung in Kalifornien"
+  },
+  {
+   "type": "lower",
+   "start": 128.2,
+   "end": 130.2,
+   "title": "JOHANN AUGUST SUTTER",
+   "sub": "Auswanderer aus Baden"
+  },
+  {
+   "type": "tag",
+   "start": 149.4,
+   "end": 150.3,
+   "title": "GOLD!",
+   "sub": ""
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 2.45,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 25.8,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 34.6,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 42.3,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 73.45,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 83.95,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 98.4,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 123.2,
+   "vol": 0.22
+  },
+  {
+   "kind": "riser",
+   "at": 138.0,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 141.8,
+   "vol": 0.25
+  },
+  {
+   "kind": "boom",
+   "at": 149.3,
+   "vol": 0.32
+  },
+  {
+   "kind": "whoosh",
+   "at": 150.25,
+   "vol": 0.2
+  },
+  {
+   "kind": "riser",
+   "at": 161.2,
+   "vol": 0.13
+  },
+  {
+   "kind": "boom",
+   "at": 164.9,
+   "vol": 0.25
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 19.6,
+   "end": 25.9,
+   "vol": 0.07
+  },
+  {
+   "type": "wind",
+   "start": 80.4,
+   "end": 85.2,
+   "vol": 0.06
+  },
+  {
+   "type": "wind",
+   "start": 114.6,
+   "end": 122.6,
+   "vol": 0.05
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil6.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
