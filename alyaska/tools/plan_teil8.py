@@ -47,7 +47,7 @@ plan = {"teil":8,"audio":"assets/Teil8.mp3","insert_pauses":[],"tail":3.2,"shots
   {"type":"lower","start":58.0,"end":63.8,"title":"RAK UND HUDSON'S BAY COMPANY","sub":"Abkommen 1854"},
   {"type":"lower","start":82.0,"end":85.6,"title":"ALEXANDER II.","sub":"Zar ab 1855"},
   {"type":"lower","start":96.2,"end":99.8,"title":"GROSSFÜRST KONSTANTIN","sub":"Bruder des Zaren"},
-  {"type":"tag","start":100.3,"end":102.8,"title":"„WIR SOLLTEN ALASKA VERKAUFEN.“","sub":""},
+  {"type":"tag","start":100.3,"end":102.8,"title":"ALASKA VERKAUFEN","sub":"„Wir sollten Alaska verkaufen.“"},
   {"type":"tag","start":111.8,"end":114.4,"title":"NOCH EINE ANGST","sub":""}],
  "sfx":[{"kind":"boom","at":2.35,"vol":0.22},{"kind":"whoosh","at":12.45,"vol":0.16},{"kind":"whoosh","at":16.5,"vol":0.18},
         {"kind":"boom","at":29.9,"vol":0.2},{"kind":"boom","at":31.2,"vol":0.16},{"kind":"whoosh","at":37.7,"vol":0.18},
