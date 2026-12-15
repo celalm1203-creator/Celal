@@ -43,3 +43,14 @@ for n, box in [("L6_08", (0, 40, 1130, 676)),       # modern fountain pen at the
                ("L6_09", (0, 120, 1000, 683))]:     # book spine lettering, signature
     im = Image.open(f"{O}/{n}.jpg").convert("RGB")
     im.crop(box).resize((1344, 768), Image.LANCZOS).save(f"{D}/{n}.jpg", quality=95)
+
+# second batch
+for n, box in [("L6_17", (0, 0, 860, 484)),      # modern-looking farmer cut away: fog over the field
+               ("L6_18", (0, 0, 840, 473))]:     # modern plastic kayak cut away: empty coast
+    im = Image.open(f"{O}/{n}.jpg").convert("RGB")
+    im.crop(box).resize((1344, 768), Image.LANCZOS).save(f"{D}/{n}.jpg", quality=95)
+for n, ps in {"L6_21": [((1212, 698, 1340, 752), -150, 0)], "L6_22": [((1100, 690, 1240, 730), -150, 0)]}.items():
+    im = Image.open(f"{O}/{n}.jpg").convert("RGB")
+    for b, dx, dy in ps:
+        patch(im, b, dx, dy, feather=6)
+    im.save(f"{D}/{n}.jpg", quality=95)
