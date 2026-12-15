@@ -1,0 +1,1512 @@
+[
+{
+"start": 0.0,
+"end": 2.8,
+"text": " Warum hat Russland Alaska also verkauft?",
+"words": [
+[
+0.0,
+0.52,
+" Warum"
+],
+[
+0.52,
+0.82,
+" hat"
+],
+[
+0.82,
+1.34,
+" Russland"
+],
+[
+1.34,
+1.82,
+" Alaska"
+],
+[
+1.82,
+2.18,
+" also"
+],
+[
+2.18,
+2.8,
+" verkauft?"
+]
+]
+},
+{
+"start": 3.38,
+"end": 6.06,
+"text": " Schauen wir uns die fünf Gründe noch einmal an.",
+"words": [
+[
+3.38,
+3.66,
+" Schauen"
+],
+[
+3.66,
+3.8,
+" wir"
+],
+[
+3.8,
+4.0,
+" uns"
+],
+[
+4.0,
+4.2,
+" die"
+],
+[
+4.2,
+4.44,
+" fünf"
+],
+[
+4.44,
+4.76,
+" Gründe"
+],
+[
+4.76,
+5.04,
+" noch"
+],
+[
+5.04,
+5.32,
+" einmal"
+],
+[
+5.32,
+6.06,
+" an."
+]
+]
+},
+{
+"start": 6.32,
+"end": 7.6,
+"text": " 1. Geld",
+"words": [
+[
+6.32,
+6.56,
+" 1."
+],
+[
+7.18,
+7.6,
+" Geld"
+]
+]
+},
+{
+"start": 8.16,
+"end": 11.08,
+"text": " Nach dem Krimkrieg war die russische Staatskasse leer.",
+"words": [
+[
+8.16,
+8.48,
+" Nach"
+],
+[
+8.48,
+8.66,
+" dem"
+],
+[
+8.66,
+9.3,
+" Krimkrieg"
+],
+[
+9.3,
+9.46,
+" war"
+],
+[
+9.46,
+9.62,
+" die"
+],
+[
+9.62,
+10.1,
+" russische"
+],
+[
+10.1,
+10.76,
+" Staatskasse"
+],
+[
+10.76,
+11.08,
+" leer."
+]
+]
+},
+{
+"start": 11.52,
+"end": 14.18,
+"text": " Und für die Reformen brauchte man dringend Geld.",
+"words": [
+[
+11.52,
+11.68,
+" Und"
+],
+[
+11.68,
+11.84,
+" für"
+],
+[
+11.84,
+12.06,
+" die"
+],
+[
+12.06,
+12.74,
+" Reformen"
+],
+[
+12.74,
+13.06,
+" brauchte"
+],
+[
+13.06,
+13.28,
+" man"
+],
+[
+13.28,
+13.72,
+" dringend"
+],
+[
+13.72,
+14.18,
+" Geld."
+]
+]
+},
+{
+"start": 14.7,
+"end": 17.72,
+"text": " 2. Alaska war nicht zu verteidigen.",
+"words": [
+[
+14.7,
+15.26,
+" 2."
+],
+[
+15.82,
+16.3,
+" Alaska"
+],
+[
+16.3,
+16.58,
+" war"
+],
+[
+16.58,
+16.82,
+" nicht"
+],
+[
+16.82,
+17.1,
+" zu"
+],
+[
+17.1,
+17.72,
+" verteidigen."
+]
+]
+},
+{
+"start": 18.2,
+"end": 21.22,
+"text": " Im nächsten Krieg hätten die Briten es sich einfach nehmen können.",
+"words": [
+[
+18.2,
+18.3,
+" Im"
+],
+[
+18.3,
+18.72,
+" nächsten"
+],
+[
+18.72,
+19.06,
+" Krieg"
+],
+[
+19.06,
+19.26,
+" hätten"
+],
+[
+19.26,
+19.52,
+" die"
+],
+[
+19.52,
+19.78,
+" Briten"
+],
+[
+19.78,
+19.94,
+" es"
+],
+[
+19.94,
+20.18,
+" sich"
+],
+[
+20.18,
+20.48,
+" einfach"
+],
+[
+20.48,
+20.8,
+" nehmen"
+],
+[
+20.8,
+21.22,
+" können."
+]
+]
+},
+{
+"start": 21.6,
+"end": 22.24,
+"text": " Umsonst.",
+"words": [
+[
+21.6,
+22.24,
+" Umsonst."
+]
+]
+},
+{
+"start": 22.84,
+"end": 25.8,
+"text": " 3. Die Kolonie brachte nichts mehr ein.",
+"words": [
+[
+22.84,
+23.32,
+" 3."
+],
+[
+23.86,
+24.06,
+" Die"
+],
+[
+24.06,
+24.48,
+" Kolonie"
+],
+[
+24.48,
+24.9,
+" brachte"
+],
+[
+24.9,
+25.22,
+" nichts"
+],
+[
+25.22,
+25.52,
+" mehr"
+],
+[
+25.52,
+25.8,
+" ein."
+]
+]
+},
+{
+"start": 26.24,
+"end": 28.04,
+"text": " Die Seeotter waren ausgerottet.",
+"words": [
+[
+26.24,
+26.46,
+" Die"
+],
+[
+26.46,
+26.94,
+" Seeotter"
+],
+[
+26.94,
+27.22,
+" waren"
+],
+[
+27.22,
+28.04,
+" ausgerottet."
+]
+]
+},
+{
+"start": 28.04,
+"end": 30.34,
+"text": " Die Kompanie machte Verluste.",
+"words": [
+[
+28.04,
+28.42,
+" Die"
+],
+[
+28.42,
+29.0,
+" Kompanie"
+],
+[
+29.0,
+29.4,
+" machte"
+],
+[
+29.4,
+30.34,
+" Verluste."
+]
+]
+},
+{
+"start": 30.64,
+"end": 32.4,
+"text": " 4. Die Entfernung",
+"words": [
+[
+30.64,
+30.88,
+" 4."
+],
+[
+31.42,
+31.68,
+" Die"
+],
+[
+31.68,
+32.4,
+" Entfernung"
+]
+]
+},
+{
+"start": 32.4,
+"end": 36.34,
+"text": " Von St. Petersburg nach Alaska war man monatelang unterwegs.",
+"words": [
+[
+32.4,
+32.96,
+" Von"
+],
+[
+32.96,
+33.24,
+" St."
+],
+[
+33.4,
+33.8,
+" Petersburg"
+],
+[
+33.8,
+34.02,
+" nach"
+],
+[
+34.02,
+34.52,
+" Alaska"
+],
+[
+34.52,
+34.76,
+" war"
+],
+[
+34.76,
+35.04,
+" man"
+],
+[
+35.04,
+35.8,
+" monatelang"
+],
+[
+35.8,
+36.34,
+" unterwegs."
+]
+]
+},
+{
+"start": 36.8,
+"end": 38.96,
+"text": " Dort lebten nur ein paar hundert Russen.",
+"words": [
+[
+36.8,
+36.98,
+" Dort"
+],
+[
+36.98,
+37.32,
+" lebten"
+],
+[
+37.32,
+37.54,
+" nur"
+],
+[
+37.54,
+37.76,
+" ein"
+],
+[
+37.76,
+37.92,
+" paar"
+],
+[
+37.92,
+38.28,
+" hundert"
+],
+[
+38.28,
+38.96,
+" Russen."
+]
+]
+},
+{
+"start": 39.12,
+"end": 42.08,
+"text": " Und Russland schaute in diesen Jahren lieber nach Asien,",
+"words": [
+[
+39.12,
+39.38,
+" Und"
+],
+[
+39.38,
+39.76,
+" Russland"
+],
+[
+39.76,
+40.08,
+" schaute"
+],
+[
+40.08,
+40.3,
+" in"
+],
+[
+40.3,
+40.6,
+" diesen"
+],
+[
+40.6,
+40.92,
+" Jahren"
+],
+[
+40.92,
+41.22,
+" lieber"
+],
+[
+41.22,
+41.52,
+" nach"
+],
+[
+41.52,
+42.08,
+" Asien,"
+]
+]
+},
+{
+"start": 42.3,
+"end": 44.28,
+"text": " auf die neuen Gebiete am Fluss Amur.",
+"words": [
+[
+42.3,
+42.4,
+" auf"
+],
+[
+42.4,
+42.64,
+" die"
+],
+[
+42.64,
+42.82,
+" neuen"
+],
+[
+42.82,
+43.3,
+" Gebiete"
+],
+[
+43.3,
+43.54,
+" am"
+],
+[
+43.54,
+43.86,
+" Fluss"
+],
+[
+43.86,
+44.28,
+" Amur."
+]
+]
+},
+{
+"start": 45.06,
+"end": 47.52,
+"text": " Und 5. Der raffinierteste Grund",
+"words": [
+[
+45.06,
+45.32,
+" Und"
+],
+[
+45.32,
+45.76,
+" 5."
+],
+[
+46.14,
+46.32,
+" Der"
+],
+[
+46.32,
+47.1,
+" raffinierteste"
+],
+[
+47.1,
+47.52,
+" Grund"
+]
+]
+},
+{
+"start": 47.52,
+"end": 51.38,
+"text": " Mit dem Verkauf spielte Russland gegen Großbritannien.",
+"words": [
+[
+47.52,
+48.08,
+" Mit"
+],
+[
+48.08,
+48.36,
+" dem"
+],
+[
+48.36,
+48.82,
+" Verkauf"
+],
+[
+48.82,
+49.3,
+" spielte"
+],
+[
+49.3,
+49.78,
+" Russland"
+],
+[
+49.78,
+50.14,
+" gegen"
+],
+[
+50.14,
+51.38,
+" Großbritannien."
+]
+]
+},
+{
+"start": 51.56,
+"end": 53.56,
+"text": " Indem es Alaska den USA gab,",
+"words": [
+[
+51.56,
+51.8,
+" Indem"
+],
+[
+51.8,
+52.02,
+" es"
+],
+[
+52.02,
+52.42,
+" Alaska"
+],
+[
+52.42,
+52.66,
+" den"
+],
+[
+52.66,
+53.08,
+" USA"
+],
+[
+53.08,
+53.56,
+" gab,"
+]
+]
+},
+{
+"start": 53.92,
+"end": 55.74,
+"text": " umzingelte es das britische Kanada",
+"words": [
+[
+53.92,
+54.4,
+" umzingelte"
+],
+[
+54.4,
+54.64,
+" es"
+],
+[
+54.64,
+54.84,
+" das"
+],
+[
+54.84,
+55.28,
+" britische"
+],
+[
+55.28,
+55.74,
+" Kanada"
+]
+]
+},
+{
+"start": 55.74,
+"end": 58.14,
+"text": " von zwei Seiten mit amerikanischem Land.",
+"words": [
+[
+55.74,
+55.92,
+" von"
+],
+[
+55.92,
+56.38,
+" zwei"
+],
+[
+56.38,
+56.74,
+" Seiten"
+],
+[
+56.74,
+57.02,
+" mit"
+],
+[
+57.02,
+57.78,
+" amerikanischem"
+],
+[
+57.78,
+58.14,
+" Land."
+]
+]
+},
+{
+"start": 58.7,
+"end": 61.04,
+"text": " Der Feind meines Feindes ist mein Freund.",
+"words": [
+[
+58.7,
+58.84,
+" Der"
+],
+[
+58.84,
+59.24,
+" Feind"
+],
+[
+59.24,
+59.54,
+" meines"
+],
+[
+59.54,
+60.18,
+" Feindes"
+],
+[
+60.18,
+60.42,
+" ist"
+],
+[
+60.42,
+60.66,
+" mein"
+],
+[
+60.66,
+61.04,
+" Freund."
+]
+]
+},
+{
+"start": 61.82,
+"end": 64.94,
+"text": " Aus damaliger Sicht war der Verkauf also keine Dummheit.",
+"words": [
+[
+61.82,
+62.08,
+" Aus"
+],
+[
+62.08,
+62.66,
+" damaliger"
+],
+[
+62.66,
+62.9,
+" Sicht"
+],
+[
+62.9,
+63.1,
+" war"
+],
+[
+63.1,
+63.34,
+" der"
+],
+[
+63.34,
+63.74,
+" Verkauf"
+],
+[
+63.74,
+64.12,
+" also"
+],
+[
+64.12,
+64.4,
+" keine"
+],
+[
+64.4,
+64.94,
+" Dummheit."
+]
+]
+},
+{
+"start": 65.26,
+"end": 67.16,
+"text": " Es war eine kühle Rechnung.",
+"words": [
+[
+65.26,
+65.44,
+" Es"
+],
+[
+65.44,
+65.72,
+" war"
+],
+[
+65.72,
+66.0,
+" eine"
+],
+[
+66.0,
+66.42,
+" kühle"
+],
+[
+66.42,
+67.16,
+" Rechnung."
+]
+]
+},
+{
+"start": 67.46,
+"end": 68.96,
+"text": " Russland verkaufte ein Land,",
+"words": [
+[
+67.46,
+67.9,
+" Russland"
+],
+[
+67.9,
+68.4,
+" verkaufte"
+],
+[
+68.4,
+68.62,
+" ein"
+],
+[
+68.62,
+68.96,
+" Land,"
+]
+]
+},
+{
+"start": 69.12,
+"end": 70.72,
+"text": " das es ohnehin nicht halten konnte,",
+"words": [
+[
+69.12,
+69.26,
+" das"
+],
+[
+69.26,
+69.44,
+" es"
+],
+[
+69.44,
+69.84,
+" ohnehin"
+],
+[
+69.84,
+70.08,
+" nicht"
+],
+[
+70.08,
+70.36,
+" halten"
+],
+[
+70.36,
+70.72,
+" konnte,"
+]
+]
+},
+{
+"start": 71.12,
+"end": 72.72,
+"text": " bevor es es umsonst verlor.",
+"words": [
+[
+71.12,
+71.36,
+" bevor"
+],
+[
+71.36,
+71.6,
+" es"
+],
+[
+71.6,
+71.8,
+" es"
+],
+[
+71.8,
+72.3,
+" umsonst"
+],
+[
+72.3,
+72.72,
+" verlor."
+]
+]
+},
+{
+"start": 73.24,
+"end": 76.56,
+"text": " Nur ahnte niemand, was unter diesem Eis verborgen lag.",
+"words": [
+[
+73.24,
+73.48,
+" Nur"
+],
+[
+73.48,
+73.9,
+" ahnte"
+],
+[
+73.9,
+74.32,
+" niemand,"
+],
+[
+74.6,
+74.8,
+" was"
+],
+[
+74.8,
+75.14,
+" unter"
+],
+[
+75.14,
+75.4,
+" diesem"
+],
+[
+75.4,
+75.76,
+" Eis"
+],
+[
+75.76,
+76.32,
+" verborgen"
+],
+[
+76.32,
+76.56,
+" lag."
+]
+]
+},
+{
+"start": 77.5,
+"end": 79.46,
+"text": " Einmal wird William Seward gefragt,",
+"words": [
+[
+77.5,
+77.98,
+" Einmal"
+],
+[
+77.98,
+78.16,
+" wird"
+],
+[
+78.16,
+78.68,
+" William"
+],
+[
+78.68,
+78.94,
+" Seward"
+],
+[
+78.94,
+79.46,
+" gefragt,"
+]
+]
+},
+{
+"start": 79.74,
+"end": 82.0,
+"text": " was die wichtigste Tat seines Lebens war.",
+"words": [
+[
+79.74,
+79.9,
+" was"
+],
+[
+79.9,
+80.14,
+" die"
+],
+[
+80.14,
+80.68,
+" wichtigste"
+],
+[
+80.68,
+81.0,
+" Tat"
+],
+[
+81.0,
+81.38,
+" seines"
+],
+[
+81.38,
+81.62,
+" Lebens"
+],
+[
+81.62,
+82.0,
+" war."
+]
+]
+},
+{
+"start": 82.46,
+"end": 85.04,
+"text": " Er antwortet, der Kauf von Alaska.",
+"words": [
+[
+82.46,
+82.7,
+" Er"
+],
+[
+82.7,
+83.64,
+" antwortet,"
+],
+[
+83.7,
+83.96,
+" der"
+],
+[
+83.96,
+84.28,
+" Kauf"
+],
+[
+84.28,
+84.54,
+" von"
+],
+[
+84.54,
+85.04,
+" Alaska."
+]
+]
+},
+{
+"start": 85.04,
+"end": 88.0,
+"text": " Aber es wird eine ganze Generation dauern,",
+"words": [
+[
+85.04,
+85.82,
+" Aber"
+],
+[
+85.82,
+86.02,
+" es"
+],
+[
+86.02,
+86.22,
+" wird"
+],
+[
+86.22,
+86.5,
+" eine"
+],
+[
+86.5,
+86.84,
+" ganze"
+],
+[
+86.84,
+87.52,
+" Generation"
+],
+[
+87.52,
+88.0,
+" dauern,"
+]
+]
+},
+{
+"start": 88.16,
+"end": 89.6,
+"text": " bis die Leute das verstehen.",
+"words": [
+[
+88.16,
+88.32,
+" bis"
+],
+[
+88.32,
+88.54,
+" die"
+],
+[
+88.54,
+88.8,
+" Leute"
+],
+[
+88.8,
+89.12,
+" das"
+],
+[
+89.12,
+89.6,
+" verstehen."
+]
+]
+},
+{
+"start": 90.26,
+"end": 92.12,
+"text": " Und er sollte Recht behalten.",
+"words": [
+[
+90.26,
+90.62,
+" Und"
+],
+[
+90.62,
+90.92,
+" er"
+],
+[
+90.92,
+91.24,
+" sollte"
+],
+[
+91.24,
+91.56,
+" Recht"
+],
+[
+91.56,
+92.12,
+" behalten."
+]
+]
+},
+{
+"start": 93.16,
+"end": 94.72,
+"text": " Wenn dir das Video gefallen hat,",
+"words": [
+[
+93.16,
+93.26,
+" Wenn"
+],
+[
+93.26,
+93.4,
+" dir"
+],
+[
+93.4,
+93.62,
+" das"
+],
+[
+93.62,
+93.92,
+" Video"
+],
+[
+93.92,
+94.34,
+" gefallen"
+],
+[
+94.34,
+94.72,
+" hat,"
+]
+]
+},
+{
+"start": 94.9,
+"end": 96.34,
+"text": " dann lass gerne ein Abo da.",
+"words": [
+[
+94.9,
+94.98,
+" dann"
+],
+[
+94.98,
+95.18,
+" lass"
+],
+[
+95.18,
+95.52,
+" gerne"
+],
+[
+95.52,
+95.78,
+" ein"
+],
+[
+95.78,
+96.0,
+" Abo"
+],
+[
+96.0,
+96.34,
+" da."
+]
+]
+},
+{
+"start": 96.66,
+"end": 97.96,
+"text": " Und schreib mir in die Kommentare.",
+"words": [
+[
+96.66,
+96.86,
+" Und"
+],
+[
+96.86,
+97.0,
+" schreib"
+],
+[
+97.0,
+97.16,
+" mir"
+],
+[
+97.16,
+97.3,
+" in"
+],
+[
+97.3,
+97.5,
+" die"
+],
+[
+97.5,
+97.96,
+" Kommentare."
+]
+]
+},
+{
+"start": 98.58,
+"end": 101.06,
+"text": " Hat Russland mit dem Verkauf einen Fehler gemacht?",
+"words": [
+[
+98.58,
+98.7,
+" Hat"
+],
+[
+98.7,
+99.24,
+" Russland"
+],
+[
+99.24,
+99.4,
+" mit"
+],
+[
+99.4,
+99.62,
+" dem"
+],
+[
+99.62,
+100.06,
+" Verkauf"
+],
+[
+100.06,
+100.38,
+" einen"
+],
+[
+100.38,
+100.6,
+" Fehler"
+],
+[
+100.6,
+101.06,
+" gemacht?"
+]
+]
+},
+{
+"start": 101.38,
+"end": 102.9,
+"text": " Oder war es die richtige Entscheidung?",
+"words": [
+[
+101.38,
+101.54,
+" Oder"
+],
+[
+101.54,
+101.74,
+" war"
+],
+[
+101.74,
+101.9,
+" es"
+],
+[
+101.9,
+102.02,
+" die"
+],
+[
+102.02,
+102.4,
+" richtige"
+],
+[
+102.4,
+102.9,
+" Entscheidung?"
+]
+]
+},
+{
+"start": 103.56,
+"end": 104.44,
+"text": " Bis zum nächsten Mal.",
+"words": [
+[
+103.56,
+103.7,
+" Bis"
+],
+[
+103.7,
+103.92,
+" zum"
+],
+[
+103.92,
+104.18,
+" nächsten"
+],
+[
+104.18,
+104.44,
+" Mal."
+]
+]
+}
+]
