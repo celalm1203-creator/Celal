@@ -1,0 +1,334 @@
+{
+ "teil": 8,
+ "audio": "assets/Teil8.mp3",
+ "insert_pauses": [],
+ "tail": 3.2,
+ "shots": [
+  {
+   "id": "M8_01",
+   "start": 0.0,
+   "end": 12.4
+  },
+  {
+   "id": "L8_01",
+   "start": 12.4,
+   "move": "left",
+   "end": 16.38
+  },
+  {
+   "id": "M8_02",
+   "start": 16.38,
+   "end": 24.5
+  },
+  {
+   "id": "M8_03",
+   "start": 24.5,
+   "end": 28.37
+  },
+  {
+   "id": "L8_02",
+   "start": 28.37,
+   "move": "in:0.5:0.45",
+   "end": 33.1
+  },
+  {
+   "id": "L8_03",
+   "start": 33.1,
+   "move": "right",
+   "end": 37.7
+  },
+  {
+   "id": "M8_04",
+   "start": 37.7,
+   "end": 42.32
+  },
+  {
+   "id": "L8_04",
+   "start": 42.32,
+   "move": "in:0.5:0.4",
+   "end": 44.78
+  },
+  {
+   "id": "M8_05",
+   "start": 44.78,
+   "end": 53.7
+  },
+  {
+   "id": "L8_05",
+   "start": 53.7,
+   "move": "soft",
+   "end": 57.86
+  },
+  {
+   "id": "L8_06",
+   "start": 57.86,
+   "move": "in:0.5:0.4",
+   "end": 64.0
+  },
+  {
+   "id": "M8_06",
+   "start": 64.0,
+   "end": 76.4
+  },
+  {
+   "id": "M8_07",
+   "start": 76.4,
+   "end": 81.84
+  },
+  {
+   "id": "L8_07",
+   "start": 81.84,
+   "move": "in:0.5:0.35",
+   "end": 85.76
+  },
+  {
+   "id": "M8_08",
+   "start": 85.76,
+   "end": 93.62
+  },
+  {
+   "id": "L8_08",
+   "start": 93.62,
+   "move": "in:0.5:0.35",
+   "end": 100.2
+  },
+  {
+   "id": "L8_09",
+   "start": 100.2,
+   "move": "left",
+   "end": 102.76
+  },
+  {
+   "id": "M8_09",
+   "start": 102.76,
+   "end": 111.56
+  },
+  {
+   "id": "L8_10",
+   "start": 111.56,
+   "move": "soft",
+   "end": 114.56
+  },
+  {
+   "id": "M8_10",
+   "start": 114.56,
+   "end": 121.92
+  },
+  {
+   "id": "M8_11",
+   "start": 121.92,
+   "end": 133.03
+  },
+  {
+   "id": "M8_12",
+   "start": 133.03,
+   "end": 142.9
+  },
+  {
+   "id": "M8_13",
+   "start": 142.9,
+   "end": 151.6
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 13.0,
+   "end": 16.3,
+   "title": "DIE BRITISCHE FLOTTE",
+   "sub": "überall auf der Welt"
+  },
+  {
+   "type": "tag",
+   "start": 33.5,
+   "end": 37.5,
+   "title": "HINTERHALT",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 54.4,
+   "end": 57.4,
+   "title": "FAST ZUFALL",
+   "sub": ""
+  },
+  {
+   "type": "lower",
+   "start": 58.0,
+   "end": 63.8,
+   "title": "RAK UND HUDSON'S BAY COMPANY",
+   "sub": "Abkommen 1854"
+  },
+  {
+   "type": "lower",
+   "start": 82.0,
+   "end": 85.6,
+   "title": "ALEXANDER II.",
+   "sub": "Zar ab 1855"
+  },
+  {
+   "type": "lower",
+   "start": 96.2,
+   "end": 99.8,
+   "title": "GROSSFÜRST KONSTANTIN",
+   "sub": "Bruder des Zaren"
+  },
+  {
+   "type": "tag",
+   "start": 100.3,
+   "end": 102.8,
+   "title": "„WIR SOLLTEN ALASKA VERKAUFEN.“",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 111.8,
+   "end": 114.4,
+   "title": "NOCH EINE ANGST",
+   "sub": ""
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "boom",
+   "at": 2.35,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 12.45,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 16.5,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 29.9,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 31.2,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 37.7,
+   "vol": 0.18
+  },
+  {
+   "kind": "boom",
+   "at": 39.7,
+   "vol": 0.24
+  },
+  {
+   "kind": "whoosh",
+   "at": 44.8,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 64.1,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 73.4,
+   "vol": 0.2
+  },
+  {
+   "kind": "boom",
+   "at": 78.0,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 85.8,
+   "vol": 0.16
+  },
+  {
+   "kind": "riser",
+   "at": 98.4,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 100.3,
+   "vol": 0.3
+  },
+  {
+   "kind": "whoosh",
+   "at": 102.9,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 107.5,
+   "vol": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "at": 114.6,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 121.9,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 133.0,
+   "vol": 0.16
+  },
+  {
+   "kind": "boom",
+   "at": 141.2,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 143.0,
+   "vol": 0.16
+  },
+  {
+   "kind": "riser",
+   "at": 148.6,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 150.4,
+   "vol": 0.3
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 12.6,
+   "end": 16.5,
+   "vol": 0.06
+  },
+  {
+   "type": "wind",
+   "start": 53.8,
+   "end": 57.5,
+   "vol": 0.05
+  },
+  {
+   "type": "wind",
+   "start": 111.7,
+   "end": 114.6,
+   "vol": 0.06
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil8.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}
