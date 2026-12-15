@@ -36,6 +36,8 @@ for sid,t,mv in S:
     shots.append({"id":sid,"start":st,**({"move":mv} if mv else {})})
 for i,s in enumerate(shots):
     s["end"] = shots[i+1]["start"] if i+1<len(shots) else END
+for s in shots:
+    if s["id"]=="L7_09": s["src"]="assets/teil7/L7_04.jpg"  # temp: L7_09 has modern jackets
 for s in shots: print(s["id"], s["start"], s["end"], round(s["end"]-s["start"],2))
 
 plan = {"teil":7,"audio":"assets/Teil7.mp3","insert_pauses":[],"tail":3.2,"shots":shots,
