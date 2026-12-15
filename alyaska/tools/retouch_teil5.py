@@ -12,3 +12,34 @@ for n, ps in jobs.items():
     im = Image.open(f"assets/teil5/orig/{n}.jpg").convert("RGB")
     for b, dx, dy in ps: patch(im, b, dx, dy, feather=6)
     im.save(f"assets/teil5/{n}.jpg", quality=95)
+
+from PIL import ImageFilter, ImageDraw
+
+
+def smear(im, box, r=7, feather=5):
+    x0, y0, x1, y1 = box
+    pad = 3 * r
+    src = im.crop((x0 - pad, y0 - pad, x1 + pad, y1 + pad))
+    for _ in range(3):
+        src = src.filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(r))
+    src = src.crop((pad, pad, pad + x1 - x0, pad + y1 - y0))
+    m = Image.new("L", (x1 - x0, y1 - y0), 0)
+    ImageDraw.Draw(m).rectangle((feather, feather, x1 - x0 - feather, y1 - y0 - feather), fill=255)
+    im.paste(src, (x0, y0), m.filter(ImageFilter.GaussianBlur(feather / 2)))
+
+
+# L5_19: map lettering
+im = Image.open("assets/teil5/orig/L5_19.jpg").convert("RGB")
+for b in [(792, 58, 914, 92), (1212, 38, 1340, 98), (942, 248, 1194, 284)]:
+    smear(im, b)
+im.save("assets/teil5/L5_19.jpg", quality=95)
+
+# L5_30: signature
+im = Image.open("assets/teil5/orig/L5_30.jpg").convert("RGB")
+patch(im, (0, 740, 140, 768), 160, 0, feather=6)
+im.save("assets/teil5/L5_30.jpg", quality=95)
+
+# L5_23, L5_26: crop away English lettering (banner, map titles, crate labels, book spines)
+for n, box in [("L5_23", (0, 329, 780, 768)), ("L5_26", (280, 0, 1062, 440))]:
+    im = Image.open(f"assets/teil5/orig/{n}.jpg").convert("RGB")
+    im.crop(box).resize((1344, 768), Image.LANCZOS).save(f"assets/teil5/{n}.jpg", quality=95)
