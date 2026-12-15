@@ -1,0 +1,208 @@
+{
+ "teil": 7,
+ "audio": "assets/Teil7.mp3",
+ "insert_pauses": [],
+ "tail": 3.2,
+ "shots": [
+  {
+   "id": "M7_01",
+   "start": 0.0,
+   "end": 9.16
+  },
+  {
+   "id": "L7_01",
+   "start": 9.16,
+   "move": "left",
+   "end": 14.4
+  },
+  {
+   "id": "L7_02",
+   "start": 14.4,
+   "move": "in:0.5:0.4",
+   "end": 16.74
+  },
+  {
+   "id": "M7_02",
+   "start": 16.74,
+   "end": 20.04
+  },
+  {
+   "id": "L7_03",
+   "start": 20.04,
+   "move": "soft",
+   "end": 23.64
+  },
+  {
+   "id": "L7_04",
+   "start": 23.64,
+   "move": "right",
+   "end": 26.92
+  },
+  {
+   "id": "L7_05",
+   "start": 26.92,
+   "move": "in:0.5:0.35",
+   "end": 29.23
+  },
+  {
+   "id": "M7_03",
+   "start": 29.23,
+   "end": 32.33
+  },
+  {
+   "id": "L7_06",
+   "start": 32.33,
+   "move": "in:0.5:0.4",
+   "end": 34.32
+  },
+  {
+   "id": "M7_04",
+   "start": 34.32,
+   "end": 38.64
+  },
+  {
+   "id": "L7_07",
+   "start": 38.64,
+   "move": "soft",
+   "end": 42.16
+  },
+  {
+   "id": "L7_08",
+   "start": 42.16,
+   "move": "left",
+   "end": 45.65
+  },
+  {
+   "id": "L7_09",
+   "start": 45.65,
+   "move": "in:0.5:0.4",
+   "end": 47.72
+  },
+  {
+   "id": "M7_05",
+   "start": 47.72,
+   "end": 59.64
+  },
+  {
+   "id": "L7_10",
+   "start": 59.64,
+   "move": "in:0.5:0.45",
+   "end": 63.5
+  },
+  {
+   "id": "M7_06",
+   "start": 63.5,
+   "end": 78.31
+  },
+  {
+   "id": "M7_07",
+   "start": 78.31,
+   "end": 85.3
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "start": 14.6,
+   "end": 16.7,
+   "title": "KEINE GEWINNE MEHR",
+   "sub": ""
+  },
+  {
+   "type": "lower",
+   "start": 27.1,
+   "end": 29.1,
+   "title": "IOANN WENIAMINOW",
+   "sub": "Priester und Missionar"
+  },
+  {
+   "type": "tag",
+   "start": 42.4,
+   "end": 45.6,
+   "title": "NICHT SOLDATEN",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 45.8,
+   "end": 47.7,
+   "title": "SONDERN PRIESTER",
+   "sub": ""
+  },
+  {
+   "type": "tag",
+   "start": 59.9,
+   "end": 63.5,
+   "title": "DER ZAR?",
+   "sub": "NIE GEHÖRT"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "at": 16.75,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 29.1,
+   "vol": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "at": 34.35,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 47.7,
+   "vol": 0.18
+  },
+  {
+   "kind": "whoosh",
+   "at": 63.55,
+   "vol": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "at": 78.3,
+   "vol": 0.18
+  },
+  {
+   "kind": "riser",
+   "at": 82.4,
+   "vol": 0.14
+  },
+  {
+   "kind": "boom",
+   "at": 84.5,
+   "vol": 0.3
+  }
+ ],
+ "ambience": [
+  {
+   "type": "wind",
+   "start": 9.3,
+   "end": 14.5,
+   "vol": 0.06
+  },
+  {
+   "type": "wind",
+   "start": 20.0,
+   "end": 23.9,
+   "vol": 0.05
+  },
+  {
+   "type": "fire",
+   "start": 59.8,
+   "end": 63.6,
+   "vol": 0.05
+  }
+ ],
+ "music": {
+  "file": "sound/bed_teil7.wav",
+  "vol": 0.07,
+  "fade_in": 3,
+  "fade_out": 3
+ }
+}

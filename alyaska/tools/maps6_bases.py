@@ -8,6 +8,7 @@ SPEC = {
     "world6": ("world6", 125, 70, -6.0e6, 6.2e6, -2.5e6, 4.36e6, 6400, 5, "50m"),     # Rome .. Siberia .. California
     "westcoast": ("westcoast", -128, 47, -2.6e6, 3.0e6, -1.9e6, 1.75e6, 5600, 6, "50m"),  # Sitka .. San Diego
     "calif": ("calif", -122.0, 38.6, -2.67e5, 2.67e5, -1.7e5, 1.3e5, 3840, 8, "10m"),  # SF bay, Fort Ross, Coloma
+    "northam": ("northam", -112, 50, -4.2e6, 4.0e6, -3.7e6, 3.3e6, 6000, 5, "50m"),  # Alaska .. Atlantic .. Mexico (Teil 7)
     "america": ("america", -100, 35, -3.6e6, 3.6e6, -3.05e6, 1.9e6, 5600, 5, "50m"),  # USA .. Panama
 }
 
