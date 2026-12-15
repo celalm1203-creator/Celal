@@ -31,3 +31,11 @@ A Russian Orthodox priest in a black cassock blessing Aleut families in hooded p
 L7_10  — „Und die meisten wissen nicht einmal, dass es einen Zaren gibt.“
 An Athabaskan family in fringed caribou-skin clothing sitting around a campfire beside a birch-bark canoe on the bank of a wide river in the forests of interior Alaska, spruce trees, mountains in the distance, peaceful evening, no Europeans, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
 
+
+=== YENIDEN (v2) ===
+L7_01:
+Three Aleut hunters with dark hair and broad faces, wearing hooded gut-skin parkas, sitting in narrow traditional sealskin baidarka kayaks with small round hatches, paddling with double-bladed wooden paddles toward a grey rocky shore, the kayaks empty with no furs, cold sea mist, steep dark cliffs, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+L7_09:
+A Russian Orthodox priest of the 1820s in a black cassock with a silver cross blessing an Aleut family in front of a small wooden church with an onion dome, the Aleut mother, father and children have dark hair and broad faces and wear traditional hooded parkas sewn from bird skins and gut-skin, the children hold thin wax candles, warm golden evening light, realistic oil painting, cinematic composition, muted natural colors, dramatic natural light, fine brushwork, highly detailed
+NEG (her ikisi ucun):
+text, letters, words, numbers, watermark, logo, signature, modern buildings, cars, distorted faces, extra fingers, extra limbs, cartoon, anime, helmets, modern weapons, motorboats, yachts, peaked cap, epaulettes, 20th century uniform, metal railing, blood, gore, modern clothes, glasses, canoe, puffer jacket, down jacket, zipper, jeans, beanie, knitted hat, rubber boots, european faces
