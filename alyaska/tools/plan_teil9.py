@@ -51,7 +51,7 @@ plan = {"teil":9,"audio":"assets/Teil9.mp3","insert_pauses":[],"tail":3.2,"shots
   {"type":"tag","start":59.5,"end":64.5,"title":"14. APRIL 1865","sub":"die Nacht des Lincoln-Attentats"},
   {"type":"tag","start":85.4,"end":87.0,"title":"ER ÜBERLEBT","sub":""},
   {"type":"tag","start":110.4,"end":116.9,"title":"29. MÄRZ 1867","sub":"abends"},
-  {"type":"tag","start":126.5,"end":130.4,"title":"„WARUM BIS MORGEN WARTEN?“","sub":""},
+  {"type":"tag","start":126.5,"end":130.4,"title":"WARUM WARTEN?","sub":"„Warum bis morgen warten? Heute Nacht!“"},
   {"type":"tag","start":140.1,"end":144.9,"title":"30. MÄRZ 1867","sub":"4 Uhr morgens – unterschrieben"}],
  "sfx":[{"kind":"boom","at":1.9,"vol":0.22},{"kind":"whoosh","at":7.0,"vol":0.16},{"kind":"whoosh","at":12.3,"vol":0.16},
         {"kind":"whoosh","at":23.4,"vol":0.16},{"kind":"riser","at":40.0,"vol":0.14},{"kind":"boom","at":43.0,"vol":0.3},
