@@ -61,3 +61,13 @@ im.save("assets/teil5/L5_46.jpg", quality=95)
 im = Image.open("assets/teil5/orig/L5_47.jpg").convert("RGB")   # signature
 patch(im, (0, 735, 130, 768), 150, 0, feather=6)
 im.save("assets/teil5/L5_47.jpg", quality=95)
+
+# Regenerated L5_35 still had crested helmets: keep only the totem poles in the mist
+im = Image.open("assets/teil5/orig/L5_35.jpg").convert("RGB")
+im = im.crop((846, 0, 1344, 280)).resize((1344, 768), Image.LANCZOS)
+patch(im, (690, 736, 770, 768), -90, 0, feather=8)
+im.save("assets/teil5/L5_35.jpg", quality=95)
+
+# Regenerated L5_44 church: utility poles on the right, crop to church and cabin
+im = Image.open("assets/teil5/orig/L5_44.jpg").convert("RGB")
+im.crop((0, 30, 772, 464)).resize((1344, 768), Image.LANCZOS).save("assets/teil5/L5_44.jpg", quality=95)
