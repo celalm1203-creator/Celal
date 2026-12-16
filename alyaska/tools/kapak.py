@@ -105,3 +105,15 @@ im = base_im.copy()
 tag(im, 640, 455, "4 $ PRO KM²", 56, -6, (230, 40, 30), WHITE)
 text(im, (TW / 2, 700), "SPOTTBILLIG VERKAUFT!", 96, YEL, "ms")
 im.convert("RGB").save("kapak/kapak_B.jpg", quality=95)
+
+# C: "Verschenkt?!" - one huge word, fits the title "Russlands größter Fehler?"
+im = base_im.copy()
+tag(im, 640, 455, "NUR 7,2 MIO. $", 54, -6)
+text(im, (TW / 2, 705), "VERSCHENKT?!", 150, YEL, "ms", stroke=10)
+im.convert("RGB").save("kapak/kapak_C.jpg", quality=95)
+
+# D: then and now
+im = base_im.copy()
+tag(im, 560, 440, "1867: 7,2 MIO. $", 44, -6, (230, 40, 30), WHITE)
+text(im, (TW / 2, 700), "HEUTE: MILLIARDEN!", 104, YEL, "ms")
+im.convert("RGB").save("kapak/kapak_D.jpg", quality=95)
