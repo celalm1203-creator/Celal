@@ -1,8 +1,8 @@
-TITEL (Vorschläge – der erste ist der Hauptvorschlag)
+TITEL
 ------------------------------------------------------
-1) Warum verkaufte Russland Alaska für nur 7,2 Millionen Dollar?
-2) Russlands größter Fehler? Die wahre Geschichte des Alaska-Verkaufs
-3) Alaska für 4 Dollar pro km² – warum Russland es wirklich verkaufte
+Russlands größter Fehler? Die wahre Geschichte des Alaska-Verkaufs
+
+THUMBNAIL: thumbnail.jpg (= kapak/kapak_B.jpg)
 
 
 BESCHREIBUNG
