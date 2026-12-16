@@ -112,3 +112,12 @@ make("G", front=lambda im: rich(im, 640, 700, [("WARUM", WHITE), ("VERKAUFT?", R
 # H: the price as the hero
 make("H", front=lambda im: (rich(im, 640, 560, [("DER PREIS FÜR GANZ ALASKA", WHITE)], font("Oswald", 42, "SemiBold"), 6),
                             gold_text(im, 640, 705, "7.200.000 $", font("Anton-Regular", 170), 4)))
+
+# I: "Alaska – für wie viel verkauft?"
+make("I", front=lambda im: (gold_text(im, 615, 250, "ALASKA", font("Cinzel", 112, "Black"), 6),
+                            rich(im, 640, 690, [("FÜR", WHITE), ("WIE VIEL", RED), ("VERKAUFT?", WHITE)],
+                                 font("Anton-Regular", 110), 3)), bg=BG0)
+
+# J: "Wie viel kostete Alaska?"
+make("J", front=lambda im: rich(im, 640, 690, [("WIE VIEL", RED), ("KOSTETE ALASKA?", WHITE)],
+                                font("Anton-Regular", 104), 3))

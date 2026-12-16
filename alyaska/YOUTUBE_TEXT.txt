@@ -2,7 +2,7 @@ TITEL
 ------------------------------------------------------
 Russlands größter Fehler? Die wahre Geschichte des Alaska-Verkaufs
 
-THUMBNAIL: thumbnail.jpg (= kapak/kapak_C.jpg)
+THUMBNAIL: thumbnail.jpg (= kapak/kapak_I.jpg)
 
 
 BESCHREIBUNG
