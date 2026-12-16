@@ -82,8 +82,10 @@ def label(im, xy, s, size, fill):
     im.alpha_composite(lay)
 
 
+im.save("kapak/_bg0.png")
 label(im, (575, 205), "ALASKA", 44, (255, 236, 205))
 
+im.save("kapak/_bg.png")
 cut = Image.open("kapak/cut_birefnet-portrait.png").convert("RGBA")
 s = TH / cut.height
 cut = cut.resize((round(cut.width * s), TH), Image.LANCZOS)
@@ -92,6 +94,10 @@ a = cut.split()[3]
 halo = Image.new("L", (TW, TH), 0); halo.paste(a, (ox, 0))
 im.alpha_composite(solid((0, 0, 0), halo.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(22)).point(lambda v: int(v * .85))))
 im.alpha_composite(cut, (ox, 0))
+fg = Image.new("RGBA", (TW, TH), (0, 0, 0, 0))
+fg.alpha_composite(solid((0, 0, 0), halo.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(22)).point(lambda v: int(v * .85))))
+fg.alpha_composite(cut, (ox, 0))
+fg.save("kapak/_fg.png")
 im.alpha_composite(solid((0, 0, 0), grad(TW, TH, lambda x, y: 235 * max(0, (y - 0.66) / 0.34) ** 1.2)))
 base_im = im.copy()
 
