@@ -184,7 +184,20 @@ def badge(img, t, x, y, size=44, bg=(205, 30, 30)):
     d.rounded_rectangle([x, y, x + bb[2]-bb[0] + 2*pad, y + bb[3]-bb[1] + 2*pad], radius=10, fill=bg, outline=(255, 255, 255), width=4)
     d.text((x + pad - bb[0], y + pad - bb[1]), t, font=f, fill=(255, 255, 255))
 
-def make(out, lines, tag='1945'):
+def rise_arrow(img, pts, w=32, col=(255, 214, 0, 255)):
+    lay = Image.new('RGBA', img.size); d = ImageDraw.Draw(lay)
+    (bx, by), (ex, ey) = pts[-2], pts[-1]
+    L = math.hypot(ex-bx, ey-by); ux, uy = (ex-bx)/L, (ey-by)/L; hl = w*1.9
+    tip = (ex + ux*hl*0.5, ey + uy*hl*0.5)
+    def head(e):
+        return [(tip[0]+ux*e, tip[1]+uy*e), (ex - ux*hl*0.5 - uy*(hl+e), ey - uy*hl*0.5 + ux*(hl+e)), (ex - ux*hl*0.5 + uy*(hl+e), ey - uy*hl*0.5 - ux*(hl+e))]
+    for wd, c, e in ((w+14, (10, 10, 10, 255), 9), (w, col, 0)):
+        d.line(pts[:-1] + [(ex - ux*hl*0.4, ey - uy*hl*0.4)], fill=c, width=wd, joint='curve')
+        d.polygon(head(e), fill=c)
+    sh = Image.new('RGBA', img.size); sh.putalpha(lay.split()[3].filter(ImageFilter.GaussianBlur(7)).point(lambda a: a*2//3))
+    img.alpha_composite(sh, (6, 8)); img.alpha_composite(lay)
+
+def make(out, lines, tag='1945', arrow=False):
     v = View(10.4, 51.2, 290, 285, 0.105)
     img, z = base(v)
     barbed(img, v, z)
@@ -195,12 +208,17 @@ def make(out, lines, tag='1945'):
     g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).rectangle([0, int(H*0.6), int(W*0.7), H], fill=175)
     dark = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dark.putalpha(g.filter(ImageFilter.GaussianBlur(70))); img.alpha_composite(dark)
     woman(img, H, W + 150)
+    if arrow:
+        rise_arrow(img, arrow)
     badge(img, tag, 30, 28)
     headline(img, lines, 34, H - 24)
     img.convert('RGB').save(out, quality=95); print(out)
 
 if __name__ == '__main__':
     WHITE, YEL = (255, 255, 255), (255, 214, 0)
+    up = [(395, 500), (455, 415), (500, 450), (570, 300)]
     make(A + 'thumb45_A.jpg', [('EIN LAND', 104, WHITE), ('ZWEI WELTEN', 128, YEL)])
     make(A + 'thumb45_B.jpg', [('AUS RUINEN', 100, WHITE), ('ZUR WELTMACHT', 116, YEL)])
     make(A + 'thumb45_C.jpg', [('DEUTSCHLAND', 104, WHITE), ('NACH 1945', 128, YEL)], tag='STUNDE NULL')
+    make(A + 'thumb45_D.jpg', [('AUS RUINEN', 104, WHITE), ('ZUM WUNDER', 128, YEL)], arrow=up)
+
