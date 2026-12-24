@@ -14,8 +14,8 @@ def add(st,d,mk,g):
 q=lambda n:np.arange(n)/F
 nz=lambda n,k,f:fl(r.normal(size=n),k,f)
 wind=lambda n,c:nz(n,'low',420)*(1+.35*np.sin(2*np.pi*.13*q(n)+c))
-def train(n,c): u=q(n);ph=(u*3.3)%1;return nz(n,'band',(180,1700))*np.exp(-ph*7)*(1+.3*(np.floor(u*3.3)%4==0))+.35*nz(n,'low',110)
-def forge(n,c): x=.6*nz(n,'low',300);k=(r.random(n)<11/F)*r.uniform(.3,1,n);return x+18*fl(k*1.,'band',(900,5200))
+def train(n,c): u=q(n);ph=(u*3.3)%1;return nz(n,'band',(180,1700))*np.exp(-ph*5)*np.clip(ph/.10,0,1)**2*(1+.3*(np.floor(u*3.3)%4==0))+.35*nz(n,'low',110)
+forge=lambda n,c:nz(n,'low',320)*(1+.22*np.sin(2*np.pi*.37*q(n)+c)+.12*np.sin(2*np.pi*1.1*q(n)+2*c))   # soft breath of the fire, no crackle
 water=lambda n,c:nz(n,'band',(350,3800))*(1+.25*np.sin(2*np.pi*.5*q(n)+c))
 flood=lambda n,c:nz(n,'low',750)*(1+.2*np.sin(2*np.pi*.7*q(n)+c))
 def machine(n,c): u=q(n);return nz(n,'band',(120,900))*(.5+.5*np.maximum(0,np.sin(2*np.pi*1.15*u))**2)+.02*np.sin(2*np.pi*50*u)
@@ -32,6 +32,7 @@ kf=tm(13,'Für immer');b=kf-8.4*0-4.
 for j in range(9):
     a=tm(13,'Aber die Pumpen')-.4+j*1.05
     if a<END-1: g=.085*(1 if a<kf+2 else max(0,1-(a-kf-2)/5));pulse(a,g);pulse(a+.27,g*.65,40)
+_k=np.sqrt(np.convolve((A**2).max(1)[::48],np.ones(5)/5,'same'));qk=slice(int((tm(9,'eine Explosion')-.2)*F),int((tm(9,'eine Explosion')+5)*F));_a=np.abs(A).max(1);_m=np.ones(N,bool);_m[qk]=False;_m[int((tm(13,'Aber die Pumpen')-1)*F):]=False;print('ortam en yuksek tepe dB',round(float(20*np.log10(_a[_m].max())),1),'saniye',round(float(np.argmax(_a*_m)/F),1))
 e=np.sqrt(np.convolve(np.pad(V,(0,0))[::48]**2,np.ones(200)/200,'same'));e=np.interp(t,np.arange(len(e))*48/F,e).astype('f4');o=np.stack([V*.9]*2,1)+A*(1.25-.5*np.clip(e/.05,0,1))[:,None]
 s=subprocess.run(['ffmpeg','-v','error','-i','../x/snd3.wav','-f','f32le','-ac','2','-ar',str(F),'-'],capture_output=True).stdout;s=np.frombuffer(s,'f4').reshape(-1,2);o[:len(s)]+=s[:N];o*=np.interp(t,[0,END-1.,END],[1,1,0])[:,None].astype('f4');print('lev',np.round(lev,3),'peak',abs(o).max(),'end',END);o/=max(1,abs(o).max()/.96)
 w=wave.open('mix.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(F);w.writeframes((o*32767).astype('<i2').tobytes())
