@@ -1,0 +1,1 @@
+seq 0 63 | xargs -P4 -I{} sh -c 'a=$((1032+{}*285)); [ -f c/$(printf %02d {}).ok ] || { ../t/v/bin/python film.py r $a $((a+285)) c/$(printf %02d {}).mp4 2>>render.err && touch c/$(printf %02d {}).ok; }'
