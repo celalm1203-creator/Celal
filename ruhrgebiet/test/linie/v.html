@@ -14,7 +14,7 @@ const smooth=p=>{for(let r=0;r<3;r++){const o=[p[0]];for(let i=0;i<p.length-1;i+
 const RIV={};for(const n of['Rhein','Lippe'])RIV[n]=GEO[n].map(l=>smooth(l.map(pr)));
 let ruhr=smooth(GEO.Ruhr[0].map(pr));if(ruhr[0][0]>ruhr.at(-1)[0])ruhr=ruhr.reverse();{const i=ruhr.findIndex(q=>q[0]>1990);if(i>0)ruhr=ruhr.slice(0,i)}
 const DEP=1965,SH=res([[960,629-1080],[960,900],[1760,900]]),L3=res(ruhr),AX=res([[160,890],[1760,890]]),VE=res([[960,0],[960,1080]]),UN=res([[160,650],[1760,650]]);
-const CIT=[['Duisburg',6.763,51.434,3],['Oberhausen',6.863,51.496,-1],['Bottrop',6.929,51.523,0],['Essen',7.012,51.456,2],['Gelsenkirchen',7.094,51.518,0],['Bochum',7.216,51.482,2],['Herne',7.226,51.538,0],['Dortmund',7.468,51.514,1]];
+const CIT=[['Duisburg',6.763,51.434,3],['Oberhausen',6.863,51.496,2],['Bottrop',6.929,51.523,0],['Essen',7.012,51.456,2],['Gelsenkirchen',7.094,51.518,0],['Bochum',7.216,51.482,2],['Herne',7.226,51.538,0],['Dortmund',7.468,51.514,1]];
 const cover=(im,z,cx,cy,sx=960,sy=540)=>{const s=W/1344*z,w=1344*s,h=768*s;x.drawImage(im,sx-cx*s,sy-cy*s,w,h)};
 const grad=(y0,y1,a)=>{const g=x.createLinearGradient(0,y0,0,y1);g.addColorStop(0,'rgba(12,14,16,0)');g.addColorStop(1,`rgba(12,14,16,${a})`);x.fillStyle=g;x.fillRect(0,y0,W,y1-y0)};
 function bottom(p){return p}
@@ -39,7 +39,7 @@ function frame(t){x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle=BG;x.f
  if(t>14&&t<21.8){const a=1-k(20.6,21.4,t);for(const n in RIV)RIV[n].forEach(l=>{const u=sm(14.3,16.6,t);poly(l.slice(0,Math.max(2,Math.ceil(l.length*u))),'#55646c',n=='Rhein'?7:3,a)});
   const it=(s,X,Y,r,d)=>{const f=k(d,d+.8,t)*a;if(f<=0)return;x.save();x.globalAlpha=f;x.translate(X,Y);x.rotate(r);x.font='30px SS';x.fillStyle=s=='Ruhr'?RU:'#8fa0a8';x.textAlign='center';x.fillText(s,0,0);x.restore()};
   const rp=pr([6.64,51.60]);it('Rhein',rp[0]-84,rp[1]+30,-1.2,16.2);const lp=pr([7.30,51.69]);it('Lippe',lp[0],lp[1]-2,0,16.4);const up=pr([7.62,51.40]);it('Ruhr',up[0],up[1]+20,0,15.4);
-  CIT.forEach(([n,lo,la,p],i)=>{const q=pr([lo,la]),d=16.2+i*.16,f=out(d,d+.7,t);if(t<d)return;x.save();x.globalAlpha=k(d,d+.4,t)*a;x.fillStyle=IV;x.beginPath();x.arc(q[0],q[1],7*f,0,7);x.fill();x.font='32px AR';x.textBaseline='middle';x.textAlign=p==-1?'right':p==1||p==3?'left':'center';x.fillText(n,q[0]+(p==-1?-20:p==1?20:p==3?8:0),q[1]+(p==0?-30:p==2?34:p==3?32:1));x.restore()});
+  CIT.forEach(([n,lo,la,p],i)=>{const q=pr([lo,la]),d=16.2+i*.16,f=out(d,d+.7,t);if(t<d)return;x.save();x.globalAlpha=k(d,d+.4,t)*a;x.fillStyle=IV;x.beginPath();x.arc(q[0],q[1],7*f,0,7);x.fill();x.font='32px AR';x.textBaseline='middle';x.textAlign=p==-1?'right':p==1||p==3?'left':'center';x.fillText(n,q[0]+(p==-1?-20:p==1?20:p==3?-6:0),q[1]+(p==0?-30:p==2?34:p==3?34:1));x.restore()});
   T('Das Ruhrgebiet',1010,910,112,t,15.0,20.6);T('Zwischen Ruhr und Lippe',1014,978,42,t,15.4,20.6,{c:GR});
   const f=k(17.4,18.2,t)*a;if(f>0){const d=GEO.DE[0].map(q=>[290+(q[0]-10.4)*24,800-(my(q[1])-my(51.2))*24]);x.save();x.globalAlpha=f;x.beginPath();d.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath();x.fillStyle='#23282c';x.fill();x.strokeStyle='#6a7075';x.lineWidth=1.5;x.stroke();x.fillStyle=RU;const c=[290+(7.15-10.4)*24,800-(my(51.5)-my(51.2))*24];x.fillRect(c[0]-15,c[1]-7,30,14);x.restore()}}
  // 4: people
