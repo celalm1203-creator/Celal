@@ -1,6 +1,6 @@
 import json,html,sys
 D=json.load(open('shots.json'));e=html.escape;T={'V':'Video','S':'Şəkil','R':'Əsl arxiv fotosu','C':'Claude hazırlayır'}
-HAVE={'S1_04','S1_06','S4_05','S5_09'};A=[s for o in D for s in o['k']];n=lambda t:sum(s['t']==t for s in A)
+HAVE={'S1_04','S1_05','S1_06','S4_05','S5_08'};A=[s for o in D for s in o['k']];n=lambda t:sum(s['t']==t for s in A)
 def btn(x,l): return f'<button data-c="{e(x)}">{l}</button>'
 def shot(s):
     t=s['t']
