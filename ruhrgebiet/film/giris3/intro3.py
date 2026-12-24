@@ -88,8 +88,8 @@ def fog3(t):
 def pump3(t): return pump(t)
 # ---------- transitions grow out of the picture itself
 def tr_water(a,b,u,t):                                           # the water keeps rising until it covers the lens; the next place appears beneath it
-    lv=mix(775,-90,u**1.25);r=ripple(t);k=ss(-2,2,Y-lv+r*16);d=np.exp(-np.clip(Y-lv,0,None)/260)*(1-u)**.6;am=62*(1-u)**1.2;w=cv2.remap(b.astype(f4),(X+r*am).astype(f4),(Y+r*am*.8).astype(f4),1,borderMode=cv2.BORDER_REFLECT);tint=.62*(1-u)**1.1
-    w=w*(1-tint)+C(10,40,48)*tint+(np.clip(r-.22,0,1)*150*(1-u))[:,:,None];o=a*(1-k[:,:,None])+w*k[:,:,None];return o+(np.exp(-((Y-lv+r*16)/5)**2)*110)[:,:,None]
+    lv=mix(775,-90,u**1.25);r=ripple(t);k=ss(-2,2,Y-lv+r*16)*sm(0,.34,u);d=np.exp(-np.clip(Y-lv,0,None)/260)*(1-u)**.6;am=62*(1-u)**1.2;w=cv2.remap(b.astype(f4),(X+r*am).astype(f4),(Y+r*am*.8).astype(f4),1,borderMode=cv2.BORDER_REFLECT);tint=.62*(1-u)**1.1
+    w=w*(1-tint)+C(10,40,48)*tint+(np.clip(r-.22,0,1)*150*(1-u))[:,:,None];o=a*(1-k[:,:,None])+w*k[:,:,None];return o+(np.exp(-((Y-lv+r*16)/5)**2)*110*sm(0,.25,u))[:,:,None]
 _big=None
 def tr_down(a,b,u,t):                                            # through the ground: city, earth, coal, mine
     global _big

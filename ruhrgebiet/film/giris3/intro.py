@@ -29,7 +29,7 @@ class Slow:
             for k in [k for k in s.F if k<n-2]: s.F.pop(k)
         return s.F[n]
     def at(s,p):
-        n=int(p);u=p-n;a,b=s.fr(n),s.fr(n+1)
+        p=round(p) if abs(p-round(p))<.03 else p;n=int(p);u=p-n;a,b=s.fr(n),s.fr(n+1)
         if u<.03: return a.astype(f4)
         if n not in s.fl:
             g=[cv2.resize(cv2.cvtColor(v,6),(960,540),interpolation=cv2.INTER_AREA) for v in(a,b)];s.fl={n:[cv2.resize(cv2.GaussianBlur(s.dis.calc(g[i],g[1-i],None),(0,0),2),(W,H))*2 for i in(0,1)]}
