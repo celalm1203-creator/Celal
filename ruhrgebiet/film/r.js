@@ -1,0 +1,3 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const[,,mode,...a]=process.argv,b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('file://'+__dirname+'/i.html');await p.evaluate(()=>ready);const T=mode=='s'?a.map(Number):[...Array(a[1]-a[0]).keys()].map(i=>(i+ +a[0])/30);
+for(const t of T){const d=await p.evaluate(async t=>{await frame(t);return document.getElementById('c').toDataURL('image/jpeg',.96)},t);fs.writeFileSync(mode=='s'?`s_${t.toFixed(2).padStart(5,'0')}.jpg`:`f/${String(Math.round(t*30)).padStart(4,'0')}.jpg`,Buffer.from(d.split(',')[1],'base64'))}await b.close()})()
