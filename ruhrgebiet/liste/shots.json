@@ -1,0 +1,1203 @@
+[
+ {
+  "i": 1,
+  "h": "Giriş: nasoslar",
+  "d": 36.205708,
+  "k": [
+   {
+    "t": "V",
+    "cue": "Wenn hier jemand die Pumpen abstellt",
+    "az": "Yerin altında işləyən böyük su nasosu",
+    "a": 0,
+    "s": 2.44,
+    "id": "S1_01",
+    "q": "industrial water pump, pumping station",
+    "p": "Large industrial water pump in an underground mine pump room, thick wet pipes, dim light, realistic documentary film still, present day, natural light, no text",
+    "m": "Water drips, pump vibrates slightly, camera moves in very slowly"
+   },
+   {
+    "t": "V",
+    "cue": "versinken Teile des Ruhrgebiets im Wasser",
+    "az": "Su altında qalmış küçə, evlər suda əks olunur",
+    "a": 2.44,
+    "s": 2.3800000000000003,
+    "id": "S1_02",
+    "q": "flooded street germany drone, flooded houses",
+    "p": "Quiet street of old brick miners' houses flooded with calm dark water up to the windows, grey morning, realistic documentary film still, present day, natural light, no text",
+    "m": "Water ripples gently, camera glides slowly above the water"
+   },
+   {
+    "t": "V",
+    "cue": "Denn unter den Füßen von Millionen",
+    "az": "Şəhərdə gəzən insanların ayaqları, aşağıdan",
+    "a": 4.82,
+    "s": 2.9399999999999995,
+    "id": "S1_03",
+    "q": "feet walking city street low angle",
+    "p": "Low angle of many people's shoes walking on a wet stone street in a German city, realistic documentary film still, present day, natural light, no text",
+    "m": "People walk past in both directions, camera still"
+   },
+   {
+    "t": "V",
+    "cue": "ein Labyrinth aus verlassenen Schächten und",
+    "az": "Tərk edilmiş şaxta tuneli, kamera içəri gedir",
+    "a": 7.76,
+    "s": 3.040000000000001,
+    "id": "S1_04",
+    "q": "abandoned mine tunnel walking",
+    "p": "Long abandoned coal mine tunnel with rusted rails, wooden supports, wet walls, realistic documentary film still, present day, natural light, no text",
+    "m": "Camera moves slowly forward into the tunnel"
+   },
+   {
+    "t": "C",
+    "cue": "An manchen Stellen ist der Boden",
+    "az": "Torpağın 25 metr çökməsi, evlə müqayisə sxemi",
+    "a": 10.8,
+    "s": 8.8
+   },
+   {
+    "t": "V",
+    "cue": "Deshalb laufen die Pumpen. Heute. Morgen",
+    "az": "Gecə Ruhr şəhəri, yuxarıdan",
+    "a": 19.6,
+    "s": 4.759999999999998,
+    "id": "S1_05",
+    "q": "essen germany night drone, ruhrgebiet nacht drohne",
+    "p": "Aerial night view of a German industrial city with a coal mine tower, realistic documentary film still, present day, natural light, no text",
+    "m": "Slow aerial flight forward, cars move, fog drifts"
+   },
+   {
+    "t": "S",
+    "cue": "Das ist der Preis für Deutschlands",
+    "az": "Böyük köhnə zavod və ya şaxta qülləsi, ağır səma",
+    "a": 24.36,
+    "s": 4.440000000000001,
+    "id": "S1_06",
+    "q": "zeche förderturm, coal mine headframe",
+    "p": "Huge old steel coal mine headframe against a heavy grey sky, low angle, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Wie wurde aus stillem Bauernland das",
+    "az": "Başlıq: Das Ruhrgebiet",
+    "a": 28.8,
+    "s": 7.405708000000001
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "h": "Tarlaların altındakı xəzinə",
+  "d": 43.075917,
+  "k": [
+   {
+    "t": "V",
+    "cue": "Um achtzehnhundert ist das Ruhrgebiet vor",
+    "az": "Sakit tarla, duman, səhər",
+    "a": 0,
+    "s": 7.86,
+    "id": "S2_01",
+    "q": "misty farmland morning germany",
+    "p": "Quiet farmland by a river around 1800, half-timbered farmhouse, morning mist, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "Mist drifts slowly over the field, a horse grazes"
+   },
+   {
+    "t": "S",
+    "cue": "Nach Kohle gräbt man hier zwar",
+    "az": "Kəndlilər təpədə bellə kömür qazır",
+    "a": 7.86,
+    "s": 6.28,
+    "id": "S2_02",
+    "q": "coal digging 18th century engraving, kohlengräberei",
+    "p": "Two peasants digging coal from a shallow hillside pit with shovels, around 1800, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Dann kommt die Dampfmaschine. Sie pumpt",
+    "az": "Buxar maşını işləyir, çarx fırlanır",
+    "a": 14.14,
+    "s": 9.18,
+    "id": "S2_03",
+    "q": "steam engine flywheel, beam engine museum",
+    "p": "Early steam engine with a large iron flywheel in a brick engine house, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The flywheel turns steadily, steam drifts"
+   },
+   {
+    "t": "V",
+    "cue": "Und Europa ist hungrig danach. Jede",
+    "az": "Buxar lokomotivi yaxınlaşır",
+    "a": 23.32,
+    "s": 5.34,
+    "id": "S2_04",
+    "q": "steam locomotive approaching smoke",
+    "p": "Old steam locomotive pulling coal wagons past factory chimneys, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The train moves towards the camera, thick smoke rises"
+   },
+   {
+    "t": "S",
+    "cue": "jeder Hochofen braucht Brennstoff. Was dann",
+    "az": "Domna sobası və tüstülü bacalar, 1800-cü illər",
+    "a": 28.66,
+    "s": 2.3599999999999994,
+    "id": "S2_05",
+    "q": "blast furnace 19th century, hochofen 19. jahrhundert",
+    "p": "Blast furnaces and smoking chimneys of a 19th-century ironworks, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Was dann passiert, gleicht einem Goldrausch",
+    "az": "Əhali: 370.000-dən 3 milyona, nöqtələrlə",
+    "a": 31.02,
+    "s": 12.055916999999997
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "h": "Mühacirlər",
+  "d": 31.869375,
+  "k": [
+   {
+    "t": "V",
+    "cue": "Aber woher kommen all diese Menschen",
+    "az": "Dolu köhnə vağzal, insanlar gəlir",
+    "a": 0,
+    "s": 4.82,
+    "id": "S3_01",
+    "q": "crowd train station 1900 archive footage",
+    "p": "Crowded railway platform around 1890, poor families with suitcases, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "People walk slowly along the platform, steam drifts"
+   },
+   {
+    "t": "C",
+    "cue": "aus Posen, aus Ostpreußen, aus Masuren",
+    "az": "Xəritə: Posen, Şərqi Prussiya, Mazuriyadan Ruhra yollar",
+    "a": 4.82,
+    "s": 5.98
+   },
+   {
+    "t": "S",
+    "cue": "Sie steigen mit einem Koffer aus",
+    "az": "Əlində köhnə çamadan tutan adam, yaxın plan",
+    "a": 10.8,
+    "s": 2.1799999999999997,
+    "id": "S3_02",
+    "q": "old suitcase hand vintage, emigrant suitcase",
+    "p": "Close-up of a worker's hand holding a worn old suitcase, steam behind, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "und fahren wenig später in die",
+    "az": "Şaxtaçılar liftdə aşağı enir",
+    "a": 12.98,
+    "s": 2.4399999999999995,
+    "id": "S3_03",
+    "q": "miners cage lift descending",
+    "p": "Young coal miners with oil lamps standing in an iron mine cage, about to descend, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The cage goes down slowly, light slides over the faces"
+   },
+   {
+    "t": "R",
+    "cue": "Sie gründen Vereine, Zeitungen und Gewerkschaften",
+    "az": "Ruhrdakı polyak cəmiyyəti və ya şaxtaçı ailəsi",
+    "a": 15.42,
+    "s": 3.42,
+    "id": "S3_04",
+    "q": "Ruhrpolen Verein, polnische Bergleute Ruhrgebiet",
+    "p": "Polish workers' club posing for a group portrait in Sunday suits, 1890s, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Und sie hinterlassen Spuren, die man",
+    "az": "Qapı zəngləri: Kowalski, Nowak, Schimanski",
+    "a": 18.84,
+    "s": 7.84
+   },
+   {
+    "t": "S",
+    "cue": "Das Ruhrgebiet wird nicht nur aus",
+    "az": "Fəhlə məhəlləsində oynayan uşaqlar",
+    "a": 26.68,
+    "s": 5.189375000000002,
+    "id": "S3_05",
+    "q": "zechensiedlung historisch kinder, miners houses 1900",
+    "p": "Children playing in the street of a brick miners' settlement, coal tower behind, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "h": "Alfred Krupp",
+  "d": 45.557542,
+  "k": [
+   {
+    "t": "R",
+    "cue": "Essen, achtzehnhundertsechsundzwanzig. Friedrich Krupp ist tot",
+    "az": "Krupp-un ilk kiçik evi/emalatxanası",
+    "a": 0,
+    "s": 4.7,
+    "id": "S4_01",
+    "q": "Krupp Stammhaus Essen",
+    "p": "Small poor steel workshop with one chimney at the edge of a small town, winter, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Er hinterlässt seiner Familie eine kleine",
+    "az": "Boş, qaranlıq dəmirçixana, sönən od",
+    "a": 4.7,
+    "s": 7.180000000000001,
+    "id": "S4_02",
+    "q": "old blacksmith forge fire dark",
+    "p": "Dark empty forge workshop, dying fire, tools on the wall, unpaid bills on a table, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The fire glows weakly, smoke drifts, camera moves in slowly"
+   },
+   {
+    "t": "S",
+    "cue": "Seine Witwe übernimmt das Erbe. Und",
+    "az": "14 yaşlı oğlan emalatxanada, arxadan",
+    "a": 11.88,
+    "s": 7.979999999999999,
+    "id": "S4_03",
+    "q": "boy blacksmith workshop 19th century",
+    "p": "A 14-year-old boy in a dark coat standing in a forge, seen from behind, 1820s, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Jahrelang kämpft der Betrieb ums Überleben",
+    "az": "Çəkic közərmiş poladı döyür, qığılcımlar",
+    "a": 19.86,
+    "s": 6.560000000000002,
+    "id": "S4_04",
+    "q": "blacksmith hammer sparks slow motion",
+    "p": "Workers in leather aprons hammering glowing steel, sparks, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "Hammers strike, sparks fly, slow motion"
+   },
+   {
+    "t": "S",
+    "cue": "ein Eisenbahnrad mit einem Stahlreifen ohne",
+    "az": "Qatar təkəri, yaxın plan",
+    "a": 26.42,
+    "s": 6.339999999999996,
+    "id": "S4_05",
+    "q": "steam locomotive wheel close up",
+    "p": "Close-up of a steam locomotive wheel with a shiny steel tyre, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Und wenn bei voller Fahrt ein",
+    "az": "Sürətlə gedən buxar qatarı, dramatik",
+    "a": 32.76,
+    "s": 4.340000000000003,
+    "id": "S4_06",
+    "q": "steam train high speed side view",
+    "p": "Steam train racing over a high viaduct, dramatic smoke, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The train speeds across, smoke streams back"
+   },
+   {
+    "t": "C",
+    "cue": "Krupps Reifen halten. Die Eisenbahnen der",
+    "az": "Üç halqa çəkilir və Krupp nişanına çevrilir",
+    "a": 37.1,
+    "s": 6.399999999999999
+   },
+   {
+    "t": "R",
+    "cue": "Es ist bis heute berühmt",
+    "az": "Alfred Krupp-un əsl portreti",
+    "a": 43.5,
+    "s": 2.057541999999998,
+    "id": "S4_07",
+    "q": "Alfred Krupp Portrait",
+    "p": "",
+    "m": ""
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "h": "Toplar və saray",
+  "d": 57.23425,
+  "k": [
+   {
+    "t": "R",
+    "cue": "Doch Krupp gießt noch etwas anderes",
+    "az": "Krupp topu, əsl foto",
+    "a": 0,
+    "s": 3.654658385093168,
+    "id": "S5_01",
+    "q": "Krupp Kanone, Krupp gun 1867 1870",
+    "p": "Long row of steel cannons in a 19th-century factory hall, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Achtzehnhundertsiebzig zieht Preußen gegen Frankreich in",
+    "az": "1870 müharibəsi, artilleriya",
+    "a": 3.654658385093168,
+    "s": 6.785341614906832,
+    "id": "S5_02",
+    "q": "Franco-Prussian War 1870 artillery",
+    "p": "Prussian artillery crew with a field cannon on a smoky hill, 1870, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Ein Jahr später gibt es ein",
+    "az": "Xəritə: 1871, Alman İmperiyası",
+    "a": 10.44,
+    "s": 5.860000000000001
+   },
+   {
+    "t": "R",
+    "cue": "Als Alfred Krupp achtzehnhundertsiebenundachtzig stirbt, arbeiten",
+    "az": "Essendə nəhəng Krupp zavodu",
+    "a": 16.3,
+    "s": 6.239999999999998,
+    "id": "S5_03",
+    "q": "Krupp Gussstahlfabrik Essen",
+    "p": "Thousands of steelworkers leaving factory gates, 1880s, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Er selbst wohnte zuletzt in der",
+    "az": "Villa Hügel, park və bina",
+    "a": 22.54,
+    "s": 5.32,
+    "id": "S5_04",
+    "q": "villa hügel essen drohne",
+    "p": "Grand villa on a wooded hill above a river, formal gardens, realistic documentary film still, present day, natural light, no text",
+    "m": "Slow aerial move towards the villa"
+   },
+   {
+    "t": "R",
+    "cue": "Seine Arbeiter wohnten in Werkssiedlungen. Krupp",
+    "az": "Krupp fəhlə qəsəbəsi",
+    "a": 27.86,
+    "s": 8.32,
+    "id": "S5_05",
+    "q": "Krupp Arbeitersiedlung Kronenberg, Kolonie Essen",
+    "p": "Narrow workers' colony with small identical houses, laundry lines, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Wer sich politisch gegen ihn stellte",
+    "az": "Boş otaq, yığılmış əşyalar: evdən çıxarılan ailə",
+    "a": 36.18,
+    "s": 6.219999999999999,
+    "id": "S5_06",
+    "q": "eviction family 19th century",
+    "p": "Worker family with bundles standing outside a closed house door, 1880s, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Und unter Tage wartete jeden Morgen",
+    "az": "Şaxtaçı dar layda külünglə işləyir",
+    "a": 42.4,
+    "s": 9.100000000000001,
+    "id": "S5_07",
+    "q": "coal miner pickaxe underground old",
+    "p": "Exhausted coal miner lying in a low coal seam, hacking with a pickaxe, small lamp, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The miner swings slowly, dust falls, lamp flickers"
+   },
+   {
+    "t": "V",
+    "cue": "Und ein Gas, das man weder",
+    "az": "Qaranlıqda titrəyən şaxtaçı lampası",
+    "a": 51.5,
+    "s": 5.734250000000003,
+    "id": "S5_08",
+    "q": "miner safety lamp flame dark",
+    "p": "Miner's safety lamp with a small flame in total darkness, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": "The flame trembles, then almost goes out"
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "h": "1923: pul öləndə",
+  "d": 51.14775,
+  "k": [
+   {
+    "t": "R",
+    "cue": "Elfter Januar neunzehnhundertdreiundzwanzig. Der Erste Weltkrieg",
+    "az": "Fransız əsgərləri Essendə, 1923",
+    "a": 0,
+    "s": 8.88,
+    "id": "S6_01",
+    "q": "Ruhrbesetzung 1923, French troops Essen 1923",
+    "p": "French soldiers in 1920s helmets marching through a cold German town, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Deutschland ist mit seinen Reparationen im",
+    "az": "Xəritə: qoşunlar Ruhra girir",
+    "a": 8.88,
+    "s": 10.9
+   },
+   {
+    "t": "S",
+    "cue": "Die deutsche Regierung antwortet mit passivem",
+    "az": "Dayanmış zavod, bağlı darvaza",
+    "a": 19.78,
+    "s": 7.739999999999998,
+    "id": "S6_02",
+    "q": "closed factory gate 1920s, strike 1923",
+    "p": "Striking workers with folded arms in front of closed factory gates, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Aber wer bezahlt Menschen, die nicht",
+    "az": "Pul çap edən köhnə maşın",
+    "a": 27.52,
+    "s": 7.099999999999998,
+    "id": "S6_03",
+    "q": "money printing press vintage, banknote printing",
+    "p": "1920s printing press producing sheets of banknotes, workers stacking bundles, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "The press runs fast, sheets fly out"
+   },
+   {
+    "t": "R",
+    "cue": "Die Mark verliert schon lange an",
+    "az": "1923-cü ilin pul dəstələri, pulla oynayan uşaqlar",
+    "a": 34.62,
+    "s": 4.640000000000001,
+    "id": "S6_04",
+    "q": "Inflation 1923 Geldscheine, hyperinflation children banknotes",
+    "p": "Children building towers from bundles of worthless banknotes, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Im Januar kostet ein Brot zweihundertfünfzig",
+    "az": "Çörəyin qiyməti: 250 markadan 201 milyarda",
+    "a": 39.26,
+    "s": 7.32
+   },
+   {
+    "t": "S",
+    "cue": "Ersparnisse eines ganzen Lebens reichen nicht",
+    "az": "Yaşlı qadın, stolda bir dilim çörək",
+    "a": 46.58,
+    "s": 4.567750000000004,
+    "id": "S6_05",
+    "q": "old woman bread poor vintage",
+    "p": "Elderly woman at a bare table with one slice of bread and a pile of banknotes, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "h": "Silah emalatxanası",
+  "d": 36.440792,
+  "k": [
+   {
+    "t": "V",
+    "cue": "Zehn Jahre später kommt Adolf Hitler",
+    "az": "Zavodların üstündə qara buludlar",
+    "a": 0,
+    "s": 7.16,
+    "id": "S7_01",
+    "q": "dark clouds factory chimneys timelapse",
+    "p": "Dark storm clouds over steelworks and chimneys, 1930s, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "Clouds move fast, smoke rises"
+   },
+   {
+    "t": "V",
+    "cue": "Die Hochöfen glühen wieder Tag und",
+    "az": "Ərimiş polad axır",
+    "a": 7.16,
+    "s": 3.039999999999999,
+    "id": "S7_02",
+    "q": "molten steel pouring foundry",
+    "p": "Molten steel pouring from a giant ladle, silhouettes of workers, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "Steel pours, sparks burst"
+   },
+   {
+    "t": "R",
+    "cue": "Für Panzer. Für Granaten. Für Kanonen",
+    "az": "Müharibə zavodu, top lülələri",
+    "a": 10.2,
+    "s": 3.1400000000000006,
+    "id": "S7_03",
+    "q": "Krupp Essen Kanonenrohre 1940, tank factory germany ww2",
+    "p": "Assembly hall with long rows of artillery barrels, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Doch als der Krieg beginnt, müssen",
+    "az": "Vağzalda vidalaşan cütlük",
+    "a": 13.34,
+    "s": 6.920000000000002,
+    "id": "S7_04",
+    "q": "soldier farewell train station ww2",
+    "p": "Young man with a small bag saying goodbye to his wife at a station, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "R",
+    "cue": "Menschen, die man dazu zwingt. Verschleppte",
+    "az": "Məcburi işçilər, əsl arxiv",
+    "a": 20.26,
+    "s": 7.559999999999999,
+    "id": "S7_05",
+    "q": "Zwangsarbeiter Ruhrgebiet, Ostarbeiter Krupp",
+    "p": "Line of exhausted workers seen from behind walking to a factory in fog, sombre, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Allein bei Krupp sind es mindestens",
+    "az": "Boş barak, taxta çarpayılar",
+    "a": 27.82,
+    "s": 3.759999999999998,
+    "id": "S7_06",
+    "q": "empty barracks wooden bunks",
+    "p": "Empty cold barrack with wooden bunk beds, one tin bowl on the floor, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Viele hungern. Viele werden misshandelt. Viele",
+    "az": "Tikanlı məftil, külək, boz səma",
+    "a": 31.58,
+    "s": 4.8607920000000036,
+    "id": "S7_07",
+    "q": "barbed wire fog",
+    "p": "Barbed wire fence in thick morning fog, nobody visible, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "Fog drifts slowly, camera still"
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "h": "Möhne bəndi və Nürnberq",
+  "d": 53.237542,
+  "k": [
+   {
+    "t": "V",
+    "cue": "In der Nacht zum siebzehnten Mai",
+    "az": "Alçaqdan uçan bombardmançı, ay işığı",
+    "a": 0,
+    "s": 7.34,
+    "id": "S8_01",
+    "q": "lancaster bomber flying",
+    "p": "Four-engine British bomber flying low over a moonlit lake, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "The bomber flies low over the water, propellers spin"
+   },
+   {
+    "t": "C",
+    "cue": "Sie werfen Bomben ab, die wie",
+    "az": "Sıçrayan bombanın sxemi",
+    "a": 7.34,
+    "s": 4.5
+   },
+   {
+    "t": "R",
+    "cue": "Die Mauer bricht. Eine meterhohe Flutwelle",
+    "az": "Dağılmış Möhne bəndi, 1943",
+    "a": 11.84,
+    "s": 3.24,
+    "id": "S8_02",
+    "q": "Möhnetalsperre 1943, Möhne dam breached",
+    "p": "Huge breach in a curved stone dam, water bursting through, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "rast durch das schlafende Tal. Weit",
+    "az": "Güclü daşqın suyu",
+    "a": 15.08,
+    "s": 4.8199999999999985,
+    "id": "S8_03",
+    "q": "flood wave dam break water",
+    "p": "Torrent of water rushing through a dark valley at night, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "Water rushes violently, spray fills the air"
+   },
+   {
+    "t": "S",
+    "cue": "Unter ihnen sind Hunderte Zwangsarbeiterinnen, gefangen",
+    "az": "Daşqından sonra boş vadi, dağıntı",
+    "a": 19.9,
+    "s": 5.82,
+    "id": "S8_04",
+    "q": "flood aftermath 1943 Neheim",
+    "p": "Flooded valley at dawn, ruined barracks in brown water, nobody visible, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "R",
+    "cue": "Zwei Jahre später liegt das Ruhrgebiet",
+    "az": "Bombalanmış Essen, 1945",
+    "a": 25.72,
+    "s": 3.7600000000000016,
+    "id": "S8_05",
+    "q": "Essen 1945 Trümmer, Krupp Ruinen",
+    "p": "Bombed-out industrial city, rubble and hollow facades, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "R",
+    "cue": "Alfried Krupp, der Urenkel des Jungen",
+    "az": "Krupp məhkəməsi, Nürnberq",
+    "a": 29.48,
+    "s": 7.760000000000002,
+    "id": "S8_06",
+    "q": "Krupp-Prozess Nürnberg 1948",
+    "p": "",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Das Urteil lautet: zwölf Jahre Haft",
+    "az": "Hakim çəkici və ya məhkəmə sənədləri",
+    "a": 37.24,
+    "s": 6.539999999999999,
+    "id": "S8_07",
+    "q": "judge gavel old courtroom, court documents vintage",
+    "p": "Close-up of old court documents and a wooden gavel on a judge's table, 1948, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "A hand slowly turns a page, camera still"
+   },
+   {
+    "t": "S",
+    "cue": "Wie viele davon sitzt er ab",
+    "az": "Boş həbsxana kamerası, kiçik pəncərə",
+    "a": 43.78,
+    "s": 3.7572413793103436,
+    "id": "S8_08",
+    "q": "empty old prison cell window light",
+    "p": "Empty old prison cell, small barred window, light falling on the floor, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Neunzehnhunderteinundfünfzig ist er frei. Und sein",
+    "az": "Açıq həbsxana qapısı, uzaqlaşan adam",
+    "a": 47.537241379310345,
+    "s": 5.700300620689653,
+    "id": "S8_09",
+    "q": "prison gate open, man walking away coat",
+    "p": "Heavy prison gate standing open, a man in a coat walking away, winter, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "h": "Bergkamen, 1946",
+  "d": 37.328958,
+  "k": [
+   {
+    "t": "S",
+    "cue": "Deutschland friert. Ohne Kohle fährt kein",
+    "az": "Soyuq otaqda ailə, sönmüş soba",
+    "a": 0,
+    "s": 6.42,
+    "id": "S9_01",
+    "q": "Hungerwinter 1946 Deutschland",
+    "p": "Family in winter coats around a cold stove, empty coal bucket, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Also müssen die Bergleute wieder hinunter",
+    "az": "Şaxtaçılar qarda işə gedir",
+    "a": 6.42,
+    "s": 5.619999999999999,
+    "id": "S9_02",
+    "q": "miners walking to work snow black and white",
+    "p": "Tired miners walking to a damaged coal mine at dawn in the snow, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "They walk slowly away from the camera, snow falls"
+   },
+   {
+    "t": "S",
+    "cue": "Bergkamen, zwanzigster Februar neunzehnhundertsechsundvierzig, kurz nach",
+    "az": "Qışda şaxta binası, sakit",
+    "a": 12.04,
+    "s": 5.82,
+    "id": "S9_03",
+    "q": "Zeche Bergkamen historisch, coal mine winter 1940s",
+    "p": "Coal mine buildings with a headframe in the snow, quiet winter noon, 1946, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Auf der Zeche Grimberg erschüttert eine",
+    "az": "Şaxtanın üstündə qara tüstü",
+    "a": 17.86,
+    "s": 8.423333333333336,
+    "id": "S9_04",
+    "q": "mine explosion smoke, black smoke building",
+    "p": "Coal mine building with a massive column of dark smoke, people running, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": "Smoke billows upward, small figures run"
+   },
+   {
+    "t": "R",
+    "cue": "Vierhundertfünf Männer sterben. Es ist das",
+    "az": "Grimberg abidəsi və ya 1946 fotosu",
+    "a": 26.283333333333335,
+    "s": 7.176666666666666,
+    "id": "S9_05",
+    "q": "Grimberg Bergkamen Ehrenmal 1946",
+    "p": "Women in headscarves waiting silently behind a mine gate, snow, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   },
+   {
+    "t": "S",
+    "cue": "Und trotzdem geht es weiter. Es",
+    "az": "Asılmış şaxtaçı dəbilqələri və lampaları",
+    "a": 33.46,
+    "s": 3.8689579999999992,
+    "id": "S9_06",
+    "q": "miners helmets hanging, kaue zeche",
+    "p": "Row of worn miners' helmets and lamps on hooks, black and white archival photograph, 1920s to 1940s Germany, film grain, period-accurate, no flags, no insignia, no text",
+    "m": ""
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "h": "İqtisadi möcüzə",
+  "d": 40.986083,
+  "k": [
+   {
+    "t": "V",
+    "cue": "In den fünfziger Jahren erlebt Westdeutschland",
+    "az": "1950-ci illər: küçə, maşınlar, insanlar",
+    "a": 0,
+    "s": 6.26,
+    "id": "S10_01",
+    "q": "1950s germany street archive footage",
+    "p": "Busy West German shopping street with 1950s cars and families, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": "People stroll, cars roll by"
+   },
+   {
+    "t": "R",
+    "cue": "Der Bergmann ist jetzt ein Held",
+    "az": "Üzü qara, gülən şaxtaçı",
+    "a": 6.26,
+    "s": 9.3,
+    "id": "S10_02",
+    "q": "Bergmann Ruhrgebiet 1950er, coal miner portrait",
+    "p": "Proud coal miner with a sooty face smiling after his shift, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": ""
+   },
+   {
+    "t": "C",
+    "cue": "Aus Italien. Später auch aus der",
+    "az": "Xəritə: İtaliya və Türkiyədən Ruhra yollar",
+    "a": 15.56,
+    "s": 3.4999999999999982
+   },
+   {
+    "t": "R",
+    "cue": "Wieder steigen Menschen mit einem Koffer",
+    "az": "Qastarbayterlər vağzalda, 1960-cı illər",
+    "a": 19.06,
+    "s": 8.32,
+    "id": "S10_03",
+    "q": "Gastarbeiter Ankunft Bahnhof 1960er",
+    "p": "Guest workers with suitcases arriving by train, early 1960s, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Der Himmel ist grau vom Ruß",
+    "az": "Tüstülü bacalar, boz səma",
+    "a": 27.38,
+    "s": 2.620000000000001,
+    "id": "S10_04",
+    "q": "factory chimneys smoke sky",
+    "p": "Dozens of smoking chimneys over a German city, grey sky, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": "Smoke drifts slowly"
+   },
+   {
+    "t": "S",
+    "cue": "Die Wäsche wird schwarz, während sie",
+    "az": "İpdə asılmış paltar, arxada zavod",
+    "a": 30.0,
+    "s": 7.68,
+    "id": "S10_05",
+    "q": "laundry line factory, wäsche ruhrgebiet 1950er",
+    "p": "White laundry on a line turning grey, huge steelworks right behind, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Niemand ahnt, wie schnell der Rauch",
+    "az": "Bacaların arxasında gün batır",
+    "a": 37.68,
+    "s": 3.306083000000001,
+    "id": "S10_06",
+    "q": "industrial skyline sunset smoke",
+    "p": "Smoking chimneys at sunset, 1950s, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": "Sun sinks slowly, smoke thins out"
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "h": "Süqut",
+  "d": 56.26775,
+  "k": [
+   {
+    "t": "V",
+    "cue": "Neunzehnhundertachtundfünfzig passiert etwas, das eben noch",
+    "az": "Dayanmış kömür vaqonları",
+    "a": 0,
+    "s": 7.18,
+    "id": "S11_01",
+    "q": "coal wagons freight train old",
+    "p": "Long row of full coal wagons standing still on railway tracks, around 1958, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": "Nothing moves except light smoke, slow camera pan along the wagons"
+   },
+   {
+    "t": "R",
+    "cue": "Auf den Halden wachsen schwarze Berge",
+    "az": "Satılmamış kömür dağları",
+    "a": 7.18,
+    "s": 4.280000000000001,
+    "id": "S11_02",
+    "q": "Kohlenhalde 1958 Ruhrgebiet, coal stockpile",
+    "p": "Enormous mountain of unsold coal, one small worker in front, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Kohle aus Übersee ist billiger. Und",
+    "az": "Kömür daşıyan gəmi, liman",
+    "a": 11.46,
+    "s": 4.599999999999998,
+    "id": "S11_03",
+    "q": "bulk carrier coal ship port",
+    "p": "Large cargo ship unloading coal in a harbour, around 1960, faded 1950s colour photograph, West Germany, soft film grain, period-accurate, no text",
+    "m": "Crane moves slowly, coal falls"
+   },
+   {
+    "t": "C",
+    "cue": "Eine Zeche nach der anderen macht",
+    "az": "Xəritədə şaxtalar bir-bir sönür: 500.000-dən yarısından aza",
+    "a": 16.06,
+    "s": 11.82
+   },
+   {
+    "t": "S",
+    "cue": "Dann trifft es auch den Stahl",
+    "az": "Köhnə polad zavodu, sönük",
+    "a": 27.88,
+    "s": 2.6999999999999993,
+    "id": "S11_04",
+    "q": "abandoned steel mill interior",
+    "p": "Dark steel mill hall with only one glowing furnace, 1980s press photograph, colour film grain, West Germany, no text",
+    "m": ""
+   },
+   {
+    "t": "R",
+    "cue": "Duisburg-Rheinhausen, November neunzehnhundertsiebenundachtzig. Krupp will sein",
+    "az": "Rheinhausen etirazı, 1987",
+    "a": 30.58,
+    "s": 9.760000000000005,
+    "id": "S11_05",
+    "q": "Rheinhausen Stahlarbeiter 1987, Krupp Rheinhausen Streik",
+    "p": "Thousands of steelworkers in helmets with torches at a factory gate, 1987, 1980s press photograph, colour film grain, West Germany, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Sie besetzen die Rheinbrücke. Das halbe",
+    "az": "Məşəlli izdiham körpüdə, axşam",
+    "a": 40.34,
+    "s": 3.7106666666666612,
+    "id": "S11_06",
+    "q": "torch march crowd night",
+    "p": "Crowd of workers with torches on a large steel river bridge at dusk, 1980s press photograph, colour film grain, West Germany, no text",
+    "m": "Torches flicker, the crowd moves slowly"
+   },
+   {
+    "t": "S",
+    "cue": "Hundertsechzig Tage dauert der Arbeitskampf. Die",
+    "az": "Həmrəylik körpüsü, Duisburg",
+    "a": 44.050666666666665,
+    "s": 7.129333333333335,
+    "id": "S11_07",
+    "q": "Brücke der Solidarität Duisburg",
+    "p": "Steelworkers around a burning barrel at a factory gate at night, 1980s press photograph, colour film grain, West Germany, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Doch das Werk retten sie nicht",
+    "az": "Boş zavod, uzaqlaşan son fəhlə",
+    "a": 51.18,
+    "s": 5.08775,
+    "id": "S11_08",
+    "q": "empty factory hall man walking",
+    "p": "Empty silent steel mill hall, one worker leaving with his helmet in hand, 1980s press photograph, colour film grain, West Germany, no text",
+    "m": "He walks slowly away towards the light"
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "h": "Dortmunddan Çinə",
+  "d": 26.279167,
+  "k": [
+   {
+    "t": "S",
+    "cue": "Und in Dortmund geschieht etwas, das",
+    "az": "Dortmund, Phoenix zavodu",
+    "a": 0,
+    "s": 3.74,
+    "id": "S12_01",
+    "q": "Phoenix West Hochofen Dortmund",
+    "p": "Rusty blast furnace plant in a German city, grey sky, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Nach der Jahrtausendwende reisen Hunderte chinesische",
+    "az": "Zavod sökülür, kranlar, fəhlələr",
+    "a": 3.74,
+    "s": 7.119999999999999,
+    "id": "S12_02",
+    "q": "factory dismantling crane workers",
+    "p": "Workers in blue overalls dismantling a giant steel plant with cranes, 2000s, realistic documentary film still, present day, natural light, no text",
+    "m": "A crane lifts a huge steel part, sparks fall"
+   },
+   {
+    "t": "C",
+    "cue": "verpacken es und verschiffen es um",
+    "az": "Xəritə: Dortmunddan Şanxay yaxınlığına gəmi yolu",
+    "a": 10.86,
+    "s": 6.140000000000001
+   },
+   {
+    "t": "V",
+    "cue": "Und was macht Dortmund mit dem",
+    "az": "Boş nəhəng sahə, palçıq",
+    "a": 17.0,
+    "s": 2.7399999999999984,
+    "id": "S12_03",
+    "q": "empty industrial wasteland drone",
+    "p": "Vast empty brownfield where a steelworks once stood, realistic documentary film still, present day, natural light, no text",
+    "m": "Slow aerial move over the ground"
+   },
+   {
+    "t": "V",
+    "cue": "Es lässt einen See hinein. Wo",
+    "az": "Phoenix gölü, yelkənlər, insanlar",
+    "a": 19.74,
+    "s": 6.539167000000003,
+    "id": "S12_04",
+    "q": "phoenix see dortmund drohne",
+    "p": "Modern lakeside promenade, sailing boats, new white houses, sunny, realistic documentary film still, present day, natural light, no text",
+    "m": "Boats glide, people walk, water glitters"
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "h": "Son növbə və final",
+  "d": 84.271,
+  "k": [
+   {
+    "t": "S",
+    "cue": "Bottrop, einundzwanzigster Dezember zweitausendachtzehn. Auf der",
+    "az": "Prosper-Haniel şaxtası, çöldən",
+    "a": 0,
+    "s": 5.86,
+    "id": "S13_01",
+    "q": "Zeche Prosper-Haniel Bottrop Förderturm",
+    "p": "Modern coal mine with a tall winding tower on a cold winter day, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "fährt ein Förderkorb nach oben. Darin",
+    "az": "Şaxta lifti yuxarı qalxır",
+    "a": 5.86,
+    "s": 7.06,
+    "id": "S13_02",
+    "q": "mine elevator going up, förderkorb",
+    "p": "Seven coal miners with black faces in a mine cage, light from above, realistic documentary film still, present day, natural light, no text",
+    "m": "The cage rises slowly, light grows on the faces"
+   },
+   {
+    "t": "S",
+    "cue": "Es ist das letzte. Der Reviersteiger",
+    "az": "Əldə bir parça kömür",
+    "a": 12.92,
+    "s": 1.4800000000000004,
+    "id": "S13_03",
+    "q": "hands holding coal",
+    "p": "Two coal-blackened hands holding one lump of shiny coal, dark background, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "R",
+    "cue": "Der Reviersteiger Jürgen Jakubeit übergibt es",
+    "az": "Prosper-Haniel, 2018, Bottrop",
+    "a": 14.4,
+    "s": 4.720000000000001,
+    "id": "S13_04",
+    "q": "Prosper-Haniel Bottrop 2018, Abschied Steinkohle",
+    "p": "",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Dann ist es vorbei. Mehr als",
+    "az": "Şaxta qülləsinin çarxı dayanır",
+    "a": 19.12,
+    "s": 6.239999999999998,
+    "id": "S13_05",
+    "q": "winding tower wheel turning, förderturm rad",
+    "p": "Large winding wheel on top of a coal mine tower against evening sky, realistic documentary film still, present day, natural light, no text",
+    "m": "The wheel turns slower and slower and stops"
+   },
+   {
+    "t": "S",
+    "cue": "Sie hat Städte gebaut, Kriege gefüttert",
+    "az": "Şəhər və zavod yan-yana, köhnə foto",
+    "a": 25.36,
+    "s": 4.060000000000002,
+    "id": "S13_06",
+    "q": "Ruhrgebiet Industriestadt historisch, Essen um 1900",
+    "p": "Workers' houses directly beside a huge steelworks, around 1900, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Und jetzt passt ihr Ende in",
+    "az": "Əldən tökülən kömür tozu",
+    "a": 29.42,
+    "s": 3.519999999999996,
+    "id": "S13_07",
+    "q": "coal dust hands slow motion",
+    "p": "Two old hands holding a lump of coal, coal dust trickling down, dark background, realistic documentary film still, present day, natural light, no text",
+    "m": "Dust trickles slowly between the fingers"
+   },
+   {
+    "t": "V",
+    "cue": "Und heute? Die Zeche Zollverein in",
+    "az": "Zollverein, yuxarıdan",
+    "a": 32.94,
+    "s": 4.82,
+    "id": "S13_08",
+    "q": "zeche zollverein drohne",
+    "p": "Red-brick coal mine complex with twin headframe, now a museum, golden light, realistic documentary film still, present day, natural light, no text",
+    "m": "Slow aerial approach, visitors walk below"
+   },
+   {
+    "t": "S",
+    "cue": "In alten Werkshallen gibt es Konzerte",
+    "az": "Köhnə zavodda konsert və ya muzey",
+    "a": 37.76,
+    "s": 3.440000000000005,
+    "id": "S13_09",
+    "q": "jahrhunderthalle bochum, concert industrial hall",
+    "p": "Concert in a huge old industrial hall, audience, warm light, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Wo früher Zechen standen, forschen heute",
+    "az": "Tələbələr universitetdə",
+    "a": 41.2,
+    "s": 3.479999999999997,
+    "id": "S13_10",
+    "q": "students university campus walking",
+    "p": "Students walking across a modern campus with an old brick factory behind, realistic documentary film still, present day, natural light, no text",
+    "m": "Students walk and talk naturally"
+   },
+   {
+    "t": "V",
+    "cue": "Aber das ist nur die halbe",
+    "az": "Bağlı mağazalar, yağış, boş küçə",
+    "a": 44.68,
+    "s": 5.799999999999997,
+    "id": "S13_11",
+    "q": "empty shops street rain germany",
+    "p": "Street in a poor German industrial town, closed shops, rain, one old man, realistic documentary film still, present day, natural light, no text",
+    "m": "Rain falls, the man walks slowly past"
+   },
+   {
+    "t": "S",
+    "cue": "Die Arbeit ging schnell. Das Neue",
+    "az": "Paslı bağlı qapı və ya qıfıl",
+    "a": 50.48,
+    "s": 5.640000000000001,
+    "id": "S13_12",
+    "q": "rusty factory gate chain lock",
+    "p": "Rusty chained factory gate overgrown with weeds, realistic documentary film still, present day, natural light, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Und tief unter all dem, unter",
+    "az": "Nasos stansiyası, axan su",
+    "a": 56.12,
+    "s": 9.759999999999998,
+    "id": "S13_13",
+    "q": "pump station water pipes flowing",
+    "p": "Modern underground pump station, water rushing through large pipes, realistic documentary film still, present day, natural light, no text",
+    "m": "Water rushes, slow push-in"
+   },
+   {
+    "t": "V",
+    "cue": "Sie fördert Wasser. Rund siebzig Millionen",
+    "az": "Borudan çaya axan su",
+    "a": 65.88,
+    "s": 5.5,
+    "id": "S13_14",
+    "q": "water discharge pipe river",
+    "p": "Clear water rushing out of a large pipe into a river, realistic documentary film still, present day, natural light, no text",
+    "m": "Water flows strongly, camera still"
+   },
+   {
+    "t": "S",
+    "cue": "Das Ruhrgebiet hat Deutschland reich gemacht",
+    "az": "Köhnə şəhər panoraması, tüstü",
+    "a": 71.38,
+    "s": 7.420000000000002,
+    "id": "S13_15",
+    "q": "ruhrgebiet panorama historisch",
+    "p": "Panorama of a smoking industrial city around 1900, 19th-century sepia photograph, aged paper, light scratches, historically accurate clothing, no text",
+    "m": ""
+   },
+   {
+    "t": "V",
+    "cue": "Die Zechen sind still. Aber die",
+    "az": "Sakit, dumanlı şaxta, səhər",
+    "a": 78.8,
+    "s": 4.219999999999999,
+    "id": "S13_16",
+    "q": "abandoned coal mine fog morning",
+    "p": "Silent closed coal mine in morning fog, no people, realistic documentary film still, present day, natural light, no text",
+    "m": "Fog drifts, nothing else moves"
+   },
+   {
+    "t": "C",
+    "cue": "Für immer",
+    "az": "Final: xətt dayanır, qara ekran",
+    "a": 83.02,
+    "s": 1.2510000000000048
+   }
+  ]
+ }
+]
