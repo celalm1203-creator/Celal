@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruhrgebiet çəkiliş planı</title>
+<meta name="claude:search" content="Shot list for a German documentary video about the Ruhr coal region, with an Azerbaijani interface. The person copies each voiceover part and each Leonardo image or video prompt, and ticks off what is done. White page with a black headframe drawing and red accent; also called a storyboard or prompt sheet.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141210);--ink:light-dark(#151311,#f3efeb);--mut:light-dark(#625c56,#aaa29a);--line:light-dark(#d9d4cf,#3a3531);--red:light-dark(#c9300c,#ff6a43);--on:light-dark(#fff,#151311);--soft:light-dark(#f3f0ed,#201d1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}h1{font-size:clamp(36px,7vw,52px)}h2{font-size:32px}
+header{background:#c9300c;color:#fff}.in{max-width:1080px;margin:auto;padding:0 16px}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%);gap:16px;align-items:end}header svg{display:block;width:100%}header .tx{padding:36px 0}header p{margin:12px 0 0;max-width:46ch}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}nav .in{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;min-width:44px;height:48px;display:grid;place-items:center;color:var(--ink);text-decoration:none;font-weight:600}nav a.ok{color:var(--red);text-decoration:line-through}
+section{padding:40px 0 8px}ol{padding-left:20px;max-width:68ch}li{margin:6px 0}
+.voice{background:var(--soft);padding:16px;margin:14px 0 8px}.voice p{white-space:pre-line;max-width:68ch;margin:0 0 14px}.meta{color:var(--mut);font-size:14px;margin:6px 0 0}
+.shot{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid var(--line)}.shot b{font-size:18px}.shot p{margin:6px 0 10px;max-width:75ch;overflow-wrap:anywhere}
+.ty{font-weight:600}.V .ty{color:var(--red)}.M{color:var(--mut)}.cue{font-size:14px;color:var(--mut)}
+button{font:600 15px "Instrument Sans",system-ui,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;margin:0 8px 8px 0}button.main{background:var(--red);border-color:var(--red);color:var(--on)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px}input{width:22px;height:22px;accent-color:var(--red)}
+.done .body{opacity:.45}
+</style></head><body>
+<header><div class="in"><div class="tx"><h1>Ruhrgebiet: səs, şəkil və video planı</h1><p>13 səs hissəsi, @@S şəkil, @@V video. Xəritə və rəqəmli @@M səhnəni Claude hazırlayır.</p></div>
+<svg viewBox="0 0 300 260" aria-hidden="true"><path d="M0 214q70-22 150-10t150-8v64H0z" fill="#8f1f05"/><g fill="none" stroke="#151311" stroke-width="10"><path d="M112 222 140 62M188 222 160 62M118 188h64M125 148h50M131 110h38M118 188l57-40M182 188l-57-40M126 148l43-38"/><path d="M160 66 268 222M146 40 268 222" stroke-width="7"/></g><g fill="#c9300c" stroke="#151311" stroke-width="7"><circle cx="135" cy="42" r="24"/><circle cx="171" cy="42" r="24"/></g><path d="M111 42h48M135 18v48M147 42h48M171 18v48" stroke="#151311" stroke-width="4"/><path d="M0 260v-44h60v-36h40v36h110v-20h90v64z" fill="#151311"/></svg></div></header>
+<nav aria-label="Hissələr"><div class="in" id="nav"></div></nav>
+<main class="in"><section><h2>Necə işləyirik</h2><ol>
+<li><strong>Səs:</strong> hər hissənin mətnini ElevenLabs-a ayrıca yapışdır. Hamısında eyni səsi və eyni ayarları saxla. Faylı <strong>teil-01.mp3</strong>, <strong>teil-02.mp3</strong> kimi adlandır.</li>
+<li><strong>Şəkil:</strong> promptu Leonardo-ya yapışdır, ölçü 16:9 olsun. Faylı səhnənin nömrəsi ilə adlandır: <strong>01-2.jpg</strong>.</li>
+<li><strong>Video:</strong> əvvəl şəkli yarat, sonra həmin şəkildən video düzəlt və hərəkət promptunu yapışdır. Faylı <strong>01-1.mp4</strong> kimi adlandır.</li>
+<li>Köhnə görünüş promptların içindədir: 1800-cü illər sepiya, 1923–1951 ağ-qara, 1950-ci illər solğun rəngli, 1980-ci illər qəzet fotosu, bu gün isə müasir.</li></ol>
+<p>Leonardo-da "Negative prompt" xanası varsa, bunu hər dəfə istifadə et:</p><div class="voice"><p id="neg">text, letters, watermark, logo, flags, insignia, plastic skin, deformed hands, extra fingers, distorted faces, cartoon, 3d render, oversaturated colours</p><button data-c="neg">Kopyala</button></div></section><div id="parts"></div></main>
+<script>{
+const D=@@DATA,T={S:'Şəkil',V:'Video',M:'Claude'},X={},$=i=>document.getElementById(i);
+let ok={};try{ok=JSON.parse(localStorage.getItem('ruhr-ok')||'{}')}catch{}
+X.neg=$('neg').textContent;
+const box=i=>`<label><input type="checkbox" id="c${i}" data-k="${i}" ${ok[i]?'checked':''}>Hazır</label>`;
+$('nav').innerHTML=D.map(o=>`<a href="#teil-${o.n}" id="n${o.n}">${+o.n}</a>`).join('');
+$('parts').innerHTML=D.map(o=>{X['v'+o.n]=o.v;return `<section id="teil-${o.n}"><h2>${+o.n}. ${o.h}</h2><p class="meta">Səs təxminən ${o.s} saniyə, ${o.v.length} simvol</p><div class="voice"><p lang="de">${o.v}</p><button class="main" data-c="v${o.n}">Səs mətnini kopyala</button>${box('v'+o.n)}</div>`+o.k.map(s=>{X['p'+s.id]=s.p;X['m'+s.id]=s.m;return `<div class="shot ${s.t}" id="s${s.id}"><div><b>${s.id}</b>${s.t=='M'?'':box(s.id)}</div><div class="body"><span class="ty">${T[s.t]}</span> <span class="cue" lang="de">„${s.c} …“</span><p>${s.p}</p>${s.t=='M'?'':`<button class="main" data-c="p${s.id}">Şəkil promptu</button>`}${s.m?`<p><strong>Hərəkət:</strong> ${s.m}</p><button data-c="m${s.id}">Hərəkət promptu</button>`:''}</div></div>`}).join('')+'</section>'}).join('');
+const paint=()=>D.forEach(o=>{const ks=['v'+o.n,...o.k.filter(s=>s.t!='M').map(s=>s.id)];$('n'+o.n).classList.toggle('ok',ks.every(k=>ok[k]));o.k.forEach(s=>$('s'+s.id).classList.toggle('done',!!ok[s.id]))});paint();
+document.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;ok[k]=e.target.checked;try{localStorage.setItem('ruhr-ok',JSON.stringify(ok))}catch{}paint()});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const w=b.dataset.w||(b.dataset.w=b.textContent);try{await navigator.clipboard.writeText(X[b.dataset.c]);b.textContent='Kopyalandı'}catch{b.textContent='Alınmadı, mətni əllə seç'}setTimeout(()=>b.textContent=w,1500)});
+}</script></body></html>
