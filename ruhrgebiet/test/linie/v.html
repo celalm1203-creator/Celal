@@ -1,0 +1,58 @@
+<!DOCTYPE html><meta charset="utf-8"><style>@font-face{font-family:SS;src:url(SS.ttf)}@font-face{font-family:AR;src:url(AR.ttf)}body{margin:0;background:#000}</style><canvas id="c" width="1920" height="1080"></canvas><script src="geo.js"></script><script>
+const x=document.getElementById('c').getContext('2d'),W=1920,H=1080,BG='#15181b',IV='#ece6da',GR='#9a978e',RU='#d4623f',M=160;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),k=(a,b,t)=>cl((t-a)/(b-a)),io=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,sm=(a,b,t)=>io(k(a,b,t)),out=(a,b,t)=>1-Math.pow(1-k(a,b,t),3),mix=(a,b,u)=>a+(b-a)*u;
+const P={};const load=Promise.all([1,2,5,6].map(i=>new Promise(r=>{const m=new Image;m.onload=()=>{P[i]=m;r()};m.src='p'+i+'.jpg'})).concat(document.fonts.load('20px SS'),document.fonts.load('20px AR')));
+// a line of type slides up from behind an invisible edge, then simply fades
+function T(s,px,py,size,t,a,b=1e9,o={}){const u=out(a,a+1.1,t),f=1-k(b,b+.6,t);if(t<a||f<=0)return;x.save();x.font=`${size}px ${o.f||'SS'}`;x.letterSpacing=(o.ls??(o.f?0:-size*.012))+'px';x.fillStyle=o.c||IV;x.textAlign=o.al||'left';x.textBaseline='alphabetic';
+ x.beginPath();x.rect(-10,py-size*1.02,W+20,size*1.34);x.clip();x.globalAlpha=f*k(a,a+.35,t)*(o.o??1);x.fillText(s,px,py+(1-u)*size*1.1);x.restore()}
+const poly=(p,c,w,a=1,cap='round')=>{if(a<=0||p.length<2)return;x.save();x.globalAlpha=a;x.strokeStyle=c;x.lineWidth=w;x.lineJoin='round';x.lineCap=cap;x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke();x.restore()};
+const N=500,res=p=>{const d=[0];for(let i=1;i<p.length;i++)d.push(d[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));const L=d.at(-1),o=[];let j=1;for(let i=0;i<N;i++){const s=L*i/(N-1);while(j<p.length-1&&d[j]<s)j++;const u=(s-d[j-1])/((d[j]-d[j-1])||1);o.push([mix(p[j-1][0],p[j][0],u),mix(p[j-1][1],p[j][1],u)])}return o};
+const mor=(a,b,u)=>a.map((q,i)=>[mix(q[0],b[i][0],u),mix(q[1],b[i][1],u)]),part=(p,u)=>p.slice(0,Math.max(2,Math.ceil(u*N)));
+// map projection (Mercator, true shapes)
+const my=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360))*180/Math.PI,S=1180,C=[7.13,my(51.50)],pr=q=>[1060+(q[0]-C[0])*S,500-(my(q[1])-C[1])*S];
+const smooth=p=>{for(let r=0;r<3;r++){const o=[p[0]];for(let i=0;i<p.length-1;i++){const a=p[i],b=p[i+1];o.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75])}o.push(p.at(-1));p=o}return p};
+const RIV={};for(const n of['Rhein','Lippe'])RIV[n]=GEO[n].map(l=>smooth(l.map(pr)));
+let ruhr=smooth(GEO.Ruhr[0].map(pr));if(ruhr[0][0]>ruhr.at(-1)[0])ruhr=ruhr.reverse();{const i=ruhr.findIndex(q=>q[0]>1990);if(i>0)ruhr=ruhr.slice(0,i)}
+const DEP=1965,SH=res([[960,629-1080],[960,900],[1760,900]]),L3=res(ruhr),AX=res([[160,890],[1760,890]]),VE=res([[960,0],[960,1080]]),UN=res([[160,650],[1760,650]]);
+const CIT=[['Duisburg',6.763,51.434,3],['Oberhausen',6.863,51.496,-1],['Bottrop',6.929,51.523,0],['Essen',7.012,51.456,2],['Gelsenkirchen',7.094,51.518,0],['Bochum',7.216,51.482,2],['Herne',7.226,51.538,0],['Dortmund',7.468,51.514,1]];
+const cover=(im,z,cx,cy,sx=960,sy=540)=>{const s=W/1344*z,w=1344*s,h=768*s;x.drawImage(im,sx-cx*s,sy-cy*s,w,h)};
+const grad=(y0,y1,a)=>{const g=x.createLinearGradient(0,y0,0,y1);g.addColorStop(0,'rgba(12,14,16,0)');g.addColorStop(1,`rgba(12,14,16,${a})`);x.fillStyle=g;x.fillRect(0,y0,W,y1-y0)};
+function bottom(p){return p}
+function frame(t){x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle=BG;x.fillRect(0,0,W,H);
+ // 1+2: city above, mine below, one page
+ if(t<14.4){const pan=sm(4.6,8.0,t)*1080,fa=1-k(12.7,13.6,t);x.save();x.globalAlpha=fa;x.translate(0,-pan);
+  if(pan<1080){x.save();x.beginPath();x.rect(0,0,W,1080);x.clip();const z=1.0+.028*k(0,8,t);cover(P[1],z,672,440,960,629+4);grad(520,1080,.86);x.restore();
+   T('Unter dieser Stadt',M,800,82,t,.9);T('liegt ein Labyrinth',M,896,82,t,1.25);T('aus Schächten.',M,992,82,t,1.6)}
+  // strata: flat, quiet, exact
+  const Y=1080,b=[['#1b1e21',0],['#1f2224',150],['#1a1d20',330],['#202325',520],['#1a1d1f',700],['#1e2123',900]];b.forEach((q,i)=>{x.fillStyle=q[0];x.fillRect(0,Y+q[1],W,(b[i+1]?.[1]??1080)-q[1]);if(i){x.fillStyle='rgba(236,230,218,.07)';x.fillRect(0,Y+q[1],W,1)}});
+  for(const[y,h]of[[238,9],[452,14],[618,8],[806,12]]){x.fillStyle='#0b0c0d';x.fillRect(0,Y+y,W,h)}
+  x.restore();
+  const g=sm(3.2,8.6,t),h=sm(8.5,9.9,t),yt=mix(629,1080+900,g);
+  if(t>3.2){const p=[[960,629-pan],[960,yt-pan]];if(h>0)p.push([mix(960,1760,h),900+1080-pan]);if(t<12.8)poly(p,RU,4,1,'butt')}
+  for(let i=0;i<=4;i++){const y=1080+i*225,a=k(0,.03,g-(y-629)/(1980-629)+.02)*fa;if(a>0&&t>3.2){x.save();x.globalAlpha=a;x.fillStyle=i==0||i==4?IV:GR;x.fillRect(924,y-1-pan,28,2);x.font='26px AR';x.textAlign='right';x.textBaseline='middle';if(i<4)x.fillText(i?300*i+' m':'0 m',906,y-pan+(i?0:20));x.restore()}}
+  T('1.200',M,436,196,t,8.7,12.7);T('Meter tief lag die letzte Kohle,',M,530,44,t,9.1,12.7,{c:IV});T('Bottrop, 21. Dezember 2018.',M,590,44,t,9.4,12.7,{c:GR});
+  const r=sm(9.2,10.8,t);if(r>0){x.save();x.globalAlpha=fa;x.beginPath();x.rect(1040,mix(872,360,r),720,900-28-mix(872,360,r));x.clip();const s=720/1344*1.30;x.filter='saturate(.7) brightness(1.25)';x.drawImage(P[2],1400-672*s,616-392*s,1344*s,768*s);x.filter='none';x.restore()}}
+ // the one line
+ let L=null,lw=4;
+ if(t>=12.8&&t<20.8)L=mor(SH,L3,sm(12.8,15,t));else if(t>=20.8&&t<28.8)L=mor(L3,AX,sm(20.8,22.8,t));else if(t>=28.8&&t<36.6)L=mor(AX,VE,sm(28.8,30.4,t));else if(t>=36.6)L=mor(VE.map(q=>[q[0]+dv(36.6)-960,q[1]]),UN,sm(36.6,38.4,t));
+ // 3: map
+ if(t>14&&t<21.8){const a=1-k(20.6,21.4,t);for(const n in RIV)RIV[n].forEach(l=>{const u=sm(14.3,16.6,t);poly(l.slice(0,Math.max(2,Math.ceil(l.length*u))),'#55646c',n=='Rhein'?7:3,a)});
+  const it=(s,X,Y,r,d)=>{const f=k(d,d+.8,t)*a;if(f<=0)return;x.save();x.globalAlpha=f;x.translate(X,Y);x.rotate(r);x.font='30px SS';x.fillStyle=s=='Ruhr'?RU:'#8fa0a8';x.textAlign='center';x.fillText(s,0,0);x.restore()};
+  const rp=pr([6.64,51.60]);it('Rhein',rp[0]-84,rp[1]+30,-1.2,16.2);const lp=pr([7.30,51.69]);it('Lippe',lp[0],lp[1]-2,0,16.4);const up=pr([7.62,51.40]);it('Ruhr',up[0],up[1]+20,0,15.4);
+  CIT.forEach(([n,lo,la,p],i)=>{const q=pr([lo,la]),d=16.2+i*.16,f=out(d,d+.7,t);if(t<d)return;x.save();x.globalAlpha=k(d,d+.4,t)*a;x.fillStyle=IV;x.beginPath();x.arc(q[0],q[1],7*f,0,7);x.fill();x.font='32px AR';x.textBaseline='middle';x.textAlign=p==-1?'right':p==1||p==3?'left':'center';x.fillText(n,q[0]+(p==-1?-20:p==1?20:p==3?8:0),q[1]+(p==0?-30:p==2?34:p==3?32:1));x.restore()});
+  T('Das Ruhrgebiet',1010,910,112,t,15.0,20.6);T('Zwischen Ruhr und Lippe',1014,978,42,t,15.4,20.6,{c:GR});
+  const f=k(17.4,18.2,t)*a;if(f>0){const d=GEO.DE[0].map(q=>[290+(q[0]-10.4)*24,800-(my(q[1])-my(51.2))*24]);x.save();x.globalAlpha=f;x.beginPath();d.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath();x.fillStyle='#23282c';x.fill();x.strokeStyle='#6a7075';x.lineWidth=1.5;x.stroke();x.fillStyle=RU;const c=[290+(7.15-10.4)*24,800-(my(51.5)-my(51.2))*24];x.fillRect(c[0]-15,c[1]-7,30,14);x.restore()}}
+ // 4: people
+ if(t>21.6&&t<29.8){const a=1-k(28.6,29.4,t),g=sm(24.7,27.3,t);for(let i=0;i<300;i++){const c=Math.floor(i/10),r=i%10,X=187+c*53.3,Y=846-r*44,d=i<37?22.5+i*.018:24.7,f=i<37?out(d,d+.5,t):cl((g*31-c-r*.06)*1.2);if(f<=0)continue;x.globalAlpha=a*f;x.fillStyle=i<37?RU:IV;x.beginPath();x.arc(X,Y,13.5*(.6+.4*f),0,7);x.fill()}x.globalAlpha=1;
+  T('370.000',M,250,150,t,22.7,24.6);T('Menschen leben 1850 im Ruhrgebiet.',M,330,44,t,23.0,24.6,{c:GR});T('3 Millionen',M,250,150,t,25.4,28.6);T('sind es 55 Jahre später.',M,330,44,t,25.7,28.6,{c:GR});
+  T('1850',M,952,40,t,22.6,28.6,{f:'AR'});T('1905',1760,952,40,t,26.8,28.6,{f:'AR',al:'right'});T('Ein Punkt steht für 10.000 Menschen',960,952,28,t,23.2,28.6,{f:'AR',al:'center',c:GR})}
+ // 5: then / now, split by the line
+ if(t>30.2&&t<38.4){const X=dv(t),o=sm(30.4,32.0,t),a=1-k(36.6,37.6,t);x.save();x.globalAlpha=a;const l=X*(1-o),r=X+(W-X)*o;
+  x.save();x.beginPath();x.rect(l,0,X-l,H);x.clip();cover(P[5],1.06,676,143,960,212);grad(640,1080,.8);T('Um 1890',M,980,82,t,32.0);x.restore();
+  x.save();x.beginPath();x.rect(X,0,r-X,H);x.clip();cover(P[6],1.62,671.5,143,960,212);grad(640,1080,.8);T('Heute',1760,980,82,t,32.2,1e9,{al:'right'});x.restore();x.restore();if(L&&t<36.6)L=[[X,0],[X,H]]}
+ if(L)poly(L,RU,lw,t>41.2?1-k(41.2,42,t):1,'butt');
+ // 6: title
+ if(t>37.8){T('Das Ruhrgebiet',M-6,590,196,t,38.1,41.2);T('Aufstieg und Niedergang von Deutschlands Industrieherz',M,730,50,t,38.6,41.2,{c:GR})}
+ const e=Math.min(k(-.1,.7,t),1);if(e<1){x.globalAlpha=1-e;x.fillStyle=BG;x.fillRect(0,0,W,H);x.globalAlpha=1}}
+function dv(t){return mix(mix(960,1420,sm(32.8,34.4,t)),560,sm(34.4,36.4,t))}
+</script>
