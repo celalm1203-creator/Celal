@@ -1,0 +1,83 @@
+Das Ruhrgebiet: Aufstieg und Niedergang von Deutschlands Industrieherz
+
+HINWEISE
+Die Überflutung der Zeche Zollverein und das absinkende Gelände im Vorspann sind Computereffekte. Sie zeigen, wie tief 25 Meter sind, und haben so an diesem Ort nicht stattgefunden.
+Zwei Aufnahmen (dunkler Stollen, brennende Grubenlampe) wurden mit KI erzeugt. Kleine Archivbilder wurden digital vergrößert.
+Einige Aufnahmen sind Symbolbilder von anderen Orten, zum Beispiel der Bergmann im Vorspann (Velenje, Slowenien).
+Karten: Natural Earth; Höhendaten: Terrain Tiles auf AWS (Mapzen und weitere Quellen); historische Grenzen: historical-basemaps (A. Ourednik).
+Bilder und Videos wurden zugeschnitten und farblich angepasst.
+
+BILD- UND VIDEOQUELLEN (Titel | Urheber | Lizenz | Seite)
+Walthamstow Pump House Museum water pump.webm | Acabashi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AWalthamstow_Pump_House_Museum_water_pump.webm
+The Velenje Coal Mine, Mine chairlift, riding to the return end.webm | Sounds of Changes | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3AThe_Velenje_Coal_Mine%2C_Mine_chairlift%2C_riding_to_the_return_end.webm
+Dortmund Skyline by Night.jpg | Lucas Kaufmann | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ADortmund_Skyline_by_Night.jpg
+Essen Zeche Zollverein Fördergerüst 01.jpg | Zairon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEssen_Zeche_Zollverein_F%C3%B6rderger%C3%BCst_01.jpg
+Ground Fog.webm | Maximilian Schönherr | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AGround_Fog.webm
+Steam Engine Pulling into Virginia City Station.webm | Thomas Farley | CC0 | https://commons.wikimedia.org/wiki/File%3ASteam_Engine_Pulling_into_Virginia_City_Station.webm
+Collinsville Blast Furnace 1888.jpg | Gruber, Beth. "Later Iron Making on the Marquette Iron Range."  The Mining Journal , May 24, 2023 | Public domain | https://commons.wikimedia.org/wiki/File%3ACollinsville_Blast_Furnace_1888.jpg
+L'Arrivée d'un train en gare de La Ciotat Completo.webm | Auguste Lumière e Louis Lumière | Public domain | https://commons.wikimedia.org/wiki/File%3AL%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat_Completo.webm
+Wieliczka - gornicy przy pracy - Miners at work 1922 (73411870).jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AWieliczka_-_gornicy_przy_pracy_-_Miners_at_work_1922_%2873411870%29.jpg
+Bundesarchiv Bild 183-2005-0630-519, Essen, Bergarbeiterfamilie vor ihrer Kellerwohnung.jpg | Bundesarchiv / Lerche, Ernst | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-2005-0630-519%2C_Essen%2C_Bergarbeiterfamilie_vor_ihrer_Kellerwohnung.jpg
+Krupp Stammhaus und Schmelzbau 1908.JPG | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AKrupp_Stammhaus_und_Schmelzbau_1908.JPG
+Smithy- blacksmith bellows (1).webm | Museum of Municipal Engineering; Bellows have two chambers: lower chamber supplies air to the upper chamber, from where it is pumped under the furnace. In order to obtain the temperature of ca. 1000 degrees Celsius in the blacksmith furnace, the supply of oxygen needs to be high. Nowadays, electric fans are used in smithies., Sound recordist: Monika Widzicka, Photographer: Piotr Leszczyński, Video recordist: Piotr Leszczyński | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3ASmithy-_blacksmith_bellows_%281%29.webm
+A blacksmith in his workshop with people looking on and a yo Wellcome V0039522.jpg | C. W. Sharpe (J. M. W. Turner əsəri əsasında); Wellcome Collection | CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3AA_blacksmith_in_his_workshop_with_people_looking_on_and_a_yo_Wellcome_V0039522.jpg
+Blacksmith Working at Möhkön Ruukki.webm | There are different individual sounds of the smithing process that can be heard: heating of the iron in the forge, molding the iron into shape with hammer and an anvil and the use of the bellows to control the amount of heat in the forge., Sound, photo & video: Antti Makkonen | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3ABlacksmith_Working_at_M%C3%B6hk%C3%B6n_Ruukki.webm
+Southern Pacific -982, driving wheel closeup.jpg | Roy Luck | CC BY 2.0 | https://commons.wikimedia.org/wiki/File%3ASouthern_Pacific_-982%2C_driving_wheel_closeup.jpg
+Noisy Steam Train- 70000 Britannia storms Camberley bank, Cathedrals Express, 7 Jun 2012.webm | MoiUnMouton | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3ANoisy_Steam_Train-_70000_Britannia_storms_Camberley_bank%2C_Cathedrals_Express%2C_7_Jun_2012.webm
+Rath Alfred Krupp, head-and-shoulders portrait, facing front LCCN99401104.jpg | Miscellaneous Items in High Demand, PPOC, Library of Congress | Public domain | https://commons.wikimedia.org/wiki/File%3ARath_Alfred_Krupp%2C_head-and-shoulders_portrait%2C_facing_front_LCCN99401104.jpg
+Lange 24 cm Kanone in Küsten-Lafette 1870 F 9824.jpg | Probably Hugo van Werden (1836-1911) | Public domain | https://commons.wikimedia.org/wiki/File%3ALange_24_cm_Kanone_in_K%C3%BCsten-Lafette_1870_F_9824.jpg
+Guerre franco prusienne, tranchée avec des soldats et des canons, 1870. PH9233.jpg | Anonyme, photographe | CC0 | https://commons.wikimedia.org/wiki/File%3AGuerre_franco_prusienne%2C_tranch%C3%A9e_avec_des_soldats_et_des_canons%2C_1870._PH9233.jpg
+Krupp factory 1880.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AKrupp_factory_1880.jpg
+Villa Hügel in Essen.jpg | Burkhard Mücke | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AVilla_H%C3%BCgel_in_Essen.jpg
+Arbeiterkolonie Kronenberg um 1910.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AArbeiterkolonie_Kronenberg_um_1910.jpg
+NIE 1905 Coal - coal mining with a hand pick.jpg | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File%3ANIE_1905_Coal_-_coal_mining_with_a_hand_pick.jpg
+Miner using Humphry Davy's safety lamp - DPLA - ca9bd7b101503c9e7c9238fb1e73d9fe.jpg | Naməlum; University of Colorado Boulder Libraries / Digital Public Library of America | Public domain | https://commons.wikimedia.org/wiki/File%3AMiner_using_Humphry_Davy%27s_safety_lamp_-_DPLA_-_ca9bd7b101503c9e7c9238fb1e73d9fe.jpg
+French enter Essen.jpg | Bain News Service, publisher | Public domain | https://commons.wikimedia.org/wiki/File%3AFrench_enter_Essen.jpg
+Essener Blutsamstag - WA-16-V-50.3WZ-scaled.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AEssener_Blutsamstag_-_WA-16-V-50.3WZ-scaled.jpg
+Bureau Eng. & Ptg. Printing money- type of motor device, hand press, (1914) LCCN2016852676.jpg | National Photo Company Collection | Public domain | https://commons.wikimedia.org/wiki/File%3ABureau_Eng._%26_Ptg._Printing_money-_type_of_motor_device%2C_hand_press%2C_%281914%29_LCCN2016852676.jpg
+Inflatie in Duitsland mensen staan met handenvol bankbiljetten te reiken naar iemand die broden, SFA022005511.jpg | Will Potter | Public domain | https://commons.wikimedia.org/wiki/File%3AInflatie_in_Duitsland_mensen_staan_met_handenvol_bankbiljetten_te_reiken_naar_iemand_die_broden%2C_SFA022005511.jpg
+Smoke from a small chimney in fog.jpg | W.carter | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ASmoke_from_a_small_chimney_in_fog.jpg
+US Navy 030910-N-7542D-238 Molten steel, recycled from the World Trade Center, glows red as it is poured into a kettle at the Amite Foundry.jpg | U.S. Navy photo by Photographer's Mate 1st Class Dean Dunwody. | Public domain | https://commons.wikimedia.org/wiki/File%3AUS_Navy_030910-N-7542D-238_Molten_steel%2C_recycled_from_the_World_Trade_Center%2C_glows_red_as_it_is_poured_into_a_kettle_at_the_Amite_Foundry.jpg
+Bundesarchiv Bild 146-1985-100-33, Rüstungsproduktion, Sturmgeschütz III.jpg | Bundesarchiv / Unknown author Unknown author | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1985-100-33%2C_R%C3%BCstungsproduktion%2C_Sturmgesch%C3%BCtz_III.jpg
+Snow on Barbed Wire.jpg | Ryan Hodnett | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ASnow_on_Barbed_Wire.jpg
+Avro Lancaster flying.jpg | Jan Arkesteijn | Public domain | https://commons.wikimedia.org/wiki/File%3AAvro_Lancaster_flying.jpg
+Mohne Dam Breached.jpg | Flying Officer Jerry Fray RAF | Public domain | https://commons.wikimedia.org/wiki/File%3AMohne_Dam_Breached.jpg
+Bundesarchiv Bild 101I-637-4193-17, Reichsgebiet, Zerstörung der Möhne-Talsperre.jpg | Bundesarchiv / Schalber | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-637-4193-17%2C_Reichsgebiet%2C_Zerst%C3%B6rung_der_M%C3%B6hne-Talsperre.jpg
+Bundesarchiv Bild 146-941, Essen, zerstörte Krupp-Werke, Luftaufnahme.jpg | Bundesarchiv / U.S. Signal Corps | Public domain | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-941%2C_Essen%2C_zerst%C3%B6rte_Krupp-Werke%2C_Luftaufnahme.jpg
+Krupp trial defendants.jpg | Office of the US Chief of Counsel for War Crimes (OCCWC) | Public domain | https://commons.wikimedia.org/wiki/File%3AKrupp_trial_defendants.jpg
+Courtroom One Gavel - Flickr - Joe Gratz.jpg | Joe Gratz | CC0 | https://commons.wikimedia.org/wiki/File%3ACourtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg
+Window of solitary confinement cell inside old Franklin County Jail.jpg | Andrea Linefsky | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AWindow_of_solitary_confinement_cell_inside_old_Franklin_County_Jail.jpg
+Bundesarchiv Bild 183-S76007-001, Berlin, Eisseskälte in der Küche.jpg | Bundesarchiv / Heinscher | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-S76007-001%2C_Berlin%2C_Eissesk%C3%A4lte_in_der_K%C3%BCche.jpg
+Pendlebury Colliery (1901).webm | Unknown author Unknown author . Produced by Arthur Duncan Thomas and distributed bu Mitchell & Kenyon. | Public domain | https://commons.wikimedia.org/wiki/File%3APendlebury_Colliery_%281901%29.webm
+Bundesarchiv B 145 Bild-F015004-0005, Zeche Grimberg I-II in Kamen.jpg | Bundesarchiv / Josef Stoffels | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F015004-0005%2C_Zeche_Grimberg_I-II_in_Kamen.jpg
+Bergkamen Gedenkstaette IMGP4174 wp.jpg | smial | FAL | https://commons.wikimedia.org/wiki/File%3ABergkamen_Gedenkstaette_IMGP4174_wp.jpg
+Fürst Leopold-Kaue DSC1632.jpg | Rainer Halama | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AF%C3%BCrst_Leopold-Kaue_DSC1632.jpg
+Bundesarchiv B 145 Bild-F009351-0004, Essen, Bergmann nach Arbeit in Kaue.jpg | Bundesarchiv / Steiner, Egon | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F009351-0004%2C_Essen%2C_Bergmann_nach_Arbeit_in_Kaue.jpg
+Freiburg- Hauptbahnhof. Italienische "Gastarbeiter" fahren zu Weihnachten nach Hause, vor Zugankündigungstafel - LABW - Staatsarchiv Freiburg W 134 Nr. 072191b.jpeg | Willy Pragher | CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3AFreiburg-_Hauptbahnhof._Italienische_%22Gastarbeiter%22_fahren_zu_Weihnachten_nach_Hause%2C_vor_Zugank%C3%BCndigungstafel_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._072191b.jpeg
+Smoke plumes over the Stadacona paper mill, Quebec City.jpg | Wilfredo Rodríguez (Wilfredor) | CC0 | https://commons.wikimedia.org/wiki/File%3ASmoke_plumes_over_the_Stadacona_paper_mill%2C_Quebec_City.jpg
+Smoke from chimney in sunset, Ringerike.jpg | Ssu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ASmoke_from_chimney_in_sunset%2C_Ringerike.jpg
+Coal being unloaded from train waggons, Poland 1995.jpg | Dupont66 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3ACoal_being_unloaded_from_train_waggons%2C_Poland_1995.jpg
+Coal stockpile with crane.jpg | Rjhogarth | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ACoal_stockpile_with_crane.jpg
+Katagalan Wisdom III at Richards Bay Coal Terminal.jpg | Ossewa | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AKatagalan_Wisdom_III_at_Richards_Bay_Coal_Terminal.jpg
+Bundesarchiv B 145 Bild-F047741-0013, Rheinhausen, Krupp-Hüttenwerk.jpg | Bundesarchiv / Gräfingholt, Detlef | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F047741-0013%2C_Rheinhausen%2C_Krupp-H%C3%BCttenwerk.jpg
+Veranstaltungswoche der Industriegewerkschaft Metall (IG Metall) zum Gedenken an den Metallarbeiterstreik von 1956-57 (Kiel 69.989).jpg | Magnussen, Friedrich (1914-1987) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File%3AVeranstaltungswoche_der_Industriegewerkschaft_Metall_%28IG_Metall%29_zum_Gedenken_an_den_Metallarbeiterstreik_von_1956-57_%28Kiel_69.989%29.jpg
+Duisburg Bruecke der Solidaritaet.jpg | User  AlterVista  on  de.wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3ADuisburg_Bruecke_der_Solidaritaet.jpg
+Hochofen Phoenix West.jpg | Stahlkocher | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AHochofen_Phoenix_West.jpg
+2000-07 Hoesch Phoenix-ost.jpg | Bassaar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3A2000-07_Hoesch_Phoenix-ost.jpg
+Demolition building video.webm | Filo gèn' | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ADemolition_building_video.webm
+Dortmund - PO-Phoenix-See - Stadtmeisterschaft 01 (0) ies.webm | Frank Vincentz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3ADortmund_-_PO-Phoenix-See_-_Stadtmeisterschaft_01_%280%29_ies.webm
+Bergwerk Prosper-Haniel Schachtanlage in Bottrop.jpg | Buerer | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ABergwerk_Prosper-Haniel_Schachtanlage_in_Bottrop.jpg
+The Coal Minig Museum of Slovenia, engine sounds while driving a descending cage in the mine.webm | Sounds of Changes | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3AThe_Coal_Minig_Museum_of_Slovenia%2C_engine_sounds_while_driving_a_descending_cage_in_the_mine.webm
+Person holds a piece of coal while standing in front of a large pile of coal at a mining site during daylight.jpg | Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File%3APerson_holds_a_piece_of_coal_while_standing_in_front_of_a_large_pile_of_coal_at_a_mining_site_during_daylight.jpg
+Bottrop, Bergwerk Prosper-Haniel Dm27 IMG 8479 2018-09-01 14.08.jpg | Michielverbeek | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ABottrop%2C_Bergwerk_Prosper-Haniel_Dm27_IMG_8479_2018-09-01_14.08.jpg
+Zeche Zollern coal mining cable 2.jpg | Arnoldius | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AZeche_Zollern_coal_mining_cable_2.jpg
+Altenhof, Essen, vor 1903.JPG | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File%3AAltenhof%2C_Essen%2C_vor_1903.JPG
+Miner holds coal.png | Peabody Energy, Inc. | CC BY 3.0 | https://commons.wikimedia.org/wiki/File%3AMiner_holds_coal.png
+Aerial image of shaft 12 of the Zollverein Coal Mine Industrial Complex in Essen (view from the east).jpg | Carsten Steger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AAerial_image_of_shaft_12_of_the_Zollverein_Coal_Mine_Industrial_Complex_in_Essen_%28view_from_the_east%29.jpg
+Extraschicht 2009 Jahrhunderthalle 707.jpg | Rainer Halama | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File%3AExtraschicht_2009_Jahrhunderthalle_707.jpg
+Corona-Epidemie Oldenburg Lange Straße.jpg | Jacek Rużyczka | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ACorona-Epidemie_Oldenburg_Lange_Stra%C3%9Fe.jpg
+An old rusty chain closes a door and is connected to an old lock.jpg | Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File%3AAn_old_rusty_chain_closes_a_door_and_is_connected_to_an_old_lock.jpg
+Largest steam-pumping station ever built (12) (44492130432).jpg | bertknot  from scarborough, australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File%3ALargest_steam-pumping_station_ever_built_%2812%29_%2844492130432%29.jpg
+Water out from pipe.jpg | Naren | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AWater_out_from_pipe.jpg
+Zeche Centrum Schächte 1 und 3, 1903.png | Reinecke & Rubin, Magdeburg | CC0 | https://commons.wikimedia.org/wiki/File%3AZeche_Centrum_Sch%C3%A4chte_1_und_3%2C_1903.png
+20201127 Fördergerüst Schacht 2 Göttelborn 04.jpg | Flocci Nivis | CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3A20201127_F%C3%B6rderger%C3%BCst_Schacht_2_G%C3%B6ttelborn_04.jpg
